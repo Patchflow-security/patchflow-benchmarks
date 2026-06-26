@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": null,
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-26T23:06:17Z",
+          "endTimeUtc": "2026-06-26T23:06:18Z",
+          "properties": {
+            "scan_id": "20260626230618-0ZN",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

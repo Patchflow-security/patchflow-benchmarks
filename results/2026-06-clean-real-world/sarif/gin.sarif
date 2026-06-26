@@ -1,0 +1,2238 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Improper rendering of text nodes in golang.org/x/net/html"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15a4df8e0293d0a4",
+            "location_fingerprint": "90a66538e55b59e0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: HTTP/2 rapid reset can cause excessive work in net/http"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "826f609331a95485",
+            "location_fingerprint": "8d067268ee35811d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: net/http, x/net/http2: close connections when receiving too many headers"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2b18e80f7b4af5e5",
+            "location_fingerprint": "f8f5ff9c61b8a2bf",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: HTTP/2 Stream Cancellation Attack"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6a7462ddab9ed711",
+            "location_fingerprint": "1580def7e1de9660",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: HTTP Proxy bypass using IPv6 Zone IDs in golang.org/x/net"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "943291cbd6587957",
+            "location_fingerprint": "bf2c09362218635d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: golang.org/x/net vulnerable to Cross-site Scripting"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72036159fa22bf39",
+            "location_fingerprint": "75d2c63ea95b8fcf",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Improper rendering of text nodes in golang.org/x/net/html"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15a4df8e0293d0a4",
+            "location_fingerprint": "8c3521fdea62c671",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: HTTP/2 rapid reset can cause excessive work in net/http"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "826f609331a95485",
+            "location_fingerprint": "39cf583da056c72b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: HTTP/2 CONTINUATION flood in net/http"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2b18e80f7b4af5e5",
+            "location_fingerprint": "6f8ec8edb592d85e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Non-linear parsing of case-insensitive content in golang.org/x/net/html"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "257413ff581441e4",
+            "location_fingerprint": "e4fe52477331ae09",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: HTTP Proxy bypass using IPv6 Zone IDs in golang.org/x/net"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "943291cbd6587957",
+            "location_fingerprint": "f855db6788796ab4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Incorrect Neutralization of Input During Web Page Generation in x/net in golang…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72036159fa22bf39",
+            "location_fingerprint": "82d5a6861a2ba50c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Quadratic parsing complexity in golang.org/x/net/html"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a50b5c5e974fae1d",
+            "location_fingerprint": "ae55527a828c4ca1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Infinite parsing loop in golang.org/x/net"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "efd7416638441617",
+            "location_fingerprint": "f89224c7076730a0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Infinite loop in HTTP/2 transport when given bad SETTINGS_MAX_FRAME_SIZE in net…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ff04c9b03c341bd",
+            "location_fingerprint": "70254d190a143c21",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Invoking incorrect handling of namespaced elements in foreign content in golang…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cb1e6ec786db5a9c",
+            "location_fingerprint": "f4eeb04cd4203363",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Invoking failure to reject ASCII-only Punycode-encoded labels in golang.org/x/n…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f9d500a7f5fbd3ce",
+            "location_fingerprint": "8c35363dfa431aa9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Invoking incorrect handling of HTML elements in foreign content in golang.org/x…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "87b516e05954d3e9",
+            "location_fingerprint": "887fb0692ca0239f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Invoking denial of service when parsing arbitrary HTML in golang.org/x/net/html"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d2b6282368c07b4",
+            "location_fingerprint": "a89b99562f46b0a8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Invoking incorrect handling of character references in DOCTYPE nodes in golang.…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d135d43e00ca59cf",
+            "location_fingerprint": "497f929f6b2058d6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/net@v0.10.0: Invoking duplicate attributes can cause XSS in golang.org/x/net/html"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f9d421dee7337b63",
+            "location_fingerprint": "45826fdcfb0b3bf5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/net",
+            "package_version": "v0.10.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "google.golang.org/protobuf@v1.30.0: Golang protojson.Unmarshal function infinite loop when unmarshaling certain for…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9e313123110d4d9d",
+            "location_fingerprint": "2a4db2fda5791eb3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "google.golang.org/protobuf",
+            "package_version": "v1.30.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "google.golang.org/protobuf@v1.30.0: Infinite loop in JSON unmarshaling in google.golang.org/protobuf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9e313123110d4d9d",
+            "location_fingerprint": "6ad61fdbb8505675",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "google.golang.org/protobuf",
+            "package_version": "v1.30.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Prefix Truncation Attack against ChaCha20-Poly1305 and Encrypt-then-MAC aka Ter…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3c7b385fc83d6df5",
+            "location_fingerprint": "85a7bcf995d4627f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: golang.org/x/crypto/ssh/agent vulnerable to panic if message is malformed due t…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d330239532181fbd",
+            "location_fingerprint": "ecdd1966ed918944",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: golang.org/x/crypto Vulnerable to Denial of Service (DoS) via Slow or Incomplet…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ee5d4e347eab604",
+            "location_fingerprint": "be39075a00ea0415",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: golang.org/x/crypto/ssh allows an attacker to cause unbounded memory consumption"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c8a3ade9cdce3c5",
+            "location_fingerprint": "c3c675f8001076f1",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Misuse of ServerConfig.PublicKeyCallback may cause authorization bypass in gola…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "81cba8d72822a1c7",
+            "location_fingerprint": "ac523cccd01e4608",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Man-in-the-middle attacker can compromise integrity of secure channel in golang…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3c7b385fc83d6df5",
+            "location_fingerprint": "b93753b9d9fdf52f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Misuse of connection.serverAuthenticate may cause authorization bypass in golan…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "81cba8d72822a1c7",
+            "location_fingerprint": "7f3cef74d881a302",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Potential denial of service in golang.org/x/crypto"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ee5d4e347eab604",
+            "location_fingerprint": "cd33bb361672679b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Potential denial of service in golang.org/x/crypto/ssh/agent"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b5e390522534568",
+            "location_fingerprint": "e81e34c2c4f8571a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Unbounded memory consumption in golang.org/x/crypto/ssh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c8a3ade9cdce3c5",
+            "location_fingerprint": "4f6ec964640f85c1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Malformed constraint may cause denial of service in golang.org/x/crypto/ssh/age…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d330239532181fbd",
+            "location_fingerprint": "789e4d823e1a5e3c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking key constraints not enforced in golang.org/x/crypto/ssh/agent"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "eea42c8c698dae1a",
+            "location_fingerprint": "5c0acc4f1c53cf0a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking agent constraints dropped when forwarding keys in golang.org/x/crypto/…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4b501cba6aac2531",
+            "location_fingerprint": "433e086b5404a54f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking byte arithmetic causes underflow and panic in golang.org/x/crypto/ssh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "14f5f776c01a55bb",
+            "location_fingerprint": "a0b1cc4505f3ef64",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking bypass of certificate restrictions in golang.org/x/crypto/ssh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "253ad8e5a6d7aeec",
+            "location_fingerprint": "3756a8b6b66915b7",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking server panic during CheckHostKey/Authenticate in golang.org/x/crypto/s…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7914d3db4763f604",
+            "location_fingerprint": "723449eeebefdbe9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking memory leak when rejecting channels can lead to DoS in golang.org/x/cr…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "76d515900be03ad8",
+            "location_fingerprint": "4f6f53492e002fe6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking client can cause server deadlock on unexpected responses in golang.org…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0b486fa334a5482a",
+            "location_fingerprint": "dc82f795845d0734",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking pathological RSA/DSA parameters may cause DoS in golang.org/x/crypto/s…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b074662f730caf4",
+            "location_fingerprint": "b14d386d18333dd4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking bypass of FIDO/U2F security keys physical interaction in golang.org/x/…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "49c866f828d2da48",
+            "location_fingerprint": "c5044b560035a99a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking infinite loop on large channel writes in golang.org/x/crypto/ssh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8f7c91bfd452656d",
+            "location_fingerprint": "340cc1c9090d4f81",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking auth bypass via unenforced @revoked status in golang.org/x/crypto/ssh/…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f0a6822a1f46b119",
+            "location_fingerprint": "66028b0479d37db4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking VerifiedPublicKeyCallback permissions skip enforcement in golang.org/x…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b9c5d158b03c034",
+            "location_fingerprint": "63cb4be5f6efcbd5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/crypto@v0.9.0: Invoking pathological inputs can lead to client panic in golang.org/x/crypto/ss…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c6903d476ccfae8a",
+            "location_fingerprint": "bb614a93008d13ed",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/crypto",
+            "package_version": "v0.9.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/sys@v0.8.0: Invoking integer overflow in NewNTUnicodeString in golang.org/x/sys/windows"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7fd958d69ce89075",
+            "location_fingerprint": "cabbb4b5d3f57f22",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/sys",
+            "package_version": "v0.8.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "SECRET-RSA-Private-Key",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: RSA Private Key"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "testdata/certificate/key.pem"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5688b76bd76cd7c9",
+            "location_fingerprint": "d74ac43a16a2a561",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G103",
+          "level": "note",
+          "message": {
+            "text": "Use of unsafe calls should be audited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/internal/bytesconv/bytesconv_1.20.go"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e21cf34053f77395",
+            "location_fingerprint": "c223efda279002e6",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G103",
+          "level": "note",
+          "message": {
+            "text": "Use of unsafe calls should be audited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/internal/bytesconv/bytesconv_1.20.go"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e21cf34053f77395",
+            "location_fingerprint": "2c842c49843c208c",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/binding/form_mapping.go"
+                },
+                "region": {
+                  "startLine": 321
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "691dfa2a47c680d8",
+            "location_fingerprint": "4c202d253369dba1",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/context.go"
+                },
+                "region": {
+                  "startLine": 588
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ff67792eafa60d49",
+            "location_fingerprint": "4eaac62cfd07cb50",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/context.go"
+                },
+                "region": {
+                  "startLine": 912
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ff67792eafa60d49",
+            "location_fingerprint": "84b54685b32f1843",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/context.go"
+                },
+                "region": {
+                  "startLine": 173
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f5a00bc78e591a79",
+            "location_fingerprint": "de4df5e18bc07347",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 386
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0cf350bb2a0d21b9",
+            "location_fingerprint": "ec66cb4dfffd9217",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 505
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0cf350bb2a0d21b9",
+            "location_fingerprint": "fd5fafe78850fe2c",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 528
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0cf350bb2a0d21b9",
+            "location_fingerprint": "f56d2c1b0a2bcd86",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 565
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0cf350bb2a0d21b9",
+            "location_fingerprint": "9a758c94918266ae",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 544
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2a9b7f242dc6143e",
+            "location_fingerprint": "ccef2a03ae0769d9",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "File path provided as taint input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/recovery.go"
+                },
+                "region": {
+                  "startLine": 125
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c1f2ead9753dd2ad",
+            "location_fingerprint": "ef7f3a05d2d702e0",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/recovery.go"
+                },
+                "region": {
+                  "startLine": 74
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dffbd80383b5123f",
+            "location_fingerprint": "9ed598b36366c338",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/routergroup.go"
+                },
+                "region": {
+                  "startLine": 235
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6db32e16fbda5e84",
+            "location_fingerprint": "fa87d8848774d690",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/tree.go"
+                },
+                "region": {
+                  "startLine": 97
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0e55f9feca9113bf",
+            "location_fingerprint": "4ef0390c8e2f3fd7",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/tree.go"
+                },
+                "region": {
+                  "startLine": 98
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0e55f9feca9113bf",
+            "location_fingerprint": "a696e39a3275cbf4",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/tree.go"
+                },
+                "region": {
+                  "startLine": 104
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0e55f9feca9113bf",
+            "location_fingerprint": "a4423f6abb1b5f3d",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int -\u003e uint16"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/tree.go"
+                },
+                "region": {
+                  "startLine": 104
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "adbf659efed91f9a",
+            "location_fingerprint": "0f50b12571c52dff",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int -\u003e uint16"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/tree.go"
+                },
+                "region": {
+                  "startLine": 98
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c89a016c2e499c5d",
+            "location_fingerprint": "e8e8b53c5efd9442",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int -\u003e uint16"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/tree.go"
+                },
+                "region": {
+                  "startLine": 97
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0bab981e613fb123",
+            "location_fingerprint": "575ec0f2c4bb5148",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int -\u003e int8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/context.go"
+                },
+                "region": {
+                  "startLine": 173
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7b5b75ff72860ecc",
+            "location_fingerprint": "2e65290fa9e6f545",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G124",
+          "level": "warning",
+          "message": {
+            "text": "http.Cookie missing or has insecure Secure, HttpOnly, or SameSite attribute"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/context.go"
+                },
+                "region": {
+                  "startLine": 891
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7a3e532121932eaa",
+            "location_fingerprint": "d6d8661fabad6d21",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 565
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1c404cde9b6e6c92",
+            "location_fingerprint": "ea3e05ab87484d48",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 528
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d9fd225e15fe65d2",
+            "location_fingerprint": "6f7d03c921c8e4f4",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 505
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fe64595fb208e51b",
+            "location_fingerprint": "d118abd62d9af68c",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G114",
+          "level": "warning",
+          "message": {
+            "text": "Use of net/http serve function that has no support for setting timeouts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/gin.go"
+                },
+                "region": {
+                  "startLine": 386
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f8e8d7bd26762ae6",
+            "location_fingerprint": "84b0dbb93b38317c",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G120",
+          "level": "warning",
+          "message": {
+            "text": "Unbounded form parsing in HTTP handlers can cause memory exhaustion"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/binding/form.go"
+                },
+                "region": {
+                  "startLine": 54
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cd1d6ef4710482c2",
+            "location_fingerprint": "5e17fbfce7e85b42",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G120",
+          "level": "warning",
+          "message": {
+            "text": "Unbounded form parsing in HTTP handlers can cause memory exhaustion"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/binding/form.go"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1aa89b3a2d93fab0",
+            "location_fingerprint": "7460f637f5886754",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/recovery.go"
+                },
+                "region": {
+                  "startLine": 125
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a4b76cb45c629510",
+            "location_fingerprint": "6c75388fec903300",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/context.go"
+                },
+                "region": {
+                  "startLine": 610
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "338e3f574023a282",
+            "location_fingerprint": "892dd396293c7541",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G103",
+          "level": "note",
+          "message": {
+            "text": "Use of unsafe calls should be audited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/internal/bytesconv/bytesconv_1.20.go"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "211db4adbfb87b9f",
+            "location_fingerprint": "ee3382b5a38546fd",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G103",
+          "level": "note",
+          "message": {
+            "text": "Use of unsafe calls should be audited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/internal/bytesconv/bytesconv_1.20.go"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "211db4adbfb87b9f",
+            "location_fingerprint": "ee3382b5a38546fd",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G103",
+          "level": "note",
+          "message": {
+            "text": "Use of unsafe calls should be audited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/internal/bytesconv/bytesconv_1.20.go"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "134521b408d3cbc4",
+            "location_fingerprint": "2852f89f3ebdb124",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G103",
+          "level": "note",
+          "message": {
+            "text": "Use of unsafe calls should be audited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/internal/bytesconv/bytesconv_1.20.go"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "134521b408d3cbc4",
+            "location_fingerprint": "2852f89f3ebdb124",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/routergroup.go"
+                },
+                "region": {
+                  "startLine": 235
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7030fe17f61c5adc",
+            "location_fingerprint": "12ae2f4e367dd944",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/gin/context.go"
+                },
+                "region": {
+                  "startLine": 588
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d2859974f9edb147",
+            "location_fingerprint": "4f5b47617d0ea052",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-26T23:03:57Z",
+          "endTimeUtc": "2026-06-26T23:04:04Z",
+          "properties": {
+            "scan_id": "20260626230404-Pko",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -14,7 +14,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "certifi@2017.4.17: GHSA-xqr8-7jwr-rhp7"
+            "text": "certifi@2017.4.17: Removal of e-Tugra root certificate"
           },
           "locations": [
             {
@@ -26,8 +26,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "147c14e6075828b5",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "fcd0597cfae77d7f",
+            "location_fingerprint": "80e34afe1f7dcb0c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -52,8 +52,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "147c14e6075828b5",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "fcd0597cfae77d7f",
+            "location_fingerprint": "6f25fc07e25ee6d0",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -78,8 +78,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "147c14e6075828b5",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "abcef528bfad796f",
+            "location_fingerprint": "c9a2ffc5fdf1dbb4",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -92,7 +92,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "flask@0.12.2: GHSA-562c-5r94-xh97"
+            "text": "flask@0.12.2: Flask is vulnerable to Denial of Service via incorrect encoding of JSON data"
           },
           "locations": [
             {
@@ -104,8 +104,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9839a2abed33a442",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "f8e22617fdd4c35d",
+            "location_fingerprint": "c2eec5d925743374",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -118,7 +118,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "flask@0.12.2: GHSA-5wv5-4vpf-pj6m"
+            "text": "flask@0.12.2: Pallets Project Flask is vulnerable to Denial of Service via Unexpected memory …"
           },
           "locations": [
             {
@@ -130,8 +130,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9839a2abed33a442",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "71323e95c8ced944",
+            "location_fingerprint": "8aba9ec5f55a3f69",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -144,7 +144,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "flask@0.12.2: GHSA-68rp-wp8r-4726"
+            "text": "flask@0.12.2: Flask session does not add `Vary: Cookie` header when accessed in some ways"
           },
           "locations": [
             {
@@ -156,8 +156,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9839a2abed33a442",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "c3497cf7e08059cb",
+            "location_fingerprint": "c05d8d45f7271495",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -170,7 +170,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "flask@0.12.2: GHSA-m2qf-hxjv-5gpq"
+            "text": "flask@0.12.2: Flask vulnerable to possible disclosure of permanent session cookie due to miss…"
           },
           "locations": [
             {
@@ -182,8 +182,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9839a2abed33a442",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "dcaa836808213539",
+            "location_fingerprint": "7412d2a00d95bd9d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -208,8 +208,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9839a2abed33a442",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "f8e22617fdd4c35d",
+            "location_fingerprint": "633cc59c1d8c8760",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -234,8 +234,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9839a2abed33a442",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "71323e95c8ced944",
+            "location_fingerprint": "2abd15c4174aaef0",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -260,8 +260,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9839a2abed33a442",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "dcaa836808213539",
+            "location_fingerprint": "3988dddd9c241ee6",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -272,9 +272,9 @@
         },
         {
           "ruleId": "sca-osv",
-          "level": "warning",
+          "level": "note",
           "message": {
-            "text": "gevent@1.2.2: GHSA-x7m3-jprg-wc5g"
+            "text": "gevent@1.2.2: Gevent allows remote attacker to escalate privileges"
           },
           "locations": [
             {
@@ -286,10 +286,10 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "5b447a9f4ca4a9f5",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1733934e36041026",
+            "location_fingerprint": "9b1999040ec2f461",
             "analyzer": "osv",
-            "severity": "medium",
+            "severity": "low",
             "confidence": "high",
             "package_name": "gevent",
             "package_version": "1.2.2",
@@ -312,8 +312,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "5b447a9f4ca4a9f5",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1733934e36041026",
+            "location_fingerprint": "9afb20a3293e80db",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -326,7 +326,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "idna@2.5: GHSA-65pc-fj4g-8rjx"
+            "text": "idna@2.5: Internationalized Domain Names in Applications (IDNA): Specially crafted inputs…"
           },
           "locations": [
             {
@@ -338,8 +338,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b34dee3da152deef",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1fcad71e9a761457",
+            "location_fingerprint": "b7d43cb403fbea5d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -352,7 +352,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "idna@2.5: GHSA-jjg7-2v4v-x38h"
+            "text": "idna@2.5: Internationalized Domain Names in Applications (IDNA) vulnerable to denial of s…"
           },
           "locations": [
             {
@@ -364,8 +364,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b34dee3da152deef",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a873169861310b5a",
+            "location_fingerprint": "57bdfc3c6c06e9d3",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -390,8 +390,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b34dee3da152deef",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a873169861310b5a",
+            "location_fingerprint": "6209bf9eb25e08b5",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -416,8 +416,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b34dee3da152deef",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1fcad71e9a761457",
+            "location_fingerprint": "515b293f45172df6",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -430,7 +430,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "jinja2@2.9.6: GHSA-462w-v97r-4m45"
+            "text": "jinja2@2.9.6: Jinja2 sandbox escape via string formatting"
           },
           "locations": [
             {
@@ -442,8 +442,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1d96f7e9f733e8aa",
+            "location_fingerprint": "0c6f33b4ec03d8bc",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -456,7 +456,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "jinja2@2.9.6: GHSA-cpwx-vrp4-4pq7"
+            "text": "jinja2@2.9.6: Jinja2 vulnerable to sandbox breakout through attr filter selecting format meth…"
           },
           "locations": [
             {
@@ -468,8 +468,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "5ddfffe2c37e9714",
+            "location_fingerprint": "e0aea767b6346ca5",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -482,7 +482,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "jinja2@2.9.6: GHSA-g3rq-g295-4j3m"
+            "text": "jinja2@2.9.6: Regular Expression Denial of Service (ReDoS) in Jinja2"
           },
           "locations": [
             {
@@ -494,8 +494,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "28c3a7846f8f5a19",
+            "location_fingerprint": "1da40ee87ee87f98",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -508,7 +508,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "jinja2@2.9.6: GHSA-h5c8-rqwp-cp95"
+            "text": "jinja2@2.9.6: Jinja vulnerable to HTML attribute injection when passing user input as keys to…"
           },
           "locations": [
             {
@@ -520,8 +520,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "22fa7b3e4d8edc85",
+            "location_fingerprint": "4f1fae77adae4eff",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -534,7 +534,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "jinja2@2.9.6: GHSA-h75v-3vvj-5mfj"
+            "text": "jinja2@2.9.6: Jinja vulnerable to HTML attribute injection when passing user input as keys to…"
           },
           "locations": [
             {
@@ -546,8 +546,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "93f549604f18ad59",
+            "location_fingerprint": "60e485e0fe350f06",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -560,7 +560,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "jinja2@2.9.6: GHSA-q2x7-8rv6-6q7h"
+            "text": "jinja2@2.9.6: Jinja has a sandbox breakout through indirect reference to format method"
           },
           "locations": [
             {
@@ -572,8 +572,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "f754d2e7d7204d8a",
+            "location_fingerprint": "695108f6e44cc48b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -598,8 +598,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1d96f7e9f733e8aa",
+            "location_fingerprint": "ddc765145d12a3bf",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -624,8 +624,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "42763e6e094bdd2b",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "28c3a7846f8f5a19",
+            "location_fingerprint": "0e4f2f4c02738609",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -636,9 +636,9 @@
         },
         {
           "ruleId": "sca-osv",
-          "level": "warning",
+          "level": "note",
           "message": {
-            "text": "lxml@4.2.1: GHSA-55x5-fj6c-h6m8"
+            "text": "lxml@4.2.1: lxml's HTML Cleaner allows crafted and SVG embedded scripts to pass through"
           },
           "locations": [
             {
@@ -650,8 +650,34 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a947a3f75af91c21",
+            "location_fingerprint": "db8bbf305382f6ef",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: lxml vulnerable to Cross-Site Scripting "
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3ccbd8026e3727e0",
+            "location_fingerprint": "75e2da7afff46d3c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -664,7 +690,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "lxml@4.2.1: GHSA-jq4v-f5q6-mjqq"
+            "text": "lxml@4.2.1: lxml vulnerable to Cross-site Scripting"
           },
           "locations": [
             {
@@ -676,8 +702,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "0afc10f84a326e96",
+            "location_fingerprint": "64e62a52e571cb37",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -688,9 +714,9 @@
         },
         {
           "ruleId": "sca-osv",
-          "level": "warning",
+          "level": "note",
           "message": {
-            "text": "lxml@4.2.1: GHSA-pgww-xf46-h92r"
+            "text": "lxml@4.2.1: lxml: Default configuration of iterparse() and ETCompatXMLParser() allows XXE t…"
           },
           "locations": [
             {
@@ -702,10 +728,36 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "0825ca6afdac7eb8",
+            "location_fingerprint": "d8c50d52bb755af4",
             "analyzer": "osv",
-            "severity": "medium",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "lxml@4.2.1: lxml NULL Pointer Dereference allows attackers to cause a denial of service"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "34ebe11f416a469b",
+            "location_fingerprint": "bc533bbbc4d68143",
+            "analyzer": "osv",
+            "severity": "low",
             "confidence": "high",
             "package_name": "lxml",
             "package_version": "4.2.1",
@@ -716,7 +768,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "lxml@4.2.1: GHSA-vfmq-68hx-4jfw"
+            "text": "lxml@4.2.1: Improper Neutralization of Input During Web Page Generation in LXML"
           },
           "locations": [
             {
@@ -728,60 +780,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "lxml",
-            "package_version": "4.2.1",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "lxml@4.2.1: GHSA-wrxv-2j5q-m38w"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "lxml",
-            "package_version": "4.2.1",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "lxml@4.2.1: GHSA-xp26-p53h-6h2p"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "d8b76b798f105679",
+            "location_fingerprint": "3b134c090b8f6bb9",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -806,8 +806,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "d8b76b798f105679",
+            "location_fingerprint": "5630128c82a34c6b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -832,8 +832,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "0afc10f84a326e96",
+            "location_fingerprint": "b1000f7f3f00f089",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -858,8 +858,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "3ccbd8026e3727e0",
+            "location_fingerprint": "321c1aedc18224cb",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -884,8 +884,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a947a3f75af91c21",
+            "location_fingerprint": "478a43289c1ef777",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -910,8 +910,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "34ebe11f416a469b",
+            "location_fingerprint": "3d3ae7d06347ccdc",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -936,8 +936,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "3a700a0466f39958",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "0825ca6afdac7eb8",
+            "location_fingerprint": "247c6354a1b36a33",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -950,7 +950,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "pyjwt@1.5.2: GHSA-752w-5fwx-jx9f"
+            "text": "pyjwt@1.5.2: PyJWT accepts unknown `crit` header extensions"
           },
           "locations": [
             {
@@ -962,8 +962,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "bf5cbe9f08401402",
+            "location_fingerprint": "bda872e8f7dc6396",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "pyjwt@1.5.2: PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "97e89fa586f5b623",
+            "location_fingerprint": "3e53cc9da11d4a5a",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: Key confusion through non-blocklisted public key formats"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cb9847eeee87b501",
+            "location_fingerprint": "2a39bfdfc4dd3cf1",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -976,7 +1028,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "pyjwt@1.5.2: GHSA-993g-76c3-p5m4"
+            "text": "pyjwt@1.5.2: PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values…"
           },
           "locations": [
             {
@@ -988,8 +1040,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "262bdacc43b8b121",
+            "location_fingerprint": "1b921716a3088803",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1000,9 +1052,9 @@
         },
         {
           "ruleId": "sca-osv",
-          "level": "warning",
+          "level": "note",
           "message": {
-            "text": "pyjwt@1.5.2: GHSA-ffqj-6fqr-9h24"
+            "text": "pyjwt@1.5.2: PyJWT: Public-key JWK accepted as HMAC secret enables forged HS256 tokens when …"
           },
           "locations": [
             {
@@ -1014,62 +1066,10 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "38f3b4589c0c4b9c",
+            "location_fingerprint": "b7dca9c58d4b9990",
             "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "pyjwt",
-            "package_version": "1.5.2",
-            "reachability": "high"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "pyjwt@1.5.2: GHSA-fhv5-28vv-h8m8"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "pyjwt",
-            "package_version": "1.5.2",
-            "reachability": "high"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "pyjwt@1.5.2: GHSA-xgmm-8j9v-c9wx"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
+            "severity": "low",
             "confidence": "high",
             "package_name": "pyjwt",
             "package_version": "1.5.2",
@@ -1092,8 +1092,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "cb9847eeee87b501",
+            "location_fingerprint": "acfc83ae108eb3ac",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1118,8 +1118,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "24830fdf0a6be044",
+            "location_fingerprint": "248a55ff08239cbf",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1144,8 +1144,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "bf5cbe9f08401402",
+            "location_fingerprint": "fa9ea7140eaea9a0",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1170,8 +1170,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "97e89fa586f5b623",
+            "location_fingerprint": "01d5852a320d8632",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1196,8 +1196,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "262bdacc43b8b121",
+            "location_fingerprint": "6c15112ac2babbf3",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1222,8 +1222,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ab1875b6673fff80",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "38f3b4589c0c4b9c",
+            "location_fingerprint": "784d518a74e87e50",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1236,7 +1236,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "python-docx@0.8.5: GHSA-34wj-p5jm-2p96"
+            "text": "python-docx@0.8.5: Improper Restriction of XML External Entity Reference in python-docx"
           },
           "locations": [
             {
@@ -1248,8 +1248,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "72467523769a65e5",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "29ee93e5d2f2713b",
+            "location_fingerprint": "0aac4fce137d6e48",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1274,8 +1274,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "72467523769a65e5",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "29ee93e5d2f2713b",
+            "location_fingerprint": "dbee2ea44fbb6ef5",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1288,7 +1288,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "pyyaml@3.12: GHSA-8q59-q68h-6hv4"
+            "text": "pyyaml@3.12: Improper Input Validation in PyYAML"
           },
           "locations": [
             {
@@ -1300,8 +1300,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "8684147f1fa56b1c",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "bf95032d2f508048",
+            "location_fingerprint": "7ac382aaef0d2cfe",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1314,7 +1314,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "pyyaml@3.12: GHSA-rprw-h62v-c2w7"
+            "text": "pyyaml@3.12: PyYAML insecurely deserializes YAML strings leading to arbitrary code execution"
           },
           "locations": [
             {
@@ -1326,8 +1326,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "8684147f1fa56b1c",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a2c0d4b1659343c0",
+            "location_fingerprint": "d23c752959b47730",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1352,8 +1352,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "8684147f1fa56b1c",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a2c0d4b1659343c0",
+            "location_fingerprint": "742e375c7db89cb5",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1378,8 +1378,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "8684147f1fa56b1c",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "bf95032d2f508048",
+            "location_fingerprint": "68102b01544d90c7",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1392,7 +1392,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "requests@2.18.1: GHSA-9hjg-9r4m-mvj7"
+            "text": "requests@2.18.1: Requests vulnerable to .netrc credentials leak via malicious URLs"
           },
           "locations": [
             {
@@ -1404,8 +1404,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "27f2356fd231414f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "29bcae6ed231eed6",
+            "location_fingerprint": "df8b2550f863e8e1",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1418,7 +1418,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "requests@2.18.1: GHSA-9wx4-h78v-vm56"
+            "text": "requests@2.18.1: Requests `Session` object does not verify requests after making first request w…"
           },
           "locations": [
             {
@@ -1430,8 +1430,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "27f2356fd231414f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "42412bd532bb3eaa",
+            "location_fingerprint": "246448dfee9c8e11",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1444,7 +1444,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "requests@2.18.1: GHSA-gc5v-m9x4-r6x2"
+            "text": "requests@2.18.1: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility fun…"
           },
           "locations": [
             {
@@ -1456,8 +1456,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "27f2356fd231414f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "52dc98ba61d1ebe9",
+            "location_fingerprint": "2d4b4e8834e37817",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1470,7 +1470,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "requests@2.18.1: GHSA-j8r2-6x86-q33q"
+            "text": "requests@2.18.1: Unintended leak of Proxy-Authorization header in requests"
           },
           "locations": [
             {
@@ -1482,8 +1482,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "27f2356fd231414f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "e73b1d7da15ca830",
+            "location_fingerprint": "1b1c020e50898d06",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1496,7 +1496,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "requests@2.18.1: GHSA-x84v-xcm2-53pg"
+            "text": "requests@2.18.1: Insufficiently Protected Credentials in Requests"
           },
           "locations": [
             {
@@ -1508,8 +1508,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "27f2356fd231414f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "61c9dec402dbea75",
+            "location_fingerprint": "3cd961bba3fed5f6",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1534,8 +1534,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "27f2356fd231414f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "61c9dec402dbea75",
+            "location_fingerprint": "e063d6fb6e8b82db",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1560,8 +1560,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "27f2356fd231414f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "e73b1d7da15ca830",
+            "location_fingerprint": "3435f16cf67562a4",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1574,7 +1574,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "sqlalchemy@1.1.11: GHSA-38fc-9xqv-7f7q"
+            "text": "sqlalchemy@1.1.11: SQLAlchemy is vulnerable to SQL Injection via group_by parameter "
           },
           "locations": [
             {
@@ -1586,8 +1586,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2cf09908ef3b517f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1f7d884e9fb03113",
+            "location_fingerprint": "3d683d3897526f00",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1600,7 +1600,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "sqlalchemy@1.1.11: GHSA-887w-45rq-vxgf"
+            "text": "sqlalchemy@1.1.11: SQLAlchemy vulnerable to SQL Injection via order_by parameter"
           },
           "locations": [
             {
@@ -1612,8 +1612,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2cf09908ef3b517f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "c52b0e162d0188c6",
+            "location_fingerprint": "ea7c0b2e857d3303",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1638,8 +1638,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2cf09908ef3b517f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "c52b0e162d0188c6",
+            "location_fingerprint": "d18cb2615edb5d94",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1664,8 +1664,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2cf09908ef3b517f",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1f7d884e9fb03113",
+            "location_fingerprint": "70e5303a6c851165",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1678,7 +1678,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-3x9g-8vmp-wqvf"
+            "text": "tornado@4.5.1: Tornado: Authorization header forwarded across cross-origin redirects in Simple…"
           },
           "locations": [
             {
@@ -1690,8 +1690,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "2abaed7ae0eb5724",
+            "location_fingerprint": "c9bdaa99a3d2d9c1",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1704,7 +1704,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-753j-mpmx-qq6g"
+            "text": "tornado@4.5.1: Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling'…"
           },
           "locations": [
             {
@@ -1716,8 +1716,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a330e81bfb013d85",
+            "location_fingerprint": "a2ed24e5be11df66",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1730,7 +1730,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-78cv-mqj4-43f7"
+            "text": "tornado@4.5.1: Tornado has incomplete validation of cookie attributes"
           },
           "locations": [
             {
@@ -1742,8 +1742,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "e138f5149327cbaa",
+            "location_fingerprint": "4c3d50479b994645",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1756,7 +1756,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-7cx3-6m66-7c5m"
+            "text": "tornado@4.5.1: Tornado vulnerable to excessive logging caused by malformed multipart form data"
           },
           "locations": [
             {
@@ -1768,8 +1768,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "6ae92371eb96ef76",
+            "location_fingerprint": "f47e9863d06f86e4",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1782,7 +1782,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-8w49-h785-mj3c"
+            "text": "tornado@4.5.1: Tornado has an HTTP cookie parsing DoS vulnerability"
           },
           "locations": [
             {
@@ -1794,8 +1794,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "bc25426447de8832",
+            "location_fingerprint": "9fbfbf4cc670a00f",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1808,7 +1808,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-cx3h-4qpv-8hc9"
+            "text": "tornado@4.5.1: Tornado has out-of-bounds memory access via C extension"
           },
           "locations": [
             {
@@ -1820,8 +1820,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "69b3defaed022141",
+            "location_fingerprint": "b69dad0e95f4e315",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1834,7 +1834,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-fqwm-6jpj-5wxc"
+            "text": "tornado@4.5.1: Tornado has cookie attribute injection via .RequestHandler.set_cookie"
           },
           "locations": [
             {
@@ -1846,8 +1846,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "a55d4eae783120ab",
+            "location_fingerprint": "f4e5e3e76ef9f39b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1860,7 +1860,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-hj3f-6gcp-jg8j"
+            "text": "tornado@4.5.1: Open redirect in Tornado"
           },
           "locations": [
             {
@@ -1872,8 +1872,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "711a303a085701c6",
+            "location_fingerprint": "2a8516503682f6d9",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1886,7 +1886,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-mgf9-4vpg-hj56"
+            "text": "tornado@4.5.1: tornado AsyncHTTPClient accumulates decompressed chunks without size limit (gzi…"
           },
           "locations": [
             {
@@ -1898,8 +1898,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "299177ac7117302c",
+            "location_fingerprint": "c6564d5a262306e2",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1912,7 +1912,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-pw6j-qg29-8w7f"
+            "text": "tornado@4.5.1: Tornado: CurlAsyncHTTPClient leaks per-request credentials on handle reuse"
           },
           "locations": [
             {
@@ -1924,8 +1924,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "d373f9bb812c325e",
+            "location_fingerprint": "97c766214110f763",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1938,7 +1938,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-qjxf-f2mg-c6mc"
+            "text": "tornado@4.5.1: Tornado is vulnerable to DoS due to too many multipart parts"
           },
           "locations": [
             {
@@ -1950,8 +1950,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "0d11eb35aa8691bd",
+            "location_fingerprint": "246e816f23b8f075",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1964,7 +1964,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-qppv-j76h-2rpx"
+            "text": "tornado@4.5.1: Tornado vulnerable to HTTP request smuggling via improper parsing of `Content-L…"
           },
           "locations": [
             {
@@ -1976,8 +1976,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1b4db5b13e30a204",
+            "location_fingerprint": "ea81a092ac81200e",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1990,7 +1990,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "tornado@4.5.1: GHSA-w235-7p84-xx57"
+            "text": "tornado@4.5.1: Tornado has a CRLF injection in CurlAsyncHTTPClient headers"
           },
           "locations": [
             {
@@ -2002,8 +2002,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "213f97fffb25fb31",
+            "location_fingerprint": "aa0eb5842ed1b89c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2028,8 +2028,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "711a303a085701c6",
+            "location_fingerprint": "668baeb760a4db1a",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2054,8 +2054,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e33b615bed8e6ecf",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "0d11eb35aa8691bd",
+            "location_fingerprint": "c170b9b3e674e95a",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2066,9 +2066,9 @@
         },
         {
           "ruleId": "sca-osv",
-          "level": "warning",
+          "level": "error",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-2xpw-w6gg-jr37"
+            "text": "urllib3@1.21.1: urllib3 streaming API improperly handles highly compressed data"
           },
           "locations": [
             {
@@ -2080,8 +2080,34 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "9cd11da15ba1c10f",
+            "location_fingerprint": "14abe45a3fe0c7ef",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: urllib3's Proxy-Authorization request header isn't stripped during cross-origin…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fb8aae7f135bfda1",
+            "location_fingerprint": "cb8726ecbca22ba7",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2094,7 +2120,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-34jh-p97f-mpxf"
+            "text": "urllib3@1.21.1: urllib3's request body not stripped after redirect from 303 status changes requ…"
           },
           "locations": [
             {
@@ -2106,8 +2132,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "36c3e16d94fe4635",
+            "location_fingerprint": "dd264fe7344a8e3b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2120,7 +2146,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-g4mx-q9vg-27p4"
+            "text": "urllib3@1.21.1: Authorization Header forwarded on redirect"
           },
           "locations": [
             {
@@ -2132,8 +2158,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1eb5456a2fa1cc3b",
+            "location_fingerprint": "32299f7dd1e1bd5c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2146,7 +2172,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-gwvm-45gx-3cf8"
+            "text": "urllib3@1.21.1: Improper Certificate Validation in urllib3"
           },
           "locations": [
             {
@@ -2158,8 +2184,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "aa6e39df9ef35663",
+            "location_fingerprint": "36eee5fbbe4560d5",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2172,7 +2198,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-mh33-7rrq-662w"
+            "text": "urllib3@1.21.1: urllib3 redirects are not disabled when retries are disabled on PoolManager ins…"
           },
           "locations": [
             {
@@ -2184,8 +2210,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "97c2bf4231284a94",
+            "location_fingerprint": "ed5e18341fef0b01",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2198,7 +2224,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-pq67-6m6q-mj2v"
+            "text": "urllib3@1.21.1: Improper Neutralization of CRLF Sequences in urllib3 library for Python"
           },
           "locations": [
             {
@@ -2210,8 +2236,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "27ba602a40415e47",
+            "location_fingerprint": "64dcedac5603a701",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2224,7 +2250,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-r64q-w8jr-g9qp"
+            "text": "urllib3@1.21.1: `Cookie` HTTP header isn't stripped on cross-origin redirects"
           },
           "locations": [
             {
@@ -2236,8 +2262,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "2b1cd5eb22fb849f",
+            "location_fingerprint": "3ed4f70457e40d44",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2250,7 +2276,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-v845-jxx5-vc9f"
+            "text": "urllib3@1.21.1: CRLF injection in urllib3"
           },
           "locations": [
             {
@@ -2262,8 +2288,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "834bb35f2af74962",
+            "location_fingerprint": "0b1935326356cf1e",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2276,7 +2302,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "urllib3@1.21.1: GHSA-wqvq-5m8c-6g24"
+            "text": "urllib3@1.21.1: Exposure of Sensitive Information to an Unauthorized Actor in urllib3"
           },
           "locations": [
             {
@@ -2288,34 +2314,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "urllib3",
-            "package_version": "1.21.1",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "urllib3@1.21.1: GHSA-www2-v7xj-xrc6"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "401918e6aaac84db",
+            "location_fingerprint": "d0b6b747e1a2a34b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2340,8 +2340,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "401918e6aaac84db",
+            "location_fingerprint": "4b6eadf7ef942316",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2366,8 +2366,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "27ba602a40415e47",
+            "location_fingerprint": "90decfb304f416e9",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2392,8 +2392,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "aa6e39df9ef35663",
+            "location_fingerprint": "e306e2eb8321b06e",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2418,8 +2418,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "834bb35f2af74962",
+            "location_fingerprint": "2dc9a3d4a90a1f38",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2444,8 +2444,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "2b1cd5eb22fb849f",
+            "location_fingerprint": "248f2161e798c810",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2470,8 +2470,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1eb5456a2fa1cc3b",
+            "location_fingerprint": "337a24f2a0165122",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2496,8 +2496,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f2796c930e0c444",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "36c3e16d94fe4635",
+            "location_fingerprint": "70506919727b95d2",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2508,9 +2508,9 @@
         },
         {
           "ruleId": "sca-osv",
-          "level": "warning",
+          "level": "note",
           "message": {
-            "text": "werkzeug@0.14.1: GHSA-29vq-49wr-vm6x"
+            "text": "werkzeug@0.14.1:  Werkzeug safe_join() allows Windows special device names"
           },
           "locations": [
             {
@@ -2522,8 +2522,86 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "17d74129fef0e64a",
+            "location_fingerprint": "ab0fe699b2d52992",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Werkzeug debugger vulnerable to remote execution when interacting with attacker…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b89c644856b9e73d",
+            "location_fingerprint": "1b5147d564b206fb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@0.14.1:  Werkzeug safe_join() allows Windows special device names with compound extensi…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "af3f61fd71e38863",
+            "location_fingerprint": "039c3d58fa4e4129",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Werkzeug safe_join not safe on Windows"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "939be4ffac7d74cb",
+            "location_fingerprint": "50f0cc07a2b9dafb",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2536,7 +2614,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "werkzeug@0.14.1: GHSA-2g68-c3qc-8985"
+            "text": "werkzeug@0.14.1: Pallets Werkzeug Insufficient Entropy"
           },
           "locations": [
             {
@@ -2548,8 +2626,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "edb055108cd35425",
+            "location_fingerprint": "1caa481464d3454d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@0.14.1: Werkzeug safe_join() allows Windows special device names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c4776cdeb4a5b583",
+            "location_fingerprint": "20cd7a38c16ae035",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Pallets Werkzeug vulnerable to Path Traversal"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "740387b75f24f13f",
+            "location_fingerprint": "292435940157cd23",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2562,7 +2692,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "werkzeug@0.14.1: GHSA-87hc-h4r5-73f7"
+            "text": "werkzeug@0.14.1: Incorrect parsing of nameless cookies leads to __Host- cookies bypass"
           },
           "locations": [
             {
@@ -2574,8 +2704,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "c7b7eb11da59a307",
+            "location_fingerprint": "249a0e562120121a",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2586,9 +2716,9 @@
         },
         {
           "ruleId": "sca-osv",
-          "level": "warning",
+          "level": "error",
           "message": {
-            "text": "werkzeug@0.14.1: GHSA-f9vj-2wh5-fj8j"
+            "text": "werkzeug@0.14.1: High resource usage when parsing multipart form data with many fields"
           },
           "locations": [
             {
@@ -2600,140 +2730,10 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1569ddf808a2f017",
+            "location_fingerprint": "8f1e6f10cbe489a2",
             "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "werkzeug",
-            "package_version": "0.14.1",
-            "reachability": "high"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "werkzeug@0.14.1: GHSA-gq9m-qvpx-68hc"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "werkzeug",
-            "package_version": "0.14.1",
-            "reachability": "high"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "werkzeug@0.14.1: GHSA-hgf8-39gv-g3f2"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "werkzeug",
-            "package_version": "0.14.1",
-            "reachability": "high"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "werkzeug@0.14.1: GHSA-j544-7q9p-6xp8"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "werkzeug",
-            "package_version": "0.14.1",
-            "reachability": "high"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "werkzeug@0.14.1: GHSA-px8h-6qxv-m22q"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "werkzeug",
-            "package_version": "0.14.1",
-            "reachability": "high"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "werkzeug@0.14.1: GHSA-xg9f-g7g7-2323"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/requirements.txt"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
-            "analyzer": "osv",
-            "severity": "medium",
+            "severity": "high",
             "confidence": "high",
             "package_name": "werkzeug",
             "package_version": "0.14.1",
@@ -2756,8 +2756,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "edb055108cd35425",
+            "location_fingerprint": "648b8f463b29bcf5",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2782,8 +2782,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "b9f4a2abc5e98ae6",
+            "location_fingerprint": "66bd134475462034",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2808,8 +2808,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "84d4f0f5da601202",
+            "location_fingerprint": "3d6f6f98c1136d7d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2834,8 +2834,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "c7b7eb11da59a307",
+            "location_fingerprint": "4403fddf129b115b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2860,8 +2860,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "fdb3af7bbb3e514d",
-            "location_fingerprint": "8b6f79cdaac15d61",
+            "semantic_fingerprint": "1569ddf808a2f017",
+            "location_fingerprint": "21aaa0dd79b254ab",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2949,10 +2949,10 @@
           }
         },
         {
-          "ruleId": "PY026",
+          "ruleId": "PY028",
           "level": "error",
           "message": {
-            "text": "Flask render_template_string with user input"
+            "text": "Flask render_template_string with dynamic template"
           },
           "locations": [
             {
@@ -2967,8 +2967,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "a6cd9010ce42c05a",
-            "location_fingerprint": "58f7cd3e1f701347",
+            "semantic_fingerprint": "8f0559751c3e6f5c",
+            "location_fingerprint": "35a92cc2259739df",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium",
@@ -3002,10 +3002,10 @@
           }
         },
         {
-          "ruleId": "PY026",
+          "ruleId": "PY028",
           "level": "error",
           "message": {
-            "text": "Flask render_template_string with user input"
+            "text": "Flask render_template_string with dynamic template"
           },
           "locations": [
             {
@@ -3020,8 +3020,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1f99adafa22c795d",
-            "location_fingerprint": "6ba84ffd63f9c6fd",
+            "semantic_fingerprint": "f6fadf2a94ce8511",
+            "location_fingerprint": "c4fa82849fdae7b3",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium",
@@ -3507,32 +3507,6 @@
           }
         },
         {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/app.py"
-                },
-                "region": {
-                  "startLine": 63
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "58773bc2617c08c9",
-            "location_fingerprint": "e33537904cc9ddba",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "TS-PY007",
           "level": "warning",
           "message": {
@@ -3667,14 +3641,40 @@
             "confidence": "medium",
             "cwe_id": "CWE-89"
           }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58773bc2617c08c9",
+            "location_fingerprint": "e33537904cc9ddba",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T22:30:27Z",
-          "endTimeUtc": "2026-06-26T22:30:28Z",
+          "startTimeUtc": "2026-06-26T23:08:38Z",
+          "endTimeUtc": "2026-06-26T23:08:46Z",
           "properties": {
-            "scan_id": "20260626223028-X0Z",
+            "scan_id": "20260626230846-PNo",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

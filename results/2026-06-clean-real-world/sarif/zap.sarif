@@ -1,0 +1,1406 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/sys@v0.12.0: Invoking integer overflow in NewNTUnicodeString in golang.org/x/sys/windows"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "benchmarks/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46a5f33ee291fb8b",
+            "location_fingerprint": "4ce3dc7bfb0041cd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/sys",
+            "package_version": "v0.12.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/sys@v0.11.0: Invoking integer overflow in NewNTUnicodeString in golang.org/x/sys/windows"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "tools/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "19b7516b30b004dd",
+            "location_fingerprint": "d0871d8850b216b1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/sys",
+            "package_version": "v0.11.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "google.golang.org/grpc@v1.42.0: gRPC-Go HTTP/2 Rapid Reset vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "zapgrpc/internal/test/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d572d779117c632a",
+            "location_fingerprint": "0ac65f040f17e996",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "google.golang.org/grpc",
+            "package_version": "v1.42.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "google.golang.org/grpc@v1.42.0: gRPC-Go has an authorization bypass via missing leading slash in :path"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "zapgrpc/internal/test/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f026162953dcc086",
+            "location_fingerprint": "6c6ef799eecbf3e6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "google.golang.org/grpc",
+            "package_version": "v1.42.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "google.golang.org/grpc@v1.42.0: Denial of service from HTTP/2 Rapid Reset in google.golang.org/grpc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "zapgrpc/internal/test/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d87da4157fe02afa",
+            "location_fingerprint": "7ebc4db7171f60ca",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "google.golang.org/grpc",
+            "package_version": "v1.42.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "google.golang.org/grpc@v1.42.0: Authorization bypass in gRPC-Go via missing leading slash in :path in google.go…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "zapgrpc/internal/test/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f026162953dcc086",
+            "location_fingerprint": "cd3bcab86ba59f46",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "google.golang.org/grpc",
+            "package_version": "v1.42.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/buffered_write_syncer.go"
+                },
+                "region": {
+                  "startLine": 181
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "568883ca31c15d39",
+            "location_fingerprint": "d2ac90db229fa007",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/console_encoder.go"
+                },
+                "region": {
+                  "startLine": 149
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "807a10f48f7fccfe",
+            "location_fingerprint": "308f318b9bfc92ec",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/core.go"
+                },
+                "region": {
+                  "startLine": 107
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7747fb462fd38e55",
+            "location_fingerprint": "2486d34de3e38120",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/entry.go"
+                },
+                "region": {
+                  "startLine": 245
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "54bdf2bcb1a2c0ba",
+            "location_fingerprint": "23509c25873ccba7",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/entry.go"
+                },
+                "region": {
+                  "startLine": 257
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "54bdf2bcb1a2c0ba",
+            "location_fingerprint": "f7fa1ea6b1665d0d",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 137
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "5a8e4d89c8fc1bf5",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 139
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "2f6403ff5f9d0eb9",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 143
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "356025f44e98a4ed",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 145
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "1e518b3e05933f27",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 147
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "1cc5c666e89ca563",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 160
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "e45871af15384687",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 162
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "8c5bab7e86049469",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 164
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "c9ec0b86ea41986f",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 166
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "deb9a4031a854a8f",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 168
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9d5e42a80ac1fbb",
+            "location_fingerprint": "9a75c1346e80cba7",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/json_encoder.go"
+                },
+                "region": {
+                  "startLine": 348
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "274ed34947952617",
+            "location_fingerprint": "9f6a5fc17c807131",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/json_encoder.go"
+                },
+                "region": {
+                  "startLine": 418
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "274ed34947952617",
+            "location_fingerprint": "f07f4023b0cd176c",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/sampler.go"
+                },
+                "region": {
+                  "startLine": 157
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ece7f943b8fbf67d",
+            "location_fingerprint": "525a05ccf4dd070a",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/sampler.go"
+                },
+                "region": {
+                  "startLine": 158
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ece7f943b8fbf67d",
+            "location_fingerprint": "870cf9dc8203b959",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/field.go"
+                },
+                "region": {
+                  "startLine": 123
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58b75cf456d9377a",
+            "location_fingerprint": "bd25dcc033c7d6ea",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/field.go"
+                },
+                "region": {
+                  "startLine": 251
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58b75cf456d9377a",
+            "location_fingerprint": "45456a05c086687e",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/field.go"
+                },
+                "region": {
+                  "startLine": 307
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58b75cf456d9377a",
+            "location_fingerprint": "977dd9a6c9dcd9aa",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "warning",
+          "message": {
+            "text": "Potential integer overflow when converting between integer types"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/level.go"
+                },
+                "region": {
+                  "startLine": 118
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "06813300217ebe96",
+            "location_fingerprint": "d6d9579df8904064",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/logger.go"
+                },
+                "region": {
+                  "startLine": 385
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "254c057de0b78e05",
+            "location_fingerprint": "67c3edef8dc90580",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/sink.go"
+                },
+                "region": {
+                  "startLine": 70
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "150392c8b8204a17",
+            "location_fingerprint": "178ec39246097dc9",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/writer.go"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f3c89b687f4b1de8",
+            "location_fingerprint": "943b84d14233523a",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G204",
+          "level": "warning",
+          "message": {
+            "text": "Subprocess launched with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/internal/readme/readme.go"
+                },
+                "region": {
+                  "startLine": 186
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c927881dae3e153",
+            "location_fingerprint": "ac87312da939008f",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion uintptr -\u003e int64"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/field.go"
+                },
+                "region": {
+                  "startLine": 307
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "64e8b0a3588e44cc",
+            "location_fingerprint": "7cacccd0b33994eb",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion uint64 -\u003e int64"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/field.go"
+                },
+                "region": {
+                  "startLine": 251
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab9783bc91bb74bb",
+            "location_fingerprint": "3560d3b5154961d3",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion uint64 -\u003e int64"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/field.go"
+                },
+                "region": {
+                  "startLine": 123
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "50ca8547328842c5",
+            "location_fingerprint": "d0ce667d5dd12964",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e uintptr"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 168
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f3d7d3cf5138566d",
+            "location_fingerprint": "6b81eb067183e18e",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e uint8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 166
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0a677701772feabb",
+            "location_fingerprint": "c7063e3a5d8ec8ad",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e uint64"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 160
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "84213fd8fdbf5c15",
+            "location_fingerprint": "4f2a35dc820eea67",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e uint64"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 137
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cd3b91f99d45b9cf",
+            "location_fingerprint": "70b8bf6533ebe5aa",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e uint32"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 162
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "130bdd7fc34d9093",
+            "location_fingerprint": "d0c56cf47786b416",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e uint32"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 139
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ff24f8dd3253b39",
+            "location_fingerprint": "0d8a933ac2b237c3",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e uint16"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 164
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6bfc9557d12a6a43",
+            "location_fingerprint": "e8214bc4bdf951b6",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e int8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 147
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ef0505f22d055afc",
+            "location_fingerprint": "7c5c42cac4257011",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e int32"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 143
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "413b38a4573bb73e",
+            "location_fingerprint": "62d69dcd76e60cd4",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int64 -\u003e int16"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/field.go"
+                },
+                "region": {
+                  "startLine": 145
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fc7d8ca76cd3449d",
+            "location_fingerprint": "9e6a127bcc815e1f",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int32 -\u003e int8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/level.go"
+                },
+                "region": {
+                  "startLine": 118
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0595e42587c693bc",
+            "location_fingerprint": "89b99cec77e3b862",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int -\u003e uint64"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/sampler.go"
+                },
+                "region": {
+                  "startLine": 158
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ac7a33fd60b560cd",
+            "location_fingerprint": "86fae17861754b18",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G115",
+          "level": "error",
+          "message": {
+            "text": "integer overflow conversion int -\u003e uint64"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/sampler.go"
+                },
+                "region": {
+                  "startLine": 157
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "91a40702bd55d4ed",
+            "location_fingerprint": "3bcb9110d6d7727a",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "G204",
+          "level": "warning",
+          "message": {
+            "text": "Subprocess launched with a potential tainted input or cmd arguments"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/internal/readme/readme.go"
+                },
+                "region": {
+                  "startLine": 186
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "38c6482e4980d1a9",
+            "location_fingerprint": "61133ad5fae07c90",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/json_encoder.go"
+                },
+                "region": {
+                  "startLine": 418
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d593cd34f4171434",
+            "location_fingerprint": "38867d116834f88b",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/json_encoder.go"
+                },
+                "region": {
+                  "startLine": 348
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0fedce2eb85baf7a",
+            "location_fingerprint": "281fda696dd4f21f",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/zap/zapcore/console_encoder.go"
+                },
+                "region": {
+                  "startLine": 149
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "28a197b4e59062f6",
+            "location_fingerprint": "898391eaae927ec4",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-26T23:03:22Z",
+          "endTimeUtc": "2026-06-26T23:03:24Z",
+          "properties": {
+            "scan_id": "20260626230324-hX\\",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

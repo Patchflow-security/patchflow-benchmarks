@@ -14,7 +14,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-2p3x-qw9c-25hh"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream can cause a Denial of Service."
           },
           "locations": [
             {
@@ -26,8 +26,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "7b3e0ef5f7161cb8",
+            "location_fingerprint": "17275c478216f2b2",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -40,7 +40,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-2q8x-2p7f-574v"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -52,8 +52,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "350611e599b3fdc7",
+            "location_fingerprint": "231a02e536e30afd",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -66,7 +66,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-3ccq-5vw3-2p6x"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -78,8 +78,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "a5e992835ca52f40",
+            "location_fingerprint": "7dbcd35efa576b5d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -92,7 +92,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-43gc-mjxg-gvrq"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -104,8 +104,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "751a0fff28acb943",
+            "location_fingerprint": "a955acaa0c7c4866",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -118,7 +118,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-4cch-wxpw-8p28"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: Server-Side Forgery Request can be activated unmarshalling with XStream"
           },
           "locations": [
             {
@@ -130,8 +130,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "525d7234497ee6a2",
+            "location_fingerprint": "22208e2cf92683fe",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -144,7 +144,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-4hrm-m67v-5cxr"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -156,8 +156,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "6ffc7c92384c23e7",
+            "location_fingerprint": "a7c7f10ad4be70ce",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -170,7 +170,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-56p8-3fh9-4cvq"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an attack using Regular Expression for a Denial of Ser…"
           },
           "locations": [
             {
@@ -182,8 +182,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "4959947e7ed10823",
+            "location_fingerprint": "b4ceff0e0fb5efca",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -196,7 +196,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-59jw-jqf4-3wq3"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -208,8 +208,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "b5d5180129c3eb69",
+            "location_fingerprint": "8a1332e970df720f",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -222,7 +222,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-64xx-cq4q-mf44"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -234,8 +234,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "f75ad84c0c1c3d52",
+            "location_fingerprint": "8234c60b3026895c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -248,7 +248,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-6w62-hx7r-mw68"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -260,8 +260,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "93945e0d18e559ef",
+            "location_fingerprint": "faa730601a934be6",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -274,7 +274,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-6wf9-jmg9-vxcc"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream can cause a Denial of Service"
           },
           "locations": [
             {
@@ -286,8 +286,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "1f5f632fc8fcf5f6",
+            "location_fingerprint": "b58a8e69cb111a81",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -300,7 +300,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-74cv-f58x-f9wf"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary File Deletion on the local host when unma…"
           },
           "locations": [
             {
@@ -312,8 +312,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "0f750ac120b19efb",
+            "location_fingerprint": "04ca89787597e2d9",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -326,7 +326,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-7chv-rrw6-w6fc"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to a Remote Command Execution attack"
           },
           "locations": [
             {
@@ -338,8 +338,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "d9c98226a86a8c8e",
+            "location_fingerprint": "80ced368eb66aaa7",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -352,7 +352,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-7hwc-46rm-65jh"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: Denial of service in XStream"
           },
           "locations": [
             {
@@ -364,8 +364,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "92cef2378b046f84",
+            "location_fingerprint": "df7a7e6203fefbcf",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -378,7 +378,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-8jrj-525p-826v"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -390,8 +390,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "613b2f3d9a11d88b",
+            "location_fingerprint": "38164aa4c4945e11",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -404,7 +404,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-cxfm-5m4g-x7xp"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
           },
           "locations": [
             {
@@ -416,8 +416,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "7dfc0d3e895ed95b",
+            "location_fingerprint": "9ee5d7ca19971dba",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -430,7 +430,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-f554-x222-wgf7"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: Command Injection in Xstream"
           },
           "locations": [
             {
@@ -442,8 +442,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "89cc54a0d28f1096",
+            "location_fingerprint": "de7003024c2083bc",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -456,7 +456,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-f6hm-88x3-mfjv"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
           },
           "locations": [
             {
@@ -468,8 +468,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "1215ce4a717db851",
+            "location_fingerprint": "a4f4ce64a3867199",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream can cause a Denial of Service by injecting deeply nested objects raisin…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f2f155ce8e5c640f",
+            "location_fingerprint": "25e37acbea41a1b4",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b8b5e9f706fe76f",
+            "location_fingerprint": "76a8623b6ea79b68",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -482,7 +534,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-f8cc-g7j8-xxpm"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -494,8 +546,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "996fc28cb1968caf",
+            "location_fingerprint": "d62770c0d33fa7ff",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to a Denial of Service attack due to stack overflow from …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e9030dc00ff97fe2",
+            "location_fingerprint": "a42b1377c70bf5c3",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72da5d4c301e0271",
+            "location_fingerprint": "5a9f75c470167e44",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -508,7 +612,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-g5w6-mrj7-75h2"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -520,8 +624,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "c73a1b1e589308d1",
+            "location_fingerprint": "a4d78dc09633f824",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -534,7 +638,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-h7v4-7xg3-hxcc"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
           },
           "locations": [
             {
@@ -546,8 +650,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "87b28a8dbef908bf",
+            "location_fingerprint": "5904a12f68513f84",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -560,7 +664,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hfq9-hggm-c56q"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to a Remote Command Execution attack"
           },
           "locations": [
             {
@@ -572,8 +676,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "ca2fb8974487e80d",
+            "location_fingerprint": "0ac4169c4cc60627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream can cause Denial of Service via stack overflow"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "56e9ca87c3e28a4d",
+            "location_fingerprint": "3dad100c0bc844bd",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to a Remote Command Execution attack"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9d9a04ef7f4a1522",
+            "location_fingerprint": "72c67a42574de260",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -586,7 +742,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hph2-m3g5-xxv4"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream vulnerable to an Arbitrary File Deletion on the local host when unmarsh…"
           },
           "locations": [
             {
@@ -598,8 +754,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "d37d37517860d9b5",
+            "location_fingerprint": "d534effc1afb9650",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -612,7 +768,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hrcp-8f3q-4w2c"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream can be used for Remote Code Execution"
           },
           "locations": [
             {
@@ -624,8 +780,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "6c96e7a58c686fc4",
+            "location_fingerprint": "a27c8d32caf557f8",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -638,7 +794,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hvv8-336g-rx3m"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -650,8 +806,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "b8080d7dfedf4c96",
+            "location_fingerprint": "26469d3bea33c46d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -664,7 +820,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hwpc-8xqv-jvj4"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -676,8 +832,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "bd4f67dc46298c0e",
+            "location_fingerprint": "fa5f017620fab7a0",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -690,7 +846,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-j563-grx4-pjpv"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -702,8 +858,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "c0fae3886542956d",
+            "location_fingerprint": "6cd998b38653165d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -716,7 +872,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-j9h8-phrw-h4fh"
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: XML External Entity Injection in XStream"
           },
           "locations": [
             {
@@ -728,8 +884,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "4fe26428fbf7b447",
+            "location_fingerprint": "8cd8c65c1e6e6494",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: Denial of Service by injecting highly recursive collections or maps in XStream"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fbd05688445399d5",
+            "location_fingerprint": "b6451190445521a8",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c5e7121ad96d17d7",
+            "location_fingerprint": "035e27b570b42d7c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -742,7 +950,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-jfvx-7wrx-43fh"
+            "text": "com.google.guava:guava@${guava.version}: Information Disclosure in Guava"
           },
           "locations": [
             {
@@ -754,216 +962,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-mw36-7c6c-q4q2"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-p8pq-r894-fm8f"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-qpfq-ph7r-qv6f"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-qrx8-8545-4wg2"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-rgh3-987h-wpmw"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-rmr5-cpv2-vgjf"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-xw4p-crpj-vjx2"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b84081ed6eaa906c",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "${xstream.version}",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.google.guava:guava@${guava.version}: GHSA-5mg8-w23w-74h3"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d5d366eb2aa9cb99",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "8b1b98b2d821cc98",
+            "location_fingerprint": "d13254a24bf99a5b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -976,7 +976,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "commons-io:commons-io@${commons-io.version}: GHSA-gwrp-pvrq-jmwv"
+            "text": "commons-io:commons-io@${commons-io.version}: Path Traversal and Improper Input Validation in Apache Commons IO"
           },
           "locations": [
             {
@@ -988,8 +988,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "d14504a51c121032",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "83dd867e63718612",
+            "location_fingerprint": "3640585d7793b1d8",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1002,7 +1002,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-3677-xxcr-wjqv"
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: jose4j is vulnerable to DoS via compressed JWE content"
           },
           "locations": [
             {
@@ -1014,8 +1014,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b4a9bdec0066bb90",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "8464d2aea9eb3f68",
+            "location_fingerprint": "d9adb2ac769461ab",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1028,7 +1028,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-6qvw-249j-h44c"
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: jose4j denial of service via specifically crafted JWE"
           },
           "locations": [
             {
@@ -1040,8 +1040,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b4a9bdec0066bb90",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "ba795269002078fb",
+            "location_fingerprint": "d38687b0099df0ae",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1054,7 +1054,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-7g24-qg88-p43q"
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: jose4j uses weak cryptographic algorithm"
           },
           "locations": [
             {
@@ -1066,8 +1066,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b4a9bdec0066bb90",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "0547779b6c009afd",
+            "location_fingerprint": "d2ad90a1e088ed5f",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1080,7 +1080,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-jgvc-jfgh-rjvv"
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: Chosen Ciphertext Attack in Jose4j"
           },
           "locations": [
             {
@@ -1092,8 +1092,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b4a9bdec0066bb90",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "da5abe041a9c3ad6",
+            "location_fingerprint": "d799b8d7dcb80c87",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1106,7 +1106,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.webjars:bootstrap@${bootstrap.version}: GHSA-3mgp-fx93-9xv5"
+            "text": "org.webjars:bootstrap@${bootstrap.version}: XSS vulnerability that affects bootstrap"
           },
           "locations": [
             {
@@ -1118,8 +1118,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "26983ccc4548b2b9",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "69fd429a887eb145",
+            "location_fingerprint": "1ca420fcaebc0de6",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1132,7 +1132,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.webjars:bootstrap@${bootstrap.version}: GHSA-ph58-4vrj-w6hr"
+            "text": "org.webjars:bootstrap@${bootstrap.version}: bootstrap Cross-site Scripting vulnerability"
           },
           "locations": [
             {
@@ -1144,8 +1144,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "26983ccc4548b2b9",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "1d545b2b286f8105",
+            "location_fingerprint": "7a9a61930878be0b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1158,7 +1158,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.apache.commons:commons-compress@1.25.0: GHSA-4265-ccf5-phj5"
+            "text": "org.apache.commons:commons-compress@1.25.0: Apache Commons Compress: OutOfMemoryError unpacking broken Pack200 file"
           },
           "locations": [
             {
@@ -1170,8 +1170,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "de74f2e21f4ff150",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "bd166e9af6c4bb21",
+            "location_fingerprint": "a43023330a76aace",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1184,7 +1184,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.apache.commons:commons-compress@1.25.0: GHSA-4g9r-vxhx-9pgx"
+            "text": "org.apache.commons:commons-compress@1.25.0: Apache Commons Compress: Denial of service caused by an infinite loop for a cor…"
           },
           "locations": [
             {
@@ -1196,8 +1196,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "de74f2e21f4ff150",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "ae5aa511baa751cb",
+            "location_fingerprint": "9139a04101e386e1",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1210,7 +1210,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.jruby:jruby@9.4.3.0: GHSA-72qj-48g4-5xgx"
+            "text": "org.jruby:jruby@9.4.3.0: JRuby-OpenSSL has hostname verification disabled by default"
           },
           "locations": [
             {
@@ -1222,8 +1222,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "e7c3f9c5f5d0be8e",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "22fa13f724d00353",
+            "location_fingerprint": "cb6bfb303bcca43f",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1236,7 +1236,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.springframework.boot:spring-boot-starter-web@unknown: GHSA-36p3-wjmg-h94x"
+            "text": "org.springframework.boot:spring-boot-starter-web@unknown: Remote Code Execution in Spring Framework"
           },
           "locations": [
             {
@@ -1248,8 +1248,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2438c52eaafe4097",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "59e91db2e7f74d46",
+            "location_fingerprint": "16798464e22b56ae",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1262,7 +1262,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.springframework.boot:spring-boot-starter-actuator@unknown: GHSA-mgvc-8q2h-5pgc"
+            "text": "org.springframework.boot:spring-boot-starter-actuator@unknown: Spring Boot has an Authentication Bypass under Actuator CloudFoundry endpoints"
           },
           "locations": [
             {
@@ -1274,8 +1274,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2a04df0fc59c49a1",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "723d73285b51967f",
+            "location_fingerprint": "03c3d2668a0a05e1",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1288,7 +1288,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.hsqldb:hsqldb@unknown: GHSA-77xx-rxvh-q682"
+            "text": "org.hsqldb:hsqldb@unknown: HyperSQL DataBase vulnerable to remote code execution when processing untrusted…"
           },
           "locations": [
             {
@@ -1300,8 +1300,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "aa5981ef15c54261",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "e3c744f85e37f430",
+            "location_fingerprint": "7030067fc080da18",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1314,7 +1314,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.jsoup:jsoup@unknown: GHSA-gp7f-rwcx-9369"
+            "text": "org.jsoup:jsoup@unknown: jsoup may not sanitize code injection XSS attempts if SafeList.preserveRelative…"
           },
           "locations": [
             {
@@ -1326,8 +1326,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "20d704b9b476f21a",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "289ff965a102eb8e",
+            "location_fingerprint": "e3e4248f597bb0d3",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1340,7 +1340,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.jsoup:jsoup@unknown: GHSA-m72m-mhq2-9p6c"
+            "text": "org.jsoup:jsoup@unknown: Uncaught Exception in jsoup"
           },
           "locations": [
             {
@@ -1352,8 +1352,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "20d704b9b476f21a",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "e6c6d002cf2b9775",
+            "location_fingerprint": "15524adba1f7e9ed",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1366,7 +1366,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-2p3x-qw9c-25hh"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream can cause a Denial of Service."
           },
           "locations": [
             {
@@ -1378,8 +1378,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "eb5e7452132aa6bf",
+            "location_fingerprint": "17275c478216f2b2",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1392,7 +1392,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-2q8x-2p7f-574v"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1404,8 +1404,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "15579263f463d3f3",
+            "location_fingerprint": "231a02e536e30afd",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1418,7 +1418,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-3ccq-5vw3-2p6x"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1430,8 +1430,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "d7a54be06f791210",
+            "location_fingerprint": "7dbcd35efa576b5d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1444,7 +1444,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-43gc-mjxg-gvrq"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1456,8 +1456,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "033390e620b8531b",
+            "location_fingerprint": "a955acaa0c7c4866",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1470,7 +1470,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-4cch-wxpw-8p28"
+            "text": "com.thoughtworks.xstream:xstream@unknown: Server-Side Forgery Request can be activated unmarshalling with XStream"
           },
           "locations": [
             {
@@ -1482,8 +1482,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "2b3c2ba7a2c9286e",
+            "location_fingerprint": "22208e2cf92683fe",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1496,7 +1496,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-4hrm-m67v-5cxr"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1508,8 +1508,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "9a9ee952de5726b4",
+            "location_fingerprint": "a7c7f10ad4be70ce",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1522,7 +1522,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-56p8-3fh9-4cvq"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an attack using Regular Expression for a Denial of Ser…"
           },
           "locations": [
             {
@@ -1534,8 +1534,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "edc266aac497655e",
+            "location_fingerprint": "b4ceff0e0fb5efca",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1548,7 +1548,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-59jw-jqf4-3wq3"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1560,8 +1560,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "c80af655137f3e09",
+            "location_fingerprint": "8a1332e970df720f",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1574,7 +1574,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-64xx-cq4q-mf44"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1586,8 +1586,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "d5ef310409bf9d04",
+            "location_fingerprint": "8234c60b3026895c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1600,7 +1600,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-6w62-hx7r-mw68"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1612,8 +1612,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "98d36d9bed6fe866",
+            "location_fingerprint": "faa730601a934be6",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1626,7 +1626,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-6wf9-jmg9-vxcc"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream can cause a Denial of Service"
           },
           "locations": [
             {
@@ -1638,8 +1638,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "fa7490f2eeab158d",
+            "location_fingerprint": "b58a8e69cb111a81",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1652,7 +1652,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-74cv-f58x-f9wf"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary File Deletion on the local host when unma…"
           },
           "locations": [
             {
@@ -1664,8 +1664,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "455a170da8e83ea9",
+            "location_fingerprint": "04ca89787597e2d9",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1678,7 +1678,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-7chv-rrw6-w6fc"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to a Remote Command Execution attack"
           },
           "locations": [
             {
@@ -1690,8 +1690,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "3dcb6d9c186df893",
+            "location_fingerprint": "80ced368eb66aaa7",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1704,7 +1704,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-7hwc-46rm-65jh"
+            "text": "com.thoughtworks.xstream:xstream@unknown: Denial of service in XStream"
           },
           "locations": [
             {
@@ -1716,8 +1716,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "f161d471e098f4c3",
+            "location_fingerprint": "df7a7e6203fefbcf",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1730,7 +1730,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-8jrj-525p-826v"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1742,8 +1742,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "db34994944b8d3c9",
+            "location_fingerprint": "38164aa4c4945e11",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1756,7 +1756,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-cxfm-5m4g-x7xp"
+            "text": "com.thoughtworks.xstream:xstream@unknown: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
           },
           "locations": [
             {
@@ -1768,8 +1768,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "5e5e38a2b01f34a0",
+            "location_fingerprint": "9ee5d7ca19971dba",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1782,7 +1782,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-f554-x222-wgf7"
+            "text": "com.thoughtworks.xstream:xstream@unknown: Command Injection in Xstream"
           },
           "locations": [
             {
@@ -1794,8 +1794,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "c62892b920aad680",
+            "location_fingerprint": "de7003024c2083bc",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1808,7 +1808,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-f6hm-88x3-mfjv"
+            "text": "com.thoughtworks.xstream:xstream@unknown: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
           },
           "locations": [
             {
@@ -1820,8 +1820,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "533049d848755992",
+            "location_fingerprint": "a4f4ce64a3867199",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream can cause a Denial of Service by injecting deeply nested objects raisin…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "eee35535da9a4df6",
+            "location_fingerprint": "25e37acbea41a1b4",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1bee5c971620dbcd",
+            "location_fingerprint": "76a8623b6ea79b68",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1834,7 +1886,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-f8cc-g7j8-xxpm"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1846,8 +1898,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "ba314792c724d305",
+            "location_fingerprint": "d62770c0d33fa7ff",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to a Denial of Service attack due to stack overflow from …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4c1b6147edca25f6",
+            "location_fingerprint": "a42b1377c70bf5c3",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ecc5821bddee6c4",
+            "location_fingerprint": "5a9f75c470167e44",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1860,7 +1964,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-g5w6-mrj7-75h2"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -1872,8 +1976,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "75b8f7838b5b396e",
+            "location_fingerprint": "a4d78dc09633f824",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1886,7 +1990,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-h7v4-7xg3-hxcc"
+            "text": "com.thoughtworks.xstream:xstream@unknown: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
           },
           "locations": [
             {
@@ -1898,8 +2002,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "771dce6f6cff0bc4",
+            "location_fingerprint": "5904a12f68513f84",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1912,7 +2016,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hfq9-hggm-c56q"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to a Remote Command Execution attack"
           },
           "locations": [
             {
@@ -1924,8 +2028,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "217820ce0ec89d53",
+            "location_fingerprint": "0ac4169c4cc60627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream can cause Denial of Service via stack overflow"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "86e3e1f2480d1c63",
+            "location_fingerprint": "3dad100c0bc844bd",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to a Remote Command Execution attack"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ec5eb08b150baba1",
+            "location_fingerprint": "72c67a42574de260",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1938,7 +2094,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hph2-m3g5-xxv4"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream vulnerable to an Arbitrary File Deletion on the local host when unmarsh…"
           },
           "locations": [
             {
@@ -1950,8 +2106,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "b763dd00948e981e",
+            "location_fingerprint": "d534effc1afb9650",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1964,7 +2120,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hrcp-8f3q-4w2c"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream can be used for Remote Code Execution"
           },
           "locations": [
             {
@@ -1976,8 +2132,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "13793a15515e6c40",
+            "location_fingerprint": "a27c8d32caf557f8",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -1990,7 +2146,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hvv8-336g-rx3m"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -2002,8 +2158,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "9d89f04408c552ee",
+            "location_fingerprint": "26469d3bea33c46d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2016,7 +2172,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hwpc-8xqv-jvj4"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -2028,8 +2184,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "c7038f27a41b7d9c",
+            "location_fingerprint": "fa5f017620fab7a0",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2042,7 +2198,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-j563-grx4-pjpv"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XStream is vulnerable to an Arbitrary Code Execution attack"
           },
           "locations": [
             {
@@ -2054,8 +2210,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "8b450a2de104d84e",
+            "location_fingerprint": "6cd998b38653165d",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2068,7 +2224,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-j9h8-phrw-h4fh"
+            "text": "com.thoughtworks.xstream:xstream@unknown: XML External Entity Injection in XStream"
           },
           "locations": [
             {
@@ -2080,8 +2236,60 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "73e4f501832f6b73",
+            "location_fingerprint": "8cd8c65c1e6e6494",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: Denial of Service by injecting highly recursive collections or maps in XStream"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b243ab7dd74bdace",
+            "location_fingerprint": "b6451190445521a8",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: A Server-Side Forgery Request can be activated unmarshalling with XStream to ac…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0df65e3fa17067c3",
+            "location_fingerprint": "035e27b570b42d7c",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2094,7 +2302,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-jfvx-7wrx-43fh"
+            "text": "com.google.guava:guava@unknown: Information Disclosure in Guava"
           },
           "locations": [
             {
@@ -2106,216 +2314,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-mw36-7c6c-q4q2"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-p8pq-r894-fm8f"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-qpfq-ph7r-qv6f"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-qrx8-8545-4wg2"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-rgh3-987h-wpmw"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-rmr5-cpv2-vgjf"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-xw4p-crpj-vjx2"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dbd6eada4476a42",
-            "location_fingerprint": "84eb32142e037341",
-            "analyzer": "osv",
-            "severity": "medium",
-            "confidence": "high",
-            "package_name": "com.thoughtworks.xstream:xstream",
-            "package_version": "unknown",
-            "reachability": "medium"
-          }
-        },
-        {
-          "ruleId": "sca-osv",
-          "level": "warning",
-          "message": {
-            "text": "com.google.guava:guava@unknown: GHSA-5mg8-w23w-74h3"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "pom.xml"
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "99cdbaa1f6083588",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "d40d1bba7fb98b92",
+            "location_fingerprint": "d13254a24bf99a5b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2328,7 +2328,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "commons-io:commons-io@unknown: GHSA-gwrp-pvrq-jmwv"
+            "text": "commons-io:commons-io@unknown: Path Traversal and Improper Input Validation in Apache Commons IO"
           },
           "locations": [
             {
@@ -2340,8 +2340,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "869cdd8adce1a4eb",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "17e8c311dda71fd4",
+            "location_fingerprint": "3640585d7793b1d8",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2354,7 +2354,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-3677-xxcr-wjqv"
+            "text": "org.bitbucket.b_c:jose4j@unknown: jose4j is vulnerable to DoS via compressed JWE content"
           },
           "locations": [
             {
@@ -2366,8 +2366,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4165a33abc700526",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "9797feb921de5753",
+            "location_fingerprint": "d9adb2ac769461ab",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2380,7 +2380,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-6qvw-249j-h44c"
+            "text": "org.bitbucket.b_c:jose4j@unknown: jose4j denial of service via specifically crafted JWE"
           },
           "locations": [
             {
@@ -2392,8 +2392,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4165a33abc700526",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "3a04e52857202b93",
+            "location_fingerprint": "d38687b0099df0ae",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2406,7 +2406,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-7g24-qg88-p43q"
+            "text": "org.bitbucket.b_c:jose4j@unknown: jose4j uses weak cryptographic algorithm"
           },
           "locations": [
             {
@@ -2418,8 +2418,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4165a33abc700526",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "0acd096fef300e9d",
+            "location_fingerprint": "d2ad90a1e088ed5f",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2432,7 +2432,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-jgvc-jfgh-rjvv"
+            "text": "org.bitbucket.b_c:jose4j@unknown: Chosen Ciphertext Attack in Jose4j"
           },
           "locations": [
             {
@@ -2444,8 +2444,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "4165a33abc700526",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "c2e1523c18a3af25",
+            "location_fingerprint": "d799b8d7dcb80c87",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2458,7 +2458,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.webjars:bootstrap@unknown: GHSA-3mgp-fx93-9xv5"
+            "text": "org.webjars:bootstrap@unknown: XSS vulnerability that affects bootstrap"
           },
           "locations": [
             {
@@ -2470,8 +2470,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9f4995de5a61b59c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "70cb195a08109724",
+            "location_fingerprint": "1ca420fcaebc0de6",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2484,7 +2484,7 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
-            "text": "org.webjars:bootstrap@unknown: GHSA-ph58-4vrj-w6hr"
+            "text": "org.webjars:bootstrap@unknown: bootstrap Cross-site Scripting vulnerability"
           },
           "locations": [
             {
@@ -2496,8 +2496,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9f4995de5a61b59c",
-            "location_fingerprint": "84eb32142e037341",
+            "semantic_fingerprint": "d48a3a18473050b5",
+            "location_fingerprint": "7a9a61930878be0b",
             "analyzer": "osv",
             "severity": "medium",
             "confidence": "high",
@@ -2666,6 +2666,32 @@
           }
         },
         {
+          "ruleId": "JAVA001",
+          "level": "error",
+          "message": {
+            "text": "Use of Runtime.exec()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15808fdb29a1f523",
+            "location_fingerprint": "c3208ebb4ed9de4a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "JAVA017",
           "level": "error",
           "message": {
@@ -2717,32 +2743,6 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JAVA001",
-          "level": "error",
-          "message": {
-            "text": "Use of Runtime.exec()"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java"
-                },
-                "region": {
-                  "startLine": 65
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "15808fdb29a1f523",
-            "location_fingerprint": "c3208ebb4ed9de4a",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
           }
         },
         {
@@ -2873,32 +2873,6 @@
             "analyzer": "patterns-embedded",
             "severity": "medium",
             "confidence": "low"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/EncodingAssignment.java"
-                },
-                "region": {
-                  "startLine": 52
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "3514436595d6fdb9",
-            "location_fingerprint": "fad86b4e162f2ade",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
           }
         },
         {
@@ -3119,6 +3093,32 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/EncodingAssignment.java"
+                },
+                "region": {
+                  "startLine": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3514436595d6fdb9",
+            "location_fingerprint": "fad86b4e162f2ade",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
                   "uri": "src/main/java/org/owasp/webgoat/lessons/hijacksession/cas/HijackSessionAuthenticationProvider.java"
                 },
                 "region": {
@@ -3133,6 +3133,111 @@
             "analyzer": "patterns-embedded",
             "severity": "medium",
             "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTSecretKeyEndpoint.java"
+                },
+                "region": {
+                  "startLine": 53
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "64cf94aa475ef0aa",
+            "location_fingerprint": "868071650b70c4e9",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/logging/LogBleedingTask.java"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "52b95c45d527263d",
+            "location_fingerprint": "4a5d2410c66fab87",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java"
+                },
+                "region": {
+                  "startLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4ffb2e0fa738dd2c",
+            "location_fingerprint": "20f5bcc034d447f9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderKIDEndpoint.java"
+                },
+                "region": {
+                  "startLine": 92
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9fdf2e255fa8b922",
+            "location_fingerprint": "4f42621c20f47750",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
           }
         },
         {
@@ -3223,85 +3328,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/logging/LogBleedingTask.java"
-                },
-                "region": {
-                  "startLine": 47
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "52b95c45d527263d",
-            "location_fingerprint": "4a5d2410c66fab87",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA017",
-          "level": "error",
-          "message": {
-            "text": "Java SQL injection via string concatenation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderKIDEndpoint.java"
-                },
-                "region": {
-                  "startLine": 92
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "9fdf2e255fa8b922",
-            "location_fingerprint": "4f42621c20f47750",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java"
-                },
-                "region": {
-                  "startLine": 71
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4ffb2e0fa738dd2c",
-            "location_fingerprint": "20f5bcc034d447f9",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignment.java"
                 },
                 "region": {
@@ -3315,32 +3341,6 @@
             "location_fingerprint": "0abdcf3ed4d429d1",
             "analyzer": "patterns-embedded",
             "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTSecretKeyEndpoint.java"
-                },
-                "region": {
-                  "startLine": 53
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "64cf94aa475ef0aa",
-            "location_fingerprint": "868071650b70c4e9",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
             "confidence": "medium"
           }
         },
@@ -3426,6 +3426,32 @@
           }
         },
         {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/spoofcookie/SpoofCookieAssignment.java"
+                },
+                "region": {
+                  "startLine": 92
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d2ed81801493e63d",
+            "location_fingerprint": "1cb8d1de24aef128",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "JAVA022",
           "level": "error",
           "message": {
@@ -3450,6 +3476,60 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionChallenge.java"
+                },
+                "region": {
+                  "startLine": 67
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0d134094d54336b4",
+            "location_fingerprint": "45dc0aecd3c7a384",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionChallenge.java"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8014b4a8fed9bc69",
+            "location_fingerprint": "a83aed795b077675",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
           }
         },
         {
@@ -3586,140 +3666,6 @@
           }
         },
         {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/spoofcookie/SpoofCookieAssignment.java"
-                },
-                "region": {
-                  "startLine": 92
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d2ed81801493e63d",
-            "location_fingerprint": "1cb8d1de24aef128",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA017",
-          "level": "error",
-          "message": {
-            "text": "Java SQL injection via string concatenation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionChallenge.java"
-                },
-                "region": {
-                  "startLine": 67
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "0d134094d54336b4",
-            "location_fingerprint": "45dc0aecd3c7a384",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JAVA018",
-          "level": "error",
-          "message": {
-            "text": "Java SQL execution with variable query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionChallenge.java"
-                },
-                "region": {
-                  "startLine": 69
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "8014b4a8fed9bc69",
-            "location_fingerprint": "a83aed795b077675",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JAVA018",
-          "level": "error",
-          "message": {
-            "text": "Java SQL execution with variable query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson2.java"
-                },
-                "region": {
-                  "startLine": 65
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7426977405ba2460",
-            "location_fingerprint": "00b2f56b2cb58321",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JAVA018",
-          "level": "error",
-          "message": {
-            "text": "Java SQL execution with variable query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson5.java"
-                },
-                "region": {
-                  "startLine": 80
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "85de48acc532114b",
-            "location_fingerprint": "975652d574175cd0",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
           "ruleId": "JAVA017",
           "level": "error",
           "message": {
@@ -3783,6 +3729,33 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson2.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7426977405ba2460",
+            "location_fingerprint": "00b2f56b2cb58321",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
                   "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson3.java"
                 },
                 "region": {
@@ -3810,17 +3783,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson4.java"
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson5.java"
                 },
                 "region": {
-                  "startLine": 62
+                  "startLine": 80
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "9f777ea805671c59",
-            "location_fingerprint": "5928a52ffa8b4108",
+            "semantic_fingerprint": "85de48acc532114b",
+            "location_fingerprint": "975652d574175cd0",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium",
@@ -3918,6 +3891,87 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson9.java"
+                },
+                "region": {
+                  "startLine": 76
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4dc11d36b592219",
+            "location_fingerprint": "abec4a454eec2dc5",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson9.java"
+                },
+                "region": {
+                  "startLine": 108
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4dc11d36b592219",
+            "location_fingerprint": "94d75f2c3ff84c86",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson4.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f777ea805671c59",
+            "location_fingerprint": "5928a52ffa8b4108",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
                   "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson8.java"
                 },
                 "region": {
@@ -3990,57 +4044,57 @@
           }
         },
         {
-          "ruleId": "JAVA018",
+          "ruleId": "JAVA021",
           "level": "error",
           "message": {
-            "text": "Java SQL execution with variable query"
+            "text": "Java path traversal via new File with concatenation"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson9.java"
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/BlindSendFileAssignment.java"
                 },
                 "region": {
-                  "startLine": 76
+                  "startLine": 74
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b4dc11d36b592219",
-            "location_fingerprint": "abec4a454eec2dc5",
+            "semantic_fingerprint": "63070c1a64ffe8c4",
+            "location_fingerprint": "397e224aa2493515",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium",
-            "cwe_id": "CWE-89"
+            "cwe_id": "CWE-22"
           }
         },
         {
-          "ruleId": "JAVA018",
+          "ruleId": "JAVA021",
           "level": "error",
           "message": {
-            "text": "Java SQL execution with variable query"
+            "text": "Java path traversal via new File with concatenation"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson9.java"
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/Ping.java"
                 },
                 "region": {
-                  "startLine": 108
+                  "startLine": 52
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b4dc11d36b592219",
-            "location_fingerprint": "94d75f2c3ff84c86",
+            "semantic_fingerprint": "a8399a641b32826b",
+            "location_fingerprint": "f3b83fd9f7fb9d27",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium",
-            "cwe_id": "CWE-89"
+            "cwe_id": "CWE-22"
           }
         },
         {
@@ -4093,60 +4147,6 @@
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA021",
-          "level": "error",
-          "message": {
-            "text": "Java path traversal via new File with concatenation"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/BlindSendFileAssignment.java"
-                },
-                "region": {
-                  "startLine": 74
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "63070c1a64ffe8c4",
-            "location_fingerprint": "397e224aa2493515",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-22"
-          }
-        },
-        {
-          "ruleId": "JAVA021",
-          "level": "error",
-          "message": {
-            "text": "Java path traversal via new File with concatenation"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/Ping.java"
-                },
-                "region": {
-                  "startLine": 52
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a8399a641b32826b",
-            "location_fingerprint": "f3b83fd9f7fb9d27",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-22"
           }
         },
         {
@@ -4468,6 +4468,59 @@
           }
         },
         {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/modernizr.min.js"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2f5a0eef76c765a8",
+            "location_fingerprint": "d65c64e9cb7b285d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/modernizr.min.js"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7700f2995e419118",
+            "location_fingerprint": "2822067bbaf1e0fa",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
           "ruleId": "JS013",
           "level": "error",
           "message": {
@@ -4751,59 +4804,6 @@
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/modernizr.min.js"
-                },
-                "region": {
-                  "startLine": 3
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "2f5a0eef76c765a8",
-            "location_fingerprint": "d65c64e9cb7b285d",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS028",
-          "level": "warning",
-          "message": {
-            "text": "Insecure random number generation via Math.random"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/modernizr.min.js"
-                },
-                "region": {
-                  "startLine": 3
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7700f2995e419118",
-            "location_fingerprint": "2822067bbaf1e0fa",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-611"
           }
         },
         {
@@ -5307,30 +5307,57 @@
           }
         },
         {
-          "ruleId": "TS-JAVA006",
-          "level": "note",
+          "ruleId": "TS-JAVA002",
+          "level": "error",
           "message": {
-            "text": "java.util.Random (AST-confirmed)"
+            "text": "ObjectInputStream deserialization (AST-confirmed)"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/cryptography/EncodingAssignment.java"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/deserialization/SerializationHelper.java"
                 },
                 "region": {
-                  "startLine": 52
+                  "startLine": 18
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2d1527362e205b3b",
-            "location_fingerprint": "6682c03346d4646b",
+            "semantic_fingerprint": "c618b1773e44aad0",
+            "location_fingerprint": "14cebd472b50d255",
             "analyzer": "treesitter-ast",
-            "severity": "low",
-            "confidence": "medium",
-            "cwe_id": "CWE-338"
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA002",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/deserialization/InsecureDeserializationTask.java"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dd75b59c45e38409",
+            "location_fingerprint": "b56815dab25f99b2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
           }
         },
         {
@@ -5415,60 +5442,6 @@
           }
         },
         {
-          "ruleId": "TS-JAVA002",
-          "level": "error",
-          "message": {
-            "text": "ObjectInputStream deserialization (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/deserialization/InsecureDeserializationTask.java"
-                },
-                "region": {
-                  "startLine": 58
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "dd75b59c45e38409",
-            "location_fingerprint": "b56815dab25f99b2",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-502"
-          }
-        },
-        {
-          "ruleId": "TS-JAVA002",
-          "level": "error",
-          "message": {
-            "text": "ObjectInputStream deserialization (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/deserialization/SerializationHelper.java"
-                },
-                "region": {
-                  "startLine": 18
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c618b1773e44aad0",
-            "location_fingerprint": "14cebd472b50d255",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-502"
-          }
-        },
-        {
           "ruleId": "TS-JAVA006",
           "level": "note",
           "message": {
@@ -5489,6 +5462,33 @@
           "properties": {
             "semantic_fingerprint": "71402090133ed038",
             "location_fingerprint": "b7c85b69bcadb6d1",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/cryptography/EncodingAssignment.java"
+                },
+                "region": {
+                  "startLine": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2d1527362e205b3b",
+            "location_fingerprint": "6682c03346d4646b",
             "analyzer": "treesitter-ast",
             "severity": "low",
             "confidence": "medium",
@@ -5685,33 +5685,6 @@
           }
         },
         {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/jquery-2.1.4.min.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a952f22c88854218",
-            "location_fingerprint": "0082448dadf0aa71",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
           "ruleId": "TS-JS002",
           "level": "error",
           "message": {
@@ -5748,17 +5721,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/jquery/jquery-1.10.2.min.js"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/jquery-2.1.4.min.js"
                 },
                 "region": {
-                  "startLine": 4
+                  "startLine": 2
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "5db281559afbe54d",
-            "location_fingerprint": "30c124220b808bf0",
+            "semantic_fingerprint": "a952f22c88854218",
+            "location_fingerprint": "0082448dadf0aa71",
             "analyzer": "treesitter-ast",
             "severity": "high",
             "confidence": "high",
@@ -5871,6 +5844,33 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/jquery/jquery-1.10.2.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5db281559afbe54d",
+            "location_fingerprint": "30c124220b808bf0",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
           }
         },
         {
@@ -6875,10 +6875,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T22:29:37Z",
-          "endTimeUtc": "2026-06-26T22:29:48Z",
+          "startTimeUtc": "2026-06-26T23:07:37Z",
+          "endTimeUtc": "2026-06-26T23:07:52Z",
           "properties": {
-            "scan_id": "20260626222948-`Uo",
+            "scan_id": "20260626230752-PWZ",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

@@ -1,0 +1,573 @@
+{
+  "analysis": {
+    "scan_id": "20260626231027-`R@",
+    "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/urllib3-old",
+    "branch": "HEAD",
+    "commit_sha": "a6ec68a5c5c5743c59fe5c62c635c929586c429b",
+    "base_branch": "",
+    "started_at": "2026-06-27T00:10:25.610796+01:00",
+    "completed_at": "2026-06-27T00:10:27.261326+01:00",
+    "findings": [
+      {
+        "id": "sca-PyPI-requests-GHSA-652x-xj99-gmcc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Exposure of Sensitive Information to an Unauthorized Actor in Requests",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain sensitive information by reading the Proxy-Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1830",
+        "advisory_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-1830",
+        "evidence": "Exposure of Sensitive Information to an Unauthorized Actor in Requests (Aliases: CVE-2014-1830, PYSEC-2014-14)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://nvd.nist.gov/vuln/detail/CVE-2014-1830)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "f07710205479265e",
+        "location_fingerprint": "3b902c40da0f417d",
+        "detected_at": "2026-06-27T00:10:27.192281+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-9hjg-9r4m-mvj7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Requests vulnerable to .netrc credentials leak via malicious URLs",
+        "description": "### Impact\n\nDue to a URL parsing issue, Requests releases prior to 2.32.4 may leak .netrc credentials to third parties for specific maliciously-crafted URLs.\n\n### Workarounds\nFor older versions of Requests, use of the .netrc file can be disabled with `trust_env=False` on your Requests Session ([docs](https://requests.readthedocs.io/en/latest/api/#requests.Session.trust_env)).\n\n### References\nhttps://github.com/psf/requests/pull/6965\nhttps://seclists.org/fulldisclosure/2025/Jun/2",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2024-47081",
+        "advisory_url": "https://github.com/psf/requests/security/advisories/GHSA-9hjg-9r4m-mvj7",
+        "evidence": "Requests vulnerable to .netrc credentials leak via malicious URLs (Aliases: CVE-2024-47081)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/psf/requests/security/advisories/GHSA-9hjg-9r4m-mvj7)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "9a36b139b0abb1fd",
+        "location_fingerprint": "de5d9dd75c1cc04b",
+        "detected_at": "2026-06-27T00:10:27.192291+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-9wx4-h78v-vm56",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Requests `Session` object does not verify requests after making first request w…",
+        "description": "When using a `requests.Session`, if the first request to a given origin is made with `verify=False`, TLS certificate verification may remain disabled for all subsequent requests to that origin, even if `verify=True` is explicitly specified later.\n\nThis occurs because the underlying connection is reused from the session's connection pool, causing the initial TLS verification setting to persist for the lifetime of the pooled connection. As a result, applications may unintentionally send requests without certificate verification, leading to potential man-in-the-middle attacks and compromised confidentiality or integrity.\n\nThis behavior affects versions of `requests` prior to 2.32.0.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2024-35195",
+        "advisory_url": "https://github.com/psf/requests/security/advisories/GHSA-9wx4-h78v-vm56",
+        "evidence": "Requests `Session` object does not verify requests after making first request with verify=False (Aliases: CVE-2024-35195)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/psf/requests/security/advisories/GHSA-9wx4-h78v-vm56)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "756761534b4b3f39",
+        "location_fingerprint": "3653f21b9e128b44",
+        "detected_at": "2026-06-27T00:10:27.192299+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-cfj3-7x9c-4p3h",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Exposure of Sensitive Information to an Unauthorized Actor in Requests",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain a netrc password by reading the Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1829",
+        "advisory_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-1829",
+        "evidence": "Exposure of Sensitive Information to an Unauthorized Actor in Requests (Aliases: CVE-2014-1829, PYSEC-2014-13)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://nvd.nist.gov/vuln/detail/CVE-2014-1829)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "8c2f45f1de77077e",
+        "location_fingerprint": "fef6ea21d79364a4",
+        "detected_at": "2026-06-27T00:10:27.192314+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-gc5v-m9x4-r6x2",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility fun…",
+        "description": "### Impact\nThe `requests.utils.extract_zipped_paths()` utility function uses a predictable filename when extracting files from zip archives into the system temporary directory. If the target file already exists, it is reused without validation. A local attacker with write access to the temp directory could pre-create a malicious file that would be loaded in place of the legitimate one.\n\n### Affected usages\n**Standard usage of the Requests library is not affected by this vulnerability.** Only applications that call `extract_zipped_paths()` directly are impacted.\n\n### Remediation\nUpgrade to at least Requests 2.33.0, where the library now extracts files to a non-deterministic location.\n\nIf developers are unable to upgrade, they can set `TMPDIR` in their environment to a directory with restricted write access.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2026-25645",
+        "advisory_url": "https://github.com/psf/requests/security/advisories/GHSA-gc5v-m9x4-r6x2",
+        "evidence": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function (Aliases: CVE-2026-25645)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/psf/requests/security/advisories/GHSA-gc5v-m9x4-r6x2)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "d4ef5c877ac22468",
+        "location_fingerprint": "fe407065d4dcfe0c",
+        "detected_at": "2026-06-27T00:10:27.19232+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-x84v-xcm2-53pg",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Insufficiently Protected Credentials in Requests",
+        "description": "The Requests package through 2.19.1 before 2018-09-14 for Python sends an HTTP Authorization header to an http URI upon receiving a same-hostname https-to-http redirect, which makes it easier for remote attackers to discover credentials by sniffing the network.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2018-18074",
+        "advisory_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-18074",
+        "evidence": "Insufficiently Protected Credentials in Requests (Aliases: CVE-2018-18074, PYSEC-2018-28)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://nvd.nist.gov/vuln/detail/CVE-2018-18074)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3f5e2a922107b30d",
+        "location_fingerprint": "b4e522eb4a64e07d",
+        "detected_at": "2026-06-27T00:10:27.192331+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2014-13",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2014-13",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain a netrc password by reading the Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1829",
+        "advisory_url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108",
+        "evidence": " (Aliases: CVE-2014-1829, GHSA-cfj3-7x9c-4p3h)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "8c2f45f1de77077e",
+        "location_fingerprint": "b777664dacb7ec66",
+        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2014-14",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2014-14",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain sensitive information by reading the Proxy-Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1830",
+        "advisory_url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108",
+        "evidence": " (Aliases: CVE-2014-1830, GHSA-652x-xj99-gmcc)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "f07710205479265e",
+        "location_fingerprint": "fb7da2f6884d1bb3",
+        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2015-17",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2015-17",
+        "description": "The resolve_redirects function in sessions.py in requests 2.1.0 through 2.5.3 allows remote attackers to conduct session fixation attacks via a cookie without a host value in a redirect.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2015-2296",
+        "advisory_url": "http://www.openwall.com/lists/oss-security/2015/03/15/1",
+        "evidence": " (Aliases: CVE-2015-2296, GHSA-pg2w-x9wp-vw92)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (http://www.openwall.com/lists/oss-security/2015/03/15/1)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3ef29452dd91ac65",
+        "location_fingerprint": "7c5778bd4861f295",
+        "detected_at": "2026-06-27T00:10:27.192333+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2018-28",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2018-28",
+        "description": "The Requests package before 2.20.0 for Python sends an HTTP Authorization header to an http URI upon receiving a same-hostname https-to-http redirect, which makes it easier for remote attackers to discover credentials by sniffing the network.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2018-18074",
+        "advisory_url": "https://github.com/requests/requests/pull/4718",
+        "evidence": " (Aliases: CVE-2018-18074, GHSA-x84v-xcm2-53pg)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/requests/requests/pull/4718)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3f5e2a922107b30d",
+        "location_fingerprint": "7b08cd60e9ae40f9",
+        "detected_at": "2026-06-27T00:10:27.192336+01:00"
+      }
+    ],
+    "dependencies": [
+      {
+        "name": "ndg-httpsclient",
+        "version": "",
+        "ecosystem": "PyPI",
+        "manifest_path": "docs/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "sphinx",
+        "version": "",
+        "ecosystem": "PyPI",
+        "manifest_path": "docs/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "alabaster",
+        "version": "",
+        "ecosystem": "PyPI",
+        "manifest_path": "docs/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "requests",
+        "version": "2.0",
+        "ecosystem": "PyPI",
+        "manifest_path": "docs/requirements.txt",
+        "is_direct": true
+      }
+    ],
+    "risk_score": 50,
+    "risk_level": "medium",
+    "files_changed": 0,
+    "added_lines": 0,
+    "deleted_lines": 0,
+    "manifests": [
+      "docs/requirements.txt"
+    ],
+    "analyzers": [
+      "osv",
+      "gosast-embedded",
+      "taint-ssa"
+    ],
+    "engine_timings": [
+      {
+        "engine": "osv-sca",
+        "duration": 1581548542,
+        "findings": 10
+      },
+      {
+        "engine": "sast",
+        "duration": 53428708,
+        "findings": 0
+      },
+      {
+        "engine": "reachability",
+        "duration": 14487667,
+        "findings": 10
+      }
+    ],
+    "profile": "standard",
+    "mode": "full",
+    "governance_profile": "ci",
+    "duration": 1650538041,
+    "version": "0.1.0"
+  },
+  "risk": {
+    "score": 50,
+    "level": "medium",
+    "vulnerability_points": 50,
+    "sast_points": 0,
+    "secret_points": 0,
+    "change_points": 0,
+    "sensitivity_points": 0,
+    "reachability_bonus": 0,
+    "findings_by_severity": {
+      "medium": 10
+    },
+    "top_findings": [
+      {
+        "id": "sca-PyPI-requests-GHSA-652x-xj99-gmcc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Exposure of Sensitive Information to an Unauthorized Actor in Requests",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain sensitive information by reading the Proxy-Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1830",
+        "advisory_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-1830",
+        "evidence": "Exposure of Sensitive Information to an Unauthorized Actor in Requests (Aliases: CVE-2014-1830, PYSEC-2014-14)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://nvd.nist.gov/vuln/detail/CVE-2014-1830)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "f07710205479265e",
+        "location_fingerprint": "3b902c40da0f417d",
+        "detected_at": "2026-06-27T00:10:27.192281+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-9hjg-9r4m-mvj7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Requests vulnerable to .netrc credentials leak via malicious URLs",
+        "description": "### Impact\n\nDue to a URL parsing issue, Requests releases prior to 2.32.4 may leak .netrc credentials to third parties for specific maliciously-crafted URLs.\n\n### Workarounds\nFor older versions of Requests, use of the .netrc file can be disabled with `trust_env=False` on your Requests Session ([docs](https://requests.readthedocs.io/en/latest/api/#requests.Session.trust_env)).\n\n### References\nhttps://github.com/psf/requests/pull/6965\nhttps://seclists.org/fulldisclosure/2025/Jun/2",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2024-47081",
+        "advisory_url": "https://github.com/psf/requests/security/advisories/GHSA-9hjg-9r4m-mvj7",
+        "evidence": "Requests vulnerable to .netrc credentials leak via malicious URLs (Aliases: CVE-2024-47081)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/psf/requests/security/advisories/GHSA-9hjg-9r4m-mvj7)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "9a36b139b0abb1fd",
+        "location_fingerprint": "de5d9dd75c1cc04b",
+        "detected_at": "2026-06-27T00:10:27.192291+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-9wx4-h78v-vm56",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Requests `Session` object does not verify requests after making first request w…",
+        "description": "When using a `requests.Session`, if the first request to a given origin is made with `verify=False`, TLS certificate verification may remain disabled for all subsequent requests to that origin, even if `verify=True` is explicitly specified later.\n\nThis occurs because the underlying connection is reused from the session's connection pool, causing the initial TLS verification setting to persist for the lifetime of the pooled connection. As a result, applications may unintentionally send requests without certificate verification, leading to potential man-in-the-middle attacks and compromised confidentiality or integrity.\n\nThis behavior affects versions of `requests` prior to 2.32.0.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2024-35195",
+        "advisory_url": "https://github.com/psf/requests/security/advisories/GHSA-9wx4-h78v-vm56",
+        "evidence": "Requests `Session` object does not verify requests after making first request with verify=False (Aliases: CVE-2024-35195)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/psf/requests/security/advisories/GHSA-9wx4-h78v-vm56)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "756761534b4b3f39",
+        "location_fingerprint": "3653f21b9e128b44",
+        "detected_at": "2026-06-27T00:10:27.192299+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-cfj3-7x9c-4p3h",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Exposure of Sensitive Information to an Unauthorized Actor in Requests",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain a netrc password by reading the Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1829",
+        "advisory_url": "https://nvd.nist.gov/vuln/detail/CVE-2014-1829",
+        "evidence": "Exposure of Sensitive Information to an Unauthorized Actor in Requests (Aliases: CVE-2014-1829, PYSEC-2014-13)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://nvd.nist.gov/vuln/detail/CVE-2014-1829)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "8c2f45f1de77077e",
+        "location_fingerprint": "fef6ea21d79364a4",
+        "detected_at": "2026-06-27T00:10:27.192314+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-gc5v-m9x4-r6x2",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility fun…",
+        "description": "### Impact\nThe `requests.utils.extract_zipped_paths()` utility function uses a predictable filename when extracting files from zip archives into the system temporary directory. If the target file already exists, it is reused without validation. A local attacker with write access to the temp directory could pre-create a malicious file that would be loaded in place of the legitimate one.\n\n### Affected usages\n**Standard usage of the Requests library is not affected by this vulnerability.** Only applications that call `extract_zipped_paths()` directly are impacted.\n\n### Remediation\nUpgrade to at least Requests 2.33.0, where the library now extracts files to a non-deterministic location.\n\nIf developers are unable to upgrade, they can set `TMPDIR` in their environment to a directory with restricted write access.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2026-25645",
+        "advisory_url": "https://github.com/psf/requests/security/advisories/GHSA-gc5v-m9x4-r6x2",
+        "evidence": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function (Aliases: CVE-2026-25645)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/psf/requests/security/advisories/GHSA-gc5v-m9x4-r6x2)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "d4ef5c877ac22468",
+        "location_fingerprint": "fe407065d4dcfe0c",
+        "detected_at": "2026-06-27T00:10:27.19232+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-x84v-xcm2-53pg",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: Insufficiently Protected Credentials in Requests",
+        "description": "The Requests package through 2.19.1 before 2018-09-14 for Python sends an HTTP Authorization header to an http URI upon receiving a same-hostname https-to-http redirect, which makes it easier for remote attackers to discover credentials by sniffing the network.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2018-18074",
+        "advisory_url": "https://nvd.nist.gov/vuln/detail/CVE-2018-18074",
+        "evidence": "Insufficiently Protected Credentials in Requests (Aliases: CVE-2018-18074, PYSEC-2018-28)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://nvd.nist.gov/vuln/detail/CVE-2018-18074)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3f5e2a922107b30d",
+        "location_fingerprint": "b4e522eb4a64e07d",
+        "detected_at": "2026-06-27T00:10:27.192331+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2014-13",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2014-13",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain a netrc password by reading the Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1829",
+        "advisory_url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108",
+        "evidence": " (Aliases: CVE-2014-1829, GHSA-cfj3-7x9c-4p3h)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "8c2f45f1de77077e",
+        "location_fingerprint": "b777664dacb7ec66",
+        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2014-14",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2014-14",
+        "description": "Requests (aka python-requests) before 2.3.0 allows remote servers to obtain sensitive information by reading the Proxy-Authorization header in a redirected request.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2014-1830",
+        "advisory_url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108",
+        "evidence": " (Aliases: CVE-2014-1830, GHSA-652x-xj99-gmcc)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=733108)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "f07710205479265e",
+        "location_fingerprint": "fb7da2f6884d1bb3",
+        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2015-17",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2015-17",
+        "description": "The resolve_redirects function in sessions.py in requests 2.1.0 through 2.5.3 allows remote attackers to conduct session fixation attacks via a cookie without a host value in a redirect.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2015-2296",
+        "advisory_url": "http://www.openwall.com/lists/oss-security/2015/03/15/1",
+        "evidence": " (Aliases: CVE-2015-2296, GHSA-pg2w-x9wp-vw92)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (http://www.openwall.com/lists/oss-security/2015/03/15/1)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3ef29452dd91ac65",
+        "location_fingerprint": "7c5778bd4861f295",
+        "detected_at": "2026-06-27T00:10:27.192333+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2018-28",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.0: PYSEC-2018-28",
+        "description": "The Requests package before 2.20.0 for Python sends an HTTP Authorization header to an http URI upon receiving a same-hostname https-to-http redirect, which makes it easier for remote attackers to discover credentials by sniffing the network.",
+        "file_path": "docs/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.0",
+        "cve_id": "CVE-2018-18074",
+        "advisory_url": "https://github.com/requests/requests/pull/4718",
+        "evidence": " (Aliases: CVE-2018-18074, GHSA-x84v-xcm2-53pg)",
+        "recommendation": "Review advisory for requests — no fixed version available yet (https://github.com/requests/requests/pull/4718)",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package requests is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3f5e2a922107b30d",
+        "location_fingerprint": "7b08cd60e9ae40f9",
+        "detected_at": "2026-06-27T00:10:27.192336+01:00"
+      }
+    ]
+  }
+}
