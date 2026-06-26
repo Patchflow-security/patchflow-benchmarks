@@ -1,0 +1,2821 @@
+{
+  "analysis": {
+    "scan_id": "20260626204232-8Xg",
+    "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app",
+    "branch": "master",
+    "commit_sha": "b6a4f97afd466e83e1f60781494252dec1c37039",
+    "base_branch": "master",
+    "started_at": "2026-06-26T21:42:30.566226+01:00",
+    "completed_at": "2026-06-26T21:42:32.498301+01:00",
+    "findings": [
+      {
+        "id": "sca-PyPI-certifi-GHSA-xqr8-7jwr-rhp7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "certifi@2017.4.17: GHSA-xqr8-7jwr-rhp7",
+        "file_path": "app/requirements.txt",
+        "package_name": "certifi",
+        "package_version": "2017.4.17",
+        "recommendation": "Review advisory for certifi — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package certifi is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "147c14e6075828b5",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220833+01:00"
+      },
+      {
+        "id": "sca-PyPI-certifi-PYSEC-2023-135",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "certifi@2017.4.17: PYSEC-2023-135",
+        "file_path": "app/requirements.txt",
+        "package_name": "certifi",
+        "package_version": "2017.4.17",
+        "recommendation": "Review advisory for certifi — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package certifi is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "147c14e6075828b5",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220834+01:00"
+      },
+      {
+        "id": "sca-PyPI-certifi-PYSEC-2024-230",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "certifi@2017.4.17: PYSEC-2024-230",
+        "file_path": "app/requirements.txt",
+        "package_name": "certifi",
+        "package_version": "2017.4.17",
+        "recommendation": "Review advisory for certifi — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package certifi is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "147c14e6075828b5",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220835+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-GHSA-562c-5r94-xh97",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: GHSA-562c-5r94-xh97",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220845+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-GHSA-5wv5-4vpf-pj6m",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: GHSA-5wv5-4vpf-pj6m",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220845+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-GHSA-68rp-wp8r-4726",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: GHSA-68rp-wp8r-4726",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220856+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-GHSA-m2qf-hxjv-5gpq",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: GHSA-m2qf-hxjv-5gpq",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220857+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-PYSEC-2018-66",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: PYSEC-2018-66",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220857+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-PYSEC-2019-179",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: PYSEC-2019-179",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220858+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-PYSEC-2023-62",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: PYSEC-2023-62",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220868+01:00"
+      },
+      {
+        "id": "sca-PyPI-gevent-GHSA-x7m3-jprg-wc5g",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "gevent@1.2.2: GHSA-x7m3-jprg-wc5g",
+        "file_path": "app/requirements.txt",
+        "package_name": "gevent",
+        "package_version": "1.2.2",
+        "recommendation": "Review advisory for gevent — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package gevent is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "5b447a9f4ca4a9f5",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220869+01:00"
+      },
+      {
+        "id": "sca-PyPI-gevent-PYSEC-2023-177",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "gevent@1.2.2: PYSEC-2023-177",
+        "file_path": "app/requirements.txt",
+        "package_name": "gevent",
+        "package_version": "1.2.2",
+        "recommendation": "Review advisory for gevent — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package gevent is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "5b447a9f4ca4a9f5",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220869+01:00"
+      },
+      {
+        "id": "sca-PyPI-idna-GHSA-65pc-fj4g-8rjx",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "idna@2.5: GHSA-65pc-fj4g-8rjx",
+        "file_path": "app/requirements.txt",
+        "package_name": "idna",
+        "package_version": "2.5",
+        "recommendation": "Review advisory for idna — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package idna is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "b34dee3da152deef",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220871+01:00"
+      },
+      {
+        "id": "sca-PyPI-idna-GHSA-jjg7-2v4v-x38h",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "idna@2.5: GHSA-jjg7-2v4v-x38h",
+        "file_path": "app/requirements.txt",
+        "package_name": "idna",
+        "package_version": "2.5",
+        "recommendation": "Review advisory for idna — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package idna is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "b34dee3da152deef",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220871+01:00"
+      },
+      {
+        "id": "sca-PyPI-idna-PYSEC-2024-60",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "idna@2.5: PYSEC-2024-60",
+        "file_path": "app/requirements.txt",
+        "package_name": "idna",
+        "package_version": "2.5",
+        "recommendation": "Review advisory for idna — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package idna is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "b34dee3da152deef",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220872+01:00"
+      },
+      {
+        "id": "sca-PyPI-idna-PYSEC-2026-215",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "idna@2.5: PYSEC-2026-215",
+        "file_path": "app/requirements.txt",
+        "package_name": "idna",
+        "package_version": "2.5",
+        "recommendation": "Review advisory for idna — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package idna is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "b34dee3da152deef",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220872+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-GHSA-462w-v97r-4m45",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: GHSA-462w-v97r-4m45",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220873+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-GHSA-cpwx-vrp4-4pq7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: GHSA-cpwx-vrp4-4pq7",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220876+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-GHSA-g3rq-g295-4j3m",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: GHSA-g3rq-g295-4j3m",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220877+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-GHSA-h5c8-rqwp-cp95",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: GHSA-h5c8-rqwp-cp95",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220877+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-GHSA-h75v-3vvj-5mfj",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: GHSA-h75v-3vvj-5mfj",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220878+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-GHSA-q2x7-8rv6-6q7h",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: GHSA-q2x7-8rv6-6q7h",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220878+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-PYSEC-2019-217",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: PYSEC-2019-217",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220879+01:00"
+      },
+      {
+        "id": "sca-PyPI-jinja2-PYSEC-2021-66",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "jinja2@2.9.6: PYSEC-2021-66",
+        "file_path": "app/requirements.txt",
+        "package_name": "jinja2",
+        "package_version": "2.9.6",
+        "recommendation": "Review advisory for jinja2 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package jinja2 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "42763e6e094bdd2b",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220879+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-GHSA-55x5-fj6c-h6m8",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: GHSA-55x5-fj6c-h6m8",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22088+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-GHSA-jq4v-f5q6-mjqq",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: GHSA-jq4v-f5q6-mjqq",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22088+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-GHSA-pgww-xf46-h92r",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: GHSA-pgww-xf46-h92r",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220881+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-GHSA-vfmq-68hx-4jfw",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: GHSA-vfmq-68hx-4jfw",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220881+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-GHSA-wrxv-2j5q-m38w",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: GHSA-wrxv-2j5q-m38w",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220882+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-GHSA-xp26-p53h-6h2p",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: GHSA-xp26-p53h-6h2p",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220882+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-PYSEC-2018-12",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: PYSEC-2018-12",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220883+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-PYSEC-2020-62",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: PYSEC-2020-62",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220883+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-PYSEC-2021-19",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: PYSEC-2021-19",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220884+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-PYSEC-2021-852",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: PYSEC-2021-852",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220884+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-PYSEC-2022-230",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: PYSEC-2022-230",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220899+01:00"
+      },
+      {
+        "id": "sca-PyPI-lxml-PYSEC-2026-87",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "lxml@4.2.1: PYSEC-2026-87",
+        "file_path": "app/requirements.txt",
+        "package_name": "lxml",
+        "package_version": "4.2.1",
+        "recommendation": "Review advisory for lxml — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package lxml is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "3a700a0466f39958",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.2209+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-GHSA-752w-5fwx-jx9f",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: GHSA-752w-5fwx-jx9f",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.2209+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-GHSA-993g-76c3-p5m4",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: GHSA-993g-76c3-p5m4",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220901+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-GHSA-ffqj-6fqr-9h24",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: GHSA-ffqj-6fqr-9h24",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220901+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-GHSA-fhv5-28vv-h8m8",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: GHSA-fhv5-28vv-h8m8",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220902+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-GHSA-xgmm-8j9v-c9wx",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: GHSA-xgmm-8j9v-c9wx",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220902+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-PYSEC-2022-202",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: PYSEC-2022-202",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220903+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-PYSEC-2025-183",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: PYSEC-2025-183",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220903+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-PYSEC-2026-120",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: PYSEC-2026-120",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220904+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-PYSEC-2026-175",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: PYSEC-2026-175",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220904+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-PYSEC-2026-177",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: PYSEC-2026-177",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220905+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-PYSEC-2026-179",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: PYSEC-2026-179",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220905+01:00"
+      },
+      {
+        "id": "sca-PyPI-python-docx-GHSA-34wj-p5jm-2p96",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "python-docx@0.8.5: GHSA-34wj-p5jm-2p96",
+        "file_path": "app/requirements.txt",
+        "package_name": "python-docx",
+        "package_version": "0.8.5",
+        "recommendation": "Review advisory for python-docx — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package python-docx is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "72467523769a65e5",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220906+01:00"
+      },
+      {
+        "id": "sca-PyPI-python-docx-PYSEC-2016-21",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "python-docx@0.8.5: PYSEC-2016-21",
+        "file_path": "app/requirements.txt",
+        "package_name": "python-docx",
+        "package_version": "0.8.5",
+        "recommendation": "Review advisory for python-docx — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package python-docx is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "72467523769a65e5",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220906+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyyaml-GHSA-8q59-q68h-6hv4",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyyaml@3.12: GHSA-8q59-q68h-6hv4",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyyaml",
+        "package_version": "3.12",
+        "recommendation": "Review advisory for pyyaml — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyyaml imported as yaml in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "8684147f1fa56b1c",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220908+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyyaml-GHSA-rprw-h62v-c2w7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyyaml@3.12: GHSA-rprw-h62v-c2w7",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyyaml",
+        "package_version": "3.12",
+        "recommendation": "Review advisory for pyyaml — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyyaml imported as yaml in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "8684147f1fa56b1c",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220909+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyyaml-PYSEC-2018-49",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyyaml@3.12: PYSEC-2018-49",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyyaml",
+        "package_version": "3.12",
+        "recommendation": "Review advisory for pyyaml — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyyaml imported as yaml in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "8684147f1fa56b1c",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220909+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyyaml-PYSEC-2021-142",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyyaml@3.12: PYSEC-2021-142",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyyaml",
+        "package_version": "3.12",
+        "recommendation": "Review advisory for pyyaml — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyyaml imported as yaml in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "8684147f1fa56b1c",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22091+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-9hjg-9r4m-mvj7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.18.1: GHSA-9hjg-9r4m-mvj7",
+        "file_path": "app/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.18.1",
+        "recommendation": "Review advisory for requests — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - tests/e2e_zap.py"
+        ],
+        "semantic_fingerprint": "27f2356fd231414f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22091+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-9wx4-h78v-vm56",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.18.1: GHSA-9wx4-h78v-vm56",
+        "file_path": "app/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.18.1",
+        "recommendation": "Review advisory for requests — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - tests/e2e_zap.py"
+        ],
+        "semantic_fingerprint": "27f2356fd231414f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220911+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-gc5v-m9x4-r6x2",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.18.1: GHSA-gc5v-m9x4-r6x2",
+        "file_path": "app/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.18.1",
+        "recommendation": "Review advisory for requests — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - tests/e2e_zap.py"
+        ],
+        "semantic_fingerprint": "27f2356fd231414f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220911+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-j8r2-6x86-q33q",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.18.1: GHSA-j8r2-6x86-q33q",
+        "file_path": "app/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.18.1",
+        "recommendation": "Review advisory for requests — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - tests/e2e_zap.py"
+        ],
+        "semantic_fingerprint": "27f2356fd231414f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220912+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-GHSA-x84v-xcm2-53pg",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.18.1: GHSA-x84v-xcm2-53pg",
+        "file_path": "app/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.18.1",
+        "recommendation": "Review advisory for requests — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - tests/e2e_zap.py"
+        ],
+        "semantic_fingerprint": "27f2356fd231414f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220912+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2018-28",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.18.1: PYSEC-2018-28",
+        "file_path": "app/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.18.1",
+        "recommendation": "Review advisory for requests — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - tests/e2e_zap.py"
+        ],
+        "semantic_fingerprint": "27f2356fd231414f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220913+01:00"
+      },
+      {
+        "id": "sca-PyPI-requests-PYSEC-2023-74",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "requests@2.18.1: PYSEC-2023-74",
+        "file_path": "app/requirements.txt",
+        "package_name": "requests",
+        "package_version": "2.18.1",
+        "recommendation": "Review advisory for requests — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - tests/e2e_zap.py"
+        ],
+        "semantic_fingerprint": "27f2356fd231414f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220913+01:00"
+      },
+      {
+        "id": "sca-PyPI-sqlalchemy-GHSA-38fc-9xqv-7f7q",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "sqlalchemy@1.1.11: GHSA-38fc-9xqv-7f7q",
+        "file_path": "app/requirements.txt",
+        "package_name": "sqlalchemy",
+        "package_version": "1.1.11",
+        "recommendation": "Review advisory for sqlalchemy — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package sqlalchemy is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "2cf09908ef3b517f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220914+01:00"
+      },
+      {
+        "id": "sca-PyPI-sqlalchemy-GHSA-887w-45rq-vxgf",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "sqlalchemy@1.1.11: GHSA-887w-45rq-vxgf",
+        "file_path": "app/requirements.txt",
+        "package_name": "sqlalchemy",
+        "package_version": "1.1.11",
+        "recommendation": "Review advisory for sqlalchemy — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package sqlalchemy is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "2cf09908ef3b517f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220914+01:00"
+      },
+      {
+        "id": "sca-PyPI-sqlalchemy-PYSEC-2019-123",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "sqlalchemy@1.1.11: PYSEC-2019-123",
+        "file_path": "app/requirements.txt",
+        "package_name": "sqlalchemy",
+        "package_version": "1.1.11",
+        "recommendation": "Review advisory for sqlalchemy — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package sqlalchemy is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "2cf09908ef3b517f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220915+01:00"
+      },
+      {
+        "id": "sca-PyPI-sqlalchemy-PYSEC-2019-124",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "sqlalchemy@1.1.11: PYSEC-2019-124",
+        "file_path": "app/requirements.txt",
+        "package_name": "sqlalchemy",
+        "package_version": "1.1.11",
+        "recommendation": "Review advisory for sqlalchemy — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package sqlalchemy is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "2cf09908ef3b517f",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220916+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-3x9g-8vmp-wqvf",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-3x9g-8vmp-wqvf",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220916+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-753j-mpmx-qq6g",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-753j-mpmx-qq6g",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220919+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-78cv-mqj4-43f7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-78cv-mqj4-43f7",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22092+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-7cx3-6m66-7c5m",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-7cx3-6m66-7c5m",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22092+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-8w49-h785-mj3c",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-8w49-h785-mj3c",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220921+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-cx3h-4qpv-8hc9",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-cx3h-4qpv-8hc9",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220943+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-fqwm-6jpj-5wxc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-fqwm-6jpj-5wxc",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220944+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-hj3f-6gcp-jg8j",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-hj3f-6gcp-jg8j",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220944+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-mgf9-4vpg-hj56",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-mgf9-4vpg-hj56",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220945+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-pw6j-qg29-8w7f",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-pw6j-qg29-8w7f",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220945+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-qjxf-f2mg-c6mc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-qjxf-f2mg-c6mc",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220946+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-qppv-j76h-2rpx",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-qppv-j76h-2rpx",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220946+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-w235-7p84-xx57",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-w235-7p84-xx57",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220947+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-PYSEC-2023-75",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: PYSEC-2023-75",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220947+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-PYSEC-2026-140",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: PYSEC-2026-140",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220948+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-2xpw-w6gg-jr37",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-2xpw-w6gg-jr37",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220948+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-34jh-p97f-mpxf",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-34jh-p97f-mpxf",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220949+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-g4mx-q9vg-27p4",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-g4mx-q9vg-27p4",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220949+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-gwvm-45gx-3cf8",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-gwvm-45gx-3cf8",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22095+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-mh33-7rrq-662w",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-mh33-7rrq-662w",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22095+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-pq67-6m6q-mj2v",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-pq67-6m6q-mj2v",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220951+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-r64q-w8jr-g9qp",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-r64q-w8jr-g9qp",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220951+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-v845-jxx5-vc9f",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-v845-jxx5-vc9f",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220952+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-wqvq-5m8c-6g24",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-wqvq-5m8c-6g24",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220953+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-GHSA-www2-v7xj-xrc6",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: GHSA-www2-v7xj-xrc6",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220953+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-PYSEC-2018-32",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: PYSEC-2018-32",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220954+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-PYSEC-2019-132",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: PYSEC-2019-132",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220954+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-PYSEC-2019-133",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: PYSEC-2019-133",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220955+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-PYSEC-2020-148",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: PYSEC-2020-148",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220955+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-PYSEC-2023-192",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: PYSEC-2023-192",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220956+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-PYSEC-2023-207",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: PYSEC-2023-207",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220956+01:00"
+      },
+      {
+        "id": "sca-PyPI-urllib3-PYSEC-2023-212",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "urllib3@1.21.1: PYSEC-2023-212",
+        "file_path": "app/requirements.txt",
+        "package_name": "urllib3",
+        "package_version": "1.21.1",
+        "recommendation": "Review advisory for urllib3 — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package urllib3 is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "1f2796c930e0c444",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220957+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-29vq-49wr-vm6x",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-29vq-49wr-vm6x",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220957+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-2g68-c3qc-8985",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-2g68-c3qc-8985",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220958+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-87hc-h4r5-73f7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-87hc-h4r5-73f7",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220958+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-f9vj-2wh5-fj8j",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-f9vj-2wh5-fj8j",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220959+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-gq9m-qvpx-68hc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-gq9m-qvpx-68hc",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220959+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-hgf8-39gv-g3f2",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-hgf8-39gv-g3f2",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22096+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-j544-7q9p-6xp8",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-j544-7q9p-6xp8",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220966+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-px8h-6qxv-m22q",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-px8h-6qxv-m22q",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220967+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-GHSA-xg9f-g7g7-2323",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: GHSA-xg9f-g7g7-2323",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220967+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-PYSEC-2019-140",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: PYSEC-2019-140",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220968+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-PYSEC-2022-203",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: PYSEC-2022-203",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220968+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-PYSEC-2023-221",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: PYSEC-2023-221",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220969+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-PYSEC-2023-57",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: PYSEC-2023-57",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220969+01:00"
+      },
+      {
+        "id": "sca-PyPI-werkzeug-PYSEC-2023-58",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "werkzeug@0.14.1: PYSEC-2023-58",
+        "file_path": "app/requirements.txt",
+        "package_name": "werkzeug",
+        "package_version": "0.14.1",
+        "recommendation": "Review advisory for werkzeug — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "fdb3af7bbb3e514d",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.22097+01:00"
+      },
+      {
+        "id": "ts-TS-PY007-app/app.py-141",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "hashlib.md5() — weak cryptographic hash (AST-confirmed)",
+        "description": "MD5 is cryptographically broken and should not be used for security purposes.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py",
+        "line_start": 141,
+        "cwe_id": "CWE-327",
+        "rule_id": "TS-PY007",
+        "evidence": "hash_pass = hashlib.md5(password).hexdigest()",
+        "recommendation": "Use hashlib.sha256() or better for security-sensitive operations.",
+        "semantic_fingerprint": "a66b929096b89217",
+        "location_fingerprint": "534a9a59057255cd",
+        "detected_at": "2026-06-26T21:42:32.254151+01:00"
+      },
+      {
+        "id": "ts-TS-PY017-app/app.py-295",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "low",
+        "confidence": "medium",
+        "title": "random.randint() — insecure PRNG (AST-confirmed)",
+        "description": "The random module uses a Mersenne Twister PRNG which is not cryptographically secure.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py",
+        "line_start": 295,
+        "cwe_id": "CWE-338",
+        "rule_id": "TS-PY017",
+        "evidence": "rand = random.randint(1, 100)",
+        "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
+        "semantic_fingerprint": "29b7bd3648df05d1",
+        "location_fingerprint": "436d84893d39232c",
+        "detected_at": "2026-06-26T21:42:32.254971+01:00"
+      },
+      {
+        "id": "ts-TS-PY017-app/app.py-319",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "low",
+        "confidence": "medium",
+        "title": "random.randint() — insecure PRNG (AST-confirmed)",
+        "description": "The random module uses a Mersenne Twister PRNG which is not cryptographically secure.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py",
+        "line_start": 319,
+        "cwe_id": "CWE-338",
+        "rule_id": "TS-PY017",
+        "evidence": "rand = random.randint(1, 100)",
+        "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
+        "semantic_fingerprint": "29b7bd3648df05d1",
+        "location_fingerprint": "da47d8dac9d72f41",
+        "detected_at": "2026-06-26T21:42:32.25508+01:00"
+      },
+      {
+        "id": "ts-TS-PY006-app/app.py-329",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "high",
+        "confidence": "high",
+        "title": "yaml.load() without SafeLoader (AST-confirmed)",
+        "description": "yaml.load() without SafeLoader can execute arbitrary code.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py",
+        "line_start": 329,
+        "cwe_id": "CWE-502",
+        "rule_id": "TS-PY006",
+        "evidence": "ydata = yaml.load(y)",
+        "recommendation": "Use yaml.safe_load() instead.",
+        "semantic_fingerprint": "4a220d1522d1d70b",
+        "location_fingerprint": "bcf7a3d1fae1032c",
+        "detected_at": "2026-06-26T21:42:32.255138+01:00"
+      },
+      {
+        "id": "taint-pattern-TP-PY001-app.py-265",
+        "type": "sast",
+        "analyzer": "taint-patterns",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "SQL injection (tainted data in cursor.execute)",
+        "description": "User input flows into a SQL query without parameterization. Use parameterized queries instead of string concatenation.",
+        "file_path": "app/app.py",
+        "line_start": 265,
+        "line_end": 265,
+        "cwe_id": "CWE-89",
+        "rule_id": "TP-PY001",
+        "evidence": "str_query",
+        "recommendation": "Ensure user input flowing into db.engine.execute is sanitized/validated.",
+        "semantic_fingerprint": "e9b34f62b17b77ba",
+        "location_fingerprint": "f12a960c4486f6fa",
+        "detected_at": "2026-06-26T21:42:32.259521+01:00"
+      }
+    ],
+    "dependencies": [
+      {
+        "name": "backports-abc",
+        "version": "0.5",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "certifi",
+        "version": "2017.4.17",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "chardet",
+        "version": "3.0.4",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "click",
+        "version": "6.7",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "faker",
+        "version": "0.7.17",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "flask",
+        "version": "0.12.2",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "flask-sqlalchemy",
+        "version": "2.2",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "gevent",
+        "version": "1.2.2",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "greenlet",
+        "version": "0.4.12",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "grequests",
+        "version": "0.3.0",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "idna",
+        "version": "2.5",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "ipaddress",
+        "version": "1.0.18",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "itsdangerous",
+        "version": "0.24",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "jinja2",
+        "version": "2.9.6",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "lxml",
+        "version": "4.2.1",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "markupsafe",
+        "version": "1.0",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "mysql-python",
+        "version": "1.2.5",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "pyjwt",
+        "version": "1.5.2",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "python-dateutil",
+        "version": "2.6.0",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "python-docx",
+        "version": "0.8.5",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "pyyaml",
+        "version": "3.12",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "requests",
+        "version": "2.18.1",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "singledispatch",
+        "version": "3.4.0.3",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "six",
+        "version": "1.10.0",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "sqlalchemy",
+        "version": "1.1.11",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "tornado",
+        "version": "4.5.1",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "urllib3",
+        "version": "1.21.1",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      },
+      {
+        "name": "werkzeug",
+        "version": "0.14.1",
+        "ecosystem": "PyPI",
+        "manifest_path": "app/requirements.txt",
+        "is_direct": true
+      }
+    ],
+    "risk_score": 85,
+    "risk_level": "critical",
+    "files_changed": 0,
+    "added_lines": 0,
+    "deleted_lines": 0,
+    "manifests": [
+      "app/requirements.txt"
+    ],
+    "analyzers": [
+      "osv",
+      "taint-ssa",
+      "gosast-embedded",
+      "patterns-embedded",
+      "secrets-embedded",
+      "treesitter-ast",
+      "taint-patterns"
+    ],
+    "engine_timings": [
+      {
+        "engine": "osv-sca",
+        "duration": 1654763708,
+        "findings": 110
+      },
+      {
+        "engine": "sast",
+        "duration": 274134125,
+        "findings": 23
+      },
+      {
+        "engine": "reachability",
+        "duration": 2076292,
+        "findings": 133
+      }
+    ],
+    "profile": "standard",
+    "mode": "full",
+    "governance_profile": "ci",
+    "duration": 1932097584,
+    "version": "0.1.0"
+  },
+  "risk": {
+    "score": 85,
+    "level": "critical",
+    "vulnerability_points": 50,
+    "sast_points": 25,
+    "secret_points": 0,
+    "change_points": 0,
+    "sensitivity_points": 0,
+    "reachability_bonus": 10,
+    "findings_by_severity": {
+      "high": 2,
+      "low": 2,
+      "medium": 111
+    },
+    "top_findings": [
+      {
+        "id": "ts-TS-PY006-app/app.py-329",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "high",
+        "confidence": "high",
+        "title": "yaml.load() without SafeLoader (AST-confirmed)",
+        "description": "yaml.load() without SafeLoader can execute arbitrary code.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py",
+        "line_start": 329,
+        "cwe_id": "CWE-502",
+        "rule_id": "TS-PY006",
+        "evidence": "ydata = yaml.load(y)",
+        "recommendation": "Use yaml.safe_load() instead.",
+        "semantic_fingerprint": "4a220d1522d1d70b",
+        "location_fingerprint": "bcf7a3d1fae1032c",
+        "detected_at": "2026-06-26T21:42:32.255138+01:00"
+      },
+      {
+        "id": "taint-pattern-TP-PY001-app.py-265",
+        "type": "sast",
+        "analyzer": "taint-patterns",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "SQL injection (tainted data in cursor.execute)",
+        "description": "User input flows into a SQL query without parameterization. Use parameterized queries instead of string concatenation.",
+        "file_path": "app/app.py",
+        "line_start": 265,
+        "line_end": 265,
+        "cwe_id": "CWE-89",
+        "rule_id": "TP-PY001",
+        "evidence": "str_query",
+        "recommendation": "Ensure user input flowing into db.engine.execute is sanitized/validated.",
+        "semantic_fingerprint": "e9b34f62b17b77ba",
+        "location_fingerprint": "f12a960c4486f6fa",
+        "detected_at": "2026-06-26T21:42:32.259521+01:00"
+      },
+      {
+        "id": "sca-PyPI-tornado-GHSA-mgf9-4vpg-hj56",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "tornado@4.5.1: GHSA-mgf9-4vpg-hj56",
+        "file_path": "app/requirements.txt",
+        "package_name": "tornado",
+        "package_version": "4.5.1",
+        "recommendation": "Review advisory for tornado — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "e33b615bed8e6ecf",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220945+01:00"
+      },
+      {
+        "id": "sca-PyPI-pyjwt-GHSA-xgmm-8j9v-c9wx",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "pyjwt@1.5.2: GHSA-xgmm-8j9v-c9wx",
+        "file_path": "app/requirements.txt",
+        "package_name": "pyjwt",
+        "package_version": "1.5.2",
+        "recommendation": "Review advisory for pyjwt — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Package pyjwt imported as jwt in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "ab1875b6673fff80",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220902+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-GHSA-5wv5-4vpf-pj6m",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: GHSA-5wv5-4vpf-pj6m",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220845+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-GHSA-68rp-wp8r-4726",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: GHSA-68rp-wp8r-4726",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220856+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-GHSA-m2qf-hxjv-5gpq",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: GHSA-m2qf-hxjv-5gpq",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220857+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-PYSEC-2018-66",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: PYSEC-2018-66",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220857+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-PYSEC-2019-179",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: PYSEC-2019-179",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220858+01:00"
+      },
+      {
+        "id": "sca-PyPI-flask-PYSEC-2023-62",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "flask@0.12.2: PYSEC-2023-62",
+        "file_path": "app/requirements.txt",
+        "package_name": "flask",
+        "package_version": "0.12.2",
+        "recommendation": "Review advisory for flask — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - app/app.py"
+        ],
+        "semantic_fingerprint": "9839a2abed33a442",
+        "location_fingerprint": "8b6f79cdaac15d61",
+        "detected_at": "2026-06-26T21:42:32.220868+01:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+suite: patchflow-cli-benchmark-v1
+date: "2026-06-26"
+
+patchflow:
+  binary: ./patchflow
+  profile: standard
+  fail_on: ""
+  no_reachability: false
+
+tools:
+  - semgrep
+  - trivy
+  - gitleaks
+  - osv-scanner
+
+# Phase 1: 10 repos — 3 intentionally vulnerable, 3 historical, 4 clean mature.
+repos:
+  # --- Intentionally vulnerable (recall, explain, fix hints, SARIF) ---
+  - name: juice-shop
+    type: intentionally-vulnerable
+    language: javascript
+    expected: high-vulnerability-density
+    url: https://github.com/juice-shop/juice-shop
+    ref: v15.0.0
+    expected_findings:
+      - CWE-79
+      - CWE-89
+      - CWE-79-XSS
+
+  - name: webgoat
+    type: intentionally-vulnerable
+    language: java
+    expected: high-vulnerability-density
+    url: https://github.com/WebGoat/WebGoat
+    ref: 8.2.2
+
+  - name: nodegoat
+    type: intentionally-vulnerable
+    language: javascript
+    expected: high-vulnerability-density
+    url: https://github.com/OWASP/NodeGoat
+    ref: master
+
+  # --- Historical vulnerable versions (SCA / known-CVE validation) ---
+  - name: express-old
+    type: historical-vulnerable
+    language: javascript
+    expected: known-cve-validation
+    url: https://github.com/expressjs/express
+    ref: 4.16.0
+    expected_findings:
+      - CVE-2022-24999
+      - CVE-2024-29041
+
+  - name: lodash-old
+    type: historical-vulnerable
+    language: javascript
+    expected: known-cve-validation
+    url: https://github.com/lodash/lodash
+    ref: 4.17.10
+    expected_findings:
+      - CVE-2019-10744
+      - CVE-2020-8203
+      - CVE-2021-23337
+
+  - name: log4j-old
+    type: historical-vulnerable
+    language: java
+    expected: known-cve-validation
+    url: https://github.com/apache/logging-log4j2
+    ref: log4j-2.14.0
+    expected_findings:
+      - CVE-2021-44228
+
+  # --- Clean mature repos (false positives, performance, noise) ---
+  - name: cobra
+    type: clean-real-world
+    language: go
+    expected: low-false-positive-rate
+    url: https://github.com/spf13/cobra
+    ref: v1.8.1
+
+  - name: zap
+    type: clean-real-world
+    language: go
+    expected: low-false-positive-rate
+    url: https://github.com/uber-go/zap
+    ref: v1.27.0
+
+  - name: cli
+    type: clean-real-world
+    language: go
+    expected: low-false-positive-rate
+    url: https://github.com/cli/cli
+    ref: v2.45.0
+
+  - name: requests
+    type: clean-real-world
+    language: python
+    expected: low-false-positive-rate
+    url: https://github.com/psf/requests
+    ref: v2.31.0

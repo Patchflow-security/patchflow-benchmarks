@@ -1,0 +1,444 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "body-parser@1.15.1: GHSA-qwcr-r2fm-qrc7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8e5b680515dc6c88",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "body-parser",
+            "package_version": "1.15.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "express@4.13.4: GHSA-qw6h-vgh9-j6wx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "80922849ed1822c4",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "express",
+            "package_version": "4.13.4",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "express@4.13.4: GHSA-rv95-896h-c2vc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "80922849ed1822c4",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "express",
+            "package_version": "4.13.4",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "grunt@1.0.3: GHSA-j383-35pm-c5h4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ba975284dbe8971",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "grunt",
+            "package_version": "1.0.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "grunt@1.0.3: GHSA-m5pj-vjjf-4m3h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ba975284dbe8971",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "grunt",
+            "package_version": "1.0.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "grunt@1.0.3: GHSA-rm36-94g8-835r"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ba975284dbe8971",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "grunt",
+            "package_version": "1.0.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.5: GHSA-5v2h-r2cx-5xgj"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5015088aa9619761",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.5: GHSA-7px7-7xjx-hxm8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5015088aa9619761",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.5: GHSA-p9wx-2529-fp83"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5015088aa9619761",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.5: GHSA-rrrm-qjm4-v8hf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5015088aa9619761",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.5: GHSA-vfvf-mqq8-rwqc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5015088aa9619761",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.5: GHSA-x5pg-88wf-qq4p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5015088aa9619761",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "mongodb@2.1.18: GHSA-mh5c-679w-hh4r"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8b90d8ebd38e610f",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "mongodb",
+            "package_version": "2.1.18",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "swig@1.4.2: GHSA-2rq5-699j-x7p6"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "98e9b571643a1d01",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "swig",
+            "package_version": "1.4.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "underscore@1.8.3: GHSA-cf4h-3jhx-xvhq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "49978a1c88b6d1a9",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "underscore",
+            "package_version": "1.8.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "underscore@1.8.3: GHSA-qpx9-hpmf-5gmw"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "49978a1c88b6d1a9",
+            "location_fingerprint": "f4d3be0b80643feb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "underscore",
+            "package_version": "1.8.3",
+            "reachability": "high"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-26T20:41:59Z",
+          "endTimeUtc": "2026-06-26T20:42:00Z",
+          "properties": {
+            "scan_id": "20260626204200-Xf0",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

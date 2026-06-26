@@ -1,0 +1,3024 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "certifi@2017.4.17: GHSA-xqr8-7jwr-rhp7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "147c14e6075828b5",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "certifi",
+            "package_version": "2017.4.17",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "certifi@2017.4.17: PYSEC-2023-135"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "147c14e6075828b5",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "certifi",
+            "package_version": "2017.4.17",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "certifi@2017.4.17: PYSEC-2024-230"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "147c14e6075828b5",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "certifi",
+            "package_version": "2017.4.17",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: GHSA-562c-5r94-xh97"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9839a2abed33a442",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: GHSA-5wv5-4vpf-pj6m"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9839a2abed33a442",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: GHSA-68rp-wp8r-4726"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9839a2abed33a442",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: GHSA-m2qf-hxjv-5gpq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9839a2abed33a442",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: PYSEC-2018-66"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9839a2abed33a442",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: PYSEC-2019-179"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9839a2abed33a442",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: PYSEC-2023-62"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9839a2abed33a442",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "gevent@1.2.2: GHSA-x7m3-jprg-wc5g"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5b447a9f4ca4a9f5",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "gevent",
+            "package_version": "1.2.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "gevent@1.2.2: PYSEC-2023-177"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5b447a9f4ca4a9f5",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "gevent",
+            "package_version": "1.2.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: GHSA-65pc-fj4g-8rjx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b34dee3da152deef",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: GHSA-jjg7-2v4v-x38h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b34dee3da152deef",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: PYSEC-2024-60"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b34dee3da152deef",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: PYSEC-2026-215"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b34dee3da152deef",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: GHSA-462w-v97r-4m45"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: GHSA-cpwx-vrp4-4pq7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: GHSA-g3rq-g295-4j3m"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: GHSA-h5c8-rqwp-cp95"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: GHSA-h75v-3vvj-5mfj"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: GHSA-q2x7-8rv6-6q7h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: PYSEC-2019-217"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: PYSEC-2021-66"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42763e6e094bdd2b",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: GHSA-55x5-fj6c-h6m8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: GHSA-jq4v-f5q6-mjqq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: GHSA-pgww-xf46-h92r"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: GHSA-vfmq-68hx-4jfw"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: GHSA-wrxv-2j5q-m38w"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: GHSA-xp26-p53h-6h2p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2018-12"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2020-62"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2021-19"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2021-852"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2022-230"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2026-87"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a700a0466f39958",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: GHSA-752w-5fwx-jx9f"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: GHSA-993g-76c3-p5m4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: GHSA-ffqj-6fqr-9h24"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: GHSA-fhv5-28vv-h8m8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: GHSA-xgmm-8j9v-c9wx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2022-202"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2025-183"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-120"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-175"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-177"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-179"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab1875b6673fff80",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "python-docx@0.8.5: GHSA-34wj-p5jm-2p96"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72467523769a65e5",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "python-docx",
+            "package_version": "0.8.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "python-docx@0.8.5: PYSEC-2016-21"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72467523769a65e5",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "python-docx",
+            "package_version": "0.8.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: GHSA-8q59-q68h-6hv4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8684147f1fa56b1c",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: GHSA-rprw-h62v-c2w7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8684147f1fa56b1c",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: PYSEC-2018-49"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8684147f1fa56b1c",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: PYSEC-2021-142"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8684147f1fa56b1c",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: GHSA-9hjg-9r4m-mvj7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27f2356fd231414f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: GHSA-9wx4-h78v-vm56"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27f2356fd231414f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: GHSA-gc5v-m9x4-r6x2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27f2356fd231414f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: GHSA-j8r2-6x86-q33q"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27f2356fd231414f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: GHSA-x84v-xcm2-53pg"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27f2356fd231414f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: PYSEC-2018-28"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27f2356fd231414f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: PYSEC-2023-74"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27f2356fd231414f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: GHSA-38fc-9xqv-7f7q"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2cf09908ef3b517f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: GHSA-887w-45rq-vxgf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2cf09908ef3b517f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: PYSEC-2019-123"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2cf09908ef3b517f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: PYSEC-2019-124"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2cf09908ef3b517f",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-3x9g-8vmp-wqvf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-753j-mpmx-qq6g"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-78cv-mqj4-43f7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-7cx3-6m66-7c5m"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-8w49-h785-mj3c"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-cx3h-4qpv-8hc9"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-fqwm-6jpj-5wxc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-hj3f-6gcp-jg8j"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-mgf9-4vpg-hj56"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-pw6j-qg29-8w7f"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-qjxf-f2mg-c6mc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-qppv-j76h-2rpx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: GHSA-w235-7p84-xx57"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: PYSEC-2023-75"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: PYSEC-2026-140"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e33b615bed8e6ecf",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-2xpw-w6gg-jr37"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-34jh-p97f-mpxf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-g4mx-q9vg-27p4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-gwvm-45gx-3cf8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-mh33-7rrq-662w"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-pq67-6m6q-mj2v"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-r64q-w8jr-g9qp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-v845-jxx5-vc9f"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-wqvq-5m8c-6g24"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: GHSA-www2-v7xj-xrc6"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2018-32"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2019-132"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2019-133"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2020-148"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2023-192"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2023-207"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2023-212"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f2796c930e0c444",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-29vq-49wr-vm6x"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-2g68-c3qc-8985"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-87hc-h4r5-73f7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-f9vj-2wh5-fj8j"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-gq9m-qvpx-68hc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-hgf8-39gv-g3f2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-j544-7q9p-6xp8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-px8h-6qxv-m22q"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: GHSA-xg9f-g7g7-2323"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2019-140"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2022-203"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2023-221"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2023-57"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2023-58"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdb3af7bbb3e514d",
+            "location_fingerprint": "8b6f79cdaac15d61",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "TS-PY007",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.md5() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 141
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a66b929096b89217",
+            "location_fingerprint": "534a9a59057255cd",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 295
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29b7bd3648df05d1",
+            "location_fingerprint": "436d84893d39232c",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 319
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29b7bd3648df05d1",
+            "location_fingerprint": "da47d8dac9d72f41",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY006",
+          "level": "error",
+          "message": {
+            "text": "yaml.load() without SafeLoader (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 329
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4a220d1522d1d70b",
+            "location_fingerprint": "bcf7a3d1fae1032c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TP-PY001",
+          "level": "error",
+          "message": {
+            "text": "SQL injection (tainted data in cursor.execute)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 265,
+                  "endLine": 265
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e9b34f62b17b77ba",
+            "location_fingerprint": "f12a960c4486f6fa",
+            "analyzer": "taint-patterns",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-26T20:42:30Z",
+          "endTimeUtc": "2026-06-26T20:42:32Z",
+          "properties": {
+            "scan_id": "20260626204232-8Xg",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

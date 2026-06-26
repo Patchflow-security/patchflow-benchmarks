@@ -1,0 +1,29 @@
+# Per-category repo lists. These are reference lists; the active benchmark
+# suite is defined in ../benchmark.yaml. Use these to assemble larger suites.
+
+# Intentionally vulnerable projects (safe, designed for testing).
+# Purpose: measure recall, explain output, fix hints, SARIF quality.
+intentionally_vulnerable:
+  - name: juice-shop
+    language: javascript
+    url: https://github.com/juice-shop/juice-shop
+    ref: v15.0.0
+  - name: webgoat
+    language: java
+    url: https://github.com/WebGoat/WebGoat
+    ref: 8.2.2
+  - name: nodegoat
+    language: javascript
+    url: https://github.com/OWASP/NodeGoat
+  - name: railsgoat
+    language: ruby
+    url: https://github.com/OWASP/railsgoat
+  - name: dvwa
+    language: php
+    url: https://github.com/digininja/DVWA
+  - name: django-DefectDojo
+    language: python
+    url: https://github.com/DefectDojo/django-DefectDojo
+  - name: vulnerable-flask-app
+    language: python
+    url: https://github.com/Charlie-belmer/vulnerable-flask-app

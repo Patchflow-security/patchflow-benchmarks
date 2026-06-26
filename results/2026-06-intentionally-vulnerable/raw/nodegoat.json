@@ -1,0 +1,886 @@
+{
+  "analysis": {
+    "scan_id": "20260626204200-Xf0",
+    "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/nodegoat",
+    "branch": "master",
+    "commit_sha": "c5cb68a7084e4ae7dcc60e6a98768720a81841e8",
+    "base_branch": "master",
+    "started_at": "2026-06-26T21:41:59.07806+01:00",
+    "completed_at": "2026-06-26T21:42:00.479545+01:00",
+    "findings": [
+      {
+        "id": "sca-npm-body-parser-GHSA-qwcr-r2fm-qrc7",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "body-parser@1.15.1: GHSA-qwcr-r2fm-qrc7",
+        "file_path": "package.json",
+        "package_name": "body-parser",
+        "package_version": "1.15.1",
+        "recommendation": "Review advisory for body-parser — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "8e5b680515dc6c88",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391739+01:00"
+      },
+      {
+        "id": "sca-npm-express-GHSA-qw6h-vgh9-j6wx",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "express@4.13.4: GHSA-qw6h-vgh9-j6wx",
+        "file_path": "package.json",
+        "package_name": "express",
+        "package_version": "4.13.4",
+        "recommendation": "Review advisory for express — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 2 file(s):",
+          "  - app/routes/tutorial.js",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "80922849ed1822c4",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391755+01:00"
+      },
+      {
+        "id": "sca-npm-express-GHSA-rv95-896h-c2vc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "express@4.13.4: GHSA-rv95-896h-c2vc",
+        "file_path": "package.json",
+        "package_name": "express",
+        "package_version": "4.13.4",
+        "recommendation": "Review advisory for express — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 2 file(s):",
+          "  - app/routes/tutorial.js",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "80922849ed1822c4",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391757+01:00"
+      },
+      {
+        "id": "sca-npm-grunt-GHSA-j383-35pm-c5h4",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "grunt@1.0.3: GHSA-j383-35pm-c5h4",
+        "file_path": "package.json",
+        "package_name": "grunt",
+        "package_version": "1.0.3",
+        "recommendation": "Review advisory for grunt — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package grunt is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "9ba975284dbe8971",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391761+01:00"
+      },
+      {
+        "id": "sca-npm-grunt-GHSA-m5pj-vjjf-4m3h",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "grunt@1.0.3: GHSA-m5pj-vjjf-4m3h",
+        "file_path": "package.json",
+        "package_name": "grunt",
+        "package_version": "1.0.3",
+        "recommendation": "Review advisory for grunt — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package grunt is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "9ba975284dbe8971",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391762+01:00"
+      },
+      {
+        "id": "sca-npm-grunt-GHSA-rm36-94g8-835r",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "grunt@1.0.3: GHSA-rm36-94g8-835r",
+        "file_path": "package.json",
+        "package_name": "grunt",
+        "package_version": "1.0.3",
+        "recommendation": "Review advisory for grunt — no fixed version available",
+        "reachability": "medium",
+        "reachability_confidence": "medium",
+        "reachability_evidence": [
+          "Package grunt is a direct dependency but no direct imports found."
+        ],
+        "semantic_fingerprint": "9ba975284dbe8971",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391773+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-5v2h-r2cx-5xgj",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-5v2h-r2cx-5xgj",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391774+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-7px7-7xjx-hxm8",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391775+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-p9wx-2529-fp83",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-p9wx-2529-fp83",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391776+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-rrrm-qjm4-v8hf",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391785+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-vfvf-mqq8-rwqc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-vfvf-mqq8-rwqc",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391785+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-x5pg-88wf-qq4p",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-x5pg-88wf-qq4p",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391786+01:00"
+      },
+      {
+        "id": "sca-npm-mongodb-GHSA-mh5c-679w-hh4r",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "mongodb@2.1.18: GHSA-mh5c-679w-hh4r",
+        "file_path": "package.json",
+        "package_name": "mongodb",
+        "package_version": "2.1.18",
+        "recommendation": "Review advisory for mongodb — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 2 file(s):",
+          "  - artifacts/db-reset.js",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "8b90d8ebd38e610f",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391787+01:00"
+      },
+      {
+        "id": "sca-npm-swig-GHSA-2rq5-699j-x7p6",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "swig@1.4.2: GHSA-2rq5-699j-x7p6",
+        "file_path": "package.json",
+        "package_name": "swig",
+        "package_version": "1.4.2",
+        "recommendation": "Review advisory for swig — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "98e9b571643a1d01",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391788+01:00"
+      },
+      {
+        "id": "sca-npm-underscore-GHSA-cf4h-3jhx-xvhq",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "underscore@1.8.3: GHSA-cf4h-3jhx-xvhq",
+        "file_path": "package.json",
+        "package_name": "underscore",
+        "package_version": "1.8.3",
+        "recommendation": "Review advisory for underscore — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - config/config.js"
+        ],
+        "semantic_fingerprint": "49978a1c88b6d1a9",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391789+01:00"
+      },
+      {
+        "id": "sca-npm-underscore-GHSA-qpx9-hpmf-5gmw",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "underscore@1.8.3: GHSA-qpx9-hpmf-5gmw",
+        "file_path": "package.json",
+        "package_name": "underscore",
+        "package_version": "1.8.3",
+        "recommendation": "Review advisory for underscore — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - config/config.js"
+        ],
+        "semantic_fingerprint": "49978a1c88b6d1a9",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.39179+01:00"
+      }
+    ],
+    "dependencies": [
+      {
+        "name": "async",
+        "version": "2.0.0-rc.4",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "bcrypt-nodejs",
+        "version": "0.0.3",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "body-parser",
+        "version": "1.15.1",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "consolidate",
+        "version": "0.14.1",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "cross-env",
+        "version": "7.0.2",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "csurf",
+        "version": "1.8.3",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "cypress",
+        "version": "3.3.1",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "dont-sniff-mimetype",
+        "version": "1.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "express",
+        "version": "4.13.4",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "express-session",
+        "version": "1.13.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "forever",
+        "version": "2.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "grunt",
+        "version": "1.0.3",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-cli",
+        "version": "1.2.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-concurrent",
+        "version": "2.3.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-contrib-jshint",
+        "version": "3.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-contrib-watch",
+        "version": "1.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-env",
+        "version": "",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-if",
+        "version": "https://github.com/binarymist/grunt-if/tarball/master",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-jsbeautifier",
+        "version": "0.2.12",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-mocha-test",
+        "version": "0.12.7",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-npm-install",
+        "version": "0.3.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "grunt-retire",
+        "version": "0.3.12",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "helmet",
+        "version": "2.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "jshint",
+        "version": "2.12.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "marked",
+        "version": "0.3.5",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "mocha",
+        "version": "2.4.5",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "mongodb",
+        "version": "2.1.18",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "needle",
+        "version": "2.2.4",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "node-esapi",
+        "version": "0.0.1",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "nodemon",
+        "version": "1.19.1",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "selenium-webdriver",
+        "version": "2.53.2",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "serve-favicon",
+        "version": "2.3.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "should",
+        "version": "8.3.1",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "swig",
+        "version": "1.4.2",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "underscore",
+        "version": "1.8.3",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true
+      },
+      {
+        "name": "zaproxy",
+        "version": "0.2.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      }
+    ],
+    "risk_score": 60,
+    "risk_level": "high",
+    "files_changed": 0,
+    "added_lines": 0,
+    "deleted_lines": 0,
+    "manifests": [
+      "package.json"
+    ],
+    "analyzers": [
+      "osv",
+      "taint-ssa",
+      "gosast-embedded"
+    ],
+    "engine_timings": [
+      {
+        "engine": "osv-sca",
+        "duration": 1313745541,
+        "findings": 16
+      },
+      {
+        "engine": "sast",
+        "duration": 79921333,
+        "findings": 0
+      },
+      {
+        "engine": "reachability",
+        "duration": 6812625,
+        "findings": 16
+      }
+    ],
+    "profile": "standard",
+    "mode": "full",
+    "governance_profile": "ci",
+    "duration": 1401501375,
+    "version": "0.1.0"
+  },
+  "risk": {
+    "score": 60,
+    "level": "high",
+    "vulnerability_points": 50,
+    "sast_points": 0,
+    "secret_points": 0,
+    "change_points": 0,
+    "sensitivity_points": 0,
+    "reachability_bonus": 10,
+    "findings_by_severity": {
+      "medium": 16
+    },
+    "top_findings": [
+      {
+        "id": "sca-npm-mongodb-GHSA-mh5c-679w-hh4r",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "mongodb@2.1.18: GHSA-mh5c-679w-hh4r",
+        "file_path": "package.json",
+        "package_name": "mongodb",
+        "package_version": "2.1.18",
+        "recommendation": "Review advisory for mongodb — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 2 file(s):",
+          "  - artifacts/db-reset.js",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "8b90d8ebd38e610f",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391787+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-vfvf-mqq8-rwqc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-vfvf-mqq8-rwqc",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391785+01:00"
+      },
+      {
+        "id": "sca-npm-express-GHSA-rv95-896h-c2vc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "express@4.13.4: GHSA-rv95-896h-c2vc",
+        "file_path": "package.json",
+        "package_name": "express",
+        "package_version": "4.13.4",
+        "recommendation": "Review advisory for express — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 2 file(s):",
+          "  - app/routes/tutorial.js",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "80922849ed1822c4",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391757+01:00"
+      },
+      {
+        "id": "sca-npm-underscore-GHSA-qpx9-hpmf-5gmw",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "underscore@1.8.3: GHSA-qpx9-hpmf-5gmw",
+        "file_path": "package.json",
+        "package_name": "underscore",
+        "package_version": "1.8.3",
+        "recommendation": "Review advisory for underscore — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - config/config.js"
+        ],
+        "semantic_fingerprint": "49978a1c88b6d1a9",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.39179+01:00"
+      },
+      {
+        "id": "sca-npm-underscore-GHSA-cf4h-3jhx-xvhq",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "underscore@1.8.3: GHSA-cf4h-3jhx-xvhq",
+        "file_path": "package.json",
+        "package_name": "underscore",
+        "package_version": "1.8.3",
+        "recommendation": "Review advisory for underscore — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - config/config.js"
+        ],
+        "semantic_fingerprint": "49978a1c88b6d1a9",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391789+01:00"
+      },
+      {
+        "id": "sca-npm-swig-GHSA-2rq5-699j-x7p6",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "swig@1.4.2: GHSA-2rq5-699j-x7p6",
+        "file_path": "package.json",
+        "package_name": "swig",
+        "package_version": "1.4.2",
+        "recommendation": "Review advisory for swig — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "98e9b571643a1d01",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391788+01:00"
+      },
+      {
+        "id": "sca-npm-express-GHSA-qw6h-vgh9-j6wx",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "express@4.13.4: GHSA-qw6h-vgh9-j6wx",
+        "file_path": "package.json",
+        "package_name": "express",
+        "package_version": "4.13.4",
+        "recommendation": "Review advisory for express — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 2 file(s):",
+          "  - app/routes/tutorial.js",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "80922849ed1822c4",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391755+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-rrrm-qjm4-v8hf",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391785+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-p9wx-2529-fp83",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-p9wx-2529-fp83",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391776+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.5: GHSA-7px7-7xjx-hxm8",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.5",
+        "recommendation": "Review advisory for marked — no fixed version available",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - server.js"
+        ],
+        "semantic_fingerprint": "5015088aa9619761",
+        "location_fingerprint": "f4d3be0b80643feb",
+        "detected_at": "2026-06-26T21:42:00.391775+01:00"
+      }
+    ]
+  }
+}

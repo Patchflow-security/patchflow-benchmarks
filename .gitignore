@@ -1,0 +1,8 @@
+# Benchmark working directory (cloned repos)
+.bench-work/
+
+# Private triage / disclosure notes (never committed)
+results/*/private/
+
+# macOS
+.DS_Store

@@ -1,0 +1,44 @@
+# Clean, mature, active open-source projects. Purpose: measure false positives,
+# performance, and developer noise on large real codebases. Findings from these
+# repos are NEVER published in detail (responsible disclosure).
+clean_real_world:
+  - name: cobra
+    language: go
+    url: https://github.com/spf13/cobra
+    ref: v1.8.1
+  - name: zap
+    language: go
+    url: https://github.com/uber-go/zap
+    ref: v1.27.0
+  - name: cli
+    language: go
+    url: https://github.com/cli/cli
+    ref: v2.45.0
+  - name: gin
+    language: go
+    url: https://github.com/gin-gonic/gin
+    ref: v1.9.1
+  - name: fasthttp
+    language: go
+    url: https://github.com/valyala/fasthttp
+    ref: v1.51.0
+  - name: requests
+    language: python
+    url: https://github.com/psf/requests
+    ref: v2.31.0
+  - name: flask
+    language: python
+    url: https://github.com/pallets/flask
+    ref: 2.3.3
+  - name: django
+    language: python
+    url: https://github.com/django/django
+    ref: 4.2.7
+  - name: lodash
+    language: javascript
+    url: https://github.com/lodash/lodash
+    ref: 4.17.21
+  - name: chalk
+    language: javascript
+    url: https://github.com/chalk/chalk
+    ref: v5.3.0

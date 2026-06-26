@@ -1,0 +1,4252 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-2p3x-qw9c-25hh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-2q8x-2p7f-574v"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-3ccq-5vw3-2p6x"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-43gc-mjxg-gvrq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-4cch-wxpw-8p28"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-4hrm-m67v-5cxr"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-56p8-3fh9-4cvq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-59jw-jqf4-3wq3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-64xx-cq4q-mf44"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-6w62-hx7r-mw68"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-6wf9-jmg9-vxcc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-74cv-f58x-f9wf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-7chv-rrw6-w6fc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-7hwc-46rm-65jh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-8jrj-525p-826v"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-cxfm-5m4g-x7xp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-f554-x222-wgf7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-f6hm-88x3-mfjv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-f8cc-g7j8-xxpm"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-g5w6-mrj7-75h2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-h7v4-7xg3-hxcc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hfq9-hggm-c56q"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hph2-m3g5-xxv4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hrcp-8f3q-4w2c"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hvv8-336g-rx3m"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-hwpc-8xqv-jvj4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-j563-grx4-pjpv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-j9h8-phrw-h4fh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-jfvx-7wrx-43fh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-mw36-7c6c-q4q2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-p8pq-r894-fm8f"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-qpfq-ph7r-qv6f"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-qrx8-8545-4wg2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-rgh3-987h-wpmw"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-rmr5-cpv2-vgjf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@${xstream.version}: GHSA-xw4p-crpj-vjx2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b84081ed6eaa906c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "${xstream.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.google.guava:guava@${guava.version}: GHSA-5mg8-w23w-74h3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d5d366eb2aa9cb99",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.google.guava:guava",
+            "package_version": "${guava.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-io:commons-io@${commons-io.version}: GHSA-gwrp-pvrq-jmwv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d14504a51c121032",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-io:commons-io",
+            "package_version": "${commons-io.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-3677-xxcr-wjqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4a9bdec0066bb90",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "${jose4j.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-6qvw-249j-h44c"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4a9bdec0066bb90",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "${jose4j.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-7g24-qg88-p43q"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4a9bdec0066bb90",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "${jose4j.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@${jose4j.version}: GHSA-jgvc-jfgh-rjvv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4a9bdec0066bb90",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "${jose4j.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.webjars:bootstrap@${bootstrap.version}: GHSA-3mgp-fx93-9xv5"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "26983ccc4548b2b9",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.webjars:bootstrap",
+            "package_version": "${bootstrap.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.webjars:bootstrap@${bootstrap.version}: GHSA-ph58-4vrj-w6hr"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "26983ccc4548b2b9",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.webjars:bootstrap",
+            "package_version": "${bootstrap.version}",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.apache.commons:commons-compress@1.25.0: GHSA-4265-ccf5-phj5"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de74f2e21f4ff150",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.apache.commons:commons-compress",
+            "package_version": "1.25.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.apache.commons:commons-compress@1.25.0: GHSA-4g9r-vxhx-9pgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de74f2e21f4ff150",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.apache.commons:commons-compress",
+            "package_version": "1.25.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.jruby:jruby@9.4.3.0: GHSA-72qj-48g4-5xgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e7c3f9c5f5d0be8e",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.jruby:jruby",
+            "package_version": "9.4.3.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework.boot:spring-boot-starter-web@unknown: GHSA-36p3-wjmg-h94x"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2438c52eaafe4097",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework.boot:spring-boot-starter-web",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework.boot:spring-boot-starter-actuator@unknown: GHSA-mgvc-8q2h-5pgc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2a04df0fc59c49a1",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework.boot:spring-boot-starter-actuator",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.hsqldb:hsqldb@unknown: GHSA-77xx-rxvh-q682"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aa5981ef15c54261",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.hsqldb:hsqldb",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.jsoup:jsoup@unknown: GHSA-gp7f-rwcx-9369"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "20d704b9b476f21a",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.jsoup:jsoup",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.jsoup:jsoup@unknown: GHSA-m72m-mhq2-9p6c"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "20d704b9b476f21a",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.jsoup:jsoup",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-2p3x-qw9c-25hh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-2q8x-2p7f-574v"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-3ccq-5vw3-2p6x"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-43gc-mjxg-gvrq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-4cch-wxpw-8p28"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-4hrm-m67v-5cxr"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-56p8-3fh9-4cvq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-59jw-jqf4-3wq3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-64xx-cq4q-mf44"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-6w62-hx7r-mw68"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-6wf9-jmg9-vxcc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-74cv-f58x-f9wf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-7chv-rrw6-w6fc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-7hwc-46rm-65jh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-8jrj-525p-826v"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-cxfm-5m4g-x7xp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-f554-x222-wgf7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-f6hm-88x3-mfjv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-f8cc-g7j8-xxpm"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-g5w6-mrj7-75h2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-h7v4-7xg3-hxcc"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hfq9-hggm-c56q"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hph2-m3g5-xxv4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hrcp-8f3q-4w2c"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hvv8-336g-rx3m"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-hwpc-8xqv-jvj4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-j563-grx4-pjpv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-j9h8-phrw-h4fh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-jfvx-7wrx-43fh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-mw36-7c6c-q4q2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-p8pq-r894-fm8f"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-qpfq-ph7r-qv6f"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-qrx8-8545-4wg2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-rgh3-987h-wpmw"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-rmr5-cpv2-vgjf"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.thoughtworks.xstream:xstream@unknown: GHSA-xw4p-crpj-vjx2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dbd6eada4476a42",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.thoughtworks.xstream:xstream",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.google.guava:guava@unknown: GHSA-5mg8-w23w-74h3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "99cdbaa1f6083588",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.google.guava:guava",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-io:commons-io@unknown: GHSA-gwrp-pvrq-jmwv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "869cdd8adce1a4eb",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-io:commons-io",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-3677-xxcr-wjqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4165a33abc700526",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-6qvw-249j-h44c"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4165a33abc700526",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-7g24-qg88-p43q"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4165a33abc700526",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.bitbucket.b_c:jose4j@unknown: GHSA-jgvc-jfgh-rjvv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4165a33abc700526",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.bitbucket.b_c:jose4j",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.webjars:bootstrap@unknown: GHSA-3mgp-fx93-9xv5"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f4995de5a61b59c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.webjars:bootstrap",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.webjars:bootstrap@unknown: GHSA-ph58-4vrj-w6hr"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f4995de5a61b59c",
+            "location_fingerprint": "84eb32142e037341",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.webjars:bootstrap",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA001",
+          "level": "error",
+          "message": {
+            "text": "Runtime.exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4b44a8d2480d6014",
+            "location_fingerprint": "d9e5066b8ee3888b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge1/ImageServlet.java"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "44664ef88a2e490d",
+            "location_fingerprint": "785b84a4446fcad4",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/PasswordResetLink.java"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b8d85a46d8cb4556",
+            "location_fingerprint": "ed92a5ab1ffd0942",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
+                },
+                "region": {
+                  "startLine": 53
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c003bf2e1148bb85",
+            "location_fingerprint": "397ddc075e909086",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA004",
+          "level": "warning",
+          "message": {
+            "text": "MessageDigest MD5 (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b1808f1078b1082",
+            "location_fingerprint": "4b6d1c63df545ad1",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
+                },
+                "region": {
+                  "startLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c003bf2e1148bb85",
+            "location_fingerprint": "ec2d89a25cc12ffc",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/cryptography/EncodingAssignment.java"
+                },
+                "region": {
+                  "startLine": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2d1527362e205b3b",
+            "location_fingerprint": "6682c03346d4646b",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
+                },
+                "region": {
+                  "startLine": 59
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "514658d4894e05de",
+            "location_fingerprint": "3e276f7281e8f4aa",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "514658d4894e05de",
+            "location_fingerprint": "8169e1519a8540b4",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
+                },
+                "region": {
+                  "startLine": 76
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "514658d4894e05de",
+            "location_fingerprint": "ce9f79facc6910b3",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA002",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/deserialization/SerializationHelper.java"
+                },
+                "region": {
+                  "startLine": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c618b1773e44aad0",
+            "location_fingerprint": "14cebd472b50d255",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/hijacksession/cas/HijackSessionAuthenticationProvider.java"
+                },
+                "region": {
+                  "startLine": 48
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "71402090133ed038",
+            "location_fingerprint": "b7c85b69bcadb6d1",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA002",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/deserialization/InsecureDeserializationTask.java"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dd75b59c45e38409",
+            "location_fingerprint": "b56815dab25f99b2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/java/org/owasp/webgoat/lessons/jwt/JWTSecretKeyEndpoint.java"
+                },
+                "region": {
+                  "startLine": 53
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2e3407d7b0d36a05",
+            "location_fingerprint": "d45cd946abd931bd",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/lessons/clientsidefiltering/js/clientSideFiltering.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ccc08085552d635",
+            "location_fingerprint": "c6bee05f298fb614",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/lessons/clientsidefiltering/js/clientSideFiltering.js"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ca8c2fe71b03c68",
+            "location_fingerprint": "96172f1d6a49a097",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS020",
+          "level": "warning",
+          "message": {
+            "text": "localStorage.setItem for tokens (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/lessons/jwt/js/jwt-refresh.js"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a256db319b332991",
+            "location_fingerprint": "aacd835d329105f7",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-922"
+          }
+        },
+        {
+          "ruleId": "TS-JS020",
+          "level": "warning",
+          "message": {
+            "text": "localStorage.setItem for tokens (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/lessons/jwt/js/jwt-refresh.js"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6abbd89f1310c6fc",
+            "location_fingerprint": "b25d7c10e6190b40",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-922"
+          }
+        },
+        {
+          "ruleId": "TS-JS020",
+          "level": "warning",
+          "message": {
+            "text": "localStorage.setItem for tokens (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/lessons/jwt/js/jwt-refresh.js"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "93c960ef588724f5",
+            "location_fingerprint": "42a5aa7ee9f5ef01",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-922"
+          }
+        },
+        {
+          "ruleId": "TS-JS020",
+          "level": "warning",
+          "message": {
+            "text": "localStorage.setItem for tokens (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/lessons/jwt/js/jwt-refresh.js"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a9800994800a57c6",
+            "location_fingerprint": "43847df60ce41ef2",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-922"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/jquery-2.1.4.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a952f22c88854218",
+            "location_fingerprint": "0082448dadf0aa71",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/underscore-min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "11ccb3ffb79b99a0",
+            "location_fingerprint": "c1dfc1096c468ac1",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/jquery/jquery-1.10.2.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5db281559afbe54d",
+            "location_fingerprint": "30c124220b808bf0",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS020",
+          "level": "warning",
+          "message": {
+            "text": "localStorage.setItem for tokens (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/modernizr.min.js"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "57afdc397010a2fa",
+            "location_fingerprint": "24b0120a5b4fff64",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-922"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/modernizr.min.js"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f1dd1ff5e6213bd9",
+            "location_fingerprint": "38b0a4c6acc32eac",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/quiz.js"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b05b2170a52d84f2",
+            "location_fingerprint": "e5f272f33daff7d7",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/require.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46b17c35474efd77",
+            "location_fingerprint": "d0bd45c62a3540af",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 637
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ded62c085a670b51",
+            "location_fingerprint": "149bacfb24f881da",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 656
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83873284dedcf5dd",
+            "location_fingerprint": "3dd3247d50f8cec5",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 657
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e3946e94d415c2a1",
+            "location_fingerprint": "ce293888c1eb1e2b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 661
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "062513f080324ce6",
+            "location_fingerprint": "026b414cb2b392cf",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 680
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3013373938a27919",
+            "location_fingerprint": "e85a1fbf317c2200",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 696
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "23e9881e75cf6b75",
+            "location_fingerprint": "0f86535eb19bcac1",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 711
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "062513f080324ce6",
+            "location_fingerprint": "88f20ebea2627016",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 756
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83873284dedcf5dd",
+            "location_fingerprint": "1b537b1b7039a307",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 757
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e3946e94d415c2a1",
+            "location_fingerprint": "7dd327015dc96909",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 760
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "062513f080324ce6",
+            "location_fingerprint": "d29725f0b3143452",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 1095
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4f0746f4f92ee059",
+            "location_fingerprint": "12a1331ee1103e8e",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 3500
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7413f93791396c15",
+            "location_fingerprint": "f5636a5e82b872f0",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 5475
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15ab2d8cc142666e",
+            "location_fingerprint": "ae6640fea394f632",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS005",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__ (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 6756
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6bdfa73d42d04f0d",
+            "location_fingerprint": "9ca90e3c658dcfb7",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-1321"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 17320
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7018778d9e7f343b",
+            "location_fingerprint": "da2ed5ffb32e6600",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 17409
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ad733803aede560",
+            "location_fingerprint": "f573b429edbcb88c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 21176
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c0dfa2f222db35b8",
+            "location_fingerprint": "edba877576bf4549",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 21469
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1654e01bd5b96115",
+            "location_fingerprint": "1d7ff57cf2d86e73",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 21587
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0f7ca498438e4268",
+            "location_fingerprint": "e2fc77733f20f2e2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 1131
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8538aee7300604fc",
+            "location_fingerprint": "726bfa6b1a02dc59",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 1189
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83adf8502696f00b",
+            "location_fingerprint": "54fec6d060e61333",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 1206
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83adf8502696f00b",
+            "location_fingerprint": "e23d28d4c03abb24",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 2078
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c4c25965c1cf79ce",
+            "location_fingerprint": "10248b2b2cdc99d4",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 3536
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4b0350b7c6b81aed",
+            "location_fingerprint": "5a9645144ddbc8b9",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 3656
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "55cb8d7dd8e1b91c",
+            "location_fingerprint": "e1ca5cdcd65c9e0d",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 4011
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "23bd81b079c548c5",
+            "location_fingerprint": "dea1e0cac9d0dcfa",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 4354
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ac617b9683e49170",
+            "location_fingerprint": "f44263c6d8e0d0f3",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 4391
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b873680867397cab",
+            "location_fingerprint": "27573e94d7985b1a",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 4793
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0d0b3941416d8b4c",
+            "location_fingerprint": "8042a744b6c08319",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 5708
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0d0b3941416d8b4c",
+            "location_fingerprint": "a8c3c3b7b7258d97",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 5999
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3d1e66d31d0ee167",
+            "location_fingerprint": "7687e354dc1ecf31",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 6202
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e90ada1bdccf3527",
+            "location_fingerprint": "5f8600d9f0c23b49",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 6695
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3d1e66d31d0ee167",
+            "location_fingerprint": "782ce4efb24871db",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 7940
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "53bf426f076df4e0",
+            "location_fingerprint": "2faad1516c9a4ff2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 7962
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "77f91d9c4a674217",
+            "location_fingerprint": "15785cfa4b2437a9",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 8056
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c9ca61597bb7764e",
+            "location_fingerprint": "7081318fc7af7910",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "89e84cf55aafe129",
+            "location_fingerprint": "17031d188e631a3d",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-26T20:41:46Z",
+          "endTimeUtc": "2026-06-26T20:41:56Z",
+          "properties": {
+            "scan_id": "20260626204156-8H9",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

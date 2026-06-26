@@ -1,0 +1,80 @@
+suite: patchflow-benchmark-v1-intentionally-vulnerable
+date: "2026-06-26"
+
+patchflow:
+  binary: /Users/digitalcenter/patchflow-cli/patchflow
+  profile: standard
+  fail_on: ""
+  no_reachability: false
+
+# Comparison tools not installed on this machine; run PatchFlow-only.
+tools: []
+
+repos:
+  - name: juice-shop
+    type: intentionally-vulnerable
+    language: javascript
+    expected: high-vulnerability-density
+    url: https://github.com/juice-shop/juice-shop
+    ref: v15.0.0
+    expected_findings:
+      - CWE-79
+      - CWE-89
+      - CWE-79-XSS
+      - CWE-522
+
+  - name: webgoat
+    type: intentionally-vulnerable
+    language: java
+    expected: high-vulnerability-density
+    url: https://github.com/WebGoat/WebGoat
+    ref: v2023.5
+    expected_findings:
+      - CWE-79
+      - CWE-89
+      - CWE-22
+      - CWE-502
+
+  - name: nodegoat
+    type: intentionally-vulnerable
+    language: javascript
+    expected: high-vulnerability-density
+    url: https://github.com/OWASP/NodeGoat
+    ref: master
+    expected_findings:
+      - CWE-89
+      - CWE-79
+      - CWE-611
+
+  - name: railsgoat
+    type: intentionally-vulnerable
+    language: ruby
+    expected: high-vulnerability-density
+    url: https://github.com/OWASP/railsgoat
+    ref: main
+    expected_findings:
+      - CWE-79
+      - CWE-89
+      - CWE-22
+
+  - name: dvwa
+    type: intentionally-vulnerable
+    language: php
+    expected: high-vulnerability-density
+    url: https://github.com/digininja/DVWA
+    ref: master
+    expected_findings:
+      - CWE-79
+      - CWE-89
+      - CWE-22
+      - CWE-352
+
+  - name: vulnerable-flask-app
+    type: intentionally-vulnerable
+    language: python
+    expected: high-vulnerability-density
+    url: https://github.com/we45/Vulnerable-Flask-App
+    ref: master
+    expected_findings:
+      - CWE-89
+      - CWE-79

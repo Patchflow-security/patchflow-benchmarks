@@ -1,0 +1,3240 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "actionview@8.0.4: GHSA-v55j-83pf-r9cq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "eb29f6d2900abf3f",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "actionview",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: GHSA-73f9-jhhh-hr5m"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "160d531539332e6b",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: GHSA-9xrj-h377-fr87"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "160d531539332e6b",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: GHSA-p9fm-f462-ggrg"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "160d531539332e6b",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: GHSA-qcfx-2mfw-w4cg"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "160d531539332e6b",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: GHSA-r46p-8f7g-vvvg"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "160d531539332e6b",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activesupport@8.0.4: GHSA-2j26-frm8-cmj9"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "887aa7abbfcd2725",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activesupport",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activesupport@8.0.4: GHSA-89vf-4333-qx8v"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "887aa7abbfcd2725",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activesupport",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activesupport@8.0.4: GHSA-cg4j-q9v8-6v38"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "887aa7abbfcd2725",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activesupport",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "addressable@2.8.8: GHSA-h27x-rffw-24p4"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4c940994ed5ddba4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "addressable",
+            "package_version": "2.8.8",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "bcrypt@3.1.21: GHSA-f27w-vcwj-c954"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3cb4a69806fde0ae",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "bcrypt",
+            "package_version": "3.1.21",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "concurrent-ruby@1.3.6: GHSA-6wx8-w4f5-wwcr"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ebce5b245341f06",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "concurrent-ruby",
+            "package_version": "1.3.6",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "concurrent-ruby@1.3.6: GHSA-h8w8-99g7-qmvj"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ebce5b245341f06",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "concurrent-ruby",
+            "package_version": "1.3.6",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "concurrent-ruby@1.3.6: GHSA-wv3x-4vxv-whpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ebce5b245341f06",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "concurrent-ruby",
+            "package_version": "1.3.6",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "erb@6.0.1: GHSA-q339-8rmv-2mhv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "abcfdac0efa408ef",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "erb",
+            "package_version": "6.0.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "json@2.18.0: GHSA-3m6g-2423-7cp3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "218adfe6d3c736d9",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "json",
+            "package_version": "2.18.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "loofah@2.25.0: GHSA-2j22-pr5w-6gq8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c0e2ff6de59f2e5d",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "loofah",
+            "package_version": "2.25.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "loofah@2.25.0: GHSA-46fp-8f5p-pf2m"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c0e2ff6de59f2e5d",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "loofah",
+            "package_version": "2.25.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-46q3-7gv7-qmgg"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-75xq-5h9v-w6px"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-87pf-fpwv-p7m7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-8p34-64r3-mwg8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-c4fp-cxrr-mj66"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-hm49-wcqc-g2xg"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-q2mw-fvj9-vvcw"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: GHSA-vcgp-9326-pqcp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "838ba2316fea03a4",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-5prr-v3j2-97mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-5v8h-3h3q-446p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-8678-w3jw-xfc2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-9cv2-cfxc-v4v2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-c4rq-3m3g-8wgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-p67v-3w7g-wjg7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-phwj-rprq-35pp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-v2fc-qm4h-8hqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-wfpw-mmfh-qq69"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-wjv4-x9w8-wm3h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: GHSA-wx95-c6cv-8532"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05aa4a8b11c90a25",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-5prr-v3j2-97mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-5v8h-3h3q-446p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-8678-w3jw-xfc2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-9cv2-cfxc-v4v2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-c4rq-3m3g-8wgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-p67v-3w7g-wjg7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-phwj-rprq-35pp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-v2fc-qm4h-8hqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-wfpw-mmfh-qq69"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-wjv4-x9w8-wm3h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: GHSA-wx95-c6cv-8532"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61288cfaaf0150da",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-5prr-v3j2-97mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-5v8h-3h3q-446p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-8678-w3jw-xfc2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-9cv2-cfxc-v4v2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-c4rq-3m3g-8wgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-p67v-3w7g-wjg7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-phwj-rprq-35pp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-v2fc-qm4h-8hqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-wfpw-mmfh-qq69"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-wjv4-x9w8-wm3h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: GHSA-wx95-c6cv-8532"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "45bc68bade9e2d1e",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-5prr-v3j2-97mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-5v8h-3h3q-446p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-8678-w3jw-xfc2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-9cv2-cfxc-v4v2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-c4rq-3m3g-8wgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-p67v-3w7g-wjg7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-phwj-rprq-35pp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-v2fc-qm4h-8hqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-wfpw-mmfh-qq69"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-wjv4-x9w8-wm3h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: GHSA-wx95-c6cv-8532"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aaf1f3a3bfd9b307",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-5prr-v3j2-97mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-5v8h-3h3q-446p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-8678-w3jw-xfc2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-9cv2-cfxc-v4v2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-c4rq-3m3g-8wgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-p67v-3w7g-wjg7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-phwj-rprq-35pp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-v2fc-qm4h-8hqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-wfpw-mmfh-qq69"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-wjv4-x9w8-wm3h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: GHSA-wx95-c6cv-8532"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de47ca41ba10a38c",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-5prr-v3j2-97mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-5v8h-3h3q-446p"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-8678-w3jw-xfc2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-9cv2-cfxc-v4v2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-c4rq-3m3g-8wgx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-p67v-3w7g-wjg7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-phwj-rprq-35pp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-v2fc-qm4h-8hqv"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-wfpw-mmfh-qq69"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-wjv4-x9w8-wm3h"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: GHSA-wx95-c6cv-8532"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cab454f5d507353",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "puma@6.6.1: GHSA-2vqw-3mp8-cgmx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5092f875713959d9",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "puma",
+            "package_version": "6.6.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "puma@6.6.1: GHSA-qpgp-93vx-g8v8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5092f875713959d9",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "puma",
+            "package_version": "6.6.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-7mqq-6cf9-v2qp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-8vqr-qjwx-82mw"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-g2pf-xv49-m2h5"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-h2jq-g4cq-5ppq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-mxw3-3hh2-x2mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-q2ww-5357-x388"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-q4qf-9j86-f5mh"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-qfgr-crr9-7r49"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-qv7j-4883-hwh7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-v569-hp3g-36wr"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-v6x5-cg8r-vv6x"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-vgpv-f759-9wx3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-whrj-4476-wvmp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: GHSA-x8cg-fq8g-mxfx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3d6de75254a8e94",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack-session@2.1.1: GHSA-33qg-7wpp-89cq"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d6c9e3f15df31f9d",
+            "location_fingerprint": "c983bd3296fdf971",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack-session",
+            "package_version": "2.1.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "TS-RB002",
+          "level": "error",
+          "message": {
+            "text": "Use of system() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/Guardfile"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f60b4ee505c61470",
+            "location_fingerprint": "16a79511dd9ca102",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/alertify.min.js"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "89d26e4cfb1523c0",
+            "location_fingerprint": "9aa6fc1d4ce7cced",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/images/fonts/lte-ie7.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8933b38f8bbfbe3f",
+            "location_fingerprint": "91436076087b9821",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "77d6cdfe2bfa7d6d",
+            "location_fingerprint": "26202769e86fdce8",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e872acc6dce344eb",
+            "location_fingerprint": "1f6678336c4e8ce7",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-RB009",
+          "level": "error",
+          "message": {
+            "text": "Use of Marshal.load (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/controllers/password_resets_controller.rb"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5442abf57b717d3f",
+            "location_fingerprint": "f37c6d7f2e4e3bf2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-RB002",
+          "level": "error",
+          "message": {
+            "text": "Use of system() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/models/benefits.rb"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72f615f0ffc7d2a7",
+            "location_fingerprint": "cfae9e180e6c7f63",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-RB008",
+          "level": "warning",
+          "message": {
+            "text": "Use of send() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/config/initializers/strong_parameters.rb"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f63951cc39f5e6d0",
+            "location_fingerprint": "28b4b3c254bdf269",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-913"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 556
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "871b141aea98aa4c",
+            "location_fingerprint": "92b995ac4b22fc93",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 594
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8a16712ba7768a1c",
+            "location_fingerprint": "75c6e7d4188da79e",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 737
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a4a710606d6ffae9",
+            "location_fingerprint": "652706035a491387",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS010",
+          "level": "error",
+          "message": {
+            "text": "outerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "79101d9f2c59649b",
+            "location_fingerprint": "f4d60811e7ff478b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5181862101cb9a46",
+            "location_fingerprint": "eb67ce3ce6bb1187",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/bootstrap-editable.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b6609d13a9efd3ef",
+            "location_fingerprint": "4cdcbfeb76f2862b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-26T20:42:05Z",
+          "endTimeUtc": "2026-06-26T20:42:23Z",
+          "properties": {
+            "scan_id": "20260626204223-0Ib",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

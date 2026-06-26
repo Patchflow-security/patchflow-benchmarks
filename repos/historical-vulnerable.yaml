@@ -1,0 +1,51 @@
+# Historical vulnerable versions of real projects (old tagged releases with
+# known CVEs). Purpose: validate SCA and known-CVE detection against realistic
+# code structure. Avoid scanning latest active code for undisclosed issues.
+#
+# Each entry pins a ref known to carry advisories. expected_findings lists
+# CVE IDs that a correct SCA engine should surface.
+historical_vulnerable:
+  - name: express-old
+    language: javascript
+    url: https://github.com/expressjs/express
+    ref: 4.16.0
+    expected_findings:
+      - CVE-2022-24999
+      - CVE-2024-29041
+  - name: lodash-old
+    language: javascript
+    url: https://github.com/lodash/lodash
+    ref: 4.17.10
+    expected_findings:
+      - CVE-2019-10744
+      - CVE-2020-8203
+      - CVE-2021-23337
+  - name: log4j-old
+    language: java
+    url: https://github.com/apache/logging-log4j2
+    ref: log4j-2.14.0
+    expected_findings:
+      - CVE-2021-44228
+      - CVE-2021-45046
+      - CVE-2021-45105
+  - name: requests-old
+    language: python
+    url: https://github.com/psf/requests
+    ref: v2.19.0
+    expected_findings:
+      - CVE-2018-18074
+      - CVE-2023-32681
+  - name: urllib3-old
+    language: python
+    url: https://github.com/urllib3/urllib3
+    ref: 1.24.1
+    expected_findings:
+      - CVE-2019-11324
+      - CVE-2020-26137
+      - CVE-2021-33503
+  - name: go-jwt-old
+    language: go
+    url: https://github.com/golang-jwt/jwt
+    ref: v3.2.0
+    expected_findings:
+      - CVE-2020-26160
