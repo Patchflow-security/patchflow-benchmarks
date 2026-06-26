@@ -2949,6 +2949,33 @@
           }
         },
         {
+          "ruleId": "PY026",
+          "level": "error",
+          "message": {
+            "text": "Flask render_template_string with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 114
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a6cd9010ce42c05a",
+            "location_fingerprint": "58f7cd3e1f701347",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
           "ruleId": "PY009",
           "level": "warning",
           "message": {
@@ -2972,6 +2999,33 @@
             "analyzer": "patterns-embedded",
             "severity": "medium",
             "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY026",
+          "level": "error",
+          "message": {
+            "text": "Flask render_template_string with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 281
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f99adafa22c795d",
+            "location_fingerprint": "6ba84ffd63f9c6fd",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
           }
         },
         {
@@ -3482,10 +3536,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T21:38:16Z",
-          "endTimeUtc": "2026-06-26T21:38:19Z",
+          "startTimeUtc": "2026-06-26T22:07:24Z",
+          "endTimeUtc": "2026-06-26T22:07:25Z",
           "properties": {
-            "scan_id": "20260626213819-026",
+            "scan_id": "20260626220725-`VK",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

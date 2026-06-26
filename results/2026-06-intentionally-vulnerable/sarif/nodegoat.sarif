@@ -1362,10 +1362,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T21:36:40Z",
-          "endTimeUtc": "2026-06-26T21:36:52Z",
+          "startTimeUtc": "2026-06-26T22:06:46Z",
+          "endTimeUtc": "2026-06-26T22:06:48Z",
           "properties": {
-            "scan_id": "20260626213652-0c[",
+            "scan_id": "20260626220648-@\u003eF",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

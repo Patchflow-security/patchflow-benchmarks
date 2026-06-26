@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626213652-0c[",
+    "scan_id": "20260626220648-@\u003eF",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/nodegoat",
     "branch": "master",
     "commit_sha": "c5cb68a7084e4ae7dcc60e6a98768720a81841e8",
     "base_branch": "master",
-    "started_at": "2026-06-26T22:36:40.55707+01:00",
-    "completed_at": "2026-06-26T22:36:52.423816+01:00",
+    "started_at": "2026-06-26T23:06:46.781872+01:00",
+    "completed_at": "2026-06-26T23:06:48.754786+01:00",
     "findings": [
       {
         "id": "sca-npm-body-parser-GHSA-qwcr-r2fm-qrc7",
@@ -27,7 +27,7 @@
         ],
         "semantic_fingerprint": "8e5b680515dc6c88",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766728+01:00"
+        "detected_at": "2026-06-26T23:06:48.101083+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-qw6h-vgh9-j6wx",
@@ -49,7 +49,7 @@
         ],
         "semantic_fingerprint": "80922849ed1822c4",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766731+01:00"
+        "detected_at": "2026-06-26T23:06:48.101085+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-rv95-896h-c2vc",
@@ -71,7 +71,7 @@
         ],
         "semantic_fingerprint": "80922849ed1822c4",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766732+01:00"
+        "detected_at": "2026-06-26T23:06:48.101085+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-j383-35pm-c5h4",
@@ -91,7 +91,7 @@
         ],
         "semantic_fingerprint": "9ba975284dbe8971",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766734+01:00"
+        "detected_at": "2026-06-26T23:06:48.101088+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-m5pj-vjjf-4m3h",
@@ -111,7 +111,7 @@
         ],
         "semantic_fingerprint": "9ba975284dbe8971",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766735+01:00"
+        "detected_at": "2026-06-26T23:06:48.101088+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-rm36-94g8-835r",
@@ -131,7 +131,7 @@
         ],
         "semantic_fingerprint": "9ba975284dbe8971",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766737+01:00"
+        "detected_at": "2026-06-26T23:06:48.10109+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-5v2h-r2cx-5xgj",
@@ -152,7 +152,7 @@
         ],
         "semantic_fingerprint": "5015088aa9619761",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766738+01:00"
+        "detected_at": "2026-06-26T23:06:48.101091+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
@@ -173,7 +173,7 @@
         ],
         "semantic_fingerprint": "5015088aa9619761",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766738+01:00"
+        "detected_at": "2026-06-26T23:06:48.101091+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-p9wx-2529-fp83",
@@ -194,7 +194,7 @@
         ],
         "semantic_fingerprint": "5015088aa9619761",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766738+01:00"
+        "detected_at": "2026-06-26T23:06:48.101092+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
@@ -215,7 +215,7 @@
         ],
         "semantic_fingerprint": "5015088aa9619761",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766741+01:00"
+        "detected_at": "2026-06-26T23:06:48.101093+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-vfvf-mqq8-rwqc",
@@ -236,7 +236,7 @@
         ],
         "semantic_fingerprint": "5015088aa9619761",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766741+01:00"
+        "detected_at": "2026-06-26T23:06:48.101094+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-x5pg-88wf-qq4p",
@@ -257,7 +257,7 @@
         ],
         "semantic_fingerprint": "5015088aa9619761",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766742+01:00"
+        "detected_at": "2026-06-26T23:06:48.101094+01:00"
       },
       {
         "id": "sca-npm-mongodb-GHSA-mh5c-679w-hh4r",
@@ -279,7 +279,7 @@
         ],
         "semantic_fingerprint": "8b90d8ebd38e610f",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766742+01:00"
+        "detected_at": "2026-06-26T23:06:48.101095+01:00"
       },
       {
         "id": "sca-npm-swig-GHSA-2rq5-699j-x7p6",
@@ -300,7 +300,7 @@
         ],
         "semantic_fingerprint": "98e9b571643a1d01",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766743+01:00"
+        "detected_at": "2026-06-26T23:06:48.101095+01:00"
       },
       {
         "id": "sca-npm-underscore-GHSA-cf4h-3jhx-xvhq",
@@ -321,7 +321,7 @@
         ],
         "semantic_fingerprint": "49978a1c88b6d1a9",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766744+01:00"
+        "detected_at": "2026-06-26T23:06:48.101096+01:00"
       },
       {
         "id": "sca-npm-underscore-GHSA-qpx9-hpmf-5gmw",
@@ -342,7 +342,7 @@
         ],
         "semantic_fingerprint": "49978a1c88b6d1a9",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T22:36:51.766744+01:00"
+        "detected_at": "2026-06-26T23:06:48.101096+01:00"
       },
       {
         "id": "pattern-JS021-allocations-dao.js-73",
@@ -359,7 +359,7 @@
         "evidence": "return {$where: `this.userId == ${parsedUserId} \u0026\u0026 this.stocks \u003e ${parsedThreshold}`};",
         "semantic_fingerprint": "a12d7e14bbe0d659",
         "location_fingerprint": "a7b95818e7e2aa44",
-        "detected_at": "2026-06-26T22:36:51.783957+01:00"
+        "detected_at": "2026-06-26T23:06:48.120242+01:00"
       },
       {
         "id": "pattern-JS021-allocations-dao.js-78",
@@ -376,7 +376,7 @@
         "evidence": "$where: `this.userId == ${parsedUserId} \u0026\u0026 this.stocks \u003e '${threshold}'`",
         "semantic_fingerprint": "12ac0e1d77350d63",
         "location_fingerprint": "86cb96d2f48ae0cf",
-        "detected_at": "2026-06-26T22:36:51.784572+01:00"
+        "detected_at": "2026-06-26T23:06:48.120501+01:00"
       },
       {
         "id": "pattern-JS019-Gruntfile.js-3",
@@ -392,7 +392,7 @@
         "evidence": "var exec = require(\"child_process\").exec;",
         "semantic_fingerprint": "2038f97c59badde7",
         "location_fingerprint": "35f9c73d997d85c2",
-        "detected_at": "2026-06-26T22:36:51.779234+01:00"
+        "detected_at": "2026-06-26T23:06:48.11332+01:00"
       },
       {
         "id": "pattern-JS008-user-dao.js-51",
@@ -408,7 +408,7 @@
         "evidence": "const day = (Math.floor(Math.random() * 10) + today.getDay()) % 29;",
         "semantic_fingerprint": "f2daef0563d59d2a",
         "location_fingerprint": "9c33633dbcd57755",
-        "detected_at": "2026-06-26T22:36:51.792145+01:00"
+        "detected_at": "2026-06-26T23:06:48.125555+01:00"
       },
       {
         "id": "pattern-JS008-user-dao.js-52",
@@ -424,7 +424,7 @@
         "evidence": "const month = (Math.floor(Math.random() * 10) + today.getMonth()) % 12;",
         "semantic_fingerprint": "6b7c2663cdaff24d",
         "location_fingerprint": "9d15227153f5735f",
-        "detected_at": "2026-06-26T22:36:51.792193+01:00"
+        "detected_at": "2026-06-26T23:06:48.125599+01:00"
       },
       {
         "id": "pattern-JS008-user-dao.js-53",
@@ -440,7 +440,7 @@
         "evidence": "const year = Math.ceil(Math.random() * 30) + today.getFullYear();",
         "semantic_fingerprint": "0a24f2bb0601ab90",
         "location_fingerprint": "6fbdd26110ea176e",
-        "detected_at": "2026-06-26T22:36:51.792243+01:00"
+        "detected_at": "2026-06-26T23:06:48.125643+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-32",
@@ -457,7 +457,7 @@
         "evidence": "const preTax = eval(req.body.preTax);",
         "semantic_fingerprint": "f381e3d92b5a452d",
         "location_fingerprint": "fb45acc8e93ddccc",
-        "detected_at": "2026-06-26T22:36:51.793186+01:00"
+        "detected_at": "2026-06-26T23:06:48.126315+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-32",
@@ -474,7 +474,7 @@
         "evidence": "const preTax = eval(req.body.preTax);",
         "semantic_fingerprint": "b77ab64f168481b9",
         "location_fingerprint": "39c8073d7d662e9f",
-        "detected_at": "2026-06-26T22:36:51.793245+01:00"
+        "detected_at": "2026-06-26T23:06:48.126342+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-33",
@@ -491,7 +491,7 @@
         "evidence": "const afterTax = eval(req.body.afterTax);",
         "semantic_fingerprint": "d3dce3aece60fc7a",
         "location_fingerprint": "b41d2dd0de02c2cf",
-        "detected_at": "2026-06-26T22:36:51.79325+01:00"
+        "detected_at": "2026-06-26T23:06:48.126345+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-33",
@@ -508,7 +508,7 @@
         "evidence": "const afterTax = eval(req.body.afterTax);",
         "semantic_fingerprint": "2c8e7a63ecfee1e5",
         "location_fingerprint": "f21ccc4d650522d7",
-        "detected_at": "2026-06-26T22:36:51.793312+01:00"
+        "detected_at": "2026-06-26T23:06:48.126373+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-34",
@@ -525,7 +525,7 @@
         "evidence": "const roth = eval(req.body.roth);",
         "semantic_fingerprint": "3178d39c07f01570",
         "location_fingerprint": "a27784da4504e51f",
-        "detected_at": "2026-06-26T22:36:51.793316+01:00"
+        "detected_at": "2026-06-26T23:06:48.126376+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-34",
@@ -542,7 +542,7 @@
         "evidence": "const roth = eval(req.body.roth);",
         "semantic_fingerprint": "48a94f5320257d13",
         "location_fingerprint": "40e42e201af50f82",
-        "detected_at": "2026-06-26T22:36:51.793375+01:00"
+        "detected_at": "2026-06-26T23:06:48.126402+01:00"
       },
       {
         "id": "pattern-JS023-index.js-72",
@@ -559,7 +559,7 @@
         "evidence": "return res.redirect(req.query.url);",
         "semantic_fingerprint": "eace4e07e4c72b83",
         "location_fingerprint": "485782b566ad5e2a",
-        "detected_at": "2026-06-26T22:36:51.795208+01:00"
+        "detected_at": "2026-06-26T23:06:48.130139+01:00"
       },
       {
         "id": "pattern-JS026-research.js-25",
@@ -576,7 +576,7 @@
         "evidence": "res.write(body);",
         "semantic_fingerprint": "c0c4a030b535f565",
         "location_fingerprint": "43208f0185a2d0f2",
-        "detected_at": "2026-06-26T22:36:51.799521+01:00"
+        "detected_at": "2026-06-26T23:06:48.130595+01:00"
       },
       {
         "id": "pattern-JS008-session.js-16",
@@ -592,7 +592,7 @@
         "evidence": "const stocks = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "5ac49d05cd07755a",
         "location_fingerprint": "3be04e3527d659e8",
-        "detected_at": "2026-06-26T22:36:51.800468+01:00"
+        "detected_at": "2026-06-26T23:06:48.131223+01:00"
       },
       {
         "id": "pattern-JS008-session.js-17",
@@ -608,7 +608,7 @@
         "evidence": "const funds = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "aa994cce094c68b7",
         "location_fingerprint": "cfe8873c0bee068d",
-        "detected_at": "2026-06-26T22:36:51.800552+01:00"
+        "detected_at": "2026-06-26T23:06:48.131782+01:00"
       },
       {
         "id": "pattern-JS008-db-reset.js-113",
@@ -624,7 +624,7 @@
         "evidence": "const stocks = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "a35f73f1cfb2f97d",
         "location_fingerprint": "e0940819164d065c",
-        "detected_at": "2026-06-26T22:36:51.83033+01:00"
+        "detected_at": "2026-06-26T23:06:48.158658+01:00"
       },
       {
         "id": "pattern-JS008-db-reset.js-114",
@@ -640,7 +640,7 @@
         "evidence": "const funds = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "3fb5281a653b691c",
         "location_fingerprint": "ce3bb07d0f53db5a",
-        "detected_at": "2026-06-26T22:36:51.830371+01:00"
+        "detected_at": "2026-06-26T23:06:48.158695+01:00"
       },
       {
         "id": "pattern-JS020-server.js-5",
@@ -656,7 +656,7 @@
         "evidence": "const bodyParser = require(\"body-parser\");",
         "semantic_fingerprint": "9b7497d592a78f4c",
         "location_fingerprint": "7ca66a9de1be0ff6",
-        "detected_at": "2026-06-26T22:36:51.829064+01:00"
+        "detected_at": "2026-06-26T23:06:48.157855+01:00"
       },
       {
         "id": "pattern-JS027-server.js-137",
@@ -673,7 +673,7 @@
         "evidence": "autoescape: false",
         "semantic_fingerprint": "79ab7e60e26725dd",
         "location_fingerprint": "4fdecd3244ec5369",
-        "detected_at": "2026-06-26T22:36:51.832884+01:00"
+        "detected_at": "2026-06-26T23:06:48.159728+01:00"
       },
       {
         "id": "secret-Database-Connection-URL-README.md-61",
@@ -689,7 +689,7 @@
         "evidence": "        mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
         "semantic_fingerprint": "16fa52aa9a57303e",
         "location_fingerprint": "aeb0c20f71a6b1cd",
-        "detected_at": "2026-06-26T22:36:51.780049+01:00"
+        "detected_at": "2026-06-26T23:06:48.115627+01:00"
       },
       {
         "id": "secret-Database-Connection-URL-README.md-135",
@@ -705,7 +705,7 @@
         "evidence": "   mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
         "semantic_fingerprint": "16fa52aa9a57303e",
         "location_fingerprint": "1a937c2ee55756db",
-        "detected_at": "2026-06-26T22:36:51.781266+01:00"
+        "detected_at": "2026-06-26T23:06:48.117274+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-a1.html-220",
@@ -721,7 +721,7 @@
         "evidence": "                        \u003cpre\u003eSELECT * FROM accounts WHERE username = '$username' AND password = '$password'\u003c/pre\u003e",
         "semantic_fingerprint": "891624cdbfce32e3",
         "location_fingerprint": "19efd3070865d8fc",
-        "detected_at": "2026-06-26T22:36:51.818382+01:00"
+        "detected_at": "2026-06-26T23:06:48.143577+01:00"
       },
       {
         "id": "secret-RSA-Private-Key-server.key-1",
@@ -737,7 +737,7 @@
         "evidence": "-----BEGIN RSA PRIVATE KEY-----",
         "semantic_fingerprint": "32f536664fdd3b68",
         "location_fingerprint": "41023fd31a33dd4a",
-        "detected_at": "2026-06-26T22:36:51.823826+01:00"
+        "detected_at": "2026-06-26T23:06:48.155429+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-32",
@@ -755,7 +755,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "7a5f7708e5d4fd4c",
         "location_fingerprint": "e25ca1bab151e620",
-        "detected_at": "2026-06-26T22:36:51.799255+01:00"
+        "detected_at": "2026-06-26T23:06:48.129107+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-33",
@@ -773,7 +773,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "4a6343923d91ef49",
         "location_fingerprint": "edaf897f2536e802",
-        "detected_at": "2026-06-26T22:36:51.799283+01:00"
+        "detected_at": "2026-06-26T23:06:48.129116+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-34",
@@ -791,7 +791,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "346f006a7af70404",
         "location_fingerprint": "b910c0af4f45100a",
-        "detected_at": "2026-06-26T22:36:51.799308+01:00"
+        "detected_at": "2026-06-26T23:06:48.129126+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/index.js-72",
@@ -809,7 +809,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "c1d1c329b7caba1a",
         "location_fingerprint": "f54b2537ebd9adb4",
-        "detected_at": "2026-06-26T22:36:51.799648+01:00"
+        "detected_at": "2026-06-26T23:06:48.135029+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-28",
@@ -827,7 +827,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "83813ab07a52733c",
         "location_fingerprint": "9b4db2237bed6e1b",
-        "detected_at": "2026-06-26T22:36:51.821438+01:00"
+        "detected_at": "2026-06-26T23:06:48.154512+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-32",
@@ -845,7 +845,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "db2f82f7416a13b9",
         "location_fingerprint": "0fd9277054c966fa",
-        "detected_at": "2026-06-26T22:36:51.821459+01:00"
+        "detected_at": "2026-06-26T23:06:48.154532+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-41",
@@ -863,7 +863,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "db2f82f7416a13b9",
         "location_fingerprint": "7417d448d0a26c32",
-        "detected_at": "2026-06-26T22:36:51.821495+01:00"
+        "detected_at": "2026-06-26T23:06:48.154573+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-117",
@@ -881,7 +881,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "a5ff4f07ba5d5ad5",
         "location_fingerprint": "ed8b9c1df3435420",
-        "detected_at": "2026-06-26T22:36:51.82163+01:00"
+        "detected_at": "2026-06-26T23:06:48.154705+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-122",
@@ -899,7 +899,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "446ac65b29673882",
         "location_fingerprint": "01c11bcb618c24f7",
-        "detected_at": "2026-06-26T22:36:51.821659+01:00"
+        "detected_at": "2026-06-26T23:06:48.154735+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-261",
@@ -917,7 +917,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "db2f82f7416a13b9",
         "location_fingerprint": "1b1261b6f2ca263a",
-        "detected_at": "2026-06-26T22:36:51.822004+01:00"
+        "detected_at": "2026-06-26T23:06:48.15508+01:00"
       },
       {
         "id": "taint-pattern-TP-JS005-research.js-16",
@@ -936,7 +936,7 @@
         "recommendation": "Ensure user input flowing into needle.get is sanitized/validated.",
         "semantic_fingerprint": "8500190a31bf8100",
         "location_fingerprint": "42ab66c3af876c36",
-        "detected_at": "2026-06-26T22:36:51.804292+01:00"
+        "detected_at": "2026-06-26T23:06:48.134537+01:00"
       }
     ],
     "dependencies": [
@@ -1223,8 +1223,8 @@
     ],
     "analyzers": [
       "osv",
-      "taint-ssa",
       "gosast-embedded",
+      "taint-ssa",
       "patterns-embedded",
       "secrets-embedded",
       "treesitter-ast",
@@ -1233,24 +1233,24 @@
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 11209658834,
+        "duration": 1319211875,
         "findings": 16
       },
       {
         "engine": "sast",
-        "duration": 651148250,
+        "duration": 647920583,
         "findings": 35
       },
       {
         "engine": "reachability",
-        "duration": 4901375,
+        "duration": 4691875,
         "findings": 51
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 11866728833,
+    "duration": 1972895417,
     "version": "0.1.0"
   },
   "risk": {
@@ -1281,7 +1281,7 @@
         "evidence": "        mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
         "semantic_fingerprint": "16fa52aa9a57303e",
         "location_fingerprint": "aeb0c20f71a6b1cd",
-        "detected_at": "2026-06-26T22:36:51.780049+01:00"
+        "detected_at": "2026-06-26T23:06:48.115627+01:00"
       },
       {
         "id": "pattern-JS019-Gruntfile.js-3",
@@ -1297,7 +1297,7 @@
         "evidence": "var exec = require(\"child_process\").exec;",
         "semantic_fingerprint": "2038f97c59badde7",
         "location_fingerprint": "35f9c73d997d85c2",
-        "detected_at": "2026-06-26T22:36:51.779234+01:00"
+        "detected_at": "2026-06-26T23:06:48.11332+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-33",
@@ -1314,7 +1314,7 @@
         "evidence": "const afterTax = eval(req.body.afterTax);",
         "semantic_fingerprint": "2c8e7a63ecfee1e5",
         "location_fingerprint": "f21ccc4d650522d7",
-        "detected_at": "2026-06-26T22:36:51.793312+01:00"
+        "detected_at": "2026-06-26T23:06:48.126373+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-34",
@@ -1332,7 +1332,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "346f006a7af70404",
         "location_fingerprint": "b910c0af4f45100a",
-        "detected_at": "2026-06-26T22:36:51.799308+01:00"
+        "detected_at": "2026-06-26T23:06:48.129126+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-33",
@@ -1350,7 +1350,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "4a6343923d91ef49",
         "location_fingerprint": "edaf897f2536e802",
-        "detected_at": "2026-06-26T22:36:51.799283+01:00"
+        "detected_at": "2026-06-26T23:06:48.129116+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-32",
@@ -1368,7 +1368,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "7a5f7708e5d4fd4c",
         "location_fingerprint": "e25ca1bab151e620",
-        "detected_at": "2026-06-26T22:36:51.799255+01:00"
+        "detected_at": "2026-06-26T23:06:48.129107+01:00"
       },
       {
         "id": "secret-RSA-Private-Key-server.key-1",
@@ -1384,7 +1384,7 @@
         "evidence": "-----BEGIN RSA PRIVATE KEY-----",
         "semantic_fingerprint": "32f536664fdd3b68",
         "location_fingerprint": "41023fd31a33dd4a",
-        "detected_at": "2026-06-26T22:36:51.823826+01:00"
+        "detected_at": "2026-06-26T23:06:48.155429+01:00"
       },
       {
         "id": "secret-Database-Connection-URL-README.md-135",
@@ -1400,7 +1400,7 @@
         "evidence": "   mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
         "semantic_fingerprint": "16fa52aa9a57303e",
         "location_fingerprint": "1a937c2ee55756db",
-        "detected_at": "2026-06-26T22:36:51.781266+01:00"
+        "detected_at": "2026-06-26T23:06:48.117274+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-34",
@@ -1417,7 +1417,7 @@
         "evidence": "const roth = eval(req.body.roth);",
         "semantic_fingerprint": "3178d39c07f01570",
         "location_fingerprint": "a27784da4504e51f",
-        "detected_at": "2026-06-26T22:36:51.793316+01:00"
+        "detected_at": "2026-06-26T23:06:48.126376+01:00"
       },
       {
         "id": "pattern-JS020-server.js-5",
@@ -1433,7 +1433,7 @@
         "evidence": "const bodyParser = require(\"body-parser\");",
         "semantic_fingerprint": "9b7497d592a78f4c",
         "location_fingerprint": "7ca66a9de1be0ff6",
-        "detected_at": "2026-06-26T22:36:51.829064+01:00"
+        "detected_at": "2026-06-26T23:06:48.157855+01:00"
       }
     ]
   }

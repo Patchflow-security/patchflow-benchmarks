@@ -2507,6 +2507,2509 @@
           }
         },
         {
+          "ruleId": "JAVA020",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "af316fe1d0886e1d",
+            "location_fingerprint": "56915c8ed606d102",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
+                },
+                "region": {
+                  "startLine": 76
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cef2374a9c27ed3d",
+            "location_fingerprint": "ca7d33ce9fd5ae64",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA020",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ee1bf7a81ceb4788",
+            "location_fingerprint": "636ab01c5d4d8429",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
+                },
+                "region": {
+                  "startLine": 89
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f96d2899c11d54b3",
+            "location_fingerprint": "45ac0c5e0a539682",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
+                },
+                "region": {
+                  "startLine": 93
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7005d33eb996d96e",
+            "location_fingerprint": "105399a49245fe7a",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
+                },
+                "region": {
+                  "startLine": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f4ce703046a2a27c",
+            "location_fingerprint": "ce1b3bae35ab38c2",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/it/java/org/owasp/webgoat/JWTLessonIntegrationTest.java"
+                },
+                "region": {
+                  "startLine": 241
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1a6e69740f850293",
+            "location_fingerprint": "2a71deb058ff962f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/it/java/org/owasp/webgoat/JWTLessonIntegrationTest.java"
+                },
+                "region": {
+                  "startLine": 288
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5f3d103575a087f9",
+            "location_fingerprint": "ff2173c064534356",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA001",
+          "level": "error",
+          "message": {
+            "text": "Use of Runtime.exec()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15808fdb29a1f523",
+            "location_fingerprint": "c3208ebb4ed9de4a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/container/users/WebGoatUser.java"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c5773fef3a2523b",
+            "location_fingerprint": "490511146234dbbc",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/SolutionConstants.java"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2a0d9059578d36d1",
+            "location_fingerprint": "dce127d356315f04",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/challenge1/ImageServlet.java"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "febd36b5d0303746",
+            "location_fingerprint": "62323132c0358c0f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/PasswordResetLink.java"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5faa277695981dcc",
+            "location_fingerprint": "b02e54b233523082",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/PasswordResetLink.java"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f2e5adeccdfc54a2",
+            "location_fingerprint": "79a2c9a7e95ec318",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/EncodingAssignment.java"
+                },
+                "region": {
+                  "startLine": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3514436595d6fdb9",
+            "location_fingerprint": "fad86b4e162f2ade",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
+                },
+                "region": {
+                  "startLine": 53
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ca35fb213a4f1a1",
+            "location_fingerprint": "7e7d5ff7bffbe0a4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA006",
+          "level": "warning",
+          "message": {
+            "text": "Use of MD5 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4fc59dd7bde74630",
+            "location_fingerprint": "27125d2fca51d658",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
+                },
+                "region": {
+                  "startLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ca35fb213a4f1a1",
+            "location_fingerprint": "0efa9b123862f85c",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA005",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/deserialization/SerializationHelper.java"
+                },
+                "region": {
+                  "startLine": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4901d132e6a4c561",
+            "location_fingerprint": "f53867ec60bf0470",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "JAVA005",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/deserialization/InsecureDeserializationTask.java"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4c1e799386c28cb0",
+            "location_fingerprint": "1fb0b896a92b5d29",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
+                },
+                "region": {
+                  "startLine": 59
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e588a542c140c820",
+            "location_fingerprint": "9c4633535840c6cd",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e588a542c140c820",
+            "location_fingerprint": "7a3f697d9e5f1496",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
+                },
+                "region": {
+                  "startLine": 76
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e588a542c140c820",
+            "location_fingerprint": "4f7decc36a876f3d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/hijacksession/cas/HijackSessionAuthenticationProvider.java"
+                },
+                "region": {
+                  "startLine": 48
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "86fcd8eeb0e91c1b",
+            "location_fingerprint": "46f6c84b152222bc",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderKIDEndpoint.java"
+                },
+                "region": {
+                  "startLine": 92
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9fdf2e255fa8b922",
+            "location_fingerprint": "4f42621c20f47750",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTSecretKeyEndpoint.java"
+                },
+                "region": {
+                  "startLine": 53
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "64cf94aa475ef0aa",
+            "location_fingerprint": "868071650b70c4e9",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a6ec3a18bd6aafed",
+            "location_fingerprint": "2d961e14b82b1047",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a93b001d12583aeb",
+            "location_fingerprint": "cb600304e6e12097",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
+                },
+                "region": {
+                  "startLine": 75
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0cc4b9005c9b0d20",
+            "location_fingerprint": "82877155cb687d8a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/logging/LogBleedingTask.java"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "52b95c45d527263d",
+            "location_fingerprint": "4a5d2410c66fab87",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java"
+                },
+                "region": {
+                  "startLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4ffb2e0fa738dd2c",
+            "location_fingerprint": "20f5bcc034d447f9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA020",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/pathtraversal/ProfileUploadBase.java"
+                },
+                "region": {
+                  "startLine": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b6660016d5aff352",
+            "location_fingerprint": "fd07fb3922ca1ee4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with concatenation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/pathtraversal/ProfileUploadBase.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "314eadc1ba68b6bc",
+            "location_fingerprint": "d49565e819ced79f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with concatenation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/pathtraversal/ProfileUploadBase.java"
+                },
+                "region": {
+                  "startLine": 96
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "314eadc1ba68b6bc",
+            "location_fingerprint": "85d541da7a138356",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA022",
+          "level": "error",
+          "message": {
+            "text": "Java zip-slip via ZipEntry.getName in File constructor"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/pathtraversal/ProfileZipSlip.java"
+                },
+                "region": {
+                  "startLine": 73
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f8b94532752c33cb",
+            "location_fingerprint": "859b809bcab33a1e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/spoofcookie/SpoofCookieAssignment.java"
+                },
+                "region": {
+                  "startLine": 92
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d2ed81801493e63d",
+            "location_fingerprint": "1cb8d1de24aef128",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionLesson6a.java"
+                },
+                "region": {
+                  "startLine": 66
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e7c194a47ccb8645",
+            "location_fingerprint": "c2ac8144d3ff565f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionLesson6a.java"
+                },
+                "region": {
+                  "startLine": 74
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a595fa3f9fc61f2d",
+            "location_fingerprint": "056ad9a1c11016e4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionChallenge.java"
+                },
+                "region": {
+                  "startLine": 67
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0d134094d54336b4",
+            "location_fingerprint": "45dc0aecd3c7a384",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionChallenge.java"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8014b4a8fed9bc69",
+            "location_fingerprint": "a83aed795b077675",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignment.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b21ede11d729a3fb",
+            "location_fingerprint": "0abdcf3ed4d429d1",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionLesson6b.java"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0d9b7b2770c85a1c",
+            "location_fingerprint": "2b3d09949fadbb42",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionLesson6b.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fba64b1c50b5fe6c",
+            "location_fingerprint": "a8aaed8b04bfa55d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionLesson6b.java"
+                },
+                "region": {
+                  "startLine": 68
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "87962aeab578fd08",
+            "location_fingerprint": "e435ed23949d28e5",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson2.java"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7426977405ba2460",
+            "location_fingerprint": "00b2f56b2cb58321",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson3.java"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d092ff8dd3bf4d6a",
+            "location_fingerprint": "c07ffa0652476812",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson4.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f777ea805671c59",
+            "location_fingerprint": "5928a52ffa8b4108",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson10.java"
+                },
+                "region": {
+                  "startLine": 64
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1be5f8bb38f1170e",
+            "location_fingerprint": "167d306e9f8c3504",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson10.java"
+                },
+                "region": {
+                  "startLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "06107806ea1719f4",
+            "location_fingerprint": "93f7c803369e38ff",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson5b.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c59924b0a73e5d40",
+            "location_fingerprint": "a61ebac7a8a2f046",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson5.java"
+                },
+                "region": {
+                  "startLine": 80
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "85de48acc532114b",
+            "location_fingerprint": "975652d574175cd0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson9.java"
+                },
+                "region": {
+                  "startLine": 76
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4dc11d36b592219",
+            "location_fingerprint": "abec4a454eec2dc5",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson9.java"
+                },
+                "region": {
+                  "startLine": 108
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4dc11d36b592219",
+            "location_fingerprint": "94d75f2c3ff84c86",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson8.java"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "656fd2e7d4945b1d",
+            "location_fingerprint": "2a3527b873b3bb95",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson8.java"
+                },
+                "region": {
+                  "startLine": 154
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dff98291e133d8f0",
+            "location_fingerprint": "fff83656f4c82ab1",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson8.java"
+                },
+                "region": {
+                  "startLine": 158
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "443ed2bae02235f9",
+            "location_fingerprint": "688d60bc8c2ffef0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson5a.java"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "227d656285b7bfdb",
+            "location_fingerprint": "9d7248351f020f13",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA018",
+          "level": "error",
+          "message": {
+            "text": "Java SQL execution with variable query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/introduction/SqlInjectionLesson5a.java"
+                },
+                "region": {
+                  "startLine": 67
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "764a7e7106790ab0",
+            "location_fingerprint": "9a02917f04a16cc9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with concatenation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/Ping.java"
+                },
+                "region": {
+                  "startLine": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a8399a641b32826b",
+            "location_fingerprint": "f3b83fd9f7fb9d27",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/User.java"
+                },
+                "region": {
+                  "startLine": 31
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c01456a3b8a69439",
+            "location_fingerprint": "4e3c80b971b32a6d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/User.java"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "092b03673286db20",
+            "location_fingerprint": "8dfa3a99dadb41b6",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with concatenation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/BlindSendFileAssignment.java"
+                },
+                "region": {
+                  "startLine": 74
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "63070c1a64ffe8c4",
+            "location_fingerprint": "397e224aa2493515",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/webwolf/user/WebGoatUser.java"
+                },
+                "region": {
+                  "startLine": 51
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "807001b8e2bfc908",
+            "location_fingerprint": "e53c29d82cf5a366",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA020",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/webwolf/FileServer.java"
+                },
+                "region": {
+                  "startLine": 80
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "110a94be3639bfed",
+            "location_fingerprint": "b68b994070ef5ad8",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JAVA020",
+          "level": "error",
+          "message": {
+            "text": "Java path traversal via new File with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/webwolf/FileServer.java"
+                },
+                "region": {
+                  "startLine": 101
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "19a9d41668bd9b35",
+            "location_fingerprint": "88c933a299515e59",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/backbone-min.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "04fb50c03b2cd887",
+            "location_fingerprint": "7354e03dbcffbb32",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/jquery/jquery-1.10.2.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "661e9c696b89a9ac",
+            "location_fingerprint": "43d9f58e9dc41af5",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/jquery-2.1.4.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d5413fbf1b3d571",
+            "location_fingerprint": "b16c17ed283e7f3a",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "988d02e26196c6b7",
+            "location_fingerprint": "4df64c2c2fe308ba",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/underscore-min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4c88b75e7617ae7d",
+            "location_fingerprint": "39ab10717bce205f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 637
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fa17cc99b0feb6a1",
+            "location_fingerprint": "ad41b1d4e2d2f3f4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 656
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "631dd9b77a08d3b8",
+            "location_fingerprint": "feb66aae269d10cc",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 657
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "afae355b42d6b797",
+            "location_fingerprint": "e1991e1102b8cc1e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 661
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e8a494811d5f2e86",
+            "location_fingerprint": "2caeb8795e48d56b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 680
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ea776dbb80b44e68",
+            "location_fingerprint": "70f3f6fcf005335c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 696
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6900940e5c1a4861",
+            "location_fingerprint": "2fb96d05c2f4702d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 711
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e8a494811d5f2e86",
+            "location_fingerprint": "434a3ff55db5cd26",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 756
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "631dd9b77a08d3b8",
+            "location_fingerprint": "8712204899a387dd",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 757
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "afae355b42d6b797",
+            "location_fingerprint": "7b10922f5bd985e2",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 760
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e8a494811d5f2e86",
+            "location_fingerprint": "8196fe7e205073c6",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS013",
+          "level": "error",
+          "message": {
+            "text": "Prototype pollution via __proto__"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
+                },
+                "region": {
+                  "startLine": 6756
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4b50675dcf20994d",
+            "location_fingerprint": "6405e5b8d3cd0c71",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/js/modernizr.min.js"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2f5a0eef76c765a8",
+            "location_fingerprint": "d65c64e9cb7b285d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
+                },
+                "region": {
+                  "startLine": 3249
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "937999fab6b4571c",
+            "location_fingerprint": "3ee3e046f15fcd20",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-JWT-Token",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: JWT Token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "robot/goat.robot"
+                },
+                "region": {
+                  "startLine": 116
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c4118c4f67c70805",
+            "location_fingerprint": "da5440d1e3c022c2",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/SolutionConstants.java"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ebdd3fa14c2e20e",
+            "location_fingerprint": "e02b89f10a9bfc5e",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "611d46d6ddd586e9",
+            "location_fingerprint": "a7bbbfd514d22f3b",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c867b78c85f6092c",
+            "location_fingerprint": "fc102061ad10c7f0",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-HIGH-ENTROPY",
+          "level": "warning",
+          "message": {
+            "text": "High-entropy string near secret keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignment.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "424d6b8b7d9b9b1b",
+            "location_fingerprint": "8aa9739fcaacc3f9",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-JWT-Token",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: JWT Token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/lessons/jwt/documentation/JWT_libraries.adoc"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bb9c0ec8ef050e84",
+            "location_fingerprint": "7e959faad423d4a7",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-JWT-Token",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: JWT Token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/lessons/jwt/documentation/JWT_libraries.adoc"
+                },
+                "region": {
+                  "startLine": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46ab9d8b243e5c83",
+            "location_fingerprint": "792422be8cbc4bd7",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-JWT-Token",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: JWT Token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/lessons/jwt/documentation/JWT_signing_solution.adoc"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d9e4850432db7bb7",
+            "location_fingerprint": "12e3aed811615658",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-JWT-Token",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: JWT Token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/lessons/jwt/html/JWT.html"
+                },
+                "region": {
+                  "startLine": 322
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d50debe072841433",
+            "location_fingerprint": "bc55519a72b200c7",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-JWT-Token",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: JWT Token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/lessons/jwt/html/JWT.html"
+                },
+                "region": {
+                  "startLine": 388
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "712d29c232b6ca76",
+            "location_fingerprint": "f36b3c5954b9f6c3",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-JWT-Token",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: JWT Token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/lessons/jwt/images/logs.txt"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4da0cac77faeb2c2",
+            "location_fingerprint": "9346a7bd2a5f1705",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/resources/lessons/jwt/js/jwt-refresh.js"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dd014d5744177972",
+            "location_fingerprint": "e9af9b1954c2fd9d",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "TS-JAVA001",
           "level": "error",
           "message": {
@@ -3074,33 +5577,6 @@
           }
         },
         {
-          "ruleId": "TS-JS001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/require.min.js"
-                },
-                "region": {
-                  "startLine": 5
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "46b17c35474efd77",
-            "location_fingerprint": "d0bd45c62a3540af",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
           "ruleId": "TS-JS002",
           "level": "error",
           "message": {
@@ -3125,33 +5601,6 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/jquery/jquery-1.10.2.min.js"
-                },
-                "region": {
-                  "startLine": 4
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "5db281559afbe54d",
-            "location_fingerprint": "30c124220b808bf0",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
           }
         },
         {
@@ -3206,6 +5655,60 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/jquery/jquery-1.10.2.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5db281559afbe54d",
+            "location_fingerprint": "30c124220b808bf0",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/webgoat/src/main/resources/webgoat/static/js/libs/require.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46b17c35474efd77",
+            "location_fingerprint": "d0bd45c62a3540af",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
           }
         },
         {
@@ -4233,1626 +6736,14 @@
             "confidence": "high",
             "cwe_id": "CWE-79"
           }
-        },
-        {
-          "ruleId": "JAVA021",
-          "level": "warning",
-          "message": {
-            "text": "Java System.exit in web app"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
-                },
-                "region": {
-                  "startLine": 89
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f96d2899c11d54b3",
-            "location_fingerprint": "45ac0c5e0a539682",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "low"
-          }
-        },
-        {
-          "ruleId": "JAVA021",
-          "level": "warning",
-          "message": {
-            "text": "Java System.exit in web app"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
-                },
-                "region": {
-                  "startLine": 93
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7005d33eb996d96e",
-            "location_fingerprint": "105399a49245fe7a",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "low"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": ".mvn/wrapper/MavenWrapperDownloader.java"
-                },
-                "region": {
-                  "startLine": 100
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f4ce703046a2a27c",
-            "location_fingerprint": "ce1b3bae35ab38c2",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA001",
-          "level": "error",
-          "message": {
-            "text": "Use of Runtime.exec()"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java"
-                },
-                "region": {
-                  "startLine": 65
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "15808fdb29a1f523",
-            "location_fingerprint": "c3208ebb4ed9de4a",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/container/users/WebGoatUser.java"
-                },
-                "region": {
-                  "startLine": 38
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6c5773fef3a2523b",
-            "location_fingerprint": "490511146234dbbc",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/SolutionConstants.java"
-                },
-                "region": {
-                  "startLine": 34
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "2a0d9059578d36d1",
-            "location_fingerprint": "dce127d356315f04",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/challenge1/ImageServlet.java"
-                },
-                "region": {
-                  "startLine": 17
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "febd36b5d0303746",
-            "location_fingerprint": "62323132c0358c0f",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/PasswordResetLink.java"
-                },
-                "region": {
-                  "startLine": 14
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "5faa277695981dcc",
-            "location_fingerprint": "b02e54b233523082",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA021",
-          "level": "warning",
-          "message": {
-            "text": "Java System.exit in web app"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/PasswordResetLink.java"
-                },
-                "region": {
-                  "startLine": 36
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f2e5adeccdfc54a2",
-            "location_fingerprint": "79a2c9a7e95ec318",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "low"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
-                },
-                "region": {
-                  "startLine": 53
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7ca35fb213a4f1a1",
-            "location_fingerprint": "7e7d5ff7bffbe0a4",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA006",
-          "level": "warning",
-          "message": {
-            "text": "Use of MD5 hash"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
-                },
-                "region": {
-                  "startLine": 55
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4fc59dd7bde74630",
-            "location_fingerprint": "27125d2fca51d658",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/HashingAssignment.java"
-                },
-                "region": {
-                  "startLine": 71
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7ca35fb213a4f1a1",
-            "location_fingerprint": "0efa9b123862f85c",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/cryptography/EncodingAssignment.java"
-                },
-                "region": {
-                  "startLine": 52
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "3514436595d6fdb9",
-            "location_fingerprint": "fad86b4e162f2ade",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
-                },
-                "region": {
-                  "startLine": 59
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e588a542c140c820",
-            "location_fingerprint": "9c4633535840c6cd",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
-                },
-                "region": {
-                  "startLine": 65
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e588a542c140c820",
-            "location_fingerprint": "7a3f697d9e5f1496",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/csrf/CSRFGetFlag.java"
-                },
-                "region": {
-                  "startLine": 76
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e588a542c140c820",
-            "location_fingerprint": "4f7decc36a876f3d",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA005",
-          "level": "error",
-          "message": {
-            "text": "ObjectInputStream deserialization"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/deserialization/InsecureDeserializationTask.java"
-                },
-                "region": {
-                  "startLine": 58
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4c1e799386c28cb0",
-            "location_fingerprint": "1fb0b896a92b5d29",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "JAVA005",
-          "level": "error",
-          "message": {
-            "text": "ObjectInputStream deserialization"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/deserialization/SerializationHelper.java"
-                },
-                "region": {
-                  "startLine": 18
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4901d132e6a4c561",
-            "location_fingerprint": "f53867ec60bf0470",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/hijacksession/cas/HijackSessionAuthenticationProvider.java"
-                },
-                "region": {
-                  "startLine": 48
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "86fcd8eeb0e91c1b",
-            "location_fingerprint": "46f6c84b152222bc",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTSecretKeyEndpoint.java"
-                },
-                "region": {
-                  "startLine": 53
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "64cf94aa475ef0aa",
-            "location_fingerprint": "868071650b70c4e9",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
-                },
-                "region": {
-                  "startLine": 61
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a6ec3a18bd6aafed",
-            "location_fingerprint": "2d961e14b82b1047",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
-                },
-                "region": {
-                  "startLine": 62
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a93b001d12583aeb",
-            "location_fingerprint": "cb600304e6e12097",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
-                },
-                "region": {
-                  "startLine": 75
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "0cc4b9005c9b0d20",
-            "location_fingerprint": "82877155cb687d8a",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/logging/LogBleedingTask.java"
-                },
-                "region": {
-                  "startLine": 47
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "52b95c45d527263d",
-            "location_fingerprint": "4a5d2410c66fab87",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java"
-                },
-                "region": {
-                  "startLine": 71
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4ffb2e0fa738dd2c",
-            "location_fingerprint": "20f5bcc034d447f9",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignment.java"
-                },
-                "region": {
-                  "startLine": 65
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b21ede11d729a3fb",
-            "location_fingerprint": "0abdcf3ed4d429d1",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/spoofcookie/SpoofCookieAssignment.java"
-                },
-                "region": {
-                  "startLine": 92
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d2ed81801493e63d",
-            "location_fingerprint": "1cb8d1de24aef128",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionLesson6b.java"
-                },
-                "region": {
-                  "startLine": 58
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "0d9b7b2770c85a1c",
-            "location_fingerprint": "2b3d09949fadbb42",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/sqlinjection/advanced/SqlInjectionLesson6b.java"
-                },
-                "region": {
-                  "startLine": 68
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "87962aeab578fd08",
-            "location_fingerprint": "e435ed23949d28e5",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/User.java"
-                },
-                "region": {
-                  "startLine": 31
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c01456a3b8a69439",
-            "location_fingerprint": "4e3c80b971b32a6d",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/xxe/User.java"
-                },
-                "region": {
-                  "startLine": 38
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "092b03673286db20",
-            "location_fingerprint": "8dfa3a99dadb41b6",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/webwolf/user/WebGoatUser.java"
-                },
-                "region": {
-                  "startLine": 51
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "807001b8e2bfc908",
-            "location_fingerprint": "e53c29d82cf5a366",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/backbone-min.js"
-                },
-                "region": {
-                  "startLine": 1
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "04fb50c03b2cd887",
-            "location_fingerprint": "7354e03dbcffbb32",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/jquery/jquery-1.10.2.min.js"
-                },
-                "region": {
-                  "startLine": 4
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "661e9c696b89a9ac",
-            "location_fingerprint": "43d9f58e9dc41af5",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/jquery-2.1.4.min.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "1d5413fbf1b3d571",
-            "location_fingerprint": "b16c17ed283e7f3a",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/jquery.min.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "988d02e26196c6b7",
-            "location_fingerprint": "4df64c2c2fe308ba",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 637
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fa17cc99b0feb6a1",
-            "location_fingerprint": "ad41b1d4e2d2f3f4",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 656
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "631dd9b77a08d3b8",
-            "location_fingerprint": "feb66aae269d10cc",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 657
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "afae355b42d6b797",
-            "location_fingerprint": "e1991e1102b8cc1e",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 661
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e8a494811d5f2e86",
-            "location_fingerprint": "2caeb8795e48d56b",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 680
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ea776dbb80b44e68",
-            "location_fingerprint": "70f3f6fcf005335c",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 696
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6900940e5c1a4861",
-            "location_fingerprint": "2fb96d05c2f4702d",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 711
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e8a494811d5f2e86",
-            "location_fingerprint": "434a3ff55db5cd26",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 756
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "631dd9b77a08d3b8",
-            "location_fingerprint": "8712204899a387dd",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 757
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "afae355b42d6b797",
-            "location_fingerprint": "7b10922f5bd985e2",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 760
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e8a494811d5f2e86",
-            "location_fingerprint": "8196fe7e205073c6",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS013",
-          "level": "error",
-          "message": {
-            "text": "Prototype pollution via __proto__"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/ace.js"
-                },
-                "region": {
-                  "startLine": 6756
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4b50675dcf20994d",
-            "location_fingerprint": "6405e5b8d3cd0c71",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/libs/underscore-min.js"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4c88b75e7617ae7d",
-            "location_fingerprint": "39ab10717bce205f",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/js/modernizr.min.js"
-                },
-                "region": {
-                  "startLine": 3
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "2f5a0eef76c765a8",
-            "location_fingerprint": "d65c64e9cb7b285d",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/webgoat/static/plugins/bootstrap-wysihtml5/js/wysihtml5-0.3.0.js"
-                },
-                "region": {
-                  "startLine": 3249
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "937999fab6b4571c",
-            "location_fingerprint": "3ee3e046f15fcd20",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-JWT-Token",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: JWT Token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "robot/goat.robot"
-                },
-                "region": {
-                  "startLine": 116
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c4118c4f67c70805",
-            "location_fingerprint": "da5440d1e3c022c2",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/challenges/SolutionConstants.java"
-                },
-                "region": {
-                  "startLine": 34
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7ebdd3fa14c2e20e",
-            "location_fingerprint": "e02b89f10a9bfc5e",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
-                },
-                "region": {
-                  "startLine": 61
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "611d46d6ddd586e9",
-            "location_fingerprint": "a7bbbfd514d22f3b",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java"
-                },
-                "region": {
-                  "startLine": 62
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c867b78c85f6092c",
-            "location_fingerprint": "fc102061ad10c7f0",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-HIGH-ENTROPY",
-          "level": "warning",
-          "message": {
-            "text": "High-entropy string near secret keyword"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignment.java"
-                },
-                "region": {
-                  "startLine": 62
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "424d6b8b7d9b9b1b",
-            "location_fingerprint": "8aa9739fcaacc3f9",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-JWT-Token",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: JWT Token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/lessons/jwt/documentation/JWT_libraries.adoc"
-                },
-                "region": {
-                  "startLine": 28
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "bb9c0ec8ef050e84",
-            "location_fingerprint": "7e959faad423d4a7",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-JWT-Token",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: JWT Token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/lessons/jwt/documentation/JWT_libraries.adoc"
-                },
-                "region": {
-                  "startLine": 40
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "46ab9d8b243e5c83",
-            "location_fingerprint": "792422be8cbc4bd7",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-JWT-Token",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: JWT Token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/lessons/jwt/documentation/JWT_signing_solution.adoc"
-                },
-                "region": {
-                  "startLine": 35
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d9e4850432db7bb7",
-            "location_fingerprint": "12e3aed811615658",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-JWT-Token",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: JWT Token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/lessons/jwt/html/JWT.html"
-                },
-                "region": {
-                  "startLine": 322
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d50debe072841433",
-            "location_fingerprint": "bc55519a72b200c7",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-JWT-Token",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: JWT Token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/lessons/jwt/html/JWT.html"
-                },
-                "region": {
-                  "startLine": 388
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "712d29c232b6ca76",
-            "location_fingerprint": "f36b3c5954b9f6c3",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-JWT-Token",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: JWT Token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/lessons/jwt/images/logs.txt"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4da0cac77faeb2c2",
-            "location_fingerprint": "9346a7bd2a5f1705",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/main/resources/lessons/jwt/js/jwt-refresh.js"
-                },
-                "region": {
-                  "startLine": 10
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "dd014d5744177972",
-            "location_fingerprint": "e9af9b1954c2fd9d",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T21:36:21Z",
-          "endTimeUtc": "2026-06-26T21:36:36Z",
+          "startTimeUtc": "2026-06-26T22:06:29Z",
+          "endTimeUtc": "2026-06-26T22:06:42Z",
           "properties": {
-            "scan_id": "20260626213636-`aV",
+            "scan_id": "20260626220642-04\\",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

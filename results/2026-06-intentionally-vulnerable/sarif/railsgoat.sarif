@@ -2845,817 +2845,6 @@
           }
         },
         {
-          "ruleId": "DOCKER005",
-          "level": "note",
-          "message": {
-            "text": "APT-GET without cleanup"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "Dockerfile"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d13e51efc5530941",
-            "location_fingerprint": "d0751427b383c5fe",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "DOCKER004",
-          "level": "note",
-          "message": {
-            "text": "ADD instead of COPY"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "Dockerfile"
-                },
-                "region": {
-                  "startLine": 5
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "89e3df5e5cb3217c",
-            "location_fingerprint": "08a39f2089550954",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "DOCKER004",
-          "level": "note",
-          "message": {
-            "text": "ADD instead of COPY"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "Dockerfile"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6aa07b140dadea3e",
-            "location_fingerprint": "f0e18987001807d1",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "DOCKER004",
-          "level": "note",
-          "message": {
-            "text": "ADD instead of COPY"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "Dockerfile"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "05f25b3c5cd23d14",
-            "location_fingerprint": "0cbe8b1e0ff28207",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6074e5821b3cbc4e",
-            "location_fingerprint": "b9e92a2033fb30f4",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
-                },
-                "region": {
-                  "startLine": 7
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4d0b98b156b3389a",
-            "location_fingerprint": "3333139ba813ebc0",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "88e5cb0b6e26e111",
-            "location_fingerprint": "4282a9de42a9de8b",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
-                },
-                "region": {
-                  "startLine": 11
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "94d57332b45f7a2a",
-            "location_fingerprint": "856d46c3a1d3f885",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
-                },
-                "region": {
-                  "startLine": 15
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "83660bda178152fe",
-            "location_fingerprint": "df42c209ba35d428",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.scrollUp.js"
-                },
-                "region": {
-                  "startLine": 4
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "0b15eec1f354cef3",
-            "location_fingerprint": "3c4f9a3eda62c48e",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.scrollUp.js"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "8143e6200f56f12e",
-            "location_fingerprint": "501085d9cdc1dd35",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.validate.min.js"
-                },
-                "region": {
-                  "startLine": 4
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6b7630f46a51b7c8",
-            "location_fingerprint": "cc2e35cfe61dd8c3",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval()"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jsapi.js"
-                },
-                "region": {
-                  "startLine": 17
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f74697a981fde51c",
-            "location_fingerprint": "441a0e15fafb0db2",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-94"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jsapi.js"
-                },
-                "region": {
-                  "startLine": 23
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "231947f9a69c9710",
-            "location_fingerprint": "f67c13ed2f5e4615",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS002",
-          "level": "error",
-          "message": {
-            "text": "Use of Function constructor"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/bootstrap-editable.min.js"
-                },
-                "region": {
-                  "startLine": 5
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "1d1d26b17ea39bef",
-            "location_fingerprint": "169003ac1c2f3fda",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.snippet.js"
-                },
-                "region": {
-                  "startLine": 51
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "46da27ea9072d5c6",
-            "location_fingerprint": "bd4e149dc8733953",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval()"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.snippet.js"
-                },
-                "region": {
-                  "startLine": 737
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a64ffe36f3e73c3c",
-            "location_fingerprint": "e5e83e78311fba53",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-94"
-          }
-        },
-        {
-          "ruleId": "JS002",
-          "level": "error",
-          "message": {
-            "text": "Use of Function constructor"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.min.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4dc2ecbf7807910e",
-            "location_fingerprint": "bd510311b4d5c58b",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS008",
-          "level": "warning",
-          "message": {
-            "text": "Use of Math.random() for security"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.min.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "90eef53209b32d4e",
-            "location_fingerprint": "b8636920a954ecf2",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/moment.min.js"
-                },
-                "region": {
-                  "startLine": 1
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "748d8c120b1eba5f",
-            "location_fingerprint": "c5597e114ecbd4c0",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/fullcalendar.min.js"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "faf2af0ff36d2e34",
-            "location_fingerprint": "df584f9ba63c04fa",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS014",
-          "level": "error",
-          "message": {
-            "text": "SSRF via axios/fetch with user-controlled URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/fullcalendar.min.js"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "1abf3963f54a15ed",
-            "location_fingerprint": "c935cd3e04fec1bb",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "RB010",
-          "level": "error",
-          "message": {
-            "text": "Ruby code injection via params.constantize"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/controllers/api/v1/mobile_controller.rb"
-                },
-                "region": {
-                  "startLine": 10
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "555bf3442d29e2b5",
-            "location_fingerprint": "befa8854f4431992",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-94"
-          }
-        },
-        {
-          "ruleId": "RB010",
-          "level": "error",
-          "message": {
-            "text": "Ruby code injection via params.constantize"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/controllers/api/v1/mobile_controller.rb"
-                },
-                "region": {
-                  "startLine": 17
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "555bf3442d29e2b5",
-            "location_fingerprint": "fe95f50e29fd24bc",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-94"
-          }
-        },
-        {
-          "ruleId": "RB010",
-          "level": "error",
-          "message": {
-            "text": "Ruby code injection via params.constantize"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/controllers/benefit_forms_controller.rb"
-                },
-                "region": {
-                  "startLine": 12
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "98a1570578580193",
-            "location_fingerprint": "09e646496b372d94",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-94"
-          }
-        },
-        {
-          "ruleId": "RB002",
-          "level": "error",
-          "message": {
-            "text": "Ruby system() call"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/models/benefits.rb"
-                },
-                "region": {
-                  "startLine": 15
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "15c096622d17fd44",
-            "location_fingerprint": "f862bd962cd7b813",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "RB009",
-          "level": "error",
-          "message": {
-            "text": "Rails secret_key_base hardcoded"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "config/initializers/secret_token.rb"
-                },
-                "region": {
-                  "startLine": 8
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "47bb1fb7439c5e12",
-            "location_fingerprint": "660a1cc18c25e46e",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "DOCKER005",
-          "level": "note",
-          "message": {
-            "text": "APT-GET without cleanup"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "openshift-configs/Dockerfile"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "87b7c33e1f5ae53e",
-            "location_fingerprint": "42fcf06eb6899143",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "DOCKER004",
-          "level": "note",
-          "message": {
-            "text": "ADD instead of COPY"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "openshift-configs/Dockerfile"
-                },
-                "region": {
-                  "startLine": 5
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "1b751e90e4754e2d",
-            "location_fingerprint": "943f8a8973d69995",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "DOCKER004",
-          "level": "note",
-          "message": {
-            "text": "ADD instead of COPY"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "openshift-configs/Dockerfile"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fb92f0cac5081ac7",
-            "location_fingerprint": "d941b0d8fc78671e",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "DOCKER004",
-          "level": "note",
-          "message": {
-            "text": "ADD instead of COPY"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "openshift-configs/Dockerfile"
-                },
-                "region": {
-                  "startLine": 8
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ff141079bbb3b969",
-            "location_fingerprint": "e096406708eca0c3",
-            "analyzer": "patterns-embedded",
-            "severity": "low",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "SECRET-Generic-Password-assignment",
           "level": "warning",
           "message": {
@@ -4214,14 +3403,933 @@
             "confidence": "high",
             "cwe_id": "CWE-95"
           }
+        },
+        {
+          "ruleId": "DOCKER005",
+          "level": "note",
+          "message": {
+            "text": "APT-GET without cleanup"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d13e51efc5530941",
+            "location_fingerprint": "d0751427b383c5fe",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "89e3df5e5cb3217c",
+            "location_fingerprint": "08a39f2089550954",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6aa07b140dadea3e",
+            "location_fingerprint": "f0e18987001807d1",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05f25b3c5cd23d14",
+            "location_fingerprint": "0cbe8b1e0ff28207",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6074e5821b3cbc4e",
+            "location_fingerprint": "b9e92a2033fb30f4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4d0b98b156b3389a",
+            "location_fingerprint": "3333139ba813ebc0",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "88e5cb0b6e26e111",
+            "location_fingerprint": "4282a9de42a9de8b",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "94d57332b45f7a2a",
+            "location_fingerprint": "856d46c3a1d3f885",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83660bda178152fe",
+            "location_fingerprint": "df42c209ba35d428",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.scrollUp.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0b15eec1f354cef3",
+            "location_fingerprint": "3c4f9a3eda62c48e",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.scrollUp.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8143e6200f56f12e",
+            "location_fingerprint": "501085d9cdc1dd35",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.validate.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b7630f46a51b7c8",
+            "location_fingerprint": "cc2e35cfe61dd8c3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/bootstrap-editable.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d1d26b17ea39bef",
+            "location_fingerprint": "169003ac1c2f3fda",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f74697a981fde51c",
+            "location_fingerprint": "441a0e15fafb0db2",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "231947f9a69c9710",
+            "location_fingerprint": "f67c13ed2f5e4615",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 51
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46da27ea9072d5c6",
+            "location_fingerprint": "bd4e149dc8733953",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 737
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a64ffe36f3e73c3c",
+            "location_fingerprint": "e5e83e78311fba53",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dc2ecbf7807910e",
+            "location_fingerprint": "bd510311b4d5c58b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "90eef53209b32d4e",
+            "location_fingerprint": "b8636920a954ecf2",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/moment.min.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "748d8c120b1eba5f",
+            "location_fingerprint": "c5597e114ecbd4c0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "faf2af0ff36d2e34",
+            "location_fingerprint": "df584f9ba63c04fa",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS014",
+          "level": "error",
+          "message": {
+            "text": "SSRF via axios/fetch with user-controlled URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1abf3963f54a15ed",
+            "location_fingerprint": "c935cd3e04fec1bb",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "RB010",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/api/v1/mobile_controller.rb"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "555bf3442d29e2b5",
+            "location_fingerprint": "befa8854f4431992",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB010",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/api/v1/mobile_controller.rb"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "555bf3442d29e2b5",
+            "location_fingerprint": "fe95f50e29fd24bc",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB010",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/benefit_forms_controller.rb"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "98a1570578580193",
+            "location_fingerprint": "09e646496b372d94",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB015",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/benefit_forms_controller.rb"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "38d218cc4f40ce78",
+            "location_fingerprint": "e169d4c8d91a9bde",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB016",
+          "level": "error",
+          "message": {
+            "text": "Ruby path traversal via send_file with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/benefit_forms_controller.rb"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "202718659a4f8137",
+            "location_fingerprint": "b84e4d19e2f251c9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "RB011",
+          "level": "error",
+          "message": {
+            "text": "Ruby SQL injection via where with params interpolation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/users_controller.rb"
+                },
+                "region": {
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e72be3e934e294c1",
+            "location_fingerprint": "2920d39b60525b24",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "RB012",
+          "level": "error",
+          "message": {
+            "text": "Ruby SQL injection via select with interpolation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/models/analytics.rb"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c60730530f41dc18",
+            "location_fingerprint": "552e722380f5ea05",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "RB002",
+          "level": "error",
+          "message": {
+            "text": "Ruby system() call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/models/benefits.rb"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15c096622d17fd44",
+            "location_fingerprint": "f862bd962cd7b813",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "RB009",
+          "level": "error",
+          "message": {
+            "text": "Rails secret_key_base hardcoded"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "config/initializers/secret_token.rb"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "47bb1fb7439c5e12",
+            "location_fingerprint": "660a1cc18c25e46e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "DOCKER005",
+          "level": "note",
+          "message": {
+            "text": "APT-GET without cleanup"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "87b7c33e1f5ae53e",
+            "location_fingerprint": "42fcf06eb6899143",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b751e90e4754e2d",
+            "location_fingerprint": "943f8a8973d69995",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fb92f0cac5081ac7",
+            "location_fingerprint": "d941b0d8fc78671e",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ff141079bbb3b969",
+            "location_fingerprint": "e096406708eca0c3",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T21:37:18Z",
-          "endTimeUtc": "2026-06-26T21:37:54Z",
+          "startTimeUtc": "2026-06-26T22:07:02Z",
+          "endTimeUtc": "2026-06-26T22:07:17Z",
           "properties": {
-            "scan_id": "20260626213754-hEo",
+            "scan_id": "20260626220717-XT^",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

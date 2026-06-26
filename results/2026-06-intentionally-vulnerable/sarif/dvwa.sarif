@@ -11,6 +11,681 @@
       },
       "results": [
         {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/api/index.php"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3250b5d3760c6cc7",
+            "location_fingerprint": "20c093ac45c5e998",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/setup.php"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "23ca543819b5e95b",
+            "location_fingerprint": "f1c09cdf7d420995",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/setup.php"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cef51240c72b6651",
+            "location_fingerprint": "dff14d841bfb4993",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/setup.php"
+                },
+                "region": {
+                  "startLine": 73
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ca98cb08e593f9bd",
+            "location_fingerprint": "d11dc5116a3f00b3",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP004",
+          "level": "error",
+          "message": {
+            "text": "Use of exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/api/src/HealthController.php"
+                },
+                "region": {
+                  "startLine": 88
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ad80e718f2c5a0e2",
+            "location_fingerprint": "e6687359fdbef497",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
+                },
+                "region": {
+                  "startLine": 43
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f37b528ec91ffd40",
+            "location_fingerprint": "f419fa33e0665d73",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
+                },
+                "region": {
+                  "startLine": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d2d6d50df5613eca",
+            "location_fingerprint": "290d96009aeff615",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ac54b9d967feef41",
+            "location_fingerprint": "0c0abdc3e0ed1f6a",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
+                },
+                "region": {
+                  "startLine": 49
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2d08e1e0ecfed9ec",
+            "location_fingerprint": "dd0e2c62e773d652",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/csp/source/high.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d14b3d6108eb0792",
+            "location_fingerprint": "f899d91adbf9cfeb",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/csp/source/impossible.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "494cf0f04f528a99",
+            "location_fingerprint": "67392f8d7dd99898",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/low.php"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "19de8e2ad0c7e240",
+            "location_fingerprint": "3131f75cd5cd600b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/low.php"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "986118b77fc67efb",
+            "location_fingerprint": "21d87f0216727319",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/high.php"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d1cce3f5adf3aaee",
+            "location_fingerprint": "1179ebc6b71a83ff",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/high.php"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "67e62d73c6cb97a8",
+            "location_fingerprint": "66bba58667929617",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/medium.php"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f6160535dc9b59f0",
+            "location_fingerprint": "46d32e8a57b110c6",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/medium.php"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2c30a973294cc14f",
+            "location_fingerprint": "9633c7868d1d179a",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "142fcc87321666f5",
+            "location_fingerprint": "f0b1f644fbe070df",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d980cc248994aa83",
+            "location_fingerprint": "5748872c0847ec13",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72ad1d44d2b4f2ad",
+            "location_fingerprint": "becdeaf2aed30979",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PHP001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/view_help.php"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "087975116e259f4c",
+            "location_fingerprint": "c1deea94cb0ec1bb",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PHP001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/view_help.php"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e1dd5aeda259ef9f",
+            "location_fingerprint": "feb2d791ed39abd3",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high_unobfuscated.js"
+                },
+                "region": {
+                  "startLine": 83
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bf08edef54672cc2",
+            "location_fingerprint": "769eb95e591462ab",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high_unobfuscated.js"
+                },
+                "region": {
+                  "startLine": 84
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a0fa8b7300d29a24",
+            "location_fingerprint": "3d3fe2fd7a743e1f",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS008",
+          "level": "warning",
+          "message": {
+            "text": "new Buffer() — deprecated (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high_unobfuscated.js"
+                },
+                "region": {
+                  "startLine": 98
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f54fd377b9b3bb67",
+            "location_fingerprint": "be202a4efd9ba2ce",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-908"
+          }
+        },
+        {
           "ruleId": "DOCKER005",
           "level": "note",
           "message": {
@@ -144,6 +819,59 @@
           }
         },
         {
+          "ruleId": "PHP009",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via mysqli_query with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dvwa/includes/dvwaPage.inc.php"
+                },
+                "region": {
+                  "startLine": 571
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "079872af8415cae0",
+            "location_fingerprint": "23f662e8a769f41d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "dvwa/includes/dvwaPage.inc.php"
+                },
+                "region": {
+                  "startLine": 651
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2d70af62680f25fd",
+            "location_fingerprint": "72c42b068bb0f88e",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
           "ruleId": "PHP004",
           "level": "warning",
           "message": {
@@ -194,6 +922,32 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/api/index.php"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a135ac73d7b5ca4d",
+            "location_fingerprint": "78d2b5780faf9e3e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
           }
         },
         {
@@ -284,85 +1038,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/api/index.php"
-                },
-                "region": {
-                  "startLine": 33
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a135ac73d7b5ca4d",
-            "location_fingerprint": "78d2b5780faf9e3e",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "PHP009",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via mysqli_query with variable"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "dvwa/includes/dvwaPage.inc.php"
-                },
-                "region": {
-                  "startLine": 571
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "079872af8415cae0",
-            "location_fingerprint": "23f662e8a769f41d",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP004",
-          "level": "warning",
-          "message": {
-            "text": "PHP md5/sha1 for passwords"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "dvwa/includes/dvwaPage.inc.php"
-                },
-                "region": {
-                  "startLine": 651
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "2d70af62680f25fd",
-            "location_fingerprint": "72c42b068bb0f88e",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "PHP002",
-          "level": "error",
-          "message": {
-            "text": "PHP exec/system call"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "vulnerabilities/api/src/HealthController.php"
                 },
                 "region": {
@@ -377,60 +1052,6 @@
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "PHP011",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via string concatenation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/authbypass/change_user_details.php"
-                },
-                "region": {
-                  "startLine": 47
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f6ed60719cce5993",
-            "location_fingerprint": "e58a33e7e244a492",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP016",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via variable interpolation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/authbypass/change_user_details.php"
-                },
-                "region": {
-                  "startLine": 47
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d54bb5134961a591",
-            "location_fingerprint": "3b85dc497f068fad",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
           }
         },
         {
@@ -486,56 +1107,29 @@
           }
         },
         {
-          "ruleId": "PHP014",
+          "ruleId": "PHP011",
           "level": "error",
           "message": {
-            "text": "PHP CSRF via GET request with state change"
+            "text": "PHP SQL injection via string concatenation in query"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/bac/source/medium.php"
+                  "uri": "vulnerabilities/authbypass/change_user_details.php"
                 },
                 "region": {
-                  "startLine": 13
+                  "startLine": 47
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "307b70201264b54f",
-            "location_fingerprint": "b8b48def971b79fa",
+            "semantic_fingerprint": "f6ed60719cce5993",
+            "location_fingerprint": "e58a33e7e244a492",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium",
-            "cwe_id": "CWE-352"
-          }
-        },
-        {
-          "ruleId": "PHP016",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via variable interpolation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/bac/source/medium.php"
-                },
-                "region": {
-                  "startLine": 21
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f3ab114ef038b5db",
-            "location_fingerprint": "f22cfa7bf6fc4754",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
             "cwe_id": "CWE-89"
           }
         },
@@ -549,17 +1143,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/bac/source/medium.php"
+                  "uri": "vulnerabilities/authbypass/change_user_details.php"
                 },
                 "region": {
-                  "startLine": 28
+                  "startLine": 47
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "f2013787f95bcd02",
-            "location_fingerprint": "7442e5707be01a97",
+            "semantic_fingerprint": "d54bb5134961a591",
+            "location_fingerprint": "3b85dc497f068fad",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -675,6 +1269,193 @@
           }
         },
         {
+          "ruleId": "PHP014",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF via GET request with state change"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/bac/source/medium.php"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "307b70201264b54f",
+            "location_fingerprint": "b8b48def971b79fa",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/bac/source/medium.php"
+                },
+                "region": {
+                  "startLine": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f3ab114ef038b5db",
+            "location_fingerprint": "f22cfa7bf6fc4754",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/bac/source/medium.php"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f2013787f95bcd02",
+            "location_fingerprint": "7442e5707be01a97",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP015",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF: password change via GET without token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/brute/source/high.php"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3c28ab9570398a7d",
+            "location_fingerprint": "6dc2ee5129011b4f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/brute/source/high.php"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "924c8ece56c5327b",
+            "location_fingerprint": "e060ee31d0400442",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/brute/source/high.php"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7dc50a7099775cd9",
+            "location_fingerprint": "c792f342cd0cf331",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/brute/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1a71c4228e6df579",
+            "location_fingerprint": "0cabfb1b902a27f5",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
           "ruleId": "PHP015",
           "level": "error",
           "message": {
@@ -764,113 +1545,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/brute/source/high.php"
-                },
-                "region": {
-                  "startLine": 13
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "3c28ab9570398a7d",
-            "location_fingerprint": "6dc2ee5129011b4f",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-352"
-          }
-        },
-        {
-          "ruleId": "PHP004",
-          "level": "warning",
-          "message": {
-            "text": "PHP md5/sha1 for passwords"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/brute/source/high.php"
-                },
-                "region": {
-                  "startLine": 16
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "924c8ece56c5327b",
-            "location_fingerprint": "e060ee31d0400442",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "PHP016",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via variable interpolation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/brute/source/high.php"
-                },
-                "region": {
-                  "startLine": 19
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7dc50a7099775cd9",
-            "location_fingerprint": "c792f342cd0cf331",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP014",
-          "level": "error",
-          "message": {
-            "text": "PHP CSRF via GET request with state change"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/bac/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 14
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "db56fb3ff3966783",
-            "location_fingerprint": "966ee0701d594eba",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-352"
-          }
-        },
-        {
-          "ruleId": "PHP015",
-          "level": "error",
-          "message": {
-            "text": "PHP CSRF: password change via GET without token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "vulnerabilities/brute/source/medium.php"
                 },
                 "region": {
@@ -939,6 +1613,33 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP014",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF via GET request with state change"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/bac/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "db56fb3ff3966783",
+            "location_fingerprint": "966ee0701d594eba",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-352"
           }
         },
         {
@@ -1109,86 +1810,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/captcha/source/low.php"
-                },
-                "region": {
-                  "startLine": 57
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "910ce7af703fa832",
-            "location_fingerprint": "9ab3767b0e724f68",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "PHP016",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via variable interpolation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/captcha/source/low.php"
-                },
-                "region": {
-                  "startLine": 60
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "46f166a31b4b32ff",
-            "location_fingerprint": "98f61509b1297968",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP016",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via variable interpolation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/captcha/source/low.php"
-                },
-                "region": {
-                  "startLine": 61
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4562032fee4e778e",
-            "location_fingerprint": "208d5ebe02138047",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP004",
-          "level": "warning",
-          "message": {
-            "text": "PHP md5/sha1 for passwords"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "vulnerabilities/captcha/source/medium.php"
                 },
                 "region": {
@@ -1269,20 +1890,74 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/brute/source/impossible.php"
+                  "uri": "vulnerabilities/captcha/source/low.php"
                 },
                 "region": {
-                  "startLine": 16
+                  "startLine": 57
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "1a71c4228e6df579",
-            "location_fingerprint": "0cabfb1b902a27f5",
+            "semantic_fingerprint": "910ce7af703fa832",
+            "location_fingerprint": "9ab3767b0e724f68",
             "analyzer": "patterns-embedded",
             "severity": "medium",
             "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/captcha/source/low.php"
+                },
+                "region": {
+                  "startLine": 60
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46f166a31b4b32ff",
+            "location_fingerprint": "98f61509b1297968",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/captcha/source/low.php"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4562032fee4e778e",
+            "location_fingerprint": "208d5ebe02138047",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
           }
         },
         {
@@ -1363,139 +2038,6 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP015",
-          "level": "error",
-          "message": {
-            "text": "PHP CSRF: password change via GET without token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/csrf/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 8
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "670394f5a8cce7c9",
-            "location_fingerprint": "2778d8770c1bf66e",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-352"
-          }
-        },
-        {
-          "ruleId": "PHP015",
-          "level": "error",
-          "message": {
-            "text": "PHP CSRF: password change via GET without token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/csrf/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fc3f9c7b01b95324",
-            "location_fingerprint": "015ccdfdcfeb8a4a",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-352"
-          }
-        },
-        {
-          "ruleId": "PHP015",
-          "level": "error",
-          "message": {
-            "text": "PHP CSRF: password change via GET without token"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/csrf/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 10
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7ae114c4ef755e13",
-            "location_fingerprint": "c5c9c8ea74d457e2",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-352"
-          }
-        },
-        {
-          "ruleId": "PHP004",
-          "level": "warning",
-          "message": {
-            "text": "PHP md5/sha1 for passwords"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/csrf/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 15
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fc7c4c6e09e3a15e",
-            "location_fingerprint": "40f89b108b03b074",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "PHP004",
-          "level": "warning",
-          "message": {
-            "text": "PHP md5/sha1 for passwords"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/csrf/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 29
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "78c72f3fa0a9a56b",
-            "location_fingerprint": "6b2ea9b4aa33d051",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "high"
           }
         },
         {
@@ -1821,6 +2363,139 @@
           }
         },
         {
+          "ruleId": "PHP015",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF: password change via GET without token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "670394f5a8cce7c9",
+            "location_fingerprint": "2778d8770c1bf66e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP015",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF: password change via GET without token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fc3f9c7b01b95324",
+            "location_fingerprint": "015ccdfdcfeb8a4a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP015",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF: password change via GET without token"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ae114c4ef755e13",
+            "location_fingerprint": "c5c9c8ea74d457e2",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fc7c4c6e09e3a15e",
+            "location_fingerprint": "40f89b108b03b074",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/source/impossible.php"
+                },
+                "region": {
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "78c72f3fa0a9a56b",
+            "location_fingerprint": "6b2ea9b4aa33d051",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
           "ruleId": "PHP004",
           "level": "warning",
           "message": {
@@ -1871,58 +2546,6 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP002",
-          "level": "error",
-          "message": {
-            "text": "PHP exec/system call"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/exec/source/high.php"
-                },
-                "region": {
-                  "startLine": 26
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "5073a4b9120b097f",
-            "location_fingerprint": "ea14bf6b68d1c5cf",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "PHP002",
-          "level": "error",
-          "message": {
-            "text": "PHP exec/system call"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/exec/source/high.php"
-                },
-                "region": {
-                  "startLine": 30
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6e416051e38e1ff1",
-            "location_fingerprint": "721f3fef40eec9db",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
           }
         },
         {
@@ -2013,58 +2636,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/exec/source/medium.php"
-                },
-                "region": {
-                  "startLine": 19
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "916b4c64f44bb32c",
-            "location_fingerprint": "af5ca91b5ac801ec",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "PHP002",
-          "level": "error",
-          "message": {
-            "text": "PHP exec/system call"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/exec/source/medium.php"
-                },
-                "region": {
-                  "startLine": 23
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "9ce096d244ae5dcd",
-            "location_fingerprint": "594561bc8652ace0",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "PHP002",
-          "level": "error",
-          "message": {
-            "text": "PHP exec/system call"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "vulnerabilities/exec/source/impossible.php"
                 },
                 "region": {
@@ -2102,6 +2673,110 @@
           "properties": {
             "semantic_fingerprint": "db1a3a9b7519d9db",
             "location_fingerprint": "7b8fc48d2e2c8f15",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/exec/source/high.php"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5073a4b9120b097f",
+            "location_fingerprint": "ea14bf6b68d1c5cf",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/exec/source/high.php"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6e416051e38e1ff1",
+            "location_fingerprint": "721f3fef40eec9db",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/exec/source/medium.php"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "916b4c64f44bb32c",
+            "location_fingerprint": "af5ca91b5ac801ec",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/exec/source/medium.php"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ce096d244ae5dcd",
+            "location_fingerprint": "594561bc8652ace0",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -2214,6 +2889,33 @@
           }
         },
         {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/javascript/source/high.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d704fef319e10c61",
+            "location_fingerprint": "69e31bc570f2e224",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
           "ruleId": "PHP004",
           "level": "warning",
           "message": {
@@ -2294,6 +2996,32 @@
           }
         },
         {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli/help/help.php"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4cc8f9e3ddeaf990",
+            "location_fingerprint": "8a577437f434483c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "PHP016",
           "level": "error",
           "message": {
@@ -2345,32 +3073,6 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP002",
-          "level": "error",
-          "message": {
-            "text": "PHP exec/system call"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/sqli/help/help.php"
-                },
-                "region": {
-                  "startLine": 11
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4cc8f9e3ddeaf990",
-            "location_fingerprint": "8a577437f434483c",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
           }
         },
         {
@@ -2428,30 +3130,57 @@
           }
         },
         {
-          "ruleId": "JS001",
+          "ruleId": "PHP016",
           "level": "error",
           "message": {
-            "text": "Use of eval()"
+            "text": "PHP SQL injection via variable interpolation in query"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/javascript/source/high.js"
+                  "uri": "vulnerabilities/sqli_blind/source/high.php"
                 },
                 "region": {
-                  "startLine": 1
+                  "startLine": 11
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "d704fef319e10c61",
-            "location_fingerprint": "69e31bc570f2e224",
+            "semantic_fingerprint": "63cb2a8fafa0a349",
+            "location_fingerprint": "6b6f08e705be9767",
             "analyzer": "patterns-embedded",
             "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-94"
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli_blind/source/high.php"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "63cb2a8fafa0a349",
+            "location_fingerprint": "0fe9f7b5dd0b4a32",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
           }
         },
         {
@@ -2556,60 +3285,6 @@
           "properties": {
             "semantic_fingerprint": "2ae443ae4cb145bd",
             "location_fingerprint": "a67c6c1b9c0c817e",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP016",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via variable interpolation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/sqli_blind/source/high.php"
-                },
-                "region": {
-                  "startLine": 11
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "63cb2a8fafa0a349",
-            "location_fingerprint": "6b6f08e705be9767",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "PHP016",
-          "level": "error",
-          "message": {
-            "text": "PHP SQL injection via variable interpolation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "vulnerabilities/sqli_blind/source/high.php"
-                },
-                "region": {
-                  "startLine": 33
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "63cb2a8fafa0a349",
-            "location_fingerprint": "0fe9f7b5dd0b4a32",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -2889,17 +3564,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/captcha/source/low.php"
+                  "uri": "vulnerabilities/captcha/source/medium.php"
                 },
                 "region": {
-                  "startLine": 60
+                  "startLine": 68
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "5bb9ba8e1283098d",
-            "location_fingerprint": "13c9d3233a9a7546",
+            "semantic_fingerprint": "c68112969b43890f",
+            "location_fingerprint": "2d9bd7990cb8dc06",
             "analyzer": "secrets-embedded",
             "severity": "medium",
             "confidence": "medium"
@@ -2915,17 +3590,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "vulnerabilities/captcha/source/medium.php"
+                  "uri": "vulnerabilities/captcha/source/low.php"
                 },
                 "region": {
-                  "startLine": 68
+                  "startLine": 60
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "c68112969b43890f",
-            "location_fingerprint": "2d9bd7990cb8dc06",
+            "semantic_fingerprint": "5bb9ba8e1283098d",
+            "location_fingerprint": "13c9d3233a9a7546",
             "analyzer": "secrets-embedded",
             "severity": "medium",
             "confidence": "medium"
@@ -3008,689 +3683,14 @@
             "severity": "medium",
             "confidence": "medium"
           }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/api/index.php"
-                },
-                "region": {
-                  "startLine": 33
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "3250b5d3760c6cc7",
-            "location_fingerprint": "20c093ac45c5e998",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/setup.php"
-                },
-                "region": {
-                  "startLine": 58
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "23ca543819b5e95b",
-            "location_fingerprint": "f1c09cdf7d420995",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/setup.php"
-                },
-                "region": {
-                  "startLine": 61
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "cef51240c72b6651",
-            "location_fingerprint": "dff14d841bfb4993",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/setup.php"
-                },
-                "region": {
-                  "startLine": 73
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ca98cb08e593f9bd",
-            "location_fingerprint": "d11dc5116a3f00b3",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP004",
-          "level": "error",
-          "message": {
-            "text": "Use of exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/api/src/HealthController.php"
-                },
-                "region": {
-                  "startLine": 88
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ad80e718f2c5a0e2",
-            "location_fingerprint": "e6687359fdbef497",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
-                },
-                "region": {
-                  "startLine": 43
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f37b528ec91ffd40",
-            "location_fingerprint": "f419fa33e0665d73",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
-                },
-                "region": {
-                  "startLine": 45
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d2d6d50df5613eca",
-            "location_fingerprint": "290d96009aeff615",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
-                },
-                "region": {
-                  "startLine": 47
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ac54b9d967feef41",
-            "location_fingerprint": "0c0abdc3e0ed1f6a",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/authbypass/authbypass.js"
-                },
-                "region": {
-                  "startLine": 49
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "2d08e1e0ecfed9ec",
-            "location_fingerprint": "dd0e2c62e773d652",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/csp/source/high.js"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d14b3d6108eb0792",
-            "location_fingerprint": "f899d91adbf9cfeb",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/csp/source/impossible.js"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "494cf0f04f528a99",
-            "location_fingerprint": "67392f8d7dd99898",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/high.php"
-                },
-                "region": {
-                  "startLine": 26
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d1cce3f5adf3aaee",
-            "location_fingerprint": "1179ebc6b71a83ff",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/high.php"
-                },
-                "region": {
-                  "startLine": 30
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "67e62d73c6cb97a8",
-            "location_fingerprint": "66bba58667929617",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/low.php"
-                },
-                "region": {
-                  "startLine": 10
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "19de8e2ad0c7e240",
-            "location_fingerprint": "3131f75cd5cd600b",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/low.php"
-                },
-                "region": {
-                  "startLine": 14
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "986118b77fc67efb",
-            "location_fingerprint": "21d87f0216727319",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 22
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "142fcc87321666f5",
-            "location_fingerprint": "f0b1f644fbe070df",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/impossible.php"
-                },
-                "region": {
-                  "startLine": 26
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d980cc248994aa83",
-            "location_fingerprint": "5748872c0847ec13",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/medium.php"
-                },
-                "region": {
-                  "startLine": 19
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f6160535dc9b59f0",
-            "location_fingerprint": "46d32e8a57b110c6",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP005",
-          "level": "error",
-          "message": {
-            "text": "Use of shell_exec() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/exec/source/medium.php"
-                },
-                "region": {
-                  "startLine": 23
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "2c30a973294cc14f",
-            "location_fingerprint": "9633c7868d1d179a",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-PHP001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/view_help.php"
-                },
-                "region": {
-                  "startLine": 20
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "087975116e259f4c",
-            "location_fingerprint": "c1deea94cb0ec1bb",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-PHP001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/view_help.php"
-                },
-                "region": {
-                  "startLine": 22
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e1dd5aeda259ef9f",
-            "location_fingerprint": "feb2d791ed39abd3",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-JS001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high.js"
-                },
-                "region": {
-                  "startLine": 1
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "72ad1d44d2b4f2ad",
-            "location_fingerprint": "becdeaf2aed30979",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-JS001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high_unobfuscated.js"
-                },
-                "region": {
-                  "startLine": 83
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "bf08edef54672cc2",
-            "location_fingerprint": "769eb95e591462ab",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-JS001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high_unobfuscated.js"
-                },
-                "region": {
-                  "startLine": 84
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a0fa8b7300d29a24",
-            "location_fingerprint": "3d3fe2fd7a743e1f",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-JS008",
-          "level": "warning",
-          "message": {
-            "text": "new Buffer() — deprecated (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/dvwa/vulnerabilities/javascript/source/high_unobfuscated.js"
-                },
-                "region": {
-                  "startLine": 98
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f54fd377b9b3bb67",
-            "location_fingerprint": "be202a4efd9ba2ce",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "high",
-            "cwe_id": "CWE-908"
-          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T21:38:05Z",
-          "endTimeUtc": "2026-06-26T21:38:11Z",
+          "startTimeUtc": "2026-06-26T22:07:21Z",
+          "endTimeUtc": "2026-06-26T22:07:22Z",
           "properties": {
-            "scan_id": "20260626213811-@5b",
+            "scan_id": "20260626220722-XGV",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"
