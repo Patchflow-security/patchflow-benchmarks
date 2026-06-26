@@ -4,15 +4,15 @@
   "patchflow_version": "0.1.0",
   "repos_scanned": 6,
   "total_loc": 270352,
-  "total_findings": 549,
+  "total_findings": 876,
   "confirmed_true_positives": 0,
   "false_positives": 0,
-  "unknown_unreviewed": 549,
-  "avg_scan_time": 7196331812,
+  "unknown_unreviewed": 876,
+  "avg_scan_time": 13780530680,
   "cache_warm_speedup_pct": 0,
   "sarif_valid_count": 6,
   "sarif_total_count": 6,
-  "avg_recall": 0.3055555555555555,
+  "avg_recall": 0.5833333333333334,
   "per_repo": [
     {
       "repo_name": "juice-shop",
@@ -20,38 +20,39 @@
       "language": "javascript",
       "loc": 121638,
       "files_scanned": 845,
-      "scan_duration": 8939096041,
-      "cold_duration": 8939096041,
-      "warm_duration": 8939096041,
+      "scan_duration": 9593141292,
+      "cold_duration": 9593141292,
+      "warm_duration": 9593141292,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 110,
+      "total_findings": 171,
       "by_severity": {
-        "high": 17,
-        "medium": 93
+        "high": 44,
+        "low": 1,
+        "medium": 126
       },
       "by_confidence": {
-        "high": 87,
-        "medium": 23
+        "high": 103,
+        "medium": 68
       },
       "by_type": {
-        "sast": 42,
+        "sast": 103,
         "sca": 68
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 3664,
-      "recall": 0.25,
+      "memory_mb": 2947,
+      "recall": 0.5,
       "expected_detected": [
-        "CWE-79"
+        "CWE-79",
+        "CWE-89"
       ],
       "expected_missed": [
-        "CWE-89",
         "CWE-79-XSS",
         "CWE-522"
       ]
@@ -62,33 +63,34 @@
       "language": "java",
       "loc": 90541,
       "files_scanned": 585,
-      "scan_duration": 10242225125,
-      "cold_duration": 10242225125,
-      "warm_duration": 10242225125,
+      "scan_duration": 14896948958,
+      "cold_duration": 14896948958,
+      "warm_duration": 14896948958,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 160,
+      "total_findings": 222,
       "by_severity": {
-        "high": 48,
+        "high": 85,
         "low": 10,
-        "medium": 102
+        "medium": 127
       },
       "by_confidence": {
-        "high": 145,
-        "medium": 15
+        "high": 155,
+        "low": 3,
+        "medium": 64
       },
       "by_type": {
-        "sast": 64,
+        "sast": 126,
         "sca": 96
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 4143,
+      "memory_mb": 3606,
       "recall": 0.5,
       "expected_detected": [
         "CWE-79",
@@ -105,32 +107,38 @@
       "language": "javascript",
       "loc": 33037,
       "files_scanned": 82,
-      "scan_duration": 1443629375,
-      "cold_duration": 1443629375,
-      "warm_duration": 1443629375,
+      "scan_duration": 11919880167,
+      "cold_duration": 11919880167,
+      "warm_duration": 11919880167,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 16,
+      "total_findings": 51,
       "by_severity": {
-        "medium": 16
+        "high": 18,
+        "medium": 33
       },
       "by_confidence": {
-        "high": 16
+        "high": 29,
+        "medium": 22
       },
       "by_type": {
+        "sast": 35,
         "sca": 16
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 34,
-      "expected_missed": [
+      "memory_mb": 886,
+      "recall": 0.6666666666666666,
+      "expected_detected": [
         "CWE-89",
-        "CWE-79",
+        "CWE-79"
+      ],
+      "expected_missed": [
         "CWE-611"
       ]
     },
@@ -140,32 +148,33 @@
       "language": "ruby",
       "loc": 11878,
       "files_scanned": 166,
-      "scan_duration": 18653604000,
-      "cold_duration": 18653604000,
-      "warm_duration": 18653604000,
+      "scan_duration": 36194068917,
+      "cold_duration": 36194068917,
+      "warm_duration": 36194068917,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 123,
+      "total_findings": 161,
       "by_severity": {
-        "high": 13,
-        "medium": 110
+        "high": 26,
+        "low": 8,
+        "medium": 127
       },
       "by_confidence": {
-        "high": 122,
-        "medium": 1
+        "high": 126,
+        "medium": 35
       },
       "by_type": {
-        "sast": 14,
+        "sast": 52,
         "sca": 109
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 1245,
+      "memory_mb": 1063,
       "recall": 0.3333333333333333,
       "expected_detected": [
         "CWE-79"
@@ -181,34 +190,35 @@
       "language": "php",
       "loc": 12514,
       "files_scanned": 200,
-      "scan_duration": 1919711792,
-      "cold_duration": 1919711792,
-      "warm_duration": 1919711792,
+      "scan_duration": 6472352667,
+      "cold_duration": 6472352667,
+      "warm_duration": 6472352667,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast"
       ],
-      "total_findings": 25,
+      "total_findings": 138,
       "by_severity": {
-        "high": 24,
-        "medium": 1
+        "high": 102,
+        "low": 3,
+        "medium": 33
       },
       "by_confidence": {
-        "high": 25
+        "high": 99,
+        "low": 1,
+        "medium": 38
       },
       "by_type": {
-        "sast": 25
+        "sast": 138
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 928,
-      "recall": 0.25,
+      "memory_mb": 1024,
+      "recall": 1,
       "expected_detected": [
-        "CWE-79"
-      ],
-      "expected_missed": [
+        "CWE-79",
         "CWE-89",
         "CWE-22",
         "CWE-352"
@@ -220,33 +230,33 @@
       "language": "python",
       "loc": 744,
       "files_scanned": 12,
-      "scan_duration": 1979724542,
-      "cold_duration": 1979724542,
-      "warm_duration": 1979724542,
+      "scan_duration": 3606792084,
+      "cold_duration": 3606792084,
+      "warm_duration": 3606792084,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 115,
+      "total_findings": 133,
       "by_severity": {
-        "high": 2,
+        "high": 10,
         "low": 2,
-        "medium": 111
+        "medium": 121
       },
       "by_confidence": {
-        "high": 112,
-        "medium": 3
+        "high": 116,
+        "medium": 17
       },
       "by_type": {
-        "sast": 5,
+        "sast": 23,
         "sca": 110
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 142,
+      "memory_mb": 128,
       "recall": 0.5,
       "expected_detected": [
         "CWE-89"

@@ -2871,6 +2871,479 @@
           }
         },
         {
+          "ruleId": "PY028",
+          "level": "error",
+          "message": {
+            "text": "Django SECRET_KEY hardcoded"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "33f21e9408b0316f",
+            "location_fingerprint": "86eb6ca74926819d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY012",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded password"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "220fe1cbf64e4558",
+            "location_fingerprint": "d95031f62440496e",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY013",
+          "level": "error",
+          "message": {
+            "text": "SSL verification disabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 97
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "641926246a39a55f",
+            "location_fingerprint": "0b6b56fb4fdc6e51",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY009",
+          "level": "warning",
+          "message": {
+            "text": "Use of MD5 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 141
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e5947012f2f8b234",
+            "location_fingerprint": "43eb3e457771538d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 295
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "274fcd3bfa0d9a8f",
+            "location_fingerprint": "9706b0c6016ab14f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 319
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "274fcd3bfa0d9a8f",
+            "location_fingerprint": "7b6adc7da9834512",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY006",
+          "level": "error",
+          "message": {
+            "text": "Use of yaml.load() without SafeLoader"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 329
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "875e0ef119ab1ad2",
+            "location_fingerprint": "5ee8c9e1a0d7113b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "309e60e3f9acdc56",
+            "location_fingerprint": "83fdc2473ed4473b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 24
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3e246f35990aa613",
+            "location_fingerprint": "be6054d31fb3b547",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f9222e6e86b3f59",
+            "location_fingerprint": "b835f2127332ccc9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ca588189cce1a6f3",
+            "location_fingerprint": "57696adceb6eefa6",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "350031f5d5c83c08",
+            "location_fingerprint": "e87f0fb408303a15",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "110fe175efdc7b90",
+            "location_fingerprint": "3ed762f5b19b9e77",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e494348c1cee2a0c",
+            "location_fingerprint": "60636df1a7880f17",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "136840489699fd97",
+            "location_fingerprint": "394f4f7ba645d24b",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 119
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f1f27221424b8fc1",
+            "location_fingerprint": "9d5cf8a731a1e948",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 155
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "03087e975015b19d",
+            "location_fingerprint": "ed53f501ad095ed4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58773bc2617c08c9",
+            "location_fingerprint": "e33537904cc9ddba",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "TS-PY007",
           "level": "warning",
           "message": {
@@ -3009,10 +3482,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T20:42:30Z",
-          "endTimeUtc": "2026-06-26T20:42:32Z",
+          "startTimeUtc": "2026-06-26T21:38:16Z",
+          "endTimeUtc": "2026-06-26T21:38:19Z",
           "properties": {
-            "scan_id": "20260626204232-8Xg",
+            "scan_id": "20260626213819-026",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"
