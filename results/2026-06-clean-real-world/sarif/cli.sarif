@@ -11743,10 +11743,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:03:32Z",
-          "endTimeUtc": "2026-06-26T23:03:50Z",
+          "startTimeUtc": "2026-06-26T23:51:49Z",
+          "endTimeUtc": "2026-06-26T23:52:06Z",
           "properties": {
-            "scan_id": "20260626230350-8\u003eW",
+            "scan_id": "20260626235206-8JD",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

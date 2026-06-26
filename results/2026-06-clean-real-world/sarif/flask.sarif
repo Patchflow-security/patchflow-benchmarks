@@ -375,26 +375,26 @@
           }
         },
         {
-          "ruleId": "PY019",
+          "ruleId": "PY002",
           "level": "error",
           "message": {
-            "text": "Path traversal via open() with user input"
+            "text": "Use of exec() with potential user input"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "src/flask/app.py"
+                  "uri": "src/flask/config.py"
                 },
                 "region": {
-                  "startLine": 645
+                  "startLine": 189
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "b7165f812c93f83f",
-            "location_fingerprint": "c007db83cc88b92e",
+            "semantic_fingerprint": "c5cf654ae89d8625",
+            "location_fingerprint": "06e34aa5bcdee4ca",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -427,32 +427,6 @@
           }
         },
         {
-          "ruleId": "PY002",
-          "level": "error",
-          "message": {
-            "text": "Use of exec() with potential user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/flask/config.py"
-                },
-                "region": {
-                  "startLine": 189
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c5cf654ae89d8625",
-            "location_fingerprint": "06e34aa5bcdee4ca",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "PY019",
           "level": "error",
           "message": {
@@ -479,57 +453,29 @@
           }
         },
         {
-          "ruleId": "TS-PY001",
+          "ruleId": "PY019",
           "level": "error",
           "message": {
-            "text": "Use of eval() (AST-confirmed)"
+            "text": "Path traversal via open() with user input"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py"
+                  "uri": "src/flask/app.py"
                 },
                 "region": {
-                  "startLine": 964
+                  "startLine": 645
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "80dfafbe1daad0fb",
-            "location_fingerprint": "2cc10a44a7dcaa5c",
-            "analyzer": "treesitter-ast",
+            "semantic_fingerprint": "b7165f812c93f83f",
+            "location_fingerprint": "c007db83cc88b92e",
+            "analyzer": "patterns-embedded",
             "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-PY019",
-          "level": "warning",
-          "message": {
-            "text": "compile() — code compilation (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py"
-                },
-                "region": {
-                  "startLine": 964
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "741d8fee03118bfd",
-            "location_fingerprint": "6e12d3d3cfde01de",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-95"
+            "confidence": "medium"
           }
         },
         {
@@ -580,6 +526,60 @@
           "properties": {
             "semantic_fingerprint": "6a5d0c2769b9c0f1",
             "location_fingerprint": "62dca41d1e9c4950",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py"
+                },
+                "region": {
+                  "startLine": 964
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "80dfafbe1daad0fb",
+            "location_fingerprint": "2cc10a44a7dcaa5c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY019",
+          "level": "warning",
+          "message": {
+            "text": "compile() — code compilation (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py"
+                },
+                "region": {
+                  "startLine": 964
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "741d8fee03118bfd",
+            "location_fingerprint": "6e12d3d3cfde01de",
             "analyzer": "treesitter-ast",
             "severity": "medium",
             "confidence": "medium",
@@ -645,10 +645,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:04:46Z",
-          "endTimeUtc": "2026-06-26T23:05:36Z",
+          "startTimeUtc": "2026-06-26T23:52:24Z",
+          "endTimeUtc": "2026-06-26T23:52:25Z",
           "properties": {
-            "scan_id": "20260626230536-@:]",
+            "scan_id": "20260626235225-80d",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

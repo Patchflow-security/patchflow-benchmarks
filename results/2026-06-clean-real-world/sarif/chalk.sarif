@@ -12,10 +12,10 @@
       "results": null,
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:06:17Z",
-          "endTimeUtc": "2026-06-26T23:06:18Z",
+          "startTimeUtc": "2026-06-26T23:53:09Z",
+          "endTimeUtc": "2026-06-26T23:53:10Z",
           "properties": {
-            "scan_id": "20260626230618-0ZN",
+            "scan_id": "20260626235310-PHa",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

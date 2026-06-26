@@ -411,17 +411,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/yaml_docs.go"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/md_docs.go"
                 },
                 "region": {
-                  "startLine": 72
+                  "startLine": 145
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "eea340e4ccf8195c",
-            "location_fingerprint": "41c3c32b29463fab",
+            "semantic_fingerprint": "f7de6ad26e58b1e3",
+            "location_fingerprint": "51d85a3bb8c2197b",
             "analyzer": "taint-ssa",
             "severity": "high",
             "confidence": "medium",
@@ -492,17 +492,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/md_docs.go"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/yaml_docs.go"
                 },
                 "region": {
-                  "startLine": 145
+                  "startLine": 72
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "f7de6ad26e58b1e3",
-            "location_fingerprint": "51d85a3bb8c2197b",
+            "semantic_fingerprint": "eea340e4ccf8195c",
+            "location_fingerprint": "41c3c32b29463fab",
             "analyzer": "taint-ssa",
             "severity": "high",
             "confidence": "medium",
@@ -850,10 +850,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:03:14Z",
-          "endTimeUtc": "2026-06-26T23:03:19Z",
+          "startTimeUtc": "2026-06-26T23:51:41Z",
+          "endTimeUtc": "2026-06-26T23:51:43Z",
           "properties": {
-            "scan_id": "20260626230319-@OH",
+            "scan_id": "20260626235143-HMJ",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

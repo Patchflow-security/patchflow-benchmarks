@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626231027-`R@",
+    "scan_id": "20260626235647-XY4",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/urllib3-old",
     "branch": "HEAD",
     "commit_sha": "a6ec68a5c5c5743c59fe5c62c635c929586c429b",
     "base_branch": "",
-    "started_at": "2026-06-27T00:10:25.610796+01:00",
-    "completed_at": "2026-06-27T00:10:27.261326+01:00",
+    "started_at": "2026-06-27T00:56:45.63932+01:00",
+    "completed_at": "2026-06-27T00:56:47.203273+01:00",
     "findings": [
       {
         "id": "sca-PyPI-requests-GHSA-652x-xj99-gmcc",
@@ -30,7 +30,7 @@
         ],
         "semantic_fingerprint": "f07710205479265e",
         "location_fingerprint": "3b902c40da0f417d",
-        "detected_at": "2026-06-27T00:10:27.192281+01:00"
+        "detected_at": "2026-06-27T00:56:47.122591+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-9hjg-9r4m-mvj7",
@@ -54,7 +54,7 @@
         ],
         "semantic_fingerprint": "9a36b139b0abb1fd",
         "location_fingerprint": "de5d9dd75c1cc04b",
-        "detected_at": "2026-06-27T00:10:27.192291+01:00"
+        "detected_at": "2026-06-27T00:56:47.122622+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-9wx4-h78v-vm56",
@@ -78,7 +78,7 @@
         ],
         "semantic_fingerprint": "756761534b4b3f39",
         "location_fingerprint": "3653f21b9e128b44",
-        "detected_at": "2026-06-27T00:10:27.192299+01:00"
+        "detected_at": "2026-06-27T00:56:47.12263+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-cfj3-7x9c-4p3h",
@@ -102,7 +102,7 @@
         ],
         "semantic_fingerprint": "8c2f45f1de77077e",
         "location_fingerprint": "fef6ea21d79364a4",
-        "detected_at": "2026-06-27T00:10:27.192314+01:00"
+        "detected_at": "2026-06-27T00:56:47.122648+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-gc5v-m9x4-r6x2",
@@ -126,7 +126,7 @@
         ],
         "semantic_fingerprint": "d4ef5c877ac22468",
         "location_fingerprint": "fe407065d4dcfe0c",
-        "detected_at": "2026-06-27T00:10:27.19232+01:00"
+        "detected_at": "2026-06-27T00:56:47.122654+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-x84v-xcm2-53pg",
@@ -150,7 +150,7 @@
         ],
         "semantic_fingerprint": "3f5e2a922107b30d",
         "location_fingerprint": "b4e522eb4a64e07d",
-        "detected_at": "2026-06-27T00:10:27.192331+01:00"
+        "detected_at": "2026-06-27T00:56:47.122684+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2014-13",
@@ -174,7 +174,7 @@
         ],
         "semantic_fingerprint": "8c2f45f1de77077e",
         "location_fingerprint": "b777664dacb7ec66",
-        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+        "detected_at": "2026-06-27T00:56:47.122686+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2014-14",
@@ -198,7 +198,7 @@
         ],
         "semantic_fingerprint": "f07710205479265e",
         "location_fingerprint": "fb7da2f6884d1bb3",
-        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+        "detected_at": "2026-06-27T00:56:47.122687+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2015-17",
@@ -222,7 +222,7 @@
         ],
         "semantic_fingerprint": "3ef29452dd91ac65",
         "location_fingerprint": "7c5778bd4861f295",
-        "detected_at": "2026-06-27T00:10:27.192333+01:00"
+        "detected_at": "2026-06-27T00:56:47.122697+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2018-28",
@@ -246,7 +246,7 @@
         ],
         "semantic_fingerprint": "3f5e2a922107b30d",
         "location_fingerprint": "7b08cd60e9ae40f9",
-        "detected_at": "2026-06-27T00:10:27.192336+01:00"
+        "detected_at": "2026-06-27T00:56:47.122707+01:00"
       }
     ],
     "dependencies": [
@@ -285,34 +285,36 @@
     "added_lines": 0,
     "deleted_lines": 0,
     "manifests": [
-      "docs/requirements.txt"
+      "docs/requirements.txt",
+      "setup.cfg",
+      "setup.py"
     ],
     "analyzers": [
       "osv",
-      "gosast-embedded",
-      "taint-ssa"
+      "taint-ssa",
+      "gosast-embedded"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 1581548542,
+        "duration": 1483416041,
         "findings": 10
       },
       {
         "engine": "sast",
-        "duration": 53428708,
+        "duration": 63007625,
         "findings": 0
       },
       {
         "engine": "reachability",
-        "duration": 14487667,
+        "duration": 16159500,
         "findings": 10
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 1650538041,
+    "duration": 1563983417,
     "version": "0.1.0"
   },
   "risk": {
@@ -350,7 +352,7 @@
         ],
         "semantic_fingerprint": "f07710205479265e",
         "location_fingerprint": "3b902c40da0f417d",
-        "detected_at": "2026-06-27T00:10:27.192281+01:00"
+        "detected_at": "2026-06-27T00:56:47.122591+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-9hjg-9r4m-mvj7",
@@ -374,7 +376,7 @@
         ],
         "semantic_fingerprint": "9a36b139b0abb1fd",
         "location_fingerprint": "de5d9dd75c1cc04b",
-        "detected_at": "2026-06-27T00:10:27.192291+01:00"
+        "detected_at": "2026-06-27T00:56:47.122622+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-9wx4-h78v-vm56",
@@ -398,7 +400,7 @@
         ],
         "semantic_fingerprint": "756761534b4b3f39",
         "location_fingerprint": "3653f21b9e128b44",
-        "detected_at": "2026-06-27T00:10:27.192299+01:00"
+        "detected_at": "2026-06-27T00:56:47.12263+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-cfj3-7x9c-4p3h",
@@ -422,7 +424,7 @@
         ],
         "semantic_fingerprint": "8c2f45f1de77077e",
         "location_fingerprint": "fef6ea21d79364a4",
-        "detected_at": "2026-06-27T00:10:27.192314+01:00"
+        "detected_at": "2026-06-27T00:56:47.122648+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-gc5v-m9x4-r6x2",
@@ -446,7 +448,7 @@
         ],
         "semantic_fingerprint": "d4ef5c877ac22468",
         "location_fingerprint": "fe407065d4dcfe0c",
-        "detected_at": "2026-06-27T00:10:27.19232+01:00"
+        "detected_at": "2026-06-27T00:56:47.122654+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-x84v-xcm2-53pg",
@@ -470,7 +472,7 @@
         ],
         "semantic_fingerprint": "3f5e2a922107b30d",
         "location_fingerprint": "b4e522eb4a64e07d",
-        "detected_at": "2026-06-27T00:10:27.192331+01:00"
+        "detected_at": "2026-06-27T00:56:47.122684+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2014-13",
@@ -494,7 +496,7 @@
         ],
         "semantic_fingerprint": "8c2f45f1de77077e",
         "location_fingerprint": "b777664dacb7ec66",
-        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+        "detected_at": "2026-06-27T00:56:47.122686+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2014-14",
@@ -518,7 +520,7 @@
         ],
         "semantic_fingerprint": "f07710205479265e",
         "location_fingerprint": "fb7da2f6884d1bb3",
-        "detected_at": "2026-06-27T00:10:27.192332+01:00"
+        "detected_at": "2026-06-27T00:56:47.122687+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2015-17",
@@ -542,7 +544,7 @@
         ],
         "semantic_fingerprint": "3ef29452dd91ac65",
         "location_fingerprint": "7c5778bd4861f295",
-        "detected_at": "2026-06-27T00:10:27.192333+01:00"
+        "detected_at": "2026-06-27T00:56:47.122697+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2018-28",
@@ -566,7 +568,7 @@
         ],
         "semantic_fingerprint": "3f5e2a922107b30d",
         "location_fingerprint": "7b08cd60e9ae40f9",
-        "detected_at": "2026-06-27T00:10:27.192336+01:00"
+        "detected_at": "2026-06-27T00:56:47.122707+01:00"
       }
     ]
   }

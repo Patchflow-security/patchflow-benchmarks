@@ -2871,6 +2871,168 @@
           }
         },
         {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58773bc2617c08c9",
+            "location_fingerprint": "e33537904cc9ddba",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-PY007",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.md5() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 141
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a66b929096b89217",
+            "location_fingerprint": "534a9a59057255cd",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 295
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29b7bd3648df05d1",
+            "location_fingerprint": "436d84893d39232c",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 319
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29b7bd3648df05d1",
+            "location_fingerprint": "da47d8dac9d72f41",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY006",
+          "level": "error",
+          "message": {
+            "text": "yaml.load() without SafeLoader (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 329
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4a220d1522d1d70b",
+            "location_fingerprint": "bcf7a3d1fae1032c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TP-PY001",
+          "level": "error",
+          "message": {
+            "text": "SQL injection (tainted data in cursor.execute)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 265,
+                  "endLine": 265
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e9b34f62b17b77ba",
+            "location_fingerprint": "f12a960c4486f6fa",
+            "analyzer": "taint-patterns",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
           "ruleId": "PY028",
           "level": "error",
           "message": {
@@ -3505,176 +3667,14 @@
             "confidence": "medium",
             "cwe_id": "CWE-611"
           }
-        },
-        {
-          "ruleId": "TS-PY007",
-          "level": "warning",
-          "message": {
-            "text": "hashlib.md5() — weak cryptographic hash (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
-                },
-                "region": {
-                  "startLine": 141
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a66b929096b89217",
-            "location_fingerprint": "534a9a59057255cd",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "high",
-            "cwe_id": "CWE-327"
-          }
-        },
-        {
-          "ruleId": "TS-PY017",
-          "level": "note",
-          "message": {
-            "text": "random.randint() — insecure PRNG (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
-                },
-                "region": {
-                  "startLine": 295
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "29b7bd3648df05d1",
-            "location_fingerprint": "436d84893d39232c",
-            "analyzer": "treesitter-ast",
-            "severity": "low",
-            "confidence": "medium",
-            "cwe_id": "CWE-338"
-          }
-        },
-        {
-          "ruleId": "TS-PY017",
-          "level": "note",
-          "message": {
-            "text": "random.randint() — insecure PRNG (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
-                },
-                "region": {
-                  "startLine": 319
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "29b7bd3648df05d1",
-            "location_fingerprint": "da47d8dac9d72f41",
-            "analyzer": "treesitter-ast",
-            "severity": "low",
-            "confidence": "medium",
-            "cwe_id": "CWE-338"
-          }
-        },
-        {
-          "ruleId": "TS-PY006",
-          "level": "error",
-          "message": {
-            "text": "yaml.load() without SafeLoader (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
-                },
-                "region": {
-                  "startLine": 329
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4a220d1522d1d70b",
-            "location_fingerprint": "bcf7a3d1fae1032c",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-502"
-          }
-        },
-        {
-          "ruleId": "TP-PY001",
-          "level": "error",
-          "message": {
-            "text": "SQL injection (tainted data in cursor.execute)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/app.py"
-                },
-                "region": {
-                  "startLine": 265,
-                  "endLine": 265
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e9b34f62b17b77ba",
-            "location_fingerprint": "f12a960c4486f6fa",
-            "analyzer": "taint-patterns",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/app.py"
-                },
-                "region": {
-                  "startLine": 63
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "58773bc2617c08c9",
-            "location_fingerprint": "e33537904cc9ddba",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:08:38Z",
-          "endTimeUtc": "2026-06-26T23:08:46Z",
+          "startTimeUtc": "2026-06-26T23:55:05Z",
+          "endTimeUtc": "2026-06-26T23:55:08Z",
           "properties": {
-            "scan_id": "20260626230846-PNo",
+            "scan_id": "20260626235508-X9F",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626230614-@:l",
+    "scan_id": "20260626235258-PoP",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/lodash",
     "branch": "HEAD",
     "commit_sha": "f299b52f39486275a9e6483b60a410e06520c538",
     "base_branch": "",
-    "started_at": "2026-06-27T00:06:08.052217+01:00",
-    "completed_at": "2026-06-27T00:06:14.788074+01:00",
+    "started_at": "2026-06-27T00:52:51.618577+01:00",
+    "completed_at": "2026-06-27T00:52:58.896564+01:00",
     "findings": [
       {
         "id": "sca-npm-async-GHSA-fwr7-v2mv-hh25",
@@ -34,7 +34,7 @@
         ],
         "semantic_fingerprint": "eacd350f0825e64f",
         "location_fingerprint": "f2bff1eb893ca019",
-        "detected_at": "2026-06-27T00:06:10.086711+01:00"
+        "detected_at": "2026-06-27T00:52:53.555241+01:00"
       },
       {
         "id": "sca-npm-dojo-GHSA-jxfh-8wgv-vfr2",
@@ -58,7 +58,7 @@
         ],
         "semantic_fingerprint": "ab0cfb323e9ba24c",
         "location_fingerprint": "94cae4564ae98a3f",
-        "detected_at": "2026-06-27T00:06:10.086716+01:00"
+        "detected_at": "2026-06-27T00:52:53.555251+01:00"
       },
       {
         "id": "sca-npm-dojo-GHSA-m8gw-hjpr-rjv7",
@@ -82,7 +82,7 @@
         ],
         "semantic_fingerprint": "c644eebf15cc93b2",
         "location_fingerprint": "69a54a0feb8d106d",
-        "detected_at": "2026-06-27T00:06:10.086726+01:00"
+        "detected_at": "2026-06-27T00:52:53.555265+01:00"
       },
       {
         "id": "sca-npm-ecstatic-GHSA-jc84-3g44-wf2q",
@@ -107,7 +107,7 @@
         ],
         "semantic_fingerprint": "7c8d86e970337557",
         "location_fingerprint": "140c84b19eb91d68",
-        "detected_at": "2026-06-27T00:06:10.086728+01:00"
+        "detected_at": "2026-06-27T00:52:53.555269+01:00"
       },
       {
         "id": "sca-npm-jquery-GHSA-gxr4-xjj5-5px2",
@@ -131,7 +131,7 @@
         ],
         "semantic_fingerprint": "148803f184323aaa",
         "location_fingerprint": "346d621bfbeff4eb",
-        "detected_at": "2026-06-27T00:06:10.086732+01:00"
+        "detected_at": "2026-06-27T00:52:53.555287+01:00"
       },
       {
         "id": "sca-npm-jquery-GHSA-jpcq-cgw6-v4j6",
@@ -155,7 +155,7 @@
         ],
         "semantic_fingerprint": "3d4ae4f3f2f321ac",
         "location_fingerprint": "d6ba803730182a3a",
-        "detected_at": "2026-06-27T00:06:10.086738+01:00"
+        "detected_at": "2026-06-27T00:52:53.5553+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-29mw-wpgm-hmr9",
@@ -188,7 +188,7 @@
         ],
         "semantic_fingerprint": "da0a745f677d9a99",
         "location_fingerprint": "dde8eeddca6a3ec8",
-        "detected_at": "2026-06-27T00:06:10.086742+01:00"
+        "detected_at": "2026-06-27T00:52:53.555307+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-35jh-r3h4-6jhm",
@@ -221,7 +221,7 @@
         ],
         "semantic_fingerprint": "adb77cd75bdbd90d",
         "location_fingerprint": "45d77b8351606d7b",
-        "detected_at": "2026-06-27T00:06:10.086745+01:00"
+        "detected_at": "2026-06-27T00:52:53.555317+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-f23m-r3pf-42rh",
@@ -254,7 +254,7 @@
         ],
         "semantic_fingerprint": "8f42fe61f5617ed1",
         "location_fingerprint": "86c8efc568effc1d",
-        "detected_at": "2026-06-27T00:06:10.08675+01:00"
+        "detected_at": "2026-06-27T00:52:53.555328+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-r5fr-rjxr-66jc",
@@ -287,7 +287,7 @@
         ],
         "semantic_fingerprint": "e60d649eeec18ee6",
         "location_fingerprint": "8d38a92af4a639c3",
-        "detected_at": "2026-06-27T00:06:10.086756+01:00"
+        "detected_at": "2026-06-27T00:52:53.555344+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-xxjr-mmjv-4gpg",
@@ -320,7 +320,7 @@
         ],
         "semantic_fingerprint": "bc135855957e2291",
         "location_fingerprint": "820f57e29f54b451",
-        "detected_at": "2026-06-27T00:06:10.086763+01:00"
+        "detected_at": "2026-06-27T00:52:53.555364+01:00"
       },
       {
         "id": "sca-npm-request-GHSA-p8p7-x288-28g6",
@@ -345,7 +345,7 @@
         ],
         "semantic_fingerprint": "0f69b59dc6033fc5",
         "location_fingerprint": "fd3264daa979afaf",
-        "detected_at": "2026-06-27T00:06:10.086766+01:00"
+        "detected_at": "2026-06-27T00:52:53.55537+01:00"
       },
       {
         "id": "sca-npm-requirejs-GHSA-x3m3-4wpv-5vgc",
@@ -369,7 +369,7 @@
         ],
         "semantic_fingerprint": "07e8b0428648c913",
         "location_fingerprint": "aaf4a9a28b31d41c",
-        "detected_at": "2026-06-27T00:06:10.086773+01:00"
+        "detected_at": "2026-06-27T00:52:53.555383+01:00"
       },
       {
         "id": "ts-TS-JS009-perf/asset/perf-ui.js-39",
@@ -387,7 +387,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "7a558b8114a79c79",
         "location_fingerprint": "2248040b9fd6c4b6",
-        "detected_at": "2026-06-27T00:06:10.124894+01:00"
+        "detected_at": "2026-06-27T00:52:53.604511+01:00"
       },
       {
         "id": "ts-TS-JS009-perf/asset/perf-ui.js-47",
@@ -405,7 +405,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f33ac944e8203709",
         "location_fingerprint": "7d6c65b7cf6291fa",
-        "detected_at": "2026-06-27T00:06:10.124948+01:00"
+        "detected_at": "2026-06-27T00:52:53.604555+01:00"
       }
     ],
     "dependencies": [
@@ -636,34 +636,34 @@
     ],
     "analyzers": [
       "osv",
-      "taint-ssa",
       "gosast-embedded",
-      "treesitter-ast",
-      "taint-patterns",
+      "taint-ssa",
+      "secrets-embedded",
       "patterns-embedded",
-      "secrets-embedded"
+      "treesitter-ast",
+      "taint-patterns"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 2034566208,
+        "duration": 1936843542,
         "findings": 13
       },
       {
         "engine": "sast",
-        "duration": 4678932084,
+        "duration": 5313698458,
         "findings": 2
       },
       {
         "engine": "reachability",
-        "duration": 21317500,
+        "duration": 26485209,
         "findings": 15
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 6735889334,
+    "duration": 7278126166,
     "version": "0.1.0"
   },
   "risk": {
@@ -696,7 +696,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "7a558b8114a79c79",
         "location_fingerprint": "2248040b9fd6c4b6",
-        "detected_at": "2026-06-27T00:06:10.124894+01:00"
+        "detected_at": "2026-06-27T00:52:53.604511+01:00"
       },
       {
         "id": "ts-TS-JS009-perf/asset/perf-ui.js-47",
@@ -714,7 +714,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f33ac944e8203709",
         "location_fingerprint": "7d6c65b7cf6291fa",
-        "detected_at": "2026-06-27T00:06:10.124948+01:00"
+        "detected_at": "2026-06-27T00:52:53.604555+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-29mw-wpgm-hmr9",
@@ -747,7 +747,7 @@
         ],
         "semantic_fingerprint": "da0a745f677d9a99",
         "location_fingerprint": "dde8eeddca6a3ec8",
-        "detected_at": "2026-06-27T00:06:10.086742+01:00"
+        "detected_at": "2026-06-27T00:52:53.555307+01:00"
       },
       {
         "id": "sca-npm-ecstatic-GHSA-jc84-3g44-wf2q",
@@ -772,7 +772,7 @@
         ],
         "semantic_fingerprint": "7c8d86e970337557",
         "location_fingerprint": "140c84b19eb91d68",
-        "detected_at": "2026-06-27T00:06:10.086728+01:00"
+        "detected_at": "2026-06-27T00:52:53.555269+01:00"
       },
       {
         "id": "sca-npm-async-GHSA-fwr7-v2mv-hh25",
@@ -800,7 +800,7 @@
         ],
         "semantic_fingerprint": "eacd350f0825e64f",
         "location_fingerprint": "f2bff1eb893ca019",
-        "detected_at": "2026-06-27T00:06:10.086711+01:00"
+        "detected_at": "2026-06-27T00:52:53.555241+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-35jh-r3h4-6jhm",
@@ -833,7 +833,7 @@
         ],
         "semantic_fingerprint": "adb77cd75bdbd90d",
         "location_fingerprint": "45d77b8351606d7b",
-        "detected_at": "2026-06-27T00:06:10.086745+01:00"
+        "detected_at": "2026-06-27T00:52:53.555317+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-f23m-r3pf-42rh",
@@ -866,7 +866,7 @@
         ],
         "semantic_fingerprint": "8f42fe61f5617ed1",
         "location_fingerprint": "86c8efc568effc1d",
-        "detected_at": "2026-06-27T00:06:10.08675+01:00"
+        "detected_at": "2026-06-27T00:52:53.555328+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-r5fr-rjxr-66jc",
@@ -899,7 +899,7 @@
         ],
         "semantic_fingerprint": "e60d649eeec18ee6",
         "location_fingerprint": "8d38a92af4a639c3",
-        "detected_at": "2026-06-27T00:06:10.086756+01:00"
+        "detected_at": "2026-06-27T00:52:53.555344+01:00"
       },
       {
         "id": "sca-npm-lodash-GHSA-xxjr-mmjv-4gpg",
@@ -932,7 +932,7 @@
         ],
         "semantic_fingerprint": "bc135855957e2291",
         "location_fingerprint": "820f57e29f54b451",
-        "detected_at": "2026-06-27T00:06:10.086763+01:00"
+        "detected_at": "2026-06-27T00:52:53.555364+01:00"
       },
       {
         "id": "sca-npm-request-GHSA-p8p7-x288-28g6",
@@ -957,7 +957,7 @@
         ],
         "semantic_fingerprint": "0f69b59dc6033fc5",
         "location_fingerprint": "fd3264daa979afaf",
-        "detected_at": "2026-06-27T00:06:10.086766+01:00"
+        "detected_at": "2026-06-27T00:52:53.55537+01:00"
       }
     ]
   }

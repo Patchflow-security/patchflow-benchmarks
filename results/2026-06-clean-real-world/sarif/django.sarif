@@ -11,214 +11,6 @@
       },
       "results": [
         {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/howto/windows.txt"
-                },
-                "region": {
-                  "startLine": 131
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "bb81a06c0398cc39",
-            "location_fingerprint": "d88da1550e429e5a",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/howto/windows.txt"
-                },
-                "region": {
-                  "startLine": 132
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "be8bc8c1b2e920eb",
-            "location_fingerprint": "8e8b74d3da014e50",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/releases/1.0-porting-guide.txt"
-                },
-                "region": {
-                  "startLine": 662
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "dbb1e0e5db2f3be2",
-            "location_fingerprint": "1dff9a2e2ef368a3",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/topics/auth/customizing.txt"
-                },
-                "region": {
-                  "startLine": 153
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "753f96781b832f53",
-            "location_fingerprint": "c756e29aa400aa75",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-HIGH-ENTROPY",
-          "level": "warning",
-          "message": {
-            "text": "High-entropy string near secret keyword"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/topics/auth/customizing.txt"
-                },
-                "region": {
-                  "startLine": 797
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "172eaf0c7f17104d",
-            "location_fingerprint": "d2e72895d75b9715",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Database-Connection-URL",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: Database Connection URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/topics/cache.txt"
-                },
-                "region": {
-                  "startLine": 208
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ce1d4c3cc3ec05ec",
-            "location_fingerprint": "f12774db82633779",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/topics/cache.txt"
-                },
-                "region": {
-                  "startLine": 208
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c97dc360e9fbf668",
-            "location_fingerprint": "f61ec7220d11fc20",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/topics/testing/advanced.txt"
-                },
-                "region": {
-                  "startLine": 55
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "51e14fb053eba369",
-            "location_fingerprint": "718ed44382bc365b",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "PY035",
           "level": "note",
           "message": {
@@ -358,6 +150,58 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
+                  "uri": "django/core/cache/backends/locmem.py"
+                },
+                "region": {
+                  "startLine": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7298199fdbd549a8",
+            "location_fingerprint": "e8fdee34c38ccda4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/locmem.py"
+                },
+                "region": {
+                  "startLine": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6a6ba18a0540ca05",
+            "location_fingerprint": "6933cdfb914ebcff",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
                   "uri": "django/core/cache/backends/filebased.py"
                 },
                 "region": {
@@ -421,58 +265,6 @@
           "properties": {
             "semantic_fingerprint": "f229a0a6ada854cc",
             "location_fingerprint": "3e31ac1395f9d873",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "PY005",
-          "level": "error",
-          "message": {
-            "text": "Use of pickle.loads()"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "django/core/cache/backends/locmem.py"
-                },
-                "region": {
-                  "startLine": 42
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "7298199fdbd549a8",
-            "location_fingerprint": "e8fdee34c38ccda4",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "PY005",
-          "level": "error",
-          "message": {
-            "text": "Use of pickle.loads()"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "django/core/cache/backends/locmem.py"
-                },
-                "region": {
-                  "startLine": 72
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6a6ba18a0540ca05",
-            "location_fingerprint": "6933cdfb914ebcff",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high"
@@ -635,32 +427,6 @@
           }
         },
         {
-          "ruleId": "PY005",
-          "level": "error",
-          "message": {
-            "text": "Use of pickle.loads()"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "django/core/serializers/base.py"
-                },
-                "region": {
-                  "startLine": 33
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b5bfecf35a2c1767",
-            "location_fingerprint": "3d72c38f2c4a9053",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
           "ruleId": "PY006",
           "level": "error",
           "message": {
@@ -681,6 +447,32 @@
           "properties": {
             "semantic_fingerprint": "7e1300f62179154a",
             "location_fingerprint": "8df51de9a614857e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/serializers/base.py"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b5bfecf35a2c1767",
+            "location_fingerprint": "3d72c38f2c4a9053",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high"
@@ -1545,6 +1337,214 @@
           }
         },
         {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/howto/windows.txt"
+                },
+                "region": {
+                  "startLine": 131
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bb81a06c0398cc39",
+            "location_fingerprint": "d88da1550e429e5a",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/howto/windows.txt"
+                },
+                "region": {
+                  "startLine": 132
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "be8bc8c1b2e920eb",
+            "location_fingerprint": "8e8b74d3da014e50",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/releases/1.0-porting-guide.txt"
+                },
+                "region": {
+                  "startLine": 662
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dbb1e0e5db2f3be2",
+            "location_fingerprint": "1dff9a2e2ef368a3",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/auth/customizing.txt"
+                },
+                "region": {
+                  "startLine": 153
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "753f96781b832f53",
+            "location_fingerprint": "c756e29aa400aa75",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-HIGH-ENTROPY",
+          "level": "warning",
+          "message": {
+            "text": "High-entropy string near secret keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/auth/customizing.txt"
+                },
+                "region": {
+                  "startLine": 797
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "172eaf0c7f17104d",
+            "location_fingerprint": "d2e72895d75b9715",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Database-Connection-URL",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: Database Connection URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/cache.txt"
+                },
+                "region": {
+                  "startLine": 208
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ce1d4c3cc3ec05ec",
+            "location_fingerprint": "f12774db82633779",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/cache.txt"
+                },
+                "region": {
+                  "startLine": 208
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c97dc360e9fbf668",
+            "location_fingerprint": "f61ec7220d11fc20",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/testing/advanced.txt"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "51e14fb053eba369",
+            "location_fingerprint": "718ed44382bc365b",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "TS-JS009",
           "level": "error",
           "message": {
@@ -1815,33 +1815,6 @@
           }
         },
         {
-          "ruleId": "TS-PY018",
-          "level": "error",
-          "message": {
-            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/staticfiles/management/commands/collectstatic.py"
-                },
-                "region": {
-                  "startLine": 206
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6cac0613f786e471",
-            "location_fingerprint": "dd400caeadb3e376",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
           "ruleId": "TS-PY005",
           "level": "error",
           "message": {
@@ -1896,30 +1869,30 @@
           }
         },
         {
-          "ruleId": "TS-PY005",
+          "ruleId": "TS-PY018",
           "level": "error",
           "message": {
-            "text": "Use of pickle.loads() (AST-confirmed)"
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/db.py"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/staticfiles/management/commands/collectstatic.py"
                 },
                 "region": {
-                  "startLine": 95
+                  "startLine": 206
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "211cca3cc178af50",
-            "location_fingerprint": "8f218fcb2585591c",
+            "semantic_fingerprint": "6cac0613f786e471",
+            "location_fingerprint": "dd400caeadb3e376",
             "analyzer": "treesitter-ast",
             "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-502"
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
           }
         },
         {
@@ -1974,6 +1947,33 @@
             "severity": "low",
             "confidence": "medium",
             "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/db.py"
+                },
+                "region": {
+                  "startLine": 95
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "211cca3cc178af50",
+            "location_fingerprint": "8f218fcb2585591c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
           }
         },
         {
@@ -2765,10 +2765,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:06:00Z",
-          "endTimeUtc": "2026-06-26T23:06:05Z",
+          "startTimeUtc": "2026-06-26T23:52:44Z",
+          "endTimeUtc": "2026-06-26T23:52:48Z",
           "properties": {
-            "scan_id": "20260626230605-0H]",
+            "scan_id": "20260626235248-HJ7",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

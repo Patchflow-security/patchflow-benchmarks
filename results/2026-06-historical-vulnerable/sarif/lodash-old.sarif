@@ -613,10 +613,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:09:23Z",
-          "endTimeUtc": "2026-06-26T23:09:30Z",
+          "startTimeUtc": "2026-06-26T23:55:47Z",
+          "endTimeUtc": "2026-06-26T23:55:55Z",
           "properties": {
-            "scan_id": "20260626230930-`K3",
+            "scan_id": "20260626235555-PSJ",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

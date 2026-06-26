@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626230920-@cO",
+    "scan_id": "20260626235543-H?E",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old",
     "branch": "HEAD",
     "commit_sha": "f974d22c66d3cd91634ddaba1ef8bcaa8e49daf4",
     "base_branch": "",
-    "started_at": "2026-06-27T00:09:16.879317+01:00",
-    "completed_at": "2026-06-27T00:09:20.765834+01:00",
+    "started_at": "2026-06-27T00:55:40.446433+01:00",
+    "completed_at": "2026-06-27T00:55:43.916511+01:00",
     "findings": [
       {
         "id": "sca-npm-body-parser-GHSA-qwcr-r2fm-qrc7",
@@ -31,7 +31,7 @@
         ],
         "semantic_fingerprint": "278de789cd1c3a8b",
         "location_fingerprint": "e4935a9747a92207",
-        "detected_at": "2026-06-27T00:09:20.232488+01:00"
+        "detected_at": "2026-06-27T00:55:43.715509+01:00"
       },
       {
         "id": "sca-npm-cookie-GHSA-pxg6-pf52-xh8x",
@@ -57,7 +57,7 @@
         ],
         "semantic_fingerprint": "4706f321a4ef1c20",
         "location_fingerprint": "c0cfc22472d01bbe",
-        "detected_at": "2026-06-27T00:09:20.232492+01:00"
+        "detected_at": "2026-06-27T00:55:43.715513+01:00"
       },
       {
         "id": "sca-npm-ejs-GHSA-ghr5-ch3p-vcr6",
@@ -83,7 +83,7 @@
         ],
         "semantic_fingerprint": "31c73dce30be6ebe",
         "location_fingerprint": "7bdcb29fe326cd58",
-        "detected_at": "2026-06-27T00:09:20.232516+01:00"
+        "detected_at": "2026-06-27T00:55:43.715529+01:00"
       },
       {
         "id": "sca-npm-ejs-GHSA-phwq-j96m-2c2q",
@@ -109,7 +109,7 @@
         ],
         "semantic_fingerprint": "55612e9e2375890a",
         "location_fingerprint": "6533728cdf78c619",
-        "detected_at": "2026-06-27T00:09:20.232634+01:00"
+        "detected_at": "2026-06-27T00:55:43.71555+01:00"
       },
       {
         "id": "sca-npm-hbs-GHSA-7f5c-rpf4-86p8",
@@ -133,7 +133,7 @@
         ],
         "semantic_fingerprint": "ae2784ce5232b1f2",
         "location_fingerprint": "e97ba33750171577",
-        "detected_at": "2026-06-27T00:09:20.232644+01:00"
+        "detected_at": "2026-06-27T00:55:43.71556+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-5v2h-r2cx-5xgj",
@@ -159,7 +159,7 @@
         ],
         "semantic_fingerprint": "b4a971c5fd4d78a7",
         "location_fingerprint": "8d06b0bc8d00f99c",
-        "detected_at": "2026-06-27T00:09:20.232659+01:00"
+        "detected_at": "2026-06-27T00:55:43.715585+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
@@ -185,7 +185,7 @@
         ],
         "semantic_fingerprint": "293ccfabef1a23f7",
         "location_fingerprint": "4630972729778605",
-        "detected_at": "2026-06-27T00:09:20.232705+01:00"
+        "detected_at": "2026-06-27T00:55:43.715591+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-p9wx-2529-fp83",
@@ -211,7 +211,7 @@
         ],
         "semantic_fingerprint": "7f99f950f093669c",
         "location_fingerprint": "af3e3e395383ea2f",
-        "detected_at": "2026-06-27T00:09:20.232734+01:00"
+        "detected_at": "2026-06-27T00:55:43.715599+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
@@ -237,7 +237,7 @@
         ],
         "semantic_fingerprint": "d521a12a99138661",
         "location_fingerprint": "5db4d662a0903ed7",
-        "detected_at": "2026-06-27T00:09:20.232751+01:00"
+        "detected_at": "2026-06-27T00:55:43.715605+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-x5pg-88wf-qq4p",
@@ -263,7 +263,7 @@
         ],
         "semantic_fingerprint": "53564bc0b72a2e2f",
         "location_fingerprint": "fc88e1146c1d3e87",
-        "detected_at": "2026-06-27T00:09:20.232769+01:00"
+        "detected_at": "2026-06-27T00:55:43.715619+01:00"
       },
       {
         "id": "sca-npm-morgan-GHSA-gwg9-rgvj-4h5j",
@@ -295,7 +295,7 @@
         ],
         "semantic_fingerprint": "455b384c23b59303",
         "location_fingerprint": "10ea3831e1d3c31e",
-        "detected_at": "2026-06-27T00:09:20.232784+01:00"
+        "detected_at": "2026-06-27T00:55:43.715626+01:00"
       },
       {
         "id": "sca-npm-multiparty-GHSA-65x3-rw7q-gx94",
@@ -320,7 +320,7 @@
         ],
         "semantic_fingerprint": "973e61c940d88439",
         "location_fingerprint": "011864b14ea1c115",
-        "detected_at": "2026-06-27T00:09:20.232795+01:00"
+        "detected_at": "2026-06-27T00:55:43.715633+01:00"
       },
       {
         "id": "sca-npm-multiparty-GHSA-qxch-whhj-8956",
@@ -345,7 +345,7 @@
         ],
         "semantic_fingerprint": "f9dbae3c17696489",
         "location_fingerprint": "8bfe390ac636b80e",
-        "detected_at": "2026-06-27T00:09:20.232817+01:00"
+        "detected_at": "2026-06-27T00:55:43.71564+01:00"
       },
       {
         "id": "sca-npm-multiparty-GHSA-xh3c-6gcq-g4rv",
@@ -370,7 +370,7 @@
         ],
         "semantic_fingerprint": "f23f8be40e203c4f",
         "location_fingerprint": "8104e2c7457d3bcc",
-        "detected_at": "2026-06-27T00:09:20.232834+01:00"
+        "detected_at": "2026-06-27T00:55:43.715646+01:00"
       },
       {
         "id": "sca-npm-path-to-regexp-GHSA-37ch-88jc-xwx2",
@@ -395,7 +395,7 @@
         ],
         "semantic_fingerprint": "0876e839d0551893",
         "location_fingerprint": "40d91d72c47a94aa",
-        "detected_at": "2026-06-27T00:09:20.232847+01:00"
+        "detected_at": "2026-06-27T00:55:43.715653+01:00"
       },
       {
         "id": "sca-npm-path-to-regexp-GHSA-9wv6-86v2-598j",
@@ -420,7 +420,7 @@
         ],
         "semantic_fingerprint": "d22f0e243b749dd6",
         "location_fingerprint": "491638dbe83796db",
-        "detected_at": "2026-06-27T00:09:20.232876+01:00"
+        "detected_at": "2026-06-27T00:55:43.715666+01:00"
       },
       {
         "id": "sca-npm-path-to-regexp-GHSA-rhx6-c78j-4q9w",
@@ -445,7 +445,7 @@
         ],
         "semantic_fingerprint": "99801a53774a143a",
         "location_fingerprint": "71e0b1f32b4e6400",
-        "detected_at": "2026-06-27T00:09:20.232911+01:00"
+        "detected_at": "2026-06-27T00:55:43.715681+01:00"
       },
       {
         "id": "sca-npm-qs-GHSA-6rw7-vpxm-498p",
@@ -471,7 +471,7 @@
         ],
         "semantic_fingerprint": "099cc5cd6a8c6542",
         "location_fingerprint": "cdcb7e45a9ed6f48",
-        "detected_at": "2026-06-27T00:09:20.232926+01:00"
+        "detected_at": "2026-06-27T00:55:43.715695+01:00"
       },
       {
         "id": "sca-npm-qs-GHSA-hrpp-h998-j3pp",
@@ -497,7 +497,7 @@
         ],
         "semantic_fingerprint": "7e6516780bd8f381",
         "location_fingerprint": "b8a1cf004a526df4",
-        "detected_at": "2026-06-27T00:09:20.232932+01:00"
+        "detected_at": "2026-06-27T00:55:43.715701+01:00"
       },
       {
         "id": "sca-npm-send-GHSA-m6fv-jmcg-4jfg",
@@ -523,7 +523,7 @@
         ],
         "semantic_fingerprint": "6b24152f5e51f827",
         "location_fingerprint": "570ae34217dae539",
-        "detected_at": "2026-06-27T00:09:20.232945+01:00"
+        "detected_at": "2026-06-27T00:55:43.715724+01:00"
       },
       {
         "id": "sca-npm-serve-static-GHSA-cm22-4g7w-348p",
@@ -548,7 +548,259 @@
         ],
         "semantic_fingerprint": "8219acd8593837dc",
         "location_fingerprint": "23d17aa4892983fe",
-        "detected_at": "2026-06-27T00:09:20.232955+01:00"
+        "detected_at": "2026-06-27T00:55:43.715739+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/cookies/index.js-34",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js",
+        "line_start": 34,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('back');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "b0d5d21640f10e5f",
+        "location_fingerprint": "f1c8228901282562",
+        "detected_at": "2026-06-27T00:55:43.750043+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/cookies/index.js-40",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js",
+        "line_start": 40,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('back');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "b0d5d21640f10e5f",
+        "location_fingerprint": "59ae6326e2d1b40a",
+        "detected_at": "2026-06-27T00:55:43.750103+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/auth/index.js-78",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
+        "line_start": 78,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/login');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "9ec8e87eb65d556f",
+        "location_fingerprint": "bcc00e6a064f4418",
+        "detected_at": "2026-06-27T00:55:43.750274+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/auth/index.js-83",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
+        "line_start": 83,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/login');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "9ec8e87eb65d556f",
+        "location_fingerprint": "357510666a081207",
+        "detected_at": "2026-06-27T00:55:43.750306+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/auth/index.js-94",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
+        "line_start": 94,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "adb8ccdb8b01c731",
+        "location_fingerprint": "d04227513ae67ca0",
+        "detected_at": "2026-06-27T00:55:43.750392+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/auth/index.js-115",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
+        "line_start": 115,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('back');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "ea169494975447a2",
+        "location_fingerprint": "47ae1681e8e87a44",
+        "detected_at": "2026-06-27T00:55:43.750527+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/auth/index.js-121",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
+        "line_start": 121,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/login');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "9ec8e87eb65d556f",
+        "location_fingerprint": "b729d1b5013e50f2",
+        "detected_at": "2026-06-27T00:55:43.75056+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/mvc/controllers/main/index.js-2",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/main/index.js",
+        "line_start": 2,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/users');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "208aba65888c6d60",
+        "location_fingerprint": "ea805cbb051cf2de",
+        "detected_at": "2026-06-27T00:55:43.756161+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/mvc/controllers/pet/index.js-28",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/pet/index.js",
+        "line_start": 28,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/pet/' + req.pet.id);",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "0b565023a5b24176",
+        "location_fingerprint": "e041372c4c68fa97",
+        "detected_at": "2026-06-27T00:55:43.756318+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/mvc/controllers/user-pet/index.js-19",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js",
+        "line_start": 19,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/user/' + id);",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "c86b3ea41f5dae0e",
+        "location_fingerprint": "3a6a017c3c4b98e9",
+        "detected_at": "2026-06-27T00:55:43.758114+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/mvc/controllers/user/index.js-38",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user/index.js",
+        "line_start": 38,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/user/' + req.user.id);",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "09719d2979d9dbb3",
+        "location_fingerprint": "3fe4ac820b01410a",
+        "detected_at": "2026-06-27T00:55:43.758817+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/route-separation/user.js-44",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js",
+        "line_start": 44,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('back');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "2530a5461706f41e",
+        "location_fingerprint": "4dbbbc160d6503d5",
+        "detected_at": "2026-06-27T00:55:43.767141+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/route-middleware/index.js-69",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-middleware/index.js",
+        "line_start": 69,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('/user/0');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "935922911494a68a",
+        "location_fingerprint": "99ed65cc60ebf855",
+        "detected_at": "2026-06-27T00:55:43.767096+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/vhost/index.js-37",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/vhost/index.js",
+        "line_start": 37,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('http://example.com:3000/' + req.vhost[0]);",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "140c9ab4b8623149",
+        "location_fingerprint": "c761369d11169459",
+        "detected_at": "2026-06-27T00:55:43.772907+01:00"
       },
       {
         "id": "taint-pattern-TP-JS007-index.js-19",
@@ -567,7 +819,7 @@
         "recommendation": "Ensure user input flowing into res.redirect is sanitized/validated.",
         "semantic_fingerprint": "39750062356b1487",
         "location_fingerprint": "c37ed902c2ae73ed",
-        "detected_at": "2026-06-27T00:09:20.293871+01:00"
+        "detected_at": "2026-06-27T00:55:43.759034+01:00"
       },
       {
         "id": "taint-pattern-TP-JS003-index.js-71",
@@ -586,7 +838,7 @@
         "recommendation": "Ensure user input flowing into res.send is sanitized/validated.",
         "semantic_fingerprint": "85d2883501be200b",
         "location_fingerprint": "43a8fb5072b06bb7",
-        "detected_at": "2026-06-27T00:09:20.300595+01:00"
+        "detected_at": "2026-06-27T00:55:43.763811+01:00"
       },
       {
         "id": "taint-pattern-TP-JS003-index.js-84",
@@ -605,7 +857,7 @@
         "recommendation": "Ensure user input flowing into res.send is sanitized/validated.",
         "semantic_fingerprint": "060f80db782b85d8",
         "location_fingerprint": "1e7d57f729f21111",
-        "detected_at": "2026-06-27T00:09:20.331278+01:00"
+        "detected_at": "2026-06-27T00:55:43.779147+01:00"
       },
       {
         "id": "taint-pattern-TP-JS003-response.js-335",
@@ -624,7 +876,7 @@
         "recommendation": "Ensure user input flowing into this.send is sanitized/validated.",
         "semantic_fingerprint": "00dffbf1863e9544",
         "location_fingerprint": "a7cda5e5f1ecf3d3",
-        "detected_at": "2026-06-27T00:09:20.353158+01:00"
+        "detected_at": "2026-06-27T00:55:43.806071+01:00"
       },
       {
         "id": "pattern-JS022-index.js-11",
@@ -640,7 +892,7 @@
         "evidence": "app.use(cookieSession({ secret: 'manny is cool' }));",
         "semantic_fingerprint": "18b91db7dfa604ac",
         "location_fingerprint": "7612019d66b903fe",
-        "detected_at": "2026-06-27T00:09:20.272102+01:00"
+        "detected_at": "2026-06-27T00:55:43.739444+01:00"
       },
       {
         "id": "pattern-JS018-index.js-39",
@@ -656,7 +908,7 @@
         "evidence": "if (req.body.remember) res.cookie('remember', 1, { maxAge: minute });",
         "semantic_fingerprint": "1d5c3c5f6afb4337",
         "location_fingerprint": "8d5a4163f84ea251",
-        "detected_at": "2026-06-27T00:09:20.27383+01:00"
+        "detected_at": "2026-06-27T00:55:43.74064+01:00"
       },
       {
         "id": "pattern-JS023-index.js-39",
@@ -672,7 +924,7 @@
         "evidence": "if (req.body.remember) res.cookie('remember', 1, { maxAge: minute });",
         "semantic_fingerprint": "94925a0fa0f16164",
         "location_fingerprint": "97222a745b26fb53",
-        "detected_at": "2026-06-27T00:09:20.273853+01:00"
+        "detected_at": "2026-06-27T00:55:43.740712+01:00"
       },
       {
         "id": "pattern-XLANG001-index.js-12",
@@ -688,7 +940,7 @@
         "evidence": "127.0.0.1       foo.example.com",
         "semantic_fingerprint": "6bff4eec441586dc",
         "location_fingerprint": "2a6c45193e67f13c",
-        "detected_at": "2026-06-27T00:09:20.303696+01:00"
+        "detected_at": "2026-06-27T00:55:43.771879+01:00"
       },
       {
         "id": "pattern-XLANG001-index.js-13",
@@ -704,7 +956,7 @@
         "evidence": "127.0.0.1       bar.example.com",
         "semantic_fingerprint": "0c08c31c0e4afdba",
         "location_fingerprint": "45d032f58fce3cd4",
-        "detected_at": "2026-06-27T00:09:20.303717+01:00"
+        "detected_at": "2026-06-27T00:55:43.771901+01:00"
       },
       {
         "id": "pattern-XLANG001-index.js-14",
@@ -720,7 +972,7 @@
         "evidence": "127.0.0.1       example.com",
         "semantic_fingerprint": "e946f4c2d1eb401f",
         "location_fingerprint": "f49aa95dfb8a2237",
-        "detected_at": "2026-06-27T00:09:20.303736+01:00"
+        "detected_at": "2026-06-27T00:55:43.771923+01:00"
       },
       {
         "id": "pattern-JS020-express.js-15",
@@ -736,7 +988,7 @@
         "evidence": "var bodyParser = require('body-parser')",
         "semantic_fingerprint": "24bcf3d257a07f63",
         "location_fingerprint": "0272953ec0482184",
-        "detected_at": "2026-06-27T00:09:20.316971+01:00"
+        "detected_at": "2026-06-27T00:55:43.773808+01:00"
       },
       {
         "id": "pattern-JS020-express.js-79",
@@ -752,7 +1004,7 @@
         "evidence": "exports.query = require('./middleware/query');",
         "semantic_fingerprint": "bc14f78fd786d77f",
         "location_fingerprint": "c4f4fdb904426364",
-        "detected_at": "2026-06-27T00:09:20.319219+01:00"
+        "detected_at": "2026-06-27T00:55:43.774679+01:00"
       },
       {
         "id": "pattern-JS020-application.js-20",
@@ -768,259 +1020,7 @@
         "evidence": "var query = require('./middleware/query');",
         "semantic_fingerprint": "ed9f40da78c305cb",
         "location_fingerprint": "03f4b1d0098e1ea4",
-        "detected_at": "2026-06-27T00:09:20.315043+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/auth/index.js-78",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
-        "line_start": 78,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/login');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "9ec8e87eb65d556f",
-        "location_fingerprint": "bcc00e6a064f4418",
-        "detected_at": "2026-06-27T00:09:20.273302+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/auth/index.js-83",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
-        "line_start": 83,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/login');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "9ec8e87eb65d556f",
-        "location_fingerprint": "357510666a081207",
-        "detected_at": "2026-06-27T00:09:20.273328+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/auth/index.js-94",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
-        "line_start": 94,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "adb8ccdb8b01c731",
-        "location_fingerprint": "d04227513ae67ca0",
-        "detected_at": "2026-06-27T00:09:20.273371+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/auth/index.js-115",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
-        "line_start": 115,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('back');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "ea169494975447a2",
-        "location_fingerprint": "47ae1681e8e87a44",
-        "detected_at": "2026-06-27T00:09:20.273478+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/auth/index.js-121",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js",
-        "line_start": 121,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/login');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "9ec8e87eb65d556f",
-        "location_fingerprint": "b729d1b5013e50f2",
-        "detected_at": "2026-06-27T00:09:20.273499+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/cookies/index.js-34",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js",
-        "line_start": 34,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('back');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "b0d5d21640f10e5f",
-        "location_fingerprint": "f1c8228901282562",
-        "detected_at": "2026-06-27T00:09:20.275643+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/cookies/index.js-40",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js",
-        "line_start": 40,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('back');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "b0d5d21640f10e5f",
-        "location_fingerprint": "59ae6326e2d1b40a",
-        "detected_at": "2026-06-27T00:09:20.275675+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/mvc/controllers/main/index.js-2",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/main/index.js",
-        "line_start": 2,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/users');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "208aba65888c6d60",
-        "location_fingerprint": "ea805cbb051cf2de",
-        "detected_at": "2026-06-27T00:09:20.290682+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/mvc/controllers/pet/index.js-28",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/pet/index.js",
-        "line_start": 28,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/pet/' + req.pet.id);",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "0b565023a5b24176",
-        "location_fingerprint": "e041372c4c68fa97",
-        "detected_at": "2026-06-27T00:09:20.292827+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/mvc/controllers/user-pet/index.js-19",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js",
-        "line_start": 19,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/user/' + id);",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "c86b3ea41f5dae0e",
-        "location_fingerprint": "3a6a017c3c4b98e9",
-        "detected_at": "2026-06-27T00:09:20.293002+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/mvc/controllers/user/index.js-38",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user/index.js",
-        "line_start": 38,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/user/' + req.user.id);",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "09719d2979d9dbb3",
-        "location_fingerprint": "3fe4ac820b01410a",
-        "detected_at": "2026-06-27T00:09:20.293964+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/route-middleware/index.js-69",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-middleware/index.js",
-        "line_start": 69,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/user/0');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "935922911494a68a",
-        "location_fingerprint": "99ed65cc60ebf855",
-        "detected_at": "2026-06-27T00:09:20.302298+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/route-separation/user.js-44",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js",
-        "line_start": 44,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('back');",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "2530a5461706f41e",
-        "location_fingerprint": "4dbbbc160d6503d5",
-        "detected_at": "2026-06-27T00:09:20.303161+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/vhost/index.js-37",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/vhost/index.js",
-        "line_start": 37,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('http://example.com:3000/' + req.vhost[0]);",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "140c9ab4b8623149",
-        "location_fingerprint": "c761369d11169459",
-        "detected_at": "2026-06-27T00:09:20.313887+01:00"
+        "detected_at": "2026-06-27T00:55:43.773784+01:00"
       }
     ],
     "dependencies": [
@@ -1389,34 +1389,34 @@
     ],
     "analyzers": [
       "osv",
-      "gosast-embedded",
       "taint-ssa",
+      "gosast-embedded",
+      "treesitter-ast",
       "taint-patterns",
       "patterns-embedded",
-      "secrets-embedded",
-      "treesitter-ast"
+      "secrets-embedded"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 3353654625,
+        "duration": 3269370000,
         "findings": 21
       },
       {
         "engine": "sast",
-        "duration": 513121083,
+        "duration": 182873000,
         "findings": 27
       },
       {
         "engine": "reachability",
-        "duration": 15991583,
+        "duration": 16683542,
         "findings": 48
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 3886535917,
+    "duration": 3470144666,
     "version": "0.1.0"
   },
   "risk": {
@@ -1448,7 +1448,7 @@
         "evidence": "var query = require('./middleware/query');",
         "semantic_fingerprint": "ed9f40da78c305cb",
         "location_fingerprint": "03f4b1d0098e1ea4",
-        "detected_at": "2026-06-27T00:09:20.315043+01:00"
+        "detected_at": "2026-06-27T00:55:43.773784+01:00"
       },
       {
         "id": "pattern-JS022-index.js-11",
@@ -1464,7 +1464,7 @@
         "evidence": "app.use(cookieSession({ secret: 'manny is cool' }));",
         "semantic_fingerprint": "18b91db7dfa604ac",
         "location_fingerprint": "7612019d66b903fe",
-        "detected_at": "2026-06-27T00:09:20.272102+01:00"
+        "detected_at": "2026-06-27T00:55:43.739444+01:00"
       },
       {
         "id": "pattern-JS020-express.js-15",
@@ -1480,7 +1480,7 @@
         "evidence": "var bodyParser = require('body-parser')",
         "semantic_fingerprint": "24bcf3d257a07f63",
         "location_fingerprint": "0272953ec0482184",
-        "detected_at": "2026-06-27T00:09:20.316971+01:00"
+        "detected_at": "2026-06-27T00:55:43.773808+01:00"
       },
       {
         "id": "pattern-JS020-express.js-79",
@@ -1496,7 +1496,7 @@
         "evidence": "exports.query = require('./middleware/query');",
         "semantic_fingerprint": "bc14f78fd786d77f",
         "location_fingerprint": "c4f4fdb904426364",
-        "detected_at": "2026-06-27T00:09:20.319219+01:00"
+        "detected_at": "2026-06-27T00:55:43.774679+01:00"
       },
       {
         "id": "sca-npm-morgan-GHSA-gwg9-rgvj-4h5j",
@@ -1528,7 +1528,7 @@
         ],
         "semantic_fingerprint": "455b384c23b59303",
         "location_fingerprint": "10ea3831e1d3c31e",
-        "detected_at": "2026-06-27T00:09:20.232784+01:00"
+        "detected_at": "2026-06-27T00:55:43.715626+01:00"
       },
       {
         "id": "sca-npm-multiparty-GHSA-xh3c-6gcq-g4rv",
@@ -1553,7 +1553,7 @@
         ],
         "semantic_fingerprint": "f23f8be40e203c4f",
         "location_fingerprint": "8104e2c7457d3bcc",
-        "detected_at": "2026-06-27T00:09:20.232834+01:00"
+        "detected_at": "2026-06-27T00:55:43.715646+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
@@ -1579,7 +1579,7 @@
         ],
         "semantic_fingerprint": "293ccfabef1a23f7",
         "location_fingerprint": "4630972729778605",
-        "detected_at": "2026-06-27T00:09:20.232705+01:00"
+        "detected_at": "2026-06-27T00:55:43.715591+01:00"
       },
       {
         "id": "sca-npm-cookie-GHSA-pxg6-pf52-xh8x",
@@ -1605,7 +1605,7 @@
         ],
         "semantic_fingerprint": "4706f321a4ef1c20",
         "location_fingerprint": "c0cfc22472d01bbe",
-        "detected_at": "2026-06-27T00:09:20.232492+01:00"
+        "detected_at": "2026-06-27T00:55:43.715513+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
@@ -1631,7 +1631,7 @@
         ],
         "semantic_fingerprint": "d521a12a99138661",
         "location_fingerprint": "5db4d662a0903ed7",
-        "detected_at": "2026-06-27T00:09:20.232751+01:00"
+        "detected_at": "2026-06-27T00:55:43.715605+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-x5pg-88wf-qq4p",
@@ -1657,7 +1657,7 @@
         ],
         "semantic_fingerprint": "53564bc0b72a2e2f",
         "location_fingerprint": "fc88e1146c1d3e87",
-        "detected_at": "2026-06-27T00:09:20.232769+01:00"
+        "detected_at": "2026-06-27T00:55:43.715619+01:00"
       }
     ]
   }

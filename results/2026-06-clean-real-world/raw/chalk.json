@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626230618-0ZN",
+    "scan_id": "20260626235310-PHa",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/chalk",
     "branch": "HEAD",
     "commit_sha": "72c742d4716b1f94bb24bbda86d96fbb247ca646",
     "base_branch": "",
-    "started_at": "2026-06-27T00:06:17.356767+01:00",
-    "completed_at": "2026-06-27T00:06:18.12896+01:00",
+    "started_at": "2026-06-27T00:53:09.027586+01:00",
+    "completed_at": "2026-06-27T00:53:10.184524+01:00",
     "findings": [],
     "dependencies": [
       {
@@ -100,29 +100,29 @@
     ],
     "analyzers": [
       "osv",
-      "gosast-embedded",
-      "taint-ssa",
+      "taint-patterns",
       "patterns-embedded",
       "secrets-embedded",
       "treesitter-ast",
-      "taint-patterns"
+      "taint-ssa",
+      "gosast-embedded"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 690914833,
+        "duration": 1003124916,
         "findings": 0
       },
       {
         "engine": "sast",
-        "duration": 79739375,
+        "duration": 152662167,
         "findings": 0
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 772196958,
+    "duration": 1156960000,
     "version": "0.1.0"
   },
   "risk": {

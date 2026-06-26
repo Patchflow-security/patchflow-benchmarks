@@ -405,10 +405,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:06:08Z",
-          "endTimeUtc": "2026-06-26T23:06:14Z",
+          "startTimeUtc": "2026-06-26T23:52:51Z",
+          "endTimeUtc": "2026-06-26T23:52:58Z",
           "properties": {
-            "scan_id": "20260626230614-@:l",
+            "scan_id": "20260626235258-PoP",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

@@ -557,6 +557,384 @@
           }
         },
         {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b0d5d21640f10e5f",
+            "location_fingerprint": "f1c8228901282562",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js"
+                },
+                "region": {
+                  "startLine": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b0d5d21640f10e5f",
+            "location_fingerprint": "59ae6326e2d1b40a",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ec8e87eb65d556f",
+            "location_fingerprint": "bcc00e6a064f4418",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 83
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ec8e87eb65d556f",
+            "location_fingerprint": "357510666a081207",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 94
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "adb8ccdb8b01c731",
+            "location_fingerprint": "d04227513ae67ca0",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 115
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ea169494975447a2",
+            "location_fingerprint": "47ae1681e8e87a44",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 121
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ec8e87eb65d556f",
+            "location_fingerprint": "b729d1b5013e50f2",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/main/index.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "208aba65888c6d60",
+            "location_fingerprint": "ea805cbb051cf2de",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/pet/index.js"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0b565023a5b24176",
+            "location_fingerprint": "e041372c4c68fa97",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c86b3ea41f5dae0e",
+            "location_fingerprint": "3a6a017c3c4b98e9",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user/index.js"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "09719d2979d9dbb3",
+            "location_fingerprint": "3fe4ac820b01410a",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js"
+                },
+                "region": {
+                  "startLine": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2530a5461706f41e",
+            "location_fingerprint": "4dbbbc160d6503d5",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-middleware/index.js"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "935922911494a68a",
+            "location_fingerprint": "99ed65cc60ebf855",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/vhost/index.js"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "140c9ab4b8623149",
+            "location_fingerprint": "c761369d11169459",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
           "ruleId": "TP-JS007",
           "level": "warning",
           "message": {
@@ -901,392 +1279,14 @@
             "severity": "high",
             "confidence": "medium"
           }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
-                },
-                "region": {
-                  "startLine": 78
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "9ec8e87eb65d556f",
-            "location_fingerprint": "bcc00e6a064f4418",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
-                },
-                "region": {
-                  "startLine": 83
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "9ec8e87eb65d556f",
-            "location_fingerprint": "357510666a081207",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
-                },
-                "region": {
-                  "startLine": 94
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "adb8ccdb8b01c731",
-            "location_fingerprint": "d04227513ae67ca0",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
-                },
-                "region": {
-                  "startLine": 115
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "ea169494975447a2",
-            "location_fingerprint": "47ae1681e8e87a44",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
-                },
-                "region": {
-                  "startLine": 121
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "9ec8e87eb65d556f",
-            "location_fingerprint": "b729d1b5013e50f2",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js"
-                },
-                "region": {
-                  "startLine": 34
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b0d5d21640f10e5f",
-            "location_fingerprint": "f1c8228901282562",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js"
-                },
-                "region": {
-                  "startLine": 40
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b0d5d21640f10e5f",
-            "location_fingerprint": "59ae6326e2d1b40a",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/main/index.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "208aba65888c6d60",
-            "location_fingerprint": "ea805cbb051cf2de",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/pet/index.js"
-                },
-                "region": {
-                  "startLine": 28
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "0b565023a5b24176",
-            "location_fingerprint": "e041372c4c68fa97",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js"
-                },
-                "region": {
-                  "startLine": 19
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c86b3ea41f5dae0e",
-            "location_fingerprint": "3a6a017c3c4b98e9",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user/index.js"
-                },
-                "region": {
-                  "startLine": 38
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "09719d2979d9dbb3",
-            "location_fingerprint": "3fe4ac820b01410a",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-middleware/index.js"
-                },
-                "region": {
-                  "startLine": 69
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "935922911494a68a",
-            "location_fingerprint": "99ed65cc60ebf855",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js"
-                },
-                "region": {
-                  "startLine": 44
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "2530a5461706f41e",
-            "location_fingerprint": "4dbbbc160d6503d5",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/vhost/index.js"
-                },
-                "region": {
-                  "startLine": 37
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "140c9ab4b8623149",
-            "location_fingerprint": "c761369d11169459",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:09:16Z",
-          "endTimeUtc": "2026-06-26T23:09:20Z",
+          "startTimeUtc": "2026-06-26T23:55:40Z",
+          "endTimeUtc": "2026-06-26T23:55:43Z",
           "properties": {
-            "scan_id": "20260626230920-@cO",
+            "scan_id": "20260626235543-H?E",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

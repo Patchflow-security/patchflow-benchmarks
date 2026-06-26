@@ -16417,266 +16417,6 @@
           }
         },
         {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/SslConfigurationFactory.java"
-                },
-                "region": {
-                  "startLine": 32
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e2d580c77f40bcdf",
-            "location_fingerprint": "d8c9f0bbb162d74c",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/SslConfigurationFactory.java"
-                },
-                "region": {
-                  "startLine": 38
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "882a6190f30a3a9d",
-            "location_fingerprint": "36573285b1f5f440",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/util/BasicAuthorizationProvider.java"
-                },
-                "region": {
-                  "startLine": 34
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fbb24447e127a65b",
-            "location_fingerprint": "3d6de9dbe8d31f8e",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/util/BasicAuthorizationProvider.java"
-                },
-                "region": {
-                  "startLine": 37
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "58123bf1e867b899",
-            "location_fingerprint": "9242aa87be14d947",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-kubernetes/src/main/java/org/apache/logging/log4j/kubernetes/KubernetesClientProperties.java"
-                },
-                "region": {
-                  "startLine": 47
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "29c97c85a40acce9",
-            "location_fingerprint": "ba59f491b1375e58",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-kubernetes/src/main/java/org/apache/logging/log4j/kubernetes/KubernetesClientProperties.java"
-                },
-                "region": {
-                  "startLine": 49
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "015cf0255cf939c5",
-            "location_fingerprint": "482858ed4367aec9",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-HIGH-ENTROPY",
-          "level": "warning",
-          "message": {
-            "text": "High-entropy string near secret keyword"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-spring-cloud-config/log4j-spring-cloud-config-samples/log4j-spring-cloud-config-sample-application/docker/init/rabbit/definitions.json"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "4585ea3217fb31b7",
-            "location_fingerprint": "621025aec6e70a62",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Database-Connection-URL",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: Database Connection URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/site/xdoc/manual/appenders.xml"
-                },
-                "region": {
-                  "startLine": 2503
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "bea35491f03d1610",
-            "location_fingerprint": "f60cd9483d6ee809",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-Database-Connection-URL",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: Database Connection URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/site/xdoc/manual/appenders.xml"
-                },
-                "region": {
-                  "startLine": 2530
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "20e0c72410198a1d",
-            "location_fingerprint": "bd66588d63811007",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/site/xdoc/manual/appenders.xml"
-                },
-                "region": {
-                  "startLine": 2530
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "1f132fb8d9285e94",
-            "location_fingerprint": "ed8add7814e8e838",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "JAVA020",
           "level": "error",
           "message": {
@@ -17422,17 +17162,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/layout/Rfc5424Layout.java"
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/lookup/JavaLookup.java"
                 },
                 "region": {
-                  "startLine": 546
+                  "startLine": 67
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "d6a13581dafde8af",
-            "location_fingerprint": "67be4255d40343db",
+            "semantic_fingerprint": "ae0e4df938fcc71e",
+            "location_fingerprint": "8a5511153fefdbc7",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -17449,17 +17189,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/lookup/JavaLookup.java"
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/layout/Rfc5424Layout.java"
                 },
                 "region": {
-                  "startLine": 67
+                  "startLine": 546
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "ae0e4df938fcc71e",
-            "location_fingerprint": "8a5511153fefdbc7",
+            "semantic_fingerprint": "d6a13581dafde8af",
+            "location_fingerprint": "67be4255d40343db",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -17513,6 +17253,84 @@
           "properties": {
             "semantic_fingerprint": "771b56bfd38e6442",
             "location_fingerprint": "98caffee50a8a2ec",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/MemoryPasswordProvider.java"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3595bb1de5d84543",
+            "location_fingerprint": "12c6d84d9d4a7912",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/MemoryPasswordProvider.java"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cb44c5f0cb9c771d",
+            "location_fingerprint": "a7cca66b44623a81",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/MemoryPasswordProvider.java"
+                },
+                "region": {
+                  "startLine": 43
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0c0dfd856dd58cce",
+            "location_fingerprint": "986a5db46814e861",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -17607,84 +17425,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/MemoryPasswordProvider.java"
-                },
-                "region": {
-                  "startLine": 35
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "3595bb1de5d84543",
-            "location_fingerprint": "12c6d84d9d4a7912",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/MemoryPasswordProvider.java"
-                },
-                "region": {
-                  "startLine": 37
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "cb44c5f0cb9c771d",
-            "location_fingerprint": "a7cca66b44623a81",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/MemoryPasswordProvider.java"
-                },
-                "region": {
-                  "startLine": 43
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "0c0dfd856dd58cce",
-            "location_fingerprint": "986a5db46814e861",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/KeyStoreConfiguration.java"
                 },
                 "region": {
@@ -17748,84 +17488,6 @@
           "properties": {
             "semantic_fingerprint": "6079946c74b3ccf4",
             "location_fingerprint": "99ee7ff008f169a5",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/SmtpManager.java"
-                },
-                "region": {
-                  "startLine": 297
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a2d47755b0f47ba3",
-            "location_fingerprint": "c68b9486777815c9",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/StoreConfiguration.java"
-                },
-                "region": {
-                  "startLine": 51
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b0910d59f7dacf97",
-            "location_fingerprint": "1e36ac71e861288f",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JAVA012",
-          "level": "error",
-          "message": {
-            "text": "Spring hardcoded password in properties"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/StoreConfiguration.java"
-                },
-                "region": {
-                  "startLine": 93
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "aa9853aefc67059d",
-            "location_fingerprint": "4f82925dbb1325db",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -17930,6 +17592,84 @@
           "properties": {
             "semantic_fingerprint": "ccaafd18da1559f6",
             "location_fingerprint": "2a32672641f71d4a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/SmtpManager.java"
+                },
+                "region": {
+                  "startLine": 297
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a2d47755b0f47ba3",
+            "location_fingerprint": "c68b9486777815c9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/StoreConfiguration.java"
+                },
+                "region": {
+                  "startLine": 51
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b0910d59f7dacf97",
+            "location_fingerprint": "1e36ac71e861288f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/StoreConfiguration.java"
+                },
+                "region": {
+                  "startLine": 93
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aa9853aefc67059d",
+            "location_fingerprint": "4f82925dbb1325db",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -18170,87 +17910,6 @@
           }
         },
         {
-          "ruleId": "JAVA017",
-          "level": "error",
-          "message": {
-            "text": "Java SQL injection via string concatenation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/tools/picocli/CommandLine.java"
-                },
-                "region": {
-                  "startLine": 2361
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "9060d28f62e2489a",
-            "location_fingerprint": "5109247956e758da",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JAVA017",
-          "level": "error",
-          "message": {
-            "text": "Java SQL injection via string concatenation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/tools/picocli/CommandLine.java"
-                },
-                "region": {
-                  "startLine": 2362
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "35b99f8bbda453fc",
-            "location_fingerprint": "5beda8a08bdda9e6",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JAVA017",
-          "level": "error",
-          "message": {
-            "text": "Java SQL injection via string concatenation in query"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/tools/picocli/CommandLine.java"
-                },
-                "region": {
-                  "startLine": 2620
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "fd592834204e9b7b",
-            "location_fingerprint": "5142c029e0d3671f",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
           "ruleId": "JAVA022",
           "level": "note",
           "message": {
@@ -18378,6 +18037,87 @@
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/tools/picocli/CommandLine.java"
+                },
+                "region": {
+                  "startLine": 2361
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9060d28f62e2489a",
+            "location_fingerprint": "5109247956e758da",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/tools/picocli/CommandLine.java"
+                },
+                "region": {
+                  "startLine": 2362
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "35b99f8bbda453fc",
+            "location_fingerprint": "5beda8a08bdda9e6",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/tools/picocli/CommandLine.java"
+                },
+                "region": {
+                  "startLine": 2620
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fd592834204e9b7b",
+            "location_fingerprint": "5142c029e0d3671f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
           }
         },
         {
@@ -18807,32 +18547,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "log4j-samples/log4j-samples-flume-embedded/src/main/webapp/start.jsp"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "62f974c3cb823061",
-            "location_fingerprint": "0e8656776d752cfc",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "API007",
-          "level": "warning",
-          "message": {
-            "text": "Insecure HTTP for API calls"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "log4j-samples/log4j-samples-flume-embedded/src/main/webapp/stop.jsp"
                 },
                 "region": {
@@ -18850,30 +18564,29 @@
           }
         },
         {
-          "ruleId": "JAVA017",
-          "level": "error",
+          "ruleId": "API007",
+          "level": "warning",
           "message": {
-            "text": "Java SQL injection via string concatenation in query"
+            "text": "Insecure HTTP for API calls"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "log4j-spring-boot/src/main/java/org/apache/logging/log4j/spring/boot/Log4j2CloudConfigLoggingSystem.java"
+                  "uri": "log4j-samples/log4j-samples-flume-embedded/src/main/webapp/start.jsp"
                 },
                 "region": {
-                  "startLine": 150
+                  "startLine": 9
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "693ee0c7730b3518",
-            "location_fingerprint": "8b245a4821cabcfb",
+            "semantic_fingerprint": "62f974c3cb823061",
+            "location_fingerprint": "0e8656776d752cfc",
             "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
+            "severity": "medium",
+            "confidence": "medium"
           }
         },
         {
@@ -18952,6 +18665,33 @@
             "analyzer": "patterns-embedded",
             "severity": "low",
             "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-spring-boot/src/main/java/org/apache/logging/log4j/spring/boot/Log4j2CloudConfigLoggingSystem.java"
+                },
+                "region": {
+                  "startLine": 150
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "693ee0c7730b3518",
+            "location_fingerprint": "8b245a4821cabcfb",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
           }
         },
         {
@@ -19247,14 +18987,274 @@
             "confidence": "medium",
             "cwe_id": "CWE-338"
           }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/SslConfigurationFactory.java"
+                },
+                "region": {
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e2d580c77f40bcdf",
+            "location_fingerprint": "d8c9f0bbb162d74c",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/net/ssl/SslConfigurationFactory.java"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "882a6190f30a3a9d",
+            "location_fingerprint": "36573285b1f5f440",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/util/BasicAuthorizationProvider.java"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fbb24447e127a65b",
+            "location_fingerprint": "3d6de9dbe8d31f8e",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-core/src/main/java/org/apache/logging/log4j/core/util/BasicAuthorizationProvider.java"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58123bf1e867b899",
+            "location_fingerprint": "9242aa87be14d947",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-kubernetes/src/main/java/org/apache/logging/log4j/kubernetes/KubernetesClientProperties.java"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29c97c85a40acce9",
+            "location_fingerprint": "ba59f491b1375e58",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-kubernetes/src/main/java/org/apache/logging/log4j/kubernetes/KubernetesClientProperties.java"
+                },
+                "region": {
+                  "startLine": 49
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "015cf0255cf939c5",
+            "location_fingerprint": "482858ed4367aec9",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-HIGH-ENTROPY",
+          "level": "warning",
+          "message": {
+            "text": "High-entropy string near secret keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "log4j-spring-cloud-config/log4j-spring-cloud-config-samples/log4j-spring-cloud-config-sample-application/docker/init/rabbit/definitions.json"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4585ea3217fb31b7",
+            "location_fingerprint": "621025aec6e70a62",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Database-Connection-URL",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: Database Connection URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/site/xdoc/manual/appenders.xml"
+                },
+                "region": {
+                  "startLine": 2503
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bea35491f03d1610",
+            "location_fingerprint": "f60cd9483d6ee809",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Database-Connection-URL",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: Database Connection URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/site/xdoc/manual/appenders.xml"
+                },
+                "region": {
+                  "startLine": 2530
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "20e0c72410198a1d",
+            "location_fingerprint": "bd66588d63811007",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/site/xdoc/manual/appenders.xml"
+                },
+                "region": {
+                  "startLine": 2530
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f132fb8d9285e94",
+            "location_fingerprint": "ed8add7814e8e838",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:09:45Z",
-          "endTimeUtc": "2026-06-26T23:10:06Z",
+          "startTimeUtc": "2026-06-26T23:56:04Z",
+          "endTimeUtc": "2026-06-26T23:56:32Z",
           "properties": {
-            "scan_id": "20260626231006-0CK",
+            "scan_id": "20260626235632-8dg",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

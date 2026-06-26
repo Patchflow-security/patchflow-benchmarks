@@ -3157,6 +3157,32 @@
           }
         },
         {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.validate.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b7630f46a51b7c8",
+            "location_fingerprint": "cc2e35cfe61dd8c3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "JS001",
           "level": "error",
           "message": {
@@ -3234,32 +3260,6 @@
             "severity": "medium",
             "confidence": "medium",
             "cwe_id": "CWE-611"
-          }
-        },
-        {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.validate.min.js"
-                },
-                "region": {
-                  "startLine": 4
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6b7630f46a51b7c8",
-            "location_fingerprint": "cc2e35cfe61dd8c3",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
           }
         },
         {
@@ -3442,58 +3442,6 @@
           "properties": {
             "semantic_fingerprint": "748d8c120b1eba5f",
             "location_fingerprint": "c5597e114ecbd4c0",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/fullcalendar.min.js"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "faf2af0ff36d2e34",
-            "location_fingerprint": "df584f9ba63c04fa",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "JS014",
-          "level": "error",
-          "message": {
-            "text": "SSRF via axios/fetch with user-controlled URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/fullcalendar.min.js"
-                },
-                "region": {
-                  "startLine": 9
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "1abf3963f54a15ed",
-            "location_fingerprint": "c935cd3e04fec1bb",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -3709,6 +3657,58 @@
           "properties": {
             "semantic_fingerprint": "15c096622d17fd44",
             "location_fingerprint": "f862bd962cd7b813",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "faf2af0ff36d2e34",
+            "location_fingerprint": "df584f9ba63c04fa",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS014",
+          "level": "error",
+          "message": {
+            "text": "SSRF via axios/fetch with user-controlled URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1abf3963f54a15ed",
+            "location_fingerprint": "c935cd3e04fec1bb",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -4407,10 +4407,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:08:06Z",
-          "endTimeUtc": "2026-06-26T23:08:26Z",
+          "startTimeUtc": "2026-06-26T23:54:42Z",
+          "endTimeUtc": "2026-06-26T23:54:59Z",
           "properties": {
-            "scan_id": "20260626230826-@U5",
+            "scan_id": "20260626235459-XZ0",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

@@ -2223,10 +2223,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:03:57Z",
-          "endTimeUtc": "2026-06-26T23:04:04Z",
+          "startTimeUtc": "2026-06-26T23:52:07Z",
+          "endTimeUtc": "2026-06-26T23:52:11Z",
           "properties": {
-            "scan_id": "20260626230404-Pko",
+            "scan_id": "20260626235211-H?P",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

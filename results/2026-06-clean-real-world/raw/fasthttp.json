@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626230417-@J[",
+    "scan_id": "20260626235215-P?U",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/fasthttp",
     "branch": "HEAD",
     "commit_sha": "8ecfc989d9c4c6c30232a6465ec17d5c6d85fc5f",
     "base_branch": "",
-    "started_at": "2026-06-27T00:04:10.337361+01:00",
-    "completed_at": "2026-06-27T00:04:17.925265+01:00",
+    "started_at": "2026-06-27T00:52:12.970876+01:00",
+    "completed_at": "2026-06-27T00:52:15.984988+01:00",
     "findings": [
       {
         "id": "sca-Go-golang.org/x/crypto-GHSA-45x7-px36-x8w8",
@@ -26,12 +26,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "e646419ccdc24979",
         "location_fingerprint": "85a7bcf995d4627f",
-        "detected_at": "2026-06-27T00:04:16.039546+01:00"
+        "detected_at": "2026-06-27T00:52:14.578786+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GHSA-f6x5-jh6r-wrfv",
@@ -51,12 +51,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "1d6a06b674e166d6",
         "location_fingerprint": "ecdd1966ed918944",
-        "detected_at": "2026-06-27T00:04:16.039556+01:00"
+        "detected_at": "2026-06-27T00:52:14.578798+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GHSA-hcg3-q754-cr77",
@@ -81,7 +81,7 @@
         ],
         "semantic_fingerprint": "7fbd55011162f428",
         "location_fingerprint": "be39075a00ea0415",
-        "detected_at": "2026-06-27T00:04:16.039566+01:00"
+        "detected_at": "2026-06-27T00:52:14.578807+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GHSA-j5w8-q4qc-rx2x",
@@ -106,7 +106,7 @@
         ],
         "semantic_fingerprint": "ba3faf811ac70c42",
         "location_fingerprint": "c3c675f8001076f1",
-        "detected_at": "2026-06-27T00:04:16.039582+01:00"
+        "detected_at": "2026-06-27T00:52:14.578825+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GHSA-v778-237x-gjrc",
@@ -131,7 +131,7 @@
         ],
         "semantic_fingerprint": "e5e23e438bf83b9a",
         "location_fingerprint": "ac523cccd01e4608",
-        "detected_at": "2026-06-27T00:04:16.039588+01:00"
+        "detected_at": "2026-06-27T00:52:14.578833+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2023-2402",
@@ -156,7 +156,7 @@
         ],
         "semantic_fingerprint": "e646419ccdc24979",
         "location_fingerprint": "b93753b9d9fdf52f",
-        "detected_at": "2026-06-27T00:04:16.039598+01:00"
+        "detected_at": "2026-06-27T00:52:14.578841+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2024-3321",
@@ -176,12 +176,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "e5e23e438bf83b9a",
         "location_fingerprint": "7f3cef74d881a302",
-        "detected_at": "2026-06-27T00:04:16.039599+01:00"
+        "detected_at": "2026-06-27T00:52:14.578842+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2025-3487",
@@ -206,7 +206,7 @@
         ],
         "semantic_fingerprint": "7fbd55011162f428",
         "location_fingerprint": "cd33bb361672679b",
-        "detected_at": "2026-06-27T00:04:16.0396+01:00"
+        "detected_at": "2026-06-27T00:52:14.578844+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2025-4116",
@@ -226,12 +226,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "a67d6799c24659ee",
         "location_fingerprint": "e81e34c2c4f8571a",
-        "detected_at": "2026-06-27T00:04:16.039601+01:00"
+        "detected_at": "2026-06-27T00:52:14.578845+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2025-4134",
@@ -251,12 +251,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "ba3faf811ac70c42",
         "location_fingerprint": "4f6ec964640f85c1",
-        "detected_at": "2026-06-27T00:04:16.039726+01:00"
+        "detected_at": "2026-06-27T00:52:14.578879+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2025-4135",
@@ -276,12 +276,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "1d6a06b674e166d6",
         "location_fingerprint": "789e4d823e1a5e3c",
-        "detected_at": "2026-06-27T00:04:16.039728+01:00"
+        "detected_at": "2026-06-27T00:52:14.578881+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5005",
@@ -306,7 +306,7 @@
         ],
         "semantic_fingerprint": "63ee065e310a9382",
         "location_fingerprint": "5c0acc4f1c53cf0a",
-        "detected_at": "2026-06-27T00:04:16.039733+01:00"
+        "detected_at": "2026-06-27T00:52:14.578883+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5006",
@@ -331,7 +331,7 @@
         ],
         "semantic_fingerprint": "843cfd5566eb03fe",
         "location_fingerprint": "433e086b5404a54f",
-        "detected_at": "2026-06-27T00:04:16.039734+01:00"
+        "detected_at": "2026-06-27T00:52:14.578884+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5013",
@@ -351,12 +351,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "49d52b8be8168bec",
         "location_fingerprint": "a0b1cc4505f3ef64",
-        "detected_at": "2026-06-27T00:04:16.039736+01:00"
+        "detected_at": "2026-06-27T00:52:14.578885+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5014",
@@ -381,7 +381,7 @@
         ],
         "semantic_fingerprint": "891fe1dad9720a0d",
         "location_fingerprint": "3756a8b6b66915b7",
-        "detected_at": "2026-06-27T00:04:16.03974+01:00"
+        "detected_at": "2026-06-27T00:52:14.578887+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5015",
@@ -401,12 +401,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "c6aa09d2d136a39d",
         "location_fingerprint": "723449eeebefdbe9",
-        "detected_at": "2026-06-27T00:04:16.039741+01:00"
+        "detected_at": "2026-06-27T00:52:14.578888+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5016",
@@ -426,12 +426,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "7846b2a6e6b6a8bc",
         "location_fingerprint": "4f6f53492e002fe6",
-        "detected_at": "2026-06-27T00:04:16.039745+01:00"
+        "detected_at": "2026-06-27T00:52:14.578889+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5017",
@@ -451,12 +451,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "4ab95701741b3c75",
         "location_fingerprint": "dc82f795845d0734",
-        "detected_at": "2026-06-27T00:04:16.039754+01:00"
+        "detected_at": "2026-06-27T00:52:14.578898+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5018",
@@ -476,12 +476,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "63b3527a20d49fb6",
         "location_fingerprint": "b14d386d18333dd4",
-        "detected_at": "2026-06-27T00:04:16.039755+01:00"
+        "detected_at": "2026-06-27T00:52:14.578899+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5019",
@@ -506,7 +506,7 @@
         ],
         "semantic_fingerprint": "06ba163302d718f0",
         "location_fingerprint": "c5044b560035a99a",
-        "detected_at": "2026-06-27T00:04:16.039758+01:00"
+        "detected_at": "2026-06-27T00:52:14.578903+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5020",
@@ -531,7 +531,7 @@
         ],
         "semantic_fingerprint": "dd9338f18b4a6ba9",
         "location_fingerprint": "340cc1c9090d4f81",
-        "detected_at": "2026-06-27T00:04:16.039759+01:00"
+        "detected_at": "2026-06-27T00:52:14.578903+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5021",
@@ -551,12 +551,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "4b4ea115c4b72060",
         "location_fingerprint": "66028b0479d37db4",
-        "detected_at": "2026-06-27T00:04:16.039761+01:00"
+        "detected_at": "2026-06-27T00:52:14.578905+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5023",
@@ -581,7 +581,7 @@
         ],
         "semantic_fingerprint": "adecc38b1d3a3393",
         "location_fingerprint": "63cb4be5f6efcbd5",
-        "detected_at": "2026-06-27T00:04:16.039763+01:00"
+        "detected_at": "2026-06-27T00:52:14.578908+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/crypto-GO-2026-5033",
@@ -601,12 +601,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme/autocert in:",
+          "Module path golang.org/x/crypto matches import golang.org/x/crypto/acme in:",
           "  - examples/letsencrypt/letsencryptserver.go"
         ],
         "semantic_fingerprint": "7a40b357292f4d06",
         "location_fingerprint": "bb614a93008d13ed",
-        "detected_at": "2026-06-27T00:04:16.039765+01:00"
+        "detected_at": "2026-06-27T00:52:14.578929+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GHSA-4v7x-pqxf-cx7m",
@@ -631,7 +631,7 @@
         ],
         "semantic_fingerprint": "9034f28cec32ff93",
         "location_fingerprint": "f8f5ff9c61b8a2bf",
-        "detected_at": "2026-06-27T00:04:16.039779+01:00"
+        "detected_at": "2026-06-27T00:52:14.578954+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GHSA-qxp5-gwg8-xv66",
@@ -656,7 +656,7 @@
         ],
         "semantic_fingerprint": "3930a00177de5d4e",
         "location_fingerprint": "bf2c09362218635d",
-        "detected_at": "2026-06-27T00:04:16.03979+01:00"
+        "detected_at": "2026-06-27T00:52:14.578962+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GHSA-vvgc-356p-c3xw",
@@ -676,12 +676,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/net matches import golang.org/x/net/http/httpproxy in:",
-          "  - fasthttpproxy/proxy_env.go"
+          "Module path golang.org/x/net matches import golang.org/x/net/proxy in:",
+          "  - fasthttpproxy/socks5.go"
         ],
         "semantic_fingerprint": "cb6bb0193db4bdec",
         "location_fingerprint": "75d2c63ea95b8fcf",
-        "detected_at": "2026-06-27T00:04:16.039855+01:00"
+        "detected_at": "2026-06-27T00:52:14.57897+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2024-2687",
@@ -706,7 +706,7 @@
         ],
         "semantic_fingerprint": "9034f28cec32ff93",
         "location_fingerprint": "6f8ec8edb592d85e",
-        "detected_at": "2026-06-27T00:04:16.039858+01:00"
+        "detected_at": "2026-06-27T00:52:14.578972+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2024-3333",
@@ -731,7 +731,7 @@
         ],
         "semantic_fingerprint": "da7c261cf1405462",
         "location_fingerprint": "e4fe52477331ae09",
-        "detected_at": "2026-06-27T00:04:16.039864+01:00"
+        "detected_at": "2026-06-27T00:52:14.578973+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2025-3503",
@@ -756,7 +756,7 @@
         ],
         "semantic_fingerprint": "3930a00177de5d4e",
         "location_fingerprint": "f855db6788796ab4",
-        "detected_at": "2026-06-27T00:04:16.039865+01:00"
+        "detected_at": "2026-06-27T00:52:14.578974+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2025-3595",
@@ -781,7 +781,7 @@
         ],
         "semantic_fingerprint": "cb6bb0193db4bdec",
         "location_fingerprint": "82d5a6861a2ba50c",
-        "detected_at": "2026-06-27T00:04:16.039868+01:00"
+        "detected_at": "2026-06-27T00:52:14.578976+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-4440",
@@ -806,7 +806,7 @@
         ],
         "semantic_fingerprint": "9b6182283f410f83",
         "location_fingerprint": "ae55527a828c4ca1",
-        "detected_at": "2026-06-27T00:04:16.03987+01:00"
+        "detected_at": "2026-06-27T00:52:14.578977+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-4441",
@@ -826,12 +826,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/net matches import golang.org/x/net/http/httpproxy in:",
-          "  - fasthttpproxy/proxy_env.go"
+          "Module path golang.org/x/net matches import golang.org/x/net/proxy in:",
+          "  - fasthttpproxy/socks5.go"
         ],
         "semantic_fingerprint": "4f59ea85d6aab4bc",
         "location_fingerprint": "f89224c7076730a0",
-        "detected_at": "2026-06-27T00:04:16.039871+01:00"
+        "detected_at": "2026-06-27T00:52:14.579001+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-4918",
@@ -856,7 +856,7 @@
         ],
         "semantic_fingerprint": "0f8839b80afb20f0",
         "location_fingerprint": "70254d190a143c21",
-        "detected_at": "2026-06-27T00:04:16.039875+01:00"
+        "detected_at": "2026-06-27T00:52:14.579018+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-5025",
@@ -876,12 +876,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/net matches import golang.org/x/net/http/httpproxy in:",
-          "  - fasthttpproxy/proxy_env.go"
+          "Module path golang.org/x/net matches import golang.org/x/net/proxy in:",
+          "  - fasthttpproxy/socks5.go"
         ],
         "semantic_fingerprint": "306afc7b5694f832",
         "location_fingerprint": "f4eeb04cd4203363",
-        "detected_at": "2026-06-27T00:04:16.039889+01:00"
+        "detected_at": "2026-06-27T00:52:14.579029+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-5026",
@@ -906,7 +906,7 @@
         ],
         "semantic_fingerprint": "c26597bc9366a272",
         "location_fingerprint": "8c35363dfa431aa9",
-        "detected_at": "2026-06-27T00:04:16.039892+01:00"
+        "detected_at": "2026-06-27T00:52:14.579031+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-5027",
@@ -926,12 +926,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/net matches import golang.org/x/net/http/httpproxy in:",
-          "  - fasthttpproxy/proxy_env.go"
+          "Module path golang.org/x/net matches import golang.org/x/net/proxy in:",
+          "  - fasthttpproxy/socks5.go"
         ],
         "semantic_fingerprint": "fea77aaeacd04e27",
         "location_fingerprint": "887fb0692ca0239f",
-        "detected_at": "2026-06-27T00:04:16.039894+01:00"
+        "detected_at": "2026-06-27T00:52:14.579032+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-5028",
@@ -951,12 +951,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/net matches import golang.org/x/net/http/httpproxy in:",
-          "  - fasthttpproxy/proxy_env.go"
+          "Module path golang.org/x/net matches import golang.org/x/net/proxy in:",
+          "  - fasthttpproxy/socks5.go"
         ],
         "semantic_fingerprint": "d7f69e1656fb0887",
         "location_fingerprint": "a89b99562f46b0a8",
-        "detected_at": "2026-06-27T00:04:16.039896+01:00"
+        "detected_at": "2026-06-27T00:52:14.579035+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-5029",
@@ -981,7 +981,7 @@
         ],
         "semantic_fingerprint": "2efb4f01c5076a95",
         "location_fingerprint": "497f929f6b2058d6",
-        "detected_at": "2026-06-27T00:04:16.039897+01:00"
+        "detected_at": "2026-06-27T00:52:14.579037+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/net-GO-2026-5030",
@@ -1001,12 +1001,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/net matches import golang.org/x/net/proxy in:",
-          "  - fasthttpproxy/socks5.go"
+          "Module path golang.org/x/net matches import golang.org/x/net/http/httpproxy in:",
+          "  - fasthttpproxy/proxy_env.go"
         ],
         "semantic_fingerprint": "e2c594a3dab01e23",
         "location_fingerprint": "45826fdcfb0b3bf5",
-        "detected_at": "2026-06-27T00:04:16.0399+01:00"
+        "detected_at": "2026-06-27T00:52:14.579038+01:00"
       },
       {
         "id": "sca-Go-golang.org/x/sys-GO-2026-5024",
@@ -1026,12 +1026,12 @@
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
-          "Module path golang.org/x/sys matches import golang.org/x/sys/unix in:",
-          "  - reuseport/reuseport_aix.go"
+          "Module path golang.org/x/sys matches import golang.org/x/sys/windows in:",
+          "  - reuseport/reuseport_windows.go"
         ],
         "semantic_fingerprint": "d92f6be35012b43e",
         "location_fingerprint": "cabbb4b5d3f57f22",
-        "detected_at": "2026-06-27T00:04:16.039901+01:00"
+        "detected_at": "2026-06-27T00:52:14.57904+01:00"
       },
       {
         "id": "gosast-G104-inmemory_listener.go-124",
@@ -1046,7 +1046,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "62659f09e4d60730",
         "location_fingerprint": "abcbc27fb76cdef0",
-        "detected_at": "2026-06-27T00:04:16.314699+01:00"
+        "detected_at": "2026-06-27T00:52:14.826726+01:00"
       },
       {
         "id": "gosast-G104-inmemory_listener.go-125",
@@ -1061,7 +1061,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "62659f09e4d60730",
         "location_fingerprint": "5e0850260bc8c9db",
-        "detected_at": "2026-06-27T00:04:16.314701+01:00"
+        "detected_at": "2026-06-27T00:52:14.826729+01:00"
       },
       {
         "id": "gosast-G104-pipeconns.go-265",
@@ -1076,7 +1076,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "25e51f1c7a83269d",
         "location_fingerprint": "fe0da358e5c017fe",
-        "detected_at": "2026-06-27T00:04:16.319481+01:00"
+        "detected_at": "2026-06-27T00:52:14.832147+01:00"
       },
       {
         "id": "gosast-G104-pipeconns.go-266",
@@ -1091,7 +1091,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "25e51f1c7a83269d",
         "location_fingerprint": "39f59cfa275ad2a1",
-        "detected_at": "2026-06-27T00:04:16.319483+01:00"
+        "detected_at": "2026-06-27T00:52:14.832155+01:00"
       },
       {
         "id": "gosast-G104-writer.go-79",
@@ -1106,7 +1106,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "128048b58035bd16",
         "location_fingerprint": "236f00ae77d3e795",
-        "detected_at": "2026-06-27T00:04:16.330464+01:00"
+        "detected_at": "2026-06-27T00:52:14.84194+01:00"
       },
       {
         "id": "gosast-G103-b2s_new.go-10",
@@ -1121,7 +1121,7 @@
         "rule_id": "G103",
         "semantic_fingerprint": "8cb0c2695c30e0ce",
         "location_fingerprint": "7b96865e6331e83f",
-        "detected_at": "2026-06-27T00:04:16.349734+01:00"
+        "detected_at": "2026-06-27T00:52:14.869079+01:00"
       },
       {
         "id": "gosast-G104-brotli.go-59",
@@ -1136,7 +1136,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "c67258ed7fd862c3",
         "location_fingerprint": "8d3820c13860b08b",
-        "detected_at": "2026-06-27T00:04:16.360506+01:00"
+        "detected_at": "2026-06-27T00:52:14.872716+01:00"
       },
       {
         "id": "gosast-G104-brotli.go-79",
@@ -1151,7 +1151,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "c67258ed7fd862c3",
         "location_fingerprint": "7d0e6515540f5672",
-        "detected_at": "2026-06-27T00:04:16.360542+01:00"
+        "detected_at": "2026-06-27T00:52:14.872735+01:00"
       },
       {
         "id": "gosast-G104-brotli.go-101",
@@ -1166,7 +1166,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "c67258ed7fd862c3",
         "location_fingerprint": "ab3eec636f1617c3",
-        "detected_at": "2026-06-27T00:04:16.360563+01:00"
+        "detected_at": "2026-06-27T00:52:14.872748+01:00"
       },
       {
         "id": "gosast-G104-brotli.go-151",
@@ -1181,7 +1181,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "c67258ed7fd862c3",
         "location_fingerprint": "2ba5471eb40703c6",
-        "detected_at": "2026-06-27T00:04:16.360625+01:00"
+        "detected_at": "2026-06-27T00:52:14.872781+01:00"
       },
       {
         "id": "gosast-G115-bytesconv.go-99",
@@ -1196,7 +1196,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "3e1b1d8d9241a6ea",
         "location_fingerprint": "95b76111f8de5a97",
-        "detected_at": "2026-06-27T00:04:16.370898+01:00"
+        "detected_at": "2026-06-27T00:52:14.879807+01:00"
       },
       {
         "id": "gosast-G115-bytesconv.go-109",
@@ -1211,7 +1211,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "3e1b1d8d9241a6ea",
         "location_fingerprint": "42a4f457b75a8118",
-        "detected_at": "2026-06-27T00:04:16.370904+01:00"
+        "detected_at": "2026-06-27T00:52:14.879813+01:00"
       },
       {
         "id": "gosast-G115-bytesconv.go-141",
@@ -1226,7 +1226,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "3e1b1d8d9241a6ea",
         "location_fingerprint": "4bff85acb83cbe9f",
-        "detected_at": "2026-06-27T00:04:16.370922+01:00"
+        "detected_at": "2026-06-27T00:52:14.879871+01:00"
       },
       {
         "id": "gosast-G115-bytesconv.go-145",
@@ -1241,7 +1241,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "3e1b1d8d9241a6ea",
         "location_fingerprint": "577d011698470525",
-        "detected_at": "2026-06-27T00:04:16.370925+01:00"
+        "detected_at": "2026-06-27T00:52:14.879877+01:00"
       },
       {
         "id": "gosast-G402-client.go-1796",
@@ -1256,7 +1256,7 @@
         "rule_id": "G402",
         "semantic_fingerprint": "59a5fd3a40d1848f",
         "location_fingerprint": "491ce33b6cf46c26",
-        "detected_at": "2026-06-27T00:04:16.384848+01:00"
+        "detected_at": "2026-06-27T00:52:14.901957+01:00"
       },
       {
         "id": "gosast-G104-client.go-1632",
@@ -1271,7 +1271,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "01fe6a673b02c9f3",
         "location_fingerprint": "a4ff4dd637cc12dc",
-        "detected_at": "2026-06-27T00:04:16.438089+01:00"
+        "detected_at": "2026-06-27T00:52:14.943969+01:00"
       },
       {
         "id": "gosast-G104-client.go-1897",
@@ -1286,7 +1286,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "01fe6a673b02c9f3",
         "location_fingerprint": "b065c3db39956c34",
-        "detected_at": "2026-06-27T00:04:16.438304+01:00"
+        "detected_at": "2026-06-27T00:52:14.94418+01:00"
       },
       {
         "id": "gosast-G104-client.go-2614",
@@ -1301,7 +1301,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "01fe6a673b02c9f3",
         "location_fingerprint": "00c640735f734904",
-        "detected_at": "2026-06-27T00:04:16.43873+01:00"
+        "detected_at": "2026-06-27T00:52:14.944593+01:00"
       },
       {
         "id": "gosast-G104-client.go-2618",
@@ -1316,7 +1316,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "01fe6a673b02c9f3",
         "location_fingerprint": "5a380f0cb29d6b88",
-        "detected_at": "2026-06-27T00:04:16.438734+01:00"
+        "detected_at": "2026-06-27T00:52:14.944597+01:00"
       },
       {
         "id": "gosast-G115-client.go-1348",
@@ -1331,7 +1331,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "0b407c270bf2f07f",
         "location_fingerprint": "9bb89943485083a4",
-        "detected_at": "2026-06-27T00:04:16.44594+01:00"
+        "detected_at": "2026-06-27T00:52:14.951273+01:00"
       },
       {
         "id": "gosast-G115-client.go-1822",
@@ -1346,7 +1346,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "0b407c270bf2f07f",
         "location_fingerprint": "f5f51b00d724e956",
-        "detected_at": "2026-06-27T00:04:16.446142+01:00"
+        "detected_at": "2026-06-27T00:52:14.951474+01:00"
       },
       {
         "id": "gosast-G104-compress.go-39",
@@ -1361,7 +1361,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "40a2365a3d099989",
-        "detected_at": "2026-06-27T00:04:16.456443+01:00"
+        "detected_at": "2026-06-27T00:52:14.961733+01:00"
       },
       {
         "id": "gosast-G104-compress.go-62",
@@ -1376,7 +1376,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "8220f9ef4740821f",
-        "detected_at": "2026-06-27T00:04:16.456465+01:00"
+        "detected_at": "2026-06-27T00:52:14.961752+01:00"
       },
       {
         "id": "gosast-G104-compress.go-92",
@@ -1391,7 +1391,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "dd6ed98aefa765d8",
-        "detected_at": "2026-06-27T00:04:16.456494+01:00"
+        "detected_at": "2026-06-27T00:52:14.961779+01:00"
       },
       {
         "id": "gosast-G104-compress.go-112",
@@ -1406,7 +1406,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "562fc10eba5d0141",
-        "detected_at": "2026-06-27T00:04:16.456512+01:00"
+        "detected_at": "2026-06-27T00:52:14.961798+01:00"
       },
       {
         "id": "gosast-G104-compress.go-122",
@@ -1421,7 +1421,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "d5e50b9b1e74feba",
-        "detected_at": "2026-06-27T00:04:16.45652+01:00"
+        "detected_at": "2026-06-27T00:52:14.961806+01:00"
       },
       {
         "id": "gosast-G104-compress.go-145",
@@ -1436,7 +1436,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "e7a2c1de988ce292",
-        "detected_at": "2026-06-27T00:04:16.456534+01:00"
+        "detected_at": "2026-06-27T00:52:14.961819+01:00"
       },
       {
         "id": "gosast-G104-compress.go-196",
@@ -1451,7 +1451,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "28352f5f400d2fcd",
-        "detected_at": "2026-06-27T00:04:16.456567+01:00"
+        "detected_at": "2026-06-27T00:52:14.961852+01:00"
       },
       {
         "id": "gosast-G104-compress.go-248",
@@ -1466,7 +1466,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "4bc68500022ccb51",
-        "detected_at": "2026-06-27T00:04:16.456604+01:00"
+        "detected_at": "2026-06-27T00:52:14.961892+01:00"
       },
       {
         "id": "gosast-G104-compress.go-299",
@@ -1481,7 +1481,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "f4b38e7305602792",
-        "detected_at": "2026-06-27T00:04:16.456636+01:00"
+        "detected_at": "2026-06-27T00:52:14.961925+01:00"
       },
       {
         "id": "gosast-G104-compress.go-391",
@@ -1496,7 +1496,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "0545611421b8e8a2",
-        "detected_at": "2026-06-27T00:04:16.456713+01:00"
+        "detected_at": "2026-06-27T00:52:14.962005+01:00"
       },
       {
         "id": "gosast-G104-compress.go-411",
@@ -1511,7 +1511,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "4db42554e511b157",
-        "detected_at": "2026-06-27T00:04:16.45673+01:00"
+        "detected_at": "2026-06-27T00:52:14.962023+01:00"
       },
       {
         "id": "gosast-G104-compress.go-421",
@@ -1526,7 +1526,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "bc671231bad13de0",
-        "detected_at": "2026-06-27T00:04:16.456738+01:00"
+        "detected_at": "2026-06-27T00:52:14.962031+01:00"
       },
       {
         "id": "gosast-G104-compress.go-460",
@@ -1541,7 +1541,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b4d8f0da52d1a666",
         "location_fingerprint": "033518f8e6f18217",
-        "detected_at": "2026-06-27T00:04:16.456764+01:00"
+        "detected_at": "2026-06-27T00:52:14.962058+01:00"
       },
       {
         "id": "gosast-G301-fs.go-1364",
@@ -1556,7 +1556,7 @@
         "rule_id": "G301",
         "semantic_fingerprint": "b03a3bf4dda4ad0e",
         "location_fingerprint": "ade62fdad530cc60",
-        "detected_at": "2026-06-27T00:04:16.481137+01:00"
+        "detected_at": "2026-06-27T00:52:15.000297+01:00"
       },
       {
         "id": "gosast-G304-fs.go-1678",
@@ -1571,7 +1571,7 @@
         "rule_id": "G304",
         "semantic_fingerprint": "162f8e611ad37cb4",
         "location_fingerprint": "66832eb149631787",
-        "detected_at": "2026-06-27T00:04:16.484894+01:00"
+        "detected_at": "2026-06-27T00:52:15.00338+01:00"
       },
       {
         "id": "gosast-G304-fs.go-1706",
@@ -1586,7 +1586,7 @@
         "rule_id": "G304",
         "semantic_fingerprint": "162f8e611ad37cb4",
         "location_fingerprint": "5e4c5ca2216c6005",
-        "detected_at": "2026-06-27T00:04:16.484913+01:00"
+        "detected_at": "2026-06-27T00:52:15.003397+01:00"
       },
       {
         "id": "gosast-G104-fs.go-603",
@@ -1601,7 +1601,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "3cfc1d0e1a40f590",
-        "detected_at": "2026-06-27T00:04:16.495408+01:00"
+        "detected_at": "2026-06-27T00:52:15.013675+01:00"
       },
       {
         "id": "gosast-G104-fs.go-608",
@@ -1616,7 +1616,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "d61784f88bb55a35",
-        "detected_at": "2026-06-27T00:04:16.495414+01:00"
+        "detected_at": "2026-06-27T00:52:15.013681+01:00"
       },
       {
         "id": "gosast-G104-fs.go-665",
@@ -1631,7 +1631,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "6891e41641004136",
-        "detected_at": "2026-06-27T00:04:16.495464+01:00"
+        "detected_at": "2026-06-27T00:52:15.013734+01:00"
       },
       {
         "id": "gosast-G104-fs.go-676",
@@ -1646,7 +1646,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "43609ff441a3924d",
-        "detected_at": "2026-06-27T00:04:16.495478+01:00"
+        "detected_at": "2026-06-27T00:52:15.013748+01:00"
       },
       {
         "id": "gosast-G104-fs.go-680",
@@ -1661,7 +1661,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "4b9c73089ac9b202",
-        "detected_at": "2026-06-27T00:04:16.495481+01:00"
+        "detected_at": "2026-06-27T00:52:15.013752+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1112",
@@ -1676,7 +1676,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "2598a3c22a5eb4ed",
-        "detected_at": "2026-06-27T00:04:16.495842+01:00"
+        "detected_at": "2026-06-27T00:52:15.014088+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1119",
@@ -1691,7 +1691,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "bcfece86b4fb76d7",
-        "detected_at": "2026-06-27T00:04:16.495851+01:00"
+        "detected_at": "2026-06-27T00:52:15.014096+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1342",
@@ -1706,7 +1706,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "fb94015f38f42d78",
-        "detected_at": "2026-06-27T00:04:16.496046+01:00"
+        "detected_at": "2026-06-27T00:52:15.014278+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1347",
@@ -1721,7 +1721,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "a4ae1bdaa0426d2e",
-        "detected_at": "2026-06-27T00:04:16.496051+01:00"
+        "detected_at": "2026-06-27T00:52:15.014282+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1372",
@@ -1736,7 +1736,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "bfe3b64dc64b5997",
-        "detected_at": "2026-06-27T00:04:16.496075+01:00"
+        "detected_at": "2026-06-27T00:52:15.014303+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1390",
@@ -1751,7 +1751,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "05791c5096f27d0e",
-        "detected_at": "2026-06-27T00:04:16.496092+01:00"
+        "detected_at": "2026-06-27T00:52:15.014322+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1399",
@@ -1766,7 +1766,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "ee0039c620ba4045",
-        "detected_at": "2026-06-27T00:04:16.496099+01:00"
+        "detected_at": "2026-06-27T00:52:15.014328+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1420",
@@ -1781,7 +1781,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "a895df5a1a05c046",
-        "detected_at": "2026-06-27T00:04:16.496119+01:00"
+        "detected_at": "2026-06-27T00:52:15.01435+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1421",
@@ -1796,7 +1796,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "3c6d3c69672c2cf2",
-        "detected_at": "2026-06-27T00:04:16.496121+01:00"
+        "detected_at": "2026-06-27T00:52:15.014351+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1457",
@@ -1811,7 +1811,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "e4169863bc176b6b",
-        "detected_at": "2026-06-27T00:04:16.49616+01:00"
+        "detected_at": "2026-06-27T00:52:15.014389+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1505",
@@ -1826,7 +1826,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "c2354d21f4d45f49",
-        "detected_at": "2026-06-27T00:04:16.496202+01:00"
+        "detected_at": "2026-06-27T00:52:15.014429+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1527",
@@ -1841,7 +1841,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "c8a4b9239f6a3aff",
-        "detected_at": "2026-06-27T00:04:16.496221+01:00"
+        "detected_at": "2026-06-27T00:52:15.01445+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1532",
@@ -1856,7 +1856,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "c2d0869f7be5c684",
-        "detected_at": "2026-06-27T00:04:16.496228+01:00"
+        "detected_at": "2026-06-27T00:52:15.014454+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1543",
@@ -1871,7 +1871,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "63d26eff65ad74f2",
-        "detected_at": "2026-06-27T00:04:16.496236+01:00"
+        "detected_at": "2026-06-27T00:52:15.014462+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1552",
@@ -1886,7 +1886,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "e61d2d7a0aa7d39b",
-        "detected_at": "2026-06-27T00:04:16.496243+01:00"
+        "detected_at": "2026-06-27T00:52:15.014468+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1553",
@@ -1901,7 +1901,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "a54d4ebdd8b345ea",
-        "detected_at": "2026-06-27T00:04:16.496244+01:00"
+        "detected_at": "2026-06-27T00:52:15.014469+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1565",
@@ -1916,7 +1916,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "92104a4d85d213dd",
-        "detected_at": "2026-06-27T00:04:16.496259+01:00"
+        "detected_at": "2026-06-27T00:52:15.014482+01:00"
       },
       {
         "id": "gosast-G104-fs.go-1683",
@@ -1931,7 +1931,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "77a375dfce19abac",
         "location_fingerprint": "c08ad6e2e4525d24",
-        "detected_at": "2026-06-27T00:04:16.496351+01:00"
+        "detected_at": "2026-06-27T00:52:15.014568+01:00"
       },
       {
         "id": "gosast-G104-header.go-1340",
@@ -1946,7 +1946,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "7d75cf26e16d38e5",
         "location_fingerprint": "768018ef6667b40f",
-        "detected_at": "2026-06-27T00:04:16.578275+01:00"
+        "detected_at": "2026-06-27T00:52:15.073301+01:00"
       },
       {
         "id": "gosast-G104-header.go-1394",
@@ -1961,7 +1961,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "7d75cf26e16d38e5",
         "location_fingerprint": "1349af7e2182944f",
-        "detected_at": "2026-06-27T00:04:16.578315+01:00"
+        "detected_at": "2026-06-27T00:52:15.073341+01:00"
       },
       {
         "id": "gosast-G104-header.go-2003",
@@ -1976,7 +1976,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "7d75cf26e16d38e5",
         "location_fingerprint": "fd31fc1b5a740866",
-        "detected_at": "2026-06-27T00:04:16.578741+01:00"
+        "detected_at": "2026-06-27T00:52:15.073775+01:00"
       },
       {
         "id": "gosast-G304-http.go-197",
@@ -1991,7 +1991,7 @@
         "rule_id": "G304",
         "semantic_fingerprint": "89904aff525b2388",
         "location_fingerprint": "08bbcd71117ae67c",
-        "detected_at": "2026-06-27T00:04:16.613263+01:00"
+        "detected_at": "2026-06-27T00:52:15.131055+01:00"
       },
       {
         "id": "gosast-G104-http.go-203",
@@ -2006,7 +2006,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "09ec6f1c1dfd5e54",
-        "detected_at": "2026-06-27T00:04:16.627537+01:00"
+        "detected_at": "2026-06-27T00:52:15.145686+01:00"
       },
       {
         "id": "gosast-G104-http.go-397",
@@ -2021,7 +2021,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "b47aac8c4b39b482",
-        "detected_at": "2026-06-27T00:04:16.62766+01:00"
+        "detected_at": "2026-06-27T00:52:15.145826+01:00"
       },
       {
         "id": "gosast-G104-http.go-423",
@@ -2036,7 +2036,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "b174abff1816d2a4",
-        "detected_at": "2026-06-27T00:04:16.627683+01:00"
+        "detected_at": "2026-06-27T00:52:15.145876+01:00"
       },
       {
         "id": "gosast-G104-http.go-586",
@@ -2051,7 +2051,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "c2908b7a8434632b",
-        "detected_at": "2026-06-27T00:04:16.62779+01:00"
+        "detected_at": "2026-06-27T00:52:15.146117+01:00"
       },
       {
         "id": "gosast-G104-http.go-600",
@@ -2066,7 +2066,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "2d0eaf4cf607e4cc",
-        "detected_at": "2026-06-27T00:04:16.627806+01:00"
+        "detected_at": "2026-06-27T00:52:15.146146+01:00"
       },
       {
         "id": "gosast-G104-http.go-611",
@@ -2081,7 +2081,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "0303060ea0a676db",
-        "detected_at": "2026-06-27T00:04:16.627815+01:00"
+        "detected_at": "2026-06-27T00:52:15.146173+01:00"
       },
       {
         "id": "gosast-G104-http.go-612",
@@ -2096,7 +2096,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "5183349bc9339c4a",
-        "detected_at": "2026-06-27T00:04:16.627817+01:00"
+        "detected_at": "2026-06-27T00:52:15.146178+01:00"
       },
       {
         "id": "gosast-G104-http.go-617",
@@ -2111,7 +2111,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "982350e677cc4d1b",
-        "detected_at": "2026-06-27T00:04:16.627822+01:00"
+        "detected_at": "2026-06-27T00:52:15.146188+01:00"
       },
       {
         "id": "gosast-G104-http.go-618",
@@ -2126,7 +2126,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "18d2e703b91a74da",
-        "detected_at": "2026-06-27T00:04:16.627823+01:00"
+        "detected_at": "2026-06-27T00:52:15.146192+01:00"
       },
       {
         "id": "gosast-G104-http.go-625",
@@ -2141,7 +2141,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "ae185175e5c3c25b",
-        "detected_at": "2026-06-27T00:04:16.627829+01:00"
+        "detected_at": "2026-06-27T00:52:15.146205+01:00"
       },
       {
         "id": "gosast-G104-http.go-628",
@@ -2156,7 +2156,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "9fdb96af7346bfc6",
-        "detected_at": "2026-06-27T00:04:16.627834+01:00"
+        "detected_at": "2026-06-27T00:52:15.146216+01:00"
       },
       {
         "id": "gosast-G104-http.go-633",
@@ -2171,7 +2171,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "5a43ff1b597173db",
-        "detected_at": "2026-06-27T00:04:16.627839+01:00"
+        "detected_at": "2026-06-27T00:52:15.146226+01:00"
       },
       {
         "id": "gosast-G104-http.go-636",
@@ -2186,7 +2186,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "9da754a3fe9379a5",
-        "detected_at": "2026-06-27T00:04:16.627843+01:00"
+        "detected_at": "2026-06-27T00:52:15.146236+01:00"
       },
       {
         "id": "gosast-G104-http.go-642",
@@ -2201,7 +2201,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "bd0ccbc86be2a148",
-        "detected_at": "2026-06-27T00:04:16.627847+01:00"
+        "detected_at": "2026-06-27T00:52:15.146247+01:00"
       },
       {
         "id": "gosast-G104-http.go-682",
@@ -2216,7 +2216,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "a6579b2ef5eaf54c",
-        "detected_at": "2026-06-27T00:04:16.627872+01:00"
+        "detected_at": "2026-06-27T00:52:15.146307+01:00"
       },
       {
         "id": "gosast-G104-http.go-700",
@@ -2231,7 +2231,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "ae39c31607698df6",
-        "detected_at": "2026-06-27T00:04:16.627881+01:00"
+        "detected_at": "2026-06-27T00:52:15.146319+01:00"
       },
       {
         "id": "gosast-G104-http.go-716",
@@ -2246,7 +2246,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "0012039dacc31630",
-        "detected_at": "2026-06-27T00:04:16.627893+01:00"
+        "detected_at": "2026-06-27T00:52:15.146334+01:00"
       },
       {
         "id": "gosast-G104-http.go-741",
@@ -2261,7 +2261,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "959798ceb2415561",
-        "detected_at": "2026-06-27T00:04:16.627912+01:00"
+        "detected_at": "2026-06-27T00:52:15.146354+01:00"
       },
       {
         "id": "gosast-G104-http.go-778",
@@ -2276,7 +2276,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "dfb15cb89a5e8f11",
-        "detected_at": "2026-06-27T00:04:16.627936+01:00"
+        "detected_at": "2026-06-27T00:52:15.146379+01:00"
       },
       {
         "id": "gosast-G104-http.go-779",
@@ -2291,7 +2291,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "6a9967d8fb31b3c6",
-        "detected_at": "2026-06-27T00:04:16.627938+01:00"
+        "detected_at": "2026-06-27T00:52:15.146381+01:00"
       },
       {
         "id": "gosast-G104-http.go-785",
@@ -2306,7 +2306,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "f9d5a91750d85685",
-        "detected_at": "2026-06-27T00:04:16.627943+01:00"
+        "detected_at": "2026-06-27T00:52:15.146387+01:00"
       },
       {
         "id": "gosast-G104-http.go-786",
@@ -2321,7 +2321,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "a8bba6105c279aaf",
-        "detected_at": "2026-06-27T00:04:16.627945+01:00"
+        "detected_at": "2026-06-27T00:52:15.146389+01:00"
       },
       {
         "id": "gosast-G104-http.go-794",
@@ -2336,7 +2336,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "71b7b79fdd5ec0f5",
-        "detected_at": "2026-06-27T00:04:16.627951+01:00"
+        "detected_at": "2026-06-27T00:52:15.146396+01:00"
       },
       {
         "id": "gosast-G104-http.go-801",
@@ -2351,7 +2351,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "33525a4366a8fc54",
-        "detected_at": "2026-06-27T00:04:16.627958+01:00"
+        "detected_at": "2026-06-27T00:52:15.146403+01:00"
       },
       {
         "id": "gosast-G104-http.go-809",
@@ -2366,7 +2366,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "270b8c4b98688d2f",
-        "detected_at": "2026-06-27T00:04:16.627965+01:00"
+        "detected_at": "2026-06-27T00:52:15.14641+01:00"
       },
       {
         "id": "gosast-G104-http.go-899",
@@ -2381,7 +2381,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "0b3987427cbf37bb",
-        "detected_at": "2026-06-27T00:04:16.628051+01:00"
+        "detected_at": "2026-06-27T00:52:15.146503+01:00"
       },
       {
         "id": "gosast-G104-http.go-1047",
@@ -2396,7 +2396,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "41c9ec2f91a5f7dd",
-        "detected_at": "2026-06-27T00:04:16.628168+01:00"
+        "detected_at": "2026-06-27T00:52:15.146625+01:00"
       },
       {
         "id": "gosast-G104-http.go-1107",
@@ -2411,7 +2411,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "bb02db13289839c2",
-        "detected_at": "2026-06-27T00:04:16.628216+01:00"
+        "detected_at": "2026-06-27T00:52:15.146675+01:00"
       },
       {
         "id": "gosast-G104-http.go-1711",
@@ -2426,7 +2426,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "560dbb91cd1f7934",
-        "detected_at": "2026-06-27T00:04:16.628661+01:00"
+        "detected_at": "2026-06-27T00:52:15.147122+01:00"
       },
       {
         "id": "gosast-G104-http.go-1714",
@@ -2441,7 +2441,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "b55f5e137e238f02",
-        "detected_at": "2026-06-27T00:04:16.628666+01:00"
+        "detected_at": "2026-06-27T00:52:15.147126+01:00"
       },
       {
         "id": "gosast-G104-http.go-1767",
@@ -2456,7 +2456,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "46031cee45c83ffe",
-        "detected_at": "2026-06-27T00:04:16.628697+01:00"
+        "detected_at": "2026-06-27T00:52:15.14716+01:00"
       },
       {
         "id": "gosast-G104-http.go-1770",
@@ -2471,7 +2471,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "8efd89e82a2b38f6",
-        "detected_at": "2026-06-27T00:04:16.628701+01:00"
+        "detected_at": "2026-06-27T00:52:15.147165+01:00"
       },
       {
         "id": "gosast-G104-http.go-1823",
@@ -2486,7 +2486,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "01e1878113e66ae5",
-        "detected_at": "2026-06-27T00:04:16.628733+01:00"
+        "detected_at": "2026-06-27T00:52:15.147198+01:00"
       },
       {
         "id": "gosast-G104-http.go-1826",
@@ -2501,7 +2501,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "be2daf12fffd18fe",
         "location_fingerprint": "d088353780546d4b",
-        "detected_at": "2026-06-27T00:04:16.628737+01:00"
+        "detected_at": "2026-06-27T00:52:15.147202+01:00"
       },
       {
         "id": "gosast-G115-peripconn.go-95",
@@ -2516,7 +2516,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "bddbd9bf0a2b1503",
         "location_fingerprint": "35f8d704b989943c",
-        "detected_at": "2026-06-27T00:04:16.644551+01:00"
+        "detected_at": "2026-06-27T00:52:15.164215+01:00"
       },
       {
         "id": "gosast-G115-peripconn.go-96",
@@ -2531,7 +2531,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "bddbd9bf0a2b1503",
         "location_fingerprint": "072555435fd0fed5",
-        "detected_at": "2026-06-27T00:04:16.644552+01:00"
+        "detected_at": "2026-06-27T00:52:15.164217+01:00"
       },
       {
         "id": "gosast-G115-peripconn.go-97",
@@ -2546,7 +2546,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "bddbd9bf0a2b1503",
         "location_fingerprint": "11efb780b80220a6",
-        "detected_at": "2026-06-27T00:04:16.644554+01:00"
+        "detected_at": "2026-06-27T00:52:15.164219+01:00"
       },
       {
         "id": "gosast-G115-peripconn.go-98",
@@ -2561,7 +2561,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "bddbd9bf0a2b1503",
         "location_fingerprint": "f1d42b986c85f1d0",
-        "detected_at": "2026-06-27T00:04:16.644557+01:00"
+        "detected_at": "2026-06-27T00:52:15.164222+01:00"
       },
       {
         "id": "gosast-G115-round2_64.go-15",
@@ -2576,7 +2576,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "bb5f7abc3ca6d0df",
         "location_fingerprint": "4a26cc4b93c118e4",
-        "detected_at": "2026-06-27T00:04:16.644949+01:00"
+        "detected_at": "2026-06-27T00:52:15.164617+01:00"
       },
       {
         "id": "gosast-G115-round2_64.go-22",
@@ -2591,7 +2591,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "bb5f7abc3ca6d0df",
         "location_fingerprint": "0a59e867f771c248",
-        "detected_at": "2026-06-27T00:04:16.644953+01:00"
+        "detected_at": "2026-06-27T00:52:15.16462+01:00"
       },
       {
         "id": "gosast-G103-s2b_new.go-9",
@@ -2606,7 +2606,7 @@
         "rule_id": "G103",
         "semantic_fingerprint": "b42969268a4da9fd",
         "location_fingerprint": "17fa356a77bd5ff0",
-        "detected_at": "2026-06-27T00:04:16.645016+01:00"
+        "detected_at": "2026-06-27T00:52:15.164683+01:00"
       },
       {
         "id": "gosast-G104-server.go-524",
@@ -2621,7 +2621,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "472f1a659c266f5a",
-        "detected_at": "2026-06-27T00:04:16.679796+01:00"
+        "detected_at": "2026-06-27T00:52:15.199101+01:00"
       },
       {
         "id": "gosast-G104-server.go-526",
@@ -2636,7 +2636,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "6837d644bb9f46cf",
-        "detected_at": "2026-06-27T00:04:16.679801+01:00"
+        "detected_at": "2026-06-27T00:52:15.199106+01:00"
       },
       {
         "id": "gosast-G104-server.go-554",
@@ -2651,7 +2651,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "00fa70406fec57e1",
-        "detected_at": "2026-06-27T00:04:16.679814+01:00"
+        "detected_at": "2026-06-27T00:52:15.199119+01:00"
       },
       {
         "id": "gosast-G104-server.go-556",
@@ -2666,7 +2666,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "22709e38bbd76219",
-        "detected_at": "2026-06-27T00:04:16.679819+01:00"
+        "detected_at": "2026-06-27T00:52:15.199123+01:00"
       },
       {
         "id": "gosast-G104-server.go-558",
@@ -2681,7 +2681,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "cf5f07b83edfa433",
-        "detected_at": "2026-06-27T00:04:16.679822+01:00"
+        "detected_at": "2026-06-27T00:52:15.199126+01:00"
       },
       {
         "id": "gosast-G104-server.go-1829",
@@ -2696,7 +2696,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "e42f4892c6e221eb",
-        "detected_at": "2026-06-27T00:04:16.680619+01:00"
+        "detected_at": "2026-06-27T00:52:15.199931+01:00"
       },
       {
         "id": "gosast-G104-server.go-1939",
@@ -2711,7 +2711,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "efac77d3a4a89f6b",
-        "detected_at": "2026-06-27T00:04:16.680694+01:00"
+        "detected_at": "2026-06-27T00:52:15.200006+01:00"
       },
       {
         "id": "gosast-G104-server.go-1944",
@@ -2726,7 +2726,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "a7b0696cbc7c6858",
-        "detected_at": "2026-06-27T00:04:16.680701+01:00"
+        "detected_at": "2026-06-27T00:52:15.200012+01:00"
       },
       {
         "id": "gosast-G104-server.go-1975",
@@ -2741,7 +2741,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "7e107d323e47ea39",
-        "detected_at": "2026-06-27T00:04:16.680726+01:00"
+        "detected_at": "2026-06-27T00:52:15.200038+01:00"
       },
       {
         "id": "gosast-G104-server.go-2022",
@@ -2756,7 +2756,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "50d49a8d72525c33",
-        "detected_at": "2026-06-27T00:04:16.680757+01:00"
+        "detected_at": "2026-06-27T00:52:15.200068+01:00"
       },
       {
         "id": "gosast-G104-server.go-2505",
@@ -2771,7 +2771,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "9a17c1f58e3e8f14",
-        "detected_at": "2026-06-27T00:04:16.681103+01:00"
+        "detected_at": "2026-06-27T00:52:15.200405+01:00"
       },
       {
         "id": "gosast-G104-server.go-2812",
@@ -2786,7 +2786,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "b3ca14d1685efe98",
-        "detected_at": "2026-06-27T00:04:16.681311+01:00"
+        "detected_at": "2026-06-27T00:52:15.200613+01:00"
       },
       {
         "id": "gosast-G104-server.go-2860",
@@ -2801,7 +2801,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "b49d251dc24e325e",
-        "detected_at": "2026-06-27T00:04:16.681352+01:00"
+        "detected_at": "2026-06-27T00:52:15.200653+01:00"
       },
       {
         "id": "gosast-G104-server.go-2862",
@@ -2816,7 +2816,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "aec0cfe9c9f34fd6",
-        "detected_at": "2026-06-27T00:04:16.681356+01:00"
+        "detected_at": "2026-06-27T00:52:15.200656+01:00"
       },
       {
         "id": "gosast-G104-server.go-2894",
@@ -2831,7 +2831,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "1236ff5e82c65e70",
         "location_fingerprint": "28afe1fd79e84252",
-        "detected_at": "2026-06-27T00:04:16.681385+01:00"
+        "detected_at": "2026-06-27T00:52:15.200685+01:00"
       },
       {
         "id": "gosast-G115-server.go-2019",
@@ -2846,7 +2846,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "dfe87c7b05fa5fb6",
         "location_fingerprint": "471884425d4c2075",
-        "detected_at": "2026-06-27T00:04:16.688262+01:00"
+        "detected_at": "2026-06-27T00:52:15.207639+01:00"
       },
       {
         "id": "gosast-G115-server.go-2392",
@@ -2861,7 +2861,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "dfe87c7b05fa5fb6",
         "location_fingerprint": "cd74441ab93d223e",
-        "detected_at": "2026-06-27T00:04:16.688422+01:00"
+        "detected_at": "2026-06-27T00:52:15.207792+01:00"
       },
       {
         "id": "gosast-G104-stream.go-45",
@@ -2876,7 +2876,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "9ffa73c6bf5d2738",
         "location_fingerprint": "a375712eabcb2d4f",
-        "detected_at": "2026-06-27T00:04:16.695234+01:00"
+        "detected_at": "2026-06-27T00:52:15.214423+01:00"
       },
       {
         "id": "gosast-G104-stream.go-46",
@@ -2891,7 +2891,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "9ffa73c6bf5d2738",
         "location_fingerprint": "42706b5da2de7612",
-        "detected_at": "2026-06-27T00:04:16.695236+01:00"
+        "detected_at": "2026-06-27T00:52:15.214426+01:00"
       },
       {
         "id": "gosast-G115-tcpdialer.go-294",
@@ -2906,7 +2906,7 @@
         "rule_id": "G115",
         "semantic_fingerprint": "5350141fd0289513",
         "location_fingerprint": "f799c3a00b411593",
-        "detected_at": "2026-06-27T00:04:16.706476+01:00"
+        "detected_at": "2026-06-27T00:52:15.225118+01:00"
       },
       {
         "id": "gosast-G104-userdata.go-78",
@@ -2921,7 +2921,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "980fb49995b96d0f",
         "location_fingerprint": "ad31c281277ab68b",
-        "detected_at": "2026-06-27T00:04:16.739925+01:00"
+        "detected_at": "2026-06-27T00:52:15.251351+01:00"
       },
       {
         "id": "gosast-G104-workerpool.go-238",
@@ -2936,7 +2936,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "c7ceaa6a3631f564",
         "location_fingerprint": "1383b8b237d4b4e7",
-        "detected_at": "2026-06-27T00:04:16.756531+01:00"
+        "detected_at": "2026-06-27T00:52:15.257713+01:00"
       },
       {
         "id": "gosast-G104-client.go-27",
@@ -2951,7 +2951,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b9048b13a6592c8f",
         "location_fingerprint": "4a7518a6b58b48c9",
-        "detected_at": "2026-06-27T00:04:16.76689+01:00"
+        "detected_at": "2026-06-27T00:52:15.265246+01:00"
       },
       {
         "id": "gosast-G104-client.go-28",
@@ -2966,7 +2966,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b9048b13a6592c8f",
         "location_fingerprint": "cb46c8c53e61ba31",
-        "detected_at": "2026-06-27T00:04:16.7669+01:00"
+        "detected_at": "2026-06-27T00:52:15.265256+01:00"
       },
       {
         "id": "gosast-G104-client.go-29",
@@ -2981,7 +2981,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b9048b13a6592c8f",
         "location_fingerprint": "02b10f3ba03807bd",
-        "detected_at": "2026-06-27T00:04:16.76691+01:00"
+        "detected_at": "2026-06-27T00:52:15.265267+01:00"
       },
       {
         "id": "gosast-G104-client.go-69",
@@ -2996,7 +2996,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "b9048b13a6592c8f",
         "location_fingerprint": "0f7fece1281bc1a5",
-        "detected_at": "2026-06-27T00:04:16.767036+01:00"
+        "detected_at": "2026-06-27T00:52:15.265392+01:00"
       },
       {
         "id": "gosast-G104-hostclient.go-13",
@@ -3011,7 +3011,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "17128b205e93754d",
         "location_fingerprint": "8dc18dd3b2da521f",
-        "detected_at": "2026-06-27T00:04:16.794132+01:00"
+        "detected_at": "2026-06-27T00:52:15.281527+01:00"
       },
       {
         "id": "gosast-G102-letsencryptserver.go-31",
@@ -3026,7 +3026,7 @@
         "rule_id": "G102",
         "semantic_fingerprint": "544051696f63ef31",
         "location_fingerprint": "ffdfed99e3d91ad7",
-        "detected_at": "2026-06-27T00:04:16.795914+01:00"
+        "detected_at": "2026-06-27T00:52:15.28474+01:00"
       },
       {
         "id": "gosast-G104-multidomain.go-40",
@@ -3041,7 +3041,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "8b1fe6001dfd8cf1",
         "location_fingerprint": "4620ff1f0a396553",
-        "detected_at": "2026-06-27T00:04:16.798718+01:00"
+        "detected_at": "2026-06-27T00:52:15.290411+01:00"
       },
       {
         "id": "gosast-G104-multidomain.go-54",
@@ -3056,7 +3056,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "8b1fe6001dfd8cf1",
         "location_fingerprint": "abea20b11417d57a",
-        "detected_at": "2026-06-27T00:04:16.798734+01:00"
+        "detected_at": "2026-06-27T00:52:15.290476+01:00"
       },
       {
         "id": "gosast-G103-b2s_new.go-10",
@@ -3071,7 +3071,7 @@
         "rule_id": "G103",
         "semantic_fingerprint": "aa3aec2232ace736",
         "location_fingerprint": "59670e65f4575e1c",
-        "detected_at": "2026-06-27T00:04:16.801653+01:00"
+        "detected_at": "2026-06-27T00:52:15.29438+01:00"
       },
       {
         "id": "gosast-G104-http.go-82",
@@ -3086,7 +3086,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "70721b4372eb517c",
         "location_fingerprint": "f734fedaceb9b9cd",
-        "detected_at": "2026-06-27T00:04:16.806342+01:00"
+        "detected_at": "2026-06-27T00:52:15.299742+01:00"
       },
       {
         "id": "gosast-G104-http.go-86",
@@ -3101,7 +3101,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "70721b4372eb517c",
         "location_fingerprint": "f2e01b2a57e79cf0",
-        "detected_at": "2026-06-27T00:04:16.806356+01:00"
+        "detected_at": "2026-06-27T00:52:15.29975+01:00"
       },
       {
         "id": "gosast-G204-prefork.go-151",
@@ -3116,7 +3116,7 @@
         "rule_id": "G204",
         "semantic_fingerprint": "a75b4456eb907e5a",
         "location_fingerprint": "4e617cd9aee8f21c",
-        "detected_at": "2026-06-27T00:04:16.814825+01:00"
+        "detected_at": "2026-06-27T00:52:15.310714+01:00"
       },
       {
         "id": "gosast-G104-prefork.go-188",
@@ -3131,7 +3131,7 @@
         "rule_id": "G104",
         "semantic_fingerprint": "c63fa3aaaca90e3b",
         "location_fingerprint": "610ea33e84d95d87",
-        "detected_at": "2026-06-27T00:04:16.819307+01:00"
+        "detected_at": "2026-06-27T00:52:15.320664+01:00"
       },
       {
         "id": "taint-G703-/Users/digitalcenter/patchflow-benchmarks/.bench-work/fasthttp/server.go-1086",
@@ -3149,7 +3149,7 @@
         "recommendation": "Validate and sanitize file paths. Use filepath.Clean() and ensure paths stay within allowed directories",
         "semantic_fingerprint": "5daee0b36eb03ca0",
         "location_fingerprint": "c1047470e3d841bb",
-        "detected_at": "2026-06-27T00:04:16.991819+01:00"
+        "detected_at": "2026-06-27T00:52:15.457923+01:00"
       },
       {
         "id": "taint-G703-/Users/digitalcenter/patchflow-benchmarks/.bench-work/fasthttp/fs.go-1678",
@@ -3167,7 +3167,7 @@
         "recommendation": "Validate and sanitize file paths. Use filepath.Clean() and ensure paths stay within allowed directories",
         "semantic_fingerprint": "ee6e892dcd58a2c1",
         "location_fingerprint": "fef412a0ffb7443d",
-        "detected_at": "2026-06-27T00:04:16.992105+01:00"
+        "detected_at": "2026-06-27T00:52:15.458372+01:00"
       },
       {
         "id": "sast-gosec-G115-round2_64.go-22",
@@ -3183,7 +3183,7 @@
         "evidence": "21: \n22: \treturn int(x + 1)\n23: }\n",
         "semantic_fingerprint": "ddbfaa63fb88bca5",
         "location_fingerprint": "35235fd93ce73c8c",
-        "detected_at": "2026-06-27T00:04:17.914949+01:00"
+        "detected_at": "2026-06-27T00:52:15.96638+01:00"
       },
       {
         "id": "sast-gosec-G115-peripconn.go-98",
@@ -3199,7 +3199,7 @@
         "evidence": "97: \tb[2] = byte(ip \u003e\u003e 8)\n98: \tb[3] = byte(ip)\n99: \treturn b\n",
         "semantic_fingerprint": "57b76215a64a9ed5",
         "location_fingerprint": "92348f9084559b2f",
-        "detected_at": "2026-06-27T00:04:17.91495+01:00"
+        "detected_at": "2026-06-27T00:52:15.966381+01:00"
       },
       {
         "id": "sast-gosec-G115-peripconn.go-97",
@@ -3215,7 +3215,7 @@
         "evidence": "96: \tb[1] = byte(ip \u003e\u003e 16)\n97: \tb[2] = byte(ip \u003e\u003e 8)\n98: \tb[3] = byte(ip)\n",
         "semantic_fingerprint": "88f03a2ab8ab76ba",
         "location_fingerprint": "c8c47f76669f44ad",
-        "detected_at": "2026-06-27T00:04:17.914957+01:00"
+        "detected_at": "2026-06-27T00:52:15.966384+01:00"
       },
       {
         "id": "sast-gosec-G115-peripconn.go-96",
@@ -3231,7 +3231,7 @@
         "evidence": "95: \tb[0] = byte(ip \u003e\u003e 24)\n96: \tb[1] = byte(ip \u003e\u003e 16)\n97: \tb[2] = byte(ip \u003e\u003e 8)\n",
         "semantic_fingerprint": "509c6afe84ad57e8",
         "location_fingerprint": "a1a2b82523e72497",
-        "detected_at": "2026-06-27T00:04:17.914964+01:00"
+        "detected_at": "2026-06-27T00:52:15.966391+01:00"
       },
       {
         "id": "sast-gosec-G115-client.go-1348",
@@ -3247,7 +3247,7 @@
         "evidence": "1347: \n1348: \tatomic.StoreUint32(\u0026c.lastUseTime, uint32(time.Now().Unix()-startTimeUnix))\n1349: \n",
         "semantic_fingerprint": "da9a612c6aecaa08",
         "location_fingerprint": "86d6553d7452c074",
-        "detected_at": "2026-06-27T00:04:17.914964+01:00"
+        "detected_at": "2026-06-27T00:52:15.966391+01:00"
       },
       {
         "id": "sast-gosec-G115-tcpdialer.go-294",
@@ -3263,7 +3263,7 @@
         "evidence": "293: \tvar conn net.Conn\n294: \tn := uint32(len(addrs))\n295: \tfor n \u003e 0 {\n",
         "semantic_fingerprint": "be1923fdbf4009e1",
         "location_fingerprint": "ebc12a368c7b4d18",
-        "detected_at": "2026-06-27T00:04:17.914979+01:00"
+        "detected_at": "2026-06-27T00:52:15.966395+01:00"
       },
       {
         "id": "sast-gosec-G115-server.go-2019",
@@ -3279,7 +3279,7 @@
         "evidence": "2018: \tn := atomic.AddUint32(\u0026s.concurrency, 1)\n2019: \tif n \u003e uint32(s.getConcurrency()) {\n2020: \t\tatomic.AddUint32(\u0026s.concurrency, ^uint32(0))\n",
         "semantic_fingerprint": "86403aec5a8b10a0",
         "location_fingerprint": "7965e259192a43d3",
-        "detected_at": "2026-06-27T00:04:17.91498+01:00"
+        "detected_at": "2026-06-27T00:52:15.966395+01:00"
       },
       {
         "id": "sast-gosec-G115-client.go-1822",
@@ -3295,7 +3295,7 @@
         "evidence": "1821: \tif len(c.addrs) \u003e 1 {\n1822: \t\taddr = c.addrs[c.addrIdx%uint32(len(c.addrs))]\n1823: \t\tc.addrIdx++\n",
         "semantic_fingerprint": "c2bbbb994b65280c",
         "location_fingerprint": "8814407330e09547",
-        "detected_at": "2026-06-27T00:04:17.91498+01:00"
+        "detected_at": "2026-06-27T00:52:15.966396+01:00"
       },
       {
         "id": "sast-gosec-G115-bytesconv.go-141",
@@ -3311,7 +3311,7 @@
         "evidence": "140: \t\tq = n / 10\n141: \t\tbuf[i] = '0' + byte(n-q*10)\n142: \t\tn = q\n",
         "semantic_fingerprint": "91376ab8cad2552d",
         "location_fingerprint": "70354d83dfbbd889",
-        "detected_at": "2026-06-27T00:04:17.91498+01:00"
+        "detected_at": "2026-06-27T00:52:15.966397+01:00"
       },
       {
         "id": "sast-gosec-G115-bytesconv.go-109",
@@ -3327,7 +3327,7 @@
         "evidence": "108: \t}\n109: \tdst[3] = byte(v)\n110: \n",
         "semantic_fingerprint": "f4513aad08b3a83d",
         "location_fingerprint": "a337f34da2fb6d3c",
-        "detected_at": "2026-06-27T00:04:17.914985+01:00"
+        "detected_at": "2026-06-27T00:52:15.9664+01:00"
       },
       {
         "id": "sast-gosec-G115-bytesconv.go-99",
@@ -3343,7 +3343,7 @@
         "evidence": "98: \t\t}\n99: \t\tdst[i] = byte(v)\n100: \t\tb = b[n+1:]\n",
         "semantic_fingerprint": "aec09c68068de424",
         "location_fingerprint": "6ace79b4a0765d3c",
-        "detected_at": "2026-06-27T00:04:17.914986+01:00"
+        "detected_at": "2026-06-27T00:52:15.9664+01:00"
       },
       {
         "id": "sast-gosec-G702-prefork.go-151",
@@ -3359,7 +3359,7 @@
         "evidence": "150: \t/* #nosec G204 */\n151: \tcmd := exec.Command(os.Args[0], append(os.Args[1:], preforkChildFlag)...)\n152: \tcmd.Stdout = os.Stdout\n",
         "semantic_fingerprint": "c36c2339a0eb8d45",
         "location_fingerprint": "a66cbe9cffc3c33e",
-        "detected_at": "2026-06-27T00:04:17.914986+01:00"
+        "detected_at": "2026-06-27T00:52:15.966401+01:00"
       },
       {
         "id": "sast-gosec-G304-server.go-1086",
@@ -3375,7 +3375,7 @@
         "evidence": "1085: \n1086: \tif ff, err = os.Create(path); err != nil {\n1087: \t\treturn\n",
         "semantic_fingerprint": "c1a84ec973db493f",
         "location_fingerprint": "8905d918b44bb7eb",
-        "detected_at": "2026-06-27T00:04:17.914986+01:00"
+        "detected_at": "2026-06-27T00:52:15.966401+01:00"
       },
       {
         "id": "sast-gosec-G304-http.go-197",
@@ -3391,7 +3391,7 @@
         "evidence": "196: func (resp *Response) SendFile(path string) error {\n197: \tf, err := os.Open(path)\n198: \tif err != nil {\n",
         "semantic_fingerprint": "70417b218997d19e",
         "location_fingerprint": "d208db446b979256",
-        "detected_at": "2026-06-27T00:04:17.914987+01:00"
+        "detected_at": "2026-06-27T00:52:15.966402+01:00"
       },
       {
         "id": "sast-gosec-G304-fs.go-1706",
@@ -3407,7 +3407,7 @@
         "evidence": "1705: \n1706: func (o *osFS) Open(name string) (fs.File, error)     { return os.Open(name) }\n1707: func (o *osFS) Stat(name string) (fs.FileInfo, error) { return os.Stat(name) }\n",
         "semantic_fingerprint": "007cb4c6ff34f346",
         "location_fingerprint": "1e455968c5c832fb",
-        "detected_at": "2026-06-27T00:04:17.914987+01:00"
+        "detected_at": "2026-06-27T00:52:15.966402+01:00"
       },
       {
         "id": "sast-gosec-G304-fs.go-1678",
@@ -3423,7 +3423,7 @@
         "evidence": "1677: func FileLastModified(path string) (time.Time, error) {\n1678: \tf, err := os.Open(path)\n1679: \tif err != nil {\n",
         "semantic_fingerprint": "0fe57deab5613825",
         "location_fingerprint": "72876e267a2a8ede",
-        "detected_at": "2026-06-27T00:04:17.914987+01:00"
+        "detected_at": "2026-06-27T00:52:15.966403+01:00"
       },
       {
         "id": "sast-gosec-G304-fs.go-1397",
@@ -3439,7 +3439,7 @@
         "evidence": "1396: \ttmpFilePath := compressedFilePath + \".tmp\"\n1397: \tzf, err := os.Create(tmpFilePath)\n1398: \tif err != nil {\n",
         "semantic_fingerprint": "9d5966c02e282e40",
         "location_fingerprint": "f00066000ebfaa20",
-        "detected_at": "2026-06-27T00:04:17.914988+01:00"
+        "detected_at": "2026-06-27T00:52:15.966403+01:00"
       },
       {
         "id": "sast-gosec-G301-fs.go-1364",
@@ -3455,7 +3455,7 @@
         "evidence": "1363: \tif compressedFilePath != filePath {\n1364: \t\tif err := os.MkdirAll(filepath.Dir(compressedFilePath), os.ModePerm); err != nil {\n1365: \t\t\treturn nil, err\n",
         "semantic_fingerprint": "f52249d46f04bda9",
         "location_fingerprint": "3b2900145c804460",
-        "detected_at": "2026-06-27T00:04:17.914994+01:00"
+        "detected_at": "2026-06-27T00:52:15.966409+01:00"
       },
       {
         "id": "sast-gosec-G103-s2b_new.go-9",
@@ -3471,7 +3471,7 @@
         "evidence": "8: func s2b(s string) []byte {\n9: \treturn unsafe.Slice(unsafe.StringData(s), len(s))\n10: }\n",
         "semantic_fingerprint": "eefae5fa0dcac4d7",
         "location_fingerprint": "7ed89051e825fa58",
-        "detected_at": "2026-06-27T00:04:17.914994+01:00"
+        "detected_at": "2026-06-27T00:52:15.96641+01:00"
       },
       {
         "id": "sast-gosec-G103-s2b_new.go-9",
@@ -3487,7 +3487,7 @@
         "evidence": "8: func s2b(s string) []byte {\n9: \treturn unsafe.Slice(unsafe.StringData(s), len(s))\n10: }\n",
         "semantic_fingerprint": "eefae5fa0dcac4d7",
         "location_fingerprint": "7ed89051e825fa58",
-        "detected_at": "2026-06-27T00:04:17.914994+01:00"
+        "detected_at": "2026-06-27T00:52:15.96641+01:00"
       },
       {
         "id": "sast-gosec-G103-b2s_new.go-10",
@@ -3503,7 +3503,7 @@
         "evidence": "9: func b2s(b []byte) string {\n10: \treturn unsafe.String(unsafe.SliceData(b), len(b))\n11: }\n",
         "semantic_fingerprint": "3fa0e5ad0b85ca6c",
         "location_fingerprint": "2fc8e83b8505b7bf",
-        "detected_at": "2026-06-27T00:04:17.914995+01:00"
+        "detected_at": "2026-06-27T00:52:15.96641+01:00"
       },
       {
         "id": "sast-gosec-G103-b2s_new.go-10",
@@ -3519,7 +3519,7 @@
         "evidence": "9: func b2s(b []byte) string {\n10: \treturn unsafe.String(unsafe.SliceData(b), len(b))\n11: }\n",
         "semantic_fingerprint": "3fa0e5ad0b85ca6c",
         "location_fingerprint": "2fc8e83b8505b7bf",
-        "detected_at": "2026-06-27T00:04:17.914995+01:00"
+        "detected_at": "2026-06-27T00:52:15.966411+01:00"
       },
       {
         "id": "sast-gosec-G103-b2s_new.go-10",
@@ -3535,7 +3535,7 @@
         "evidence": "9: func b2s(b []byte) string {\n10: \treturn unsafe.String(unsafe.SliceData(b), len(b))\n11: }\n",
         "semantic_fingerprint": "a7344f2a0ca44b20",
         "location_fingerprint": "a823eaa8cfb0cce9",
-        "detected_at": "2026-06-27T00:04:17.914995+01:00"
+        "detected_at": "2026-06-27T00:52:15.966411+01:00"
       },
       {
         "id": "sast-gosec-G103-b2s_new.go-10",
@@ -3551,7 +3551,7 @@
         "evidence": "9: func b2s(b []byte) string {\n10: \treturn unsafe.String(unsafe.SliceData(b), len(b))\n11: }\n",
         "semantic_fingerprint": "a7344f2a0ca44b20",
         "location_fingerprint": "a823eaa8cfb0cce9",
-        "detected_at": "2026-06-27T00:04:17.914995+01:00"
+        "detected_at": "2026-06-27T00:52:15.966411+01:00"
       },
       {
         "id": "sast-gosec-G104-userdata.go-78",
@@ -3567,7 +3567,7 @@
         "evidence": "77: \t\tif vc, ok := v.(io.Closer); ok {\n78: \t\t\tvc.Close()\n79: \t\t}\n",
         "semantic_fingerprint": "6d532eabfa4d1d7e",
         "location_fingerprint": "bc8c9d0045fab0ae",
-        "detected_at": "2026-06-27T00:04:17.914996+01:00"
+        "detected_at": "2026-06-27T00:52:15.966412+01:00"
       },
       {
         "id": "sast-gosec-G104-stream.go-46",
@@ -3583,7 +3583,7 @@
         "evidence": "45: \t\tbw.Flush()\n46: \t\tpw.Close()\n47: \n",
         "semantic_fingerprint": "a713b0f86a11dc12",
         "location_fingerprint": "414b08290c21f0ae",
-        "detected_at": "2026-06-27T00:04:17.914996+01:00"
+        "detected_at": "2026-06-27T00:52:15.966412+01:00"
       },
       {
         "id": "sast-gosec-G104-stream.go-45",
@@ -3599,7 +3599,7 @@
         "evidence": "44: \t\tsw(bw)\n45: \t\tbw.Flush()\n46: \t\tpw.Close()\n",
         "semantic_fingerprint": "2bf9089a736ee289",
         "location_fingerprint": "1b4bd39c4a3be42e",
-        "detected_at": "2026-06-27T00:04:17.914996+01:00"
+        "detected_at": "2026-06-27T00:52:15.966413+01:00"
       },
       {
         "id": "sast-gosec-G104-writer.go-79",
@@ -3615,7 +3615,7 @@
         "evidence": "78: \tw.xw.Reset()\n79: \tw.do(opReset) //nolint:errcheck\n80: \tw.dstW = dstW\n",
         "semantic_fingerprint": "0cef5eae51c08d17",
         "location_fingerprint": "f74f035fd9aecde1",
-        "detected_at": "2026-06-27T00:04:17.914997+01:00"
+        "detected_at": "2026-06-27T00:52:15.966413+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-2862",
@@ -3631,7 +3631,7 @@
         "evidence": "2861: \tctx.Response.Reset()\n2862: \tbw.Flush()\n2863: \n",
         "semantic_fingerprint": "bbfcdc28090764e7",
         "location_fingerprint": "62e5941f667d685d",
-        "detected_at": "2026-06-27T00:04:17.914997+01:00"
+        "detected_at": "2026-06-27T00:52:15.966413+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-2860",
@@ -3647,7 +3647,7 @@
         "evidence": "2859: \n2860: \twriteResponse(ctx, bw) //nolint:errcheck\n2861: \tctx.Response.Reset()\n",
         "semantic_fingerprint": "4901c44f6334020d",
         "location_fingerprint": "20e271148c5c3407",
-        "detected_at": "2026-06-27T00:04:17.914997+01:00"
+        "detected_at": "2026-06-27T00:52:15.966414+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-2812",
@@ -3663,7 +3663,7 @@
         "evidence": "2811: func (s *Server) writeFastError(w io.Writer, statusCode int, msg string) {\n2812: \tw.Write(formatStatusLine(nil, strHTTP11, statusCode, s2b(StatusMessage(statusCode)))) //nolint:errcheck\n2813: \n",
         "semantic_fingerprint": "4e13672339468dfb",
         "location_fingerprint": "74dcdb7bb29dfeec",
-        "detected_at": "2026-06-27T00:04:17.914998+01:00"
+        "detected_at": "2026-06-27T00:52:15.966414+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-2505",
@@ -3679,7 +3679,7 @@
         "evidence": "2504: \tif !s.KeepHijackedConns {\n2505: \t\tc.Close()\n2506: \t\ts.releaseHijackConn(hjc)\n",
         "semantic_fingerprint": "7f1d1a4202e988cd",
         "location_fingerprint": "93a7d39e54d0ecb7",
-        "detected_at": "2026-06-27T00:04:17.914999+01:00"
+        "detected_at": "2026-06-27T00:52:15.966415+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-2022",
@@ -3695,7 +3695,7 @@
         "evidence": "2021: \t\ts.writeFastError(c, StatusServiceUnavailable, \"The connection cannot be served because Server.Concurrency limit exceeded\")\n2022: \t\tc.Close()\n2023: \t\treturn ErrConcurrencyLimit\n",
         "semantic_fingerprint": "ab47192b0177449d",
         "location_fingerprint": "a2bd08c175b68829",
-        "detected_at": "2026-06-27T00:04:17.914999+01:00"
+        "detected_at": "2026-06-27T00:52:15.966415+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-1975",
@@ -3711,7 +3711,7 @@
         "evidence": "1974: \t\ts.writeFastError(c, StatusTooManyRequests, \"The number of connections from your ip exceeds MaxConnsPerIP\")\n1975: \t\tc.Close()\n1976: \t\treturn nil\n",
         "semantic_fingerprint": "6a8da0e311fa5b2b",
         "location_fingerprint": "6b14d42500dc6993",
-        "detected_at": "2026-06-27T00:04:17.914999+01:00"
+        "detected_at": "2026-06-27T00:52:15.966415+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-1829",
@@ -3727,7 +3727,7 @@
         "evidence": "1828: \t\t\t\t\"The connection cannot be served because Server.Concurrency limit exceeded\")\n1829: \t\t\tc.Close()\n1830: \t\t\ts.setState(c, StateClosed)\n",
         "semantic_fingerprint": "557c35f820eb7d05",
         "location_fingerprint": "9034bb2f7e99793c",
-        "detected_at": "2026-06-27T00:04:17.915005+01:00"
+        "detected_at": "2026-06-27T00:52:15.966423+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-558",
@@ -3743,7 +3743,7 @@
         "evidence": "557: \t\tcase ctx.Request.Header.HasAcceptEncodingBytes(strDeflate):\n558: \t\t\tctx.Response.deflateBody(otherLevel) //nolint:errcheck\n559: \t\t}\n",
         "semantic_fingerprint": "631ceb88d2326cf9",
         "location_fingerprint": "c697d928bcbd3952",
-        "detected_at": "2026-06-27T00:04:17.915005+01:00"
+        "detected_at": "2026-06-27T00:52:15.966424+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-556",
@@ -3759,7 +3759,7 @@
         "evidence": "555: \t\tcase ctx.Request.Header.HasAcceptEncodingBytes(strGzip):\n556: \t\t\tctx.Response.gzipBody(otherLevel) //nolint:errcheck\n557: \t\tcase ctx.Request.Header.HasAcceptEncodingBytes(strDeflate):\n",
         "semantic_fingerprint": "82a03cfc15f8557c",
         "location_fingerprint": "66cc9e8335cf5875",
-        "detected_at": "2026-06-27T00:04:17.915006+01:00"
+        "detected_at": "2026-06-27T00:52:15.966424+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-554",
@@ -3775,7 +3775,7 @@
         "evidence": "553: \t\tcase ctx.Request.Header.HasAcceptEncodingBytes(strBr):\n554: \t\t\tctx.Response.brotliBody(brotliLevel) //nolint:errcheck\n555: \t\tcase ctx.Request.Header.HasAcceptEncodingBytes(strGzip):\n",
         "semantic_fingerprint": "aae3a351c5f7190f",
         "location_fingerprint": "66c9d74d94c40f39",
-        "detected_at": "2026-06-27T00:04:17.915006+01:00"
+        "detected_at": "2026-06-27T00:52:15.966425+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-526",
@@ -3791,7 +3791,7 @@
         "evidence": "525: \t\t} else if ctx.Request.Header.HasAcceptEncodingBytes(strDeflate) {\n526: \t\t\tctx.Response.deflateBody(level) //nolint:errcheck\n527: \t\t}\n",
         "semantic_fingerprint": "fc0e1fb44e4891a6",
         "location_fingerprint": "a2eab3d431d36bbf",
-        "detected_at": "2026-06-27T00:04:17.915006+01:00"
+        "detected_at": "2026-06-27T00:52:15.966425+01:00"
       },
       {
         "id": "sast-gosec-G104-server.go-524",
@@ -3807,7 +3807,7 @@
         "evidence": "523: \t\tif ctx.Request.Header.HasAcceptEncodingBytes(strGzip) {\n524: \t\t\tctx.Response.gzipBody(level) //nolint:errcheck\n525: \t\t} else if ctx.Request.Header.HasAcceptEncodingBytes(strDeflate) {\n",
         "semantic_fingerprint": "07768a9ded25cff0",
         "location_fingerprint": "8650ac4cad946739",
-        "detected_at": "2026-06-27T00:04:17.915007+01:00"
+        "detected_at": "2026-06-27T00:52:15.966425+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-1826",
@@ -3823,7 +3823,7 @@
         "evidence": "1825: \t\t\tif bsc, ok := bs.(io.Closer); ok {\n1826: \t\t\t\tbsc.Close()\n1827: \t\t\t}\n",
         "semantic_fingerprint": "c6e99d24d0521ffe",
         "location_fingerprint": "d9b0a04df47bf566",
-        "detected_at": "2026-06-27T00:04:17.915007+01:00"
+        "detected_at": "2026-06-27T00:52:15.966426+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-1823",
@@ -3839,7 +3839,7 @@
         "evidence": "1822: \t\t\t}\n1823: \t\t\tcopyZeroAlloc(fw, bs) //nolint:errcheck\n1824: \t\t\treleaseStacklessDeflateWriter(zw, level)\n",
         "semantic_fingerprint": "c26a11dfe75c51f2",
         "location_fingerprint": "e56b485b753fb4ce",
-        "detected_at": "2026-06-27T00:04:17.915007+01:00"
+        "detected_at": "2026-06-27T00:52:15.966426+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-1770",
@@ -3855,7 +3855,7 @@
         "evidence": "1769: \t\t\tif bsc, ok := bs.(io.Closer); ok {\n1770: \t\t\t\tbsc.Close()\n1771: \t\t\t}\n",
         "semantic_fingerprint": "910f8484f4b3c9d7",
         "location_fingerprint": "470edd1086f76c85",
-        "detected_at": "2026-06-27T00:04:17.915008+01:00"
+        "detected_at": "2026-06-27T00:52:15.966427+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-1767",
@@ -3871,7 +3871,7 @@
         "evidence": "1766: \t\t\t}\n1767: \t\t\tcopyZeroAlloc(fw, bs) //nolint:errcheck\n1768: \t\t\treleaseStacklessGzipWriter(zw, level)\n",
         "semantic_fingerprint": "539cd32a50420bc4",
         "location_fingerprint": "ff0122a7c83e880c",
-        "detected_at": "2026-06-27T00:04:17.915008+01:00"
+        "detected_at": "2026-06-27T00:52:15.966427+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-1714",
@@ -3887,7 +3887,7 @@
         "evidence": "1713: \t\t\tif bsc, ok := bs.(io.Closer); ok {\n1714: \t\t\t\tbsc.Close()\n1715: \t\t\t}\n",
         "semantic_fingerprint": "c2128791c5db394f",
         "location_fingerprint": "f4507648af2602aa",
-        "detected_at": "2026-06-27T00:04:17.915008+01:00"
+        "detected_at": "2026-06-27T00:52:15.966428+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-1711",
@@ -3903,7 +3903,7 @@
         "evidence": "1710: \t\t\t}\n1711: \t\t\tcopyZeroAlloc(fw, bs) //nolint:errcheck\n1712: \t\t\treleaseStacklessBrotliWriter(zw, level)\n",
         "semantic_fingerprint": "622d6ea30c6faaca",
         "location_fingerprint": "4bac2b09f7a6602a",
-        "detected_at": "2026-06-27T00:04:17.915009+01:00"
+        "detected_at": "2026-06-27T00:52:15.966428+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-1107",
@@ -3919,7 +3919,7 @@
         "evidence": "1106: \t\t// to new places by user code.\n1107: \t\treq.multipartForm.RemoveAll() //nolint:errcheck\n1108: \t\treq.multipartForm = nil\n",
         "semantic_fingerprint": "ac904fa95df96d62",
         "location_fingerprint": "f21fb7c52f3b1619",
-        "detected_at": "2026-06-27T00:04:17.915009+01:00"
+        "detected_at": "2026-06-27T00:52:15.966428+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-899",
@@ -3935,7 +3935,7 @@
         "evidence": "898: func (req *Request) URI() *URI {\n899: \treq.parseURI() //nolint:errcheck\n900: \treturn \u0026req.uri\n",
         "semantic_fingerprint": "ab06b83de3a912d1",
         "location_fingerprint": "44490e52206e6540",
-        "detected_at": "2026-06-27T00:04:17.915009+01:00"
+        "detected_at": "2026-06-27T00:52:15.966429+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-809",
@@ -3951,7 +3951,7 @@
         "evidence": "808: \treq.RemoveMultipartFormFiles()\n809: \treq.closeBodyStream() //nolint:errcheck\n810: \tif req.body != nil {\n",
         "semantic_fingerprint": "7da8991d94ce4682",
         "location_fingerprint": "824126bafdb84235",
-        "detected_at": "2026-06-27T00:04:17.91501+01:00"
+        "detected_at": "2026-06-27T00:52:15.966429+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-801",
@@ -3967,7 +3967,7 @@
         "evidence": "800: \treq.RemoveMultipartFormFiles()\n801: \treq.closeBodyStream() //nolint:errcheck\n802: \treq.bodyBuffer().SetString(body)\n",
         "semantic_fingerprint": "94080eec90dad9d9",
         "location_fingerprint": "150da35ad5d2e6ec",
-        "detected_at": "2026-06-27T00:04:17.91501+01:00"
+        "detected_at": "2026-06-27T00:52:15.96643+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-794",
@@ -3983,7 +3983,7 @@
         "evidence": "793: \treq.RemoveMultipartFormFiles()\n794: \treq.closeBodyStream() //nolint:errcheck\n795: \treq.bodyBuffer().Set(body)\n",
         "semantic_fingerprint": "05939b4cdb7df177",
         "location_fingerprint": "0132c34d63cae009",
-        "detected_at": "2026-06-27T00:04:17.91501+01:00"
+        "detected_at": "2026-06-27T00:52:15.96643+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-786",
@@ -3999,7 +3999,7 @@
         "evidence": "785: \treq.closeBodyStream()           //nolint:errcheck\n786: \treq.bodyBuffer().WriteString(s) //nolint:errcheck\n787: }\n",
         "semantic_fingerprint": "1f8079d70816393b",
         "location_fingerprint": "4cab81513269f344",
-        "detected_at": "2026-06-27T00:04:17.915011+01:00"
+        "detected_at": "2026-06-27T00:52:15.96643+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-785",
@@ -4015,7 +4015,7 @@
         "evidence": "784: \treq.RemoveMultipartFormFiles()\n785: \treq.closeBodyStream()           //nolint:errcheck\n786: \treq.bodyBuffer().WriteString(s) //nolint:errcheck\n",
         "semantic_fingerprint": "11f52d84e8316c5c",
         "location_fingerprint": "b47b4025269e5ce2",
-        "detected_at": "2026-06-27T00:04:17.915011+01:00"
+        "detected_at": "2026-06-27T00:52:15.966431+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-779",
@@ -4031,7 +4031,7 @@
         "evidence": "778: \treq.closeBodyStream()     //nolint:errcheck\n779: \treq.bodyBuffer().Write(p) //nolint:errcheck\n780: }\n",
         "semantic_fingerprint": "bf8047a997e88a3c",
         "location_fingerprint": "7169d80405f61440",
-        "detected_at": "2026-06-27T00:04:17.915011+01:00"
+        "detected_at": "2026-06-27T00:52:15.966431+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-778",
@@ -4047,7 +4047,7 @@
         "evidence": "777: \treq.RemoveMultipartFormFiles()\n778: \treq.closeBodyStream()     //nolint:errcheck\n779: \treq.bodyBuffer().Write(p) //nolint:errcheck\n",
         "semantic_fingerprint": "ab86077a01f1270a",
         "location_fingerprint": "d86beea3e068965d",
-        "detected_at": "2026-06-27T00:04:17.915011+01:00"
+        "detected_at": "2026-06-27T00:52:15.966431+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-741",
@@ -4063,7 +4063,7 @@
         "evidence": "740: \t\t_, err := copyZeroAlloc(bb, req.bodyStream)\n741: \t\treq.closeBodyStream() //nolint:errcheck\n742: \t\tif err != nil {\n",
         "semantic_fingerprint": "625affc58776ef87",
         "location_fingerprint": "8bde6996b9e73d49",
-        "detected_at": "2026-06-27T00:04:17.915012+01:00"
+        "detected_at": "2026-06-27T00:52:15.966432+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-716",
@@ -4079,7 +4079,7 @@
         "evidence": "715: \t\t_, err := copyZeroAlloc(bb, resp.bodyStream)\n716: \t\tresp.closeBodyStream() //nolint:errcheck\n717: \t\tif err != nil {\n",
         "semantic_fingerprint": "2988ef2203852120",
         "location_fingerprint": "9dd6085767c1d993",
-        "detected_at": "2026-06-27T00:04:17.915012+01:00"
+        "detected_at": "2026-06-27T00:52:15.966432+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-700",
@@ -4095,7 +4095,7 @@
         "evidence": "699: \tif cap(req.body.B) \u003e size {\n700: \t\treq.closeBodyStream() //nolint:errcheck\n701: \t\treq.body = nil\n",
         "semantic_fingerprint": "6f1df9769336e139",
         "location_fingerprint": "dcdb3ae0c9982697",
-        "detected_at": "2026-06-27T00:04:17.915012+01:00"
+        "detected_at": "2026-06-27T00:52:15.966433+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-682",
@@ -4111,7 +4111,7 @@
         "evidence": "681: \tif cap(resp.body.B) \u003e size {\n682: \t\tresp.closeBodyStream() //nolint:errcheck\n683: \t\tresp.body = nil\n",
         "semantic_fingerprint": "fefeac7f98115631",
         "location_fingerprint": "af94b9bc357e4e11",
-        "detected_at": "2026-06-27T00:04:17.915013+01:00"
+        "detected_at": "2026-06-27T00:52:15.966433+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-642",
@@ -4127,7 +4127,7 @@
         "evidence": "641: \tresp.bodyRaw = nil\n642: \tresp.closeBodyStream() //nolint:errcheck\n643: \tif resp.body != nil {\n",
         "semantic_fingerprint": "2ac17732f1864974",
         "location_fingerprint": "410033f03e43c6f8",
-        "detected_at": "2026-06-27T00:04:17.915013+01:00"
+        "detected_at": "2026-06-27T00:52:15.966433+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-636",
@@ -4143,7 +4143,7 @@
         "evidence": "635: \tbodyBuf.Reset()\n636: \tbodyBuf.WriteString(body) //nolint:errcheck\n637: }\n",
         "semantic_fingerprint": "8b31559a96fc1105",
         "location_fingerprint": "578e745eb018939d",
-        "detected_at": "2026-06-27T00:04:17.915013+01:00"
+        "detected_at": "2026-06-27T00:52:15.966434+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-633",
@@ -4159,7 +4159,7 @@
         "evidence": "632: func (resp *Response) SetBodyString(body string) {\n633: \tresp.closeBodyStream() //nolint:errcheck\n634: \tbodyBuf := resp.bodyBuffer()\n",
         "semantic_fingerprint": "98fae4aad183c907",
         "location_fingerprint": "2d5e65da410c2173",
-        "detected_at": "2026-06-27T00:04:17.915014+01:00"
+        "detected_at": "2026-06-27T00:52:15.966434+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-628",
@@ -4175,7 +4175,7 @@
         "evidence": "627: \tbodyBuf.Reset()\n628: \tbodyBuf.Write(body) //nolint:errcheck\n629: }\n",
         "semantic_fingerprint": "97812d20a6bbdcd6",
         "location_fingerprint": "48317147b28f92e3",
-        "detected_at": "2026-06-27T00:04:17.915014+01:00"
+        "detected_at": "2026-06-27T00:52:15.966434+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-625",
@@ -4191,7 +4191,7 @@
         "evidence": "624: func (resp *Response) SetBody(body []byte) {\n625: \tresp.closeBodyStream() //nolint:errcheck\n626: \tbodyBuf := resp.bodyBuffer()\n",
         "semantic_fingerprint": "4de5ab42b903650f",
         "location_fingerprint": "18af9a497ff3eaf0",
-        "detected_at": "2026-06-27T00:04:17.915014+01:00"
+        "detected_at": "2026-06-27T00:52:15.966435+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-618",
@@ -4207,7 +4207,7 @@
         "evidence": "617: \tresp.closeBodyStream()           //nolint:errcheck\n618: \tresp.bodyBuffer().WriteString(s) //nolint:errcheck\n619: }\n",
         "semantic_fingerprint": "ba649a1fd86a81a0",
         "location_fingerprint": "faf2fe3832d10150",
-        "detected_at": "2026-06-27T00:04:17.915014+01:00"
+        "detected_at": "2026-06-27T00:52:15.966435+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-617",
@@ -4223,7 +4223,7 @@
         "evidence": "616: func (resp *Response) AppendBodyString(s string) {\n617: \tresp.closeBodyStream()           //nolint:errcheck\n618: \tresp.bodyBuffer().WriteString(s) //nolint:errcheck\n",
         "semantic_fingerprint": "79cd18e1f49bd912",
         "location_fingerprint": "af45cf862043a58d",
-        "detected_at": "2026-06-27T00:04:17.915015+01:00"
+        "detected_at": "2026-06-27T00:52:15.966436+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-612",
@@ -4239,7 +4239,7 @@
         "evidence": "611: \tresp.closeBodyStream()     //nolint:errcheck\n612: \tresp.bodyBuffer().Write(p) //nolint:errcheck\n613: }\n",
         "semantic_fingerprint": "5297a4ce81e39d5e",
         "location_fingerprint": "59efcc258d051981",
-        "detected_at": "2026-06-27T00:04:17.915015+01:00"
+        "detected_at": "2026-06-27T00:52:15.966436+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-611",
@@ -4255,7 +4255,7 @@
         "evidence": "610: func (resp *Response) AppendBody(p []byte) {\n611: \tresp.closeBodyStream()     //nolint:errcheck\n612: \tresp.bodyBuffer().Write(p) //nolint:errcheck\n",
         "semantic_fingerprint": "9a906ce9a470768c",
         "location_fingerprint": "6a29e7865e6894a9",
-        "detected_at": "2026-06-27T00:04:17.915015+01:00"
+        "detected_at": "2026-06-27T00:52:15.966436+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-600",
@@ -4271,7 +4271,7 @@
         "evidence": "599: \t\t_, err := copyZeroAlloc(w, resp.bodyStream)\n600: \t\tresp.closeBodyStream() //nolint:errcheck\n601: \t\treturn err\n",
         "semantic_fingerprint": "12c3d0c4e0deb49e",
         "location_fingerprint": "40b111d6a3d5d8a7",
-        "detected_at": "2026-06-27T00:04:17.915016+01:00"
+        "detected_at": "2026-06-27T00:52:15.966437+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-586",
@@ -4287,7 +4287,7 @@
         "evidence": "585: \t\t_, err := copyZeroAlloc(w, req.bodyStream)\n586: \t\treq.closeBodyStream() //nolint:errcheck\n587: \t\treturn err\n",
         "semantic_fingerprint": "63204b23ff0d3fbd",
         "location_fingerprint": "b9264d119ef5065a",
-        "detected_at": "2026-06-27T00:04:17.915026+01:00"
+        "detected_at": "2026-06-27T00:52:15.966441+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-423",
@@ -4303,7 +4303,7 @@
         "evidence": "422: \t\t_, err := copyZeroAlloc(bodyBuf, req.bodyStream)\n423: \t\treq.closeBodyStream() //nolint:errcheck\n424: \t\tif err != nil {\n",
         "semantic_fingerprint": "c2c20f2b4a27c8eb",
         "location_fingerprint": "61353c6f43e99321",
-        "detected_at": "2026-06-27T00:04:17.915026+01:00"
+        "detected_at": "2026-06-27T00:52:15.966442+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-397",
@@ -4319,7 +4319,7 @@
         "evidence": "396: \t\t_, err := copyZeroAlloc(bodyBuf, resp.bodyStream)\n397: \t\tresp.closeBodyStream() //nolint:errcheck\n398: \t\tif err != nil {\n",
         "semantic_fingerprint": "61bd43b4fead2881",
         "location_fingerprint": "4800c84f1cf35bab",
-        "detected_at": "2026-06-27T00:04:17.915026+01:00"
+        "detected_at": "2026-06-27T00:52:15.966442+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-203",
@@ -4335,7 +4335,7 @@
         "evidence": "202: \tif err != nil {\n203: \t\tf.Close()\n204: \t\treturn err\n",
         "semantic_fingerprint": "51a3465a420527d7",
         "location_fingerprint": "c5cf0e838f0f9f26",
-        "detected_at": "2026-06-27T00:04:17.915026+01:00"
+        "detected_at": "2026-06-27T00:52:15.966443+01:00"
       },
       {
         "id": "sast-gosec-G104-header.go-2003",
@@ -4351,7 +4351,7 @@
         "evidence": "2002: \t}\n2003: \tcookie.ParseBytes(v) //nolint:errcheck\n2004: \treturn true\n",
         "semantic_fingerprint": "b508c15c26d89438",
         "location_fingerprint": "84cb4f3f02e14d04",
-        "detected_at": "2026-06-27T00:04:17.915027+01:00"
+        "detected_at": "2026-06-27T00:52:15.966448+01:00"
       },
       {
         "id": "sast-gosec-G104-pipeconns.go-266",
@@ -4367,7 +4367,7 @@
         "evidence": "265: \tc.SetReadDeadline(deadline)  //nolint:errcheck\n266: \tc.SetWriteDeadline(deadline) //nolint:errcheck\n267: \treturn nil\n",
         "semantic_fingerprint": "1fe017f232ef8f81",
         "location_fingerprint": "589a501e2b3f40d4",
-        "detected_at": "2026-06-27T00:04:17.915027+01:00"
+        "detected_at": "2026-06-27T00:52:15.966448+01:00"
       },
       {
         "id": "sast-gosec-G104-pipeconns.go-265",
@@ -4383,7 +4383,7 @@
         "evidence": "264: func (c *pipeConn) SetDeadline(deadline time.Time) error {\n265: \tc.SetReadDeadline(deadline)  //nolint:errcheck\n266: \tc.SetWriteDeadline(deadline) //nolint:errcheck\n",
         "semantic_fingerprint": "5a3e4e37e5745259",
         "location_fingerprint": "85b3e06f5a4ea969",
-        "detected_at": "2026-06-27T00:04:17.915027+01:00"
+        "detected_at": "2026-06-27T00:52:15.966448+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-86",
@@ -4399,7 +4399,7 @@
         "evidence": "85: \t\tif res.Header.StatusCode() != 200 {\n86: \t\t\tconn.Close()\n87: \t\t\treturn nil, fmt.Errorf(\"could not connect to proxy: %s status code: %d\", proxy, res.Header.StatusCode())\n",
         "semantic_fingerprint": "889faa183cf91596",
         "location_fingerprint": "91e9c2aacb5089d9",
-        "detected_at": "2026-06-27T00:04:17.915028+01:00"
+        "detected_at": "2026-06-27T00:52:15.966449+01:00"
       },
       {
         "id": "sast-gosec-G104-http.go-82",
@@ -4415,7 +4415,7 @@
         "evidence": "81: \t\tif err := res.Read(bufio.NewReader(conn)); err != nil {\n82: \t\t\tconn.Close()\n83: \t\t\treturn nil, err\n",
         "semantic_fingerprint": "04986753901e9e3b",
         "location_fingerprint": "6ffa93bfb56cdbe0",
-        "detected_at": "2026-06-27T00:04:17.915028+01:00"
+        "detected_at": "2026-06-27T00:52:15.966449+01:00"
       },
       {
         "id": "sast-gosec-G104-multidomain.go-54",
@@ -4431,7 +4431,7 @@
         "evidence": "53: \tdomains[\"127.0.0.1:8080\"] = func(ctx *fasthttp.RequestCtx) {\n54: \t\tctx.WriteString(\"You are accessing to 127.0.0.1:8080\\n\")\n55: \t}\n",
         "semantic_fingerprint": "0321b0e7e101862c",
         "location_fingerprint": "53f4c1d03f6a230e",
-        "detected_at": "2026-06-27T00:04:17.915028+01:00"
+        "detected_at": "2026-06-27T00:52:15.966452+01:00"
       },
       {
         "id": "sast-gosec-G104-multidomain.go-40",
@@ -4447,7 +4447,7 @@
         "evidence": "39: \tdomains[\"localhost:8080\"] = func(ctx *fasthttp.RequestCtx) {\n40: \t\tctx.WriteString(\"You are accessing to localhost:8080\\n\")\n41: \t}\n",
         "semantic_fingerprint": "83bb855d85d13847",
         "location_fingerprint": "84ff5b503ebaa74b",
-        "detected_at": "2026-06-27T00:04:17.915029+01:00"
+        "detected_at": "2026-06-27T00:52:15.966453+01:00"
       },
       {
         "id": "sast-gosec-G104-hostclient.go-13",
@@ -4463,7 +4463,7 @@
         "evidence": "12: \turl := fasthttp.AcquireURI()\n13: \turl.Parse(nil, []byte(\"http://localhost:8080/\"))\n14: \turl.SetUsername(\"Aladdin\")\n",
         "semantic_fingerprint": "6edb907fda5a674d",
         "location_fingerprint": "4db5a5d8973bf746",
-        "detected_at": "2026-06-27T00:04:17.915029+01:00"
+        "detected_at": "2026-06-27T00:52:15.966453+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-460",
@@ -4479,7 +4479,7 @@
         "evidence": "459: \t}\n460: \tseeker.Seek(0, io.SeekStart) //nolint:errcheck\n461: \tif err != nil {\n",
         "semantic_fingerprint": "e6176e5250af0d28",
         "location_fingerprint": "46e8498d316103d6",
-        "detected_at": "2026-06-27T00:04:17.915029+01:00"
+        "detected_at": "2026-06-27T00:52:15.966453+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-421",
@@ -4495,7 +4495,7 @@
         "evidence": "420: func releaseRealDeflateWriter(zw *zlib.Writer, level int) {\n421: \tzw.Close()\n422: \tnLevel := normalizeCompressLevel(level)\n",
         "semantic_fingerprint": "59d6c975765f9138",
         "location_fingerprint": "04d937f8bf186d21",
-        "detected_at": "2026-06-27T00:04:17.91503+01:00"
+        "detected_at": "2026-06-27T00:52:15.966455+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-391",
@@ -4511,7 +4511,7 @@
         "evidence": "390: func releaseStacklessDeflateWriter(sw stackless.Writer, level int) {\n391: \tsw.Close()\n392: \tnLevel := normalizeCompressLevel(level)\n",
         "semantic_fingerprint": "cf42f8989b94ff84",
         "location_fingerprint": "d189a8b48c5e9f29",
-        "detected_at": "2026-06-27T00:04:17.91503+01:00"
+        "detected_at": "2026-06-27T00:52:15.966455+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-299",
@@ -4527,7 +4527,7 @@
         "evidence": "298: \n299: \tzw.Write(ctx.p) //nolint:errcheck // no way to handle this error anyway\n300: \n",
         "semantic_fingerprint": "bc622068386728c3",
         "location_fingerprint": "63c3940d771d8ee9",
-        "detected_at": "2026-06-27T00:04:17.91503+01:00"
+        "detected_at": "2026-06-27T00:52:15.966455+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-248",
@@ -4543,7 +4543,7 @@
         "evidence": "247: \tw := \u0026byteSliceWriter{dst}\n248: \tWriteDeflateLevel(w, src, level) //nolint:errcheck\n249: \treturn w.b\n",
         "semantic_fingerprint": "be3e574cd65435d1",
         "location_fingerprint": "07f992c88b8ea560",
-        "detected_at": "2026-06-27T00:04:17.91503+01:00"
+        "detected_at": "2026-06-27T00:52:15.966456+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-196",
@@ -4559,7 +4559,7 @@
         "evidence": "195: \n196: \tzw.Write(ctx.p) //nolint:errcheck // no way to handle this error anyway\n197: \n",
         "semantic_fingerprint": "aa7f3e05cf7a3ad2",
         "location_fingerprint": "81f198e82e223f00",
-        "detected_at": "2026-06-27T00:04:17.915031+01:00"
+        "detected_at": "2026-06-27T00:52:15.966456+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-145",
@@ -4575,7 +4575,7 @@
         "evidence": "144: \tw := \u0026byteSliceWriter{dst}\n145: \tWriteGzipLevel(w, src, level) //nolint:errcheck\n146: \treturn w.b\n",
         "semantic_fingerprint": "3affc43484c7f978",
         "location_fingerprint": "64ab9fae7da96230",
-        "detected_at": "2026-06-27T00:04:17.915031+01:00"
+        "detected_at": "2026-06-27T00:52:15.966457+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-122",
@@ -4591,7 +4591,7 @@
         "evidence": "121: func releaseRealGzipWriter(zw *gzip.Writer, level int) {\n122: \tzw.Close()\n123: \tnLevel := normalizeCompressLevel(level)\n",
         "semantic_fingerprint": "7ebfd0f452686f61",
         "location_fingerprint": "bd58eb2efedbe364",
-        "detected_at": "2026-06-27T00:04:17.915031+01:00"
+        "detected_at": "2026-06-27T00:52:15.966457+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-92",
@@ -4607,7 +4607,7 @@
         "evidence": "91: func releaseStacklessGzipWriter(sw stackless.Writer, level int) {\n92: \tsw.Close()\n93: \tnLevel := normalizeCompressLevel(level)\n",
         "semantic_fingerprint": "1e974fcdf5a4b398",
         "location_fingerprint": "fde75ff526055af8",
-        "detected_at": "2026-06-27T00:04:17.915032+01:00"
+        "detected_at": "2026-06-27T00:52:15.966457+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-62",
@@ -4623,7 +4623,7 @@
         "evidence": "61: func releaseFlateReader(zr io.ReadCloser) {\n62: \tzr.Close()\n63: \tflateReaderPool.Put(zr)\n",
         "semantic_fingerprint": "620f4881da6f87ed",
         "location_fingerprint": "5bded785ceae45bd",
-        "detected_at": "2026-06-27T00:04:17.915032+01:00"
+        "detected_at": "2026-06-27T00:52:15.966458+01:00"
       },
       {
         "id": "sast-gosec-G104-compress.go-39",
@@ -4639,7 +4639,7 @@
         "evidence": "38: func releaseGzipReader(zr *gzip.Reader) {\n39: \tzr.Close()\n40: \tgzipReaderPool.Put(zr)\n",
         "semantic_fingerprint": "758e2d97c68d7675",
         "location_fingerprint": "7ecd5ac9ea518c45",
-        "detected_at": "2026-06-27T00:04:17.915032+01:00"
+        "detected_at": "2026-06-27T00:52:15.966458+01:00"
       },
       {
         "id": "sast-gosec-G104-client.go-2618",
@@ -4655,7 +4655,7 @@
         "evidence": "2617: \tcase err = \u003c-doneR:\n2618: \t\tconn.Close()\n2619: \t\tclose(stopW)\n",
         "semantic_fingerprint": "00925de6c32efb13",
         "location_fingerprint": "1750fb470492d3dd",
-        "detected_at": "2026-06-27T00:04:17.915033+01:00"
+        "detected_at": "2026-06-27T00:52:15.966458+01:00"
       },
       {
         "id": "sast-gosec-G104-client.go-2614",
@@ -4671,7 +4671,7 @@
         "evidence": "2613: \tcase err = \u003c-doneW:\n2614: \t\tconn.Close()\n2615: \t\tclose(stopR)\n",
         "semantic_fingerprint": "a424bcb388817328",
         "location_fingerprint": "f948e0c2df336f25",
-        "detected_at": "2026-06-27T00:04:17.915033+01:00"
+        "detected_at": "2026-06-27T00:52:15.966459+01:00"
       },
       {
         "id": "sast-gosec-G104-client.go-1897",
@@ -4687,7 +4687,7 @@
         "evidence": "1896: \t\tif retErr != nil {\n1897: \t\t\trawConn.Close()\n1898: \t\t}\n",
         "semantic_fingerprint": "29fe4cf09c1819d9",
         "location_fingerprint": "f9f9665c4730c7a6",
-        "detected_at": "2026-06-27T00:04:17.915033+01:00"
+        "detected_at": "2026-06-27T00:52:15.966459+01:00"
       },
       {
         "id": "sast-gosec-G104-client.go-1632",
@@ -4703,7 +4703,7 @@
         "evidence": "1631: \tc.decConnsCount()\n1632: \tcc.c.Close()\n1633: \treleaseClientConn(cc)\n",
         "semantic_fingerprint": "eea67525ead53e32",
         "location_fingerprint": "0c6c4fef64672e17",
-        "detected_at": "2026-06-27T00:04:17.915034+01:00"
+        "detected_at": "2026-06-27T00:52:15.96646+01:00"
       },
       {
         "id": "sast-gosec-G104-brotli.go-151",
@@ -4719,7 +4719,7 @@
         "evidence": "150: \n151: \tzw.Write(ctx.p) //nolint:errcheck // no way to handle this error anyway\n152: \n",
         "semantic_fingerprint": "b40bc5d0cac84a4e",
         "location_fingerprint": "63aab4fd401d6194",
-        "detected_at": "2026-06-27T00:04:17.915034+01:00"
+        "detected_at": "2026-06-27T00:52:15.96646+01:00"
       },
       {
         "id": "sast-gosec-G104-brotli.go-101",
@@ -4735,7 +4735,7 @@
         "evidence": "100: \tw := \u0026byteSliceWriter{dst}\n101: \tWriteBrotliLevel(w, src, level) //nolint:errcheck\n102: \treturn w.b\n",
         "semantic_fingerprint": "3532ae3b8978502c",
         "location_fingerprint": "0fe6584ea24cd0c3",
-        "detected_at": "2026-06-27T00:04:17.915038+01:00"
+        "detected_at": "2026-06-27T00:52:15.96646+01:00"
       },
       {
         "id": "sast-gosec-G104-brotli.go-79",
@@ -4751,7 +4751,7 @@
         "evidence": "78: func releaseRealBrotliWriter(zw *brotli.Writer, level int) {\n79: \tzw.Close()\n80: \tnLevel := normalizeBrotliCompressLevel(level)\n",
         "semantic_fingerprint": "1d4fd4de2391cb23",
         "location_fingerprint": "c5bd34806402283a",
-        "detected_at": "2026-06-27T00:04:17.915038+01:00"
+        "detected_at": "2026-06-27T00:52:15.966461+01:00"
       },
       {
         "id": "sast-gosec-G104-brotli.go-59",
@@ -4767,7 +4767,7 @@
         "evidence": "58: func releaseStacklessBrotliWriter(sw stackless.Writer, level int) {\n59: \tsw.Close()\n60: \tnLevel := normalizeBrotliCompressLevel(level)\n",
         "semantic_fingerprint": "cb758222077e533b",
         "location_fingerprint": "05c2a9aa69f43b82",
-        "detected_at": "2026-06-27T00:04:17.915038+01:00"
+        "detected_at": "2026-06-27T00:52:15.966461+01:00"
       }
     ],
     "dependencies": [
@@ -4838,10 +4838,8 @@
     ],
     "analyzers": [
       "osv",
-      "patterns-embedded",
       "secrets-embedded",
-      "treesitter-ast",
-      "taint-patterns",
+      "patterns-embedded",
       "gosast-embedded",
       "taint-ssa",
       "gosec"
@@ -4849,24 +4847,24 @@
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 5702565334,
+        "duration": 1608193583,
         "findings": 41
       },
       {
         "engine": "sast",
-        "duration": 1876981166,
+        "duration": 1389060917,
         "findings": 242
       },
       {
         "engine": "reachability",
-        "duration": 5554250,
+        "duration": 4569292,
         "findings": 283
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 7587937958,
+    "duration": 3014166792,
     "version": "0.1.0"
   },
   "risk": {
@@ -4898,7 +4896,7 @@
         "evidence": "1821: \tif len(c.addrs) \u003e 1 {\n1822: \t\taddr = c.addrs[c.addrIdx%uint32(len(c.addrs))]\n1823: \t\tc.addrIdx++\n",
         "semantic_fingerprint": "c2bbbb994b65280c",
         "location_fingerprint": "8814407330e09547",
-        "detected_at": "2026-06-27T00:04:17.91498+01:00"
+        "detected_at": "2026-06-27T00:52:15.966396+01:00"
       },
       {
         "id": "gosast-G402-client.go-1796",
@@ -4913,7 +4911,7 @@
         "rule_id": "G402",
         "semantic_fingerprint": "59a5fd3a40d1848f",
         "location_fingerprint": "491ce33b6cf46c26",
-        "detected_at": "2026-06-27T00:04:16.384848+01:00"
+        "detected_at": "2026-06-27T00:52:14.901957+01:00"
       },
       {
         "id": "sast-gosec-G115-server.go-2019",
@@ -4929,7 +4927,7 @@
         "evidence": "2018: \tn := atomic.AddUint32(\u0026s.concurrency, 1)\n2019: \tif n \u003e uint32(s.getConcurrency()) {\n2020: \t\tatomic.AddUint32(\u0026s.concurrency, ^uint32(0))\n",
         "semantic_fingerprint": "86403aec5a8b10a0",
         "location_fingerprint": "7965e259192a43d3",
-        "detected_at": "2026-06-27T00:04:17.91498+01:00"
+        "detected_at": "2026-06-27T00:52:15.966395+01:00"
       },
       {
         "id": "sast-gosec-G115-tcpdialer.go-294",
@@ -4945,7 +4943,7 @@
         "evidence": "293: \tvar conn net.Conn\n294: \tn := uint32(len(addrs))\n295: \tfor n \u003e 0 {\n",
         "semantic_fingerprint": "be1923fdbf4009e1",
         "location_fingerprint": "ebc12a368c7b4d18",
-        "detected_at": "2026-06-27T00:04:17.914979+01:00"
+        "detected_at": "2026-06-27T00:52:15.966395+01:00"
       },
       {
         "id": "sast-gosec-G115-client.go-1348",
@@ -4961,7 +4959,7 @@
         "evidence": "1347: \n1348: \tatomic.StoreUint32(\u0026c.lastUseTime, uint32(time.Now().Unix()-startTimeUnix))\n1349: \n",
         "semantic_fingerprint": "da9a612c6aecaa08",
         "location_fingerprint": "86d6553d7452c074",
-        "detected_at": "2026-06-27T00:04:17.914964+01:00"
+        "detected_at": "2026-06-27T00:52:15.966391+01:00"
       },
       {
         "id": "sast-gosec-G115-peripconn.go-96",
@@ -4977,7 +4975,7 @@
         "evidence": "95: \tb[0] = byte(ip \u003e\u003e 24)\n96: \tb[1] = byte(ip \u003e\u003e 16)\n97: \tb[2] = byte(ip \u003e\u003e 8)\n",
         "semantic_fingerprint": "509c6afe84ad57e8",
         "location_fingerprint": "a1a2b82523e72497",
-        "detected_at": "2026-06-27T00:04:17.914964+01:00"
+        "detected_at": "2026-06-27T00:52:15.966391+01:00"
       },
       {
         "id": "sast-gosec-G115-peripconn.go-97",
@@ -4993,7 +4991,7 @@
         "evidence": "96: \tb[1] = byte(ip \u003e\u003e 16)\n97: \tb[2] = byte(ip \u003e\u003e 8)\n98: \tb[3] = byte(ip)\n",
         "semantic_fingerprint": "88f03a2ab8ab76ba",
         "location_fingerprint": "c8c47f76669f44ad",
-        "detected_at": "2026-06-27T00:04:17.914957+01:00"
+        "detected_at": "2026-06-27T00:52:15.966384+01:00"
       },
       {
         "id": "sast-gosec-G115-bytesconv.go-141",
@@ -5009,7 +5007,7 @@
         "evidence": "140: \t\tq = n / 10\n141: \t\tbuf[i] = '0' + byte(n-q*10)\n142: \t\tn = q\n",
         "semantic_fingerprint": "91376ab8cad2552d",
         "location_fingerprint": "70354d83dfbbd889",
-        "detected_at": "2026-06-27T00:04:17.91498+01:00"
+        "detected_at": "2026-06-27T00:52:15.966397+01:00"
       },
       {
         "id": "sast-gosec-G115-bytesconv.go-109",
@@ -5025,7 +5023,7 @@
         "evidence": "108: \t}\n109: \tdst[3] = byte(v)\n110: \n",
         "semantic_fingerprint": "f4513aad08b3a83d",
         "location_fingerprint": "a337f34da2fb6d3c",
-        "detected_at": "2026-06-27T00:04:17.914985+01:00"
+        "detected_at": "2026-06-27T00:52:15.9664+01:00"
       },
       {
         "id": "sast-gosec-G115-bytesconv.go-99",
@@ -5041,7 +5039,7 @@
         "evidence": "98: \t\t}\n99: \t\tdst[i] = byte(v)\n100: \t\tb = b[n+1:]\n",
         "semantic_fingerprint": "aec09c68068de424",
         "location_fingerprint": "6ace79b4a0765d3c",
-        "detected_at": "2026-06-27T00:04:17.914986+01:00"
+        "detected_at": "2026-06-27T00:52:15.9664+01:00"
       }
     ]
   }

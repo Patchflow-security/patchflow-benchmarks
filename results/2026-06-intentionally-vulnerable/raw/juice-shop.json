@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626230717-0h8",
+    "scan_id": "20260626235403-P\\3",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop",
     "branch": "HEAD",
     "commit_sha": "6c95744753a77f7302f8db1e2c811e3c39d40ff7",
     "base_branch": "",
-    "started_at": "2026-06-27T00:07:09.724319+01:00",
-    "completed_at": "2026-06-27T00:07:17.79148+01:00",
+    "started_at": "2026-06-27T00:53:55.755436+01:00",
+    "completed_at": "2026-06-27T00:54:03.180756+01:00",
     "findings": [
       {
         "id": "sca-npm-@angular/common-GHSA-39pv-4j6c-2g6v",
@@ -41,7 +41,7 @@
         ],
         "semantic_fingerprint": "c48ef17888d0394a",
         "location_fingerprint": "56463f100e4efbdc",
-        "detected_at": "2026-06-27T00:07:12.770025+01:00"
+        "detected_at": "2026-06-27T00:53:58.828048+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-48r7-hpm6-gfxm",
@@ -76,7 +76,7 @@
         ],
         "semantic_fingerprint": "6e679ed7290a302c",
         "location_fingerprint": "1c3d382b6c792853",
-        "detected_at": "2026-06-27T00:07:12.770035+01:00"
+        "detected_at": "2026-06-27T00:53:58.828055+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-58c5-g7wp-6w37",
@@ -111,7 +111,7 @@
         ],
         "semantic_fingerprint": "c8ff610b28f22284",
         "location_fingerprint": "5bbcd98671a318b2",
-        "detected_at": "2026-06-27T00:07:12.770044+01:00"
+        "detected_at": "2026-06-27T00:53:58.82806+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-p3vc-36g9-x9gr",
@@ -146,7 +146,7 @@
         ],
         "semantic_fingerprint": "af87890c4bdba9d2",
         "location_fingerprint": "c2c9df5776669eb7",
-        "detected_at": "2026-06-27T00:07:12.770052+01:00"
+        "detected_at": "2026-06-27T00:53:58.828066+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-q6f4-qqrg-jv6x",
@@ -181,7 +181,7 @@
         ],
         "semantic_fingerprint": "ac44b47a53cd626b",
         "location_fingerprint": "a8eae36dfdd0a4f2",
-        "detected_at": "2026-06-27T00:07:12.770059+01:00"
+        "detected_at": "2026-06-27T00:53:58.828076+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-58w9-8g37-x9v5",
@@ -205,7 +205,7 @@
         ],
         "semantic_fingerprint": "38b85349a48a0441",
         "location_fingerprint": "1122e299fb5c6b21",
-        "detected_at": "2026-06-27T00:07:12.770075+01:00"
+        "detected_at": "2026-06-27T00:53:58.828087+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-f3m7-gqxr-g87x",
@@ -229,7 +229,7 @@
         ],
         "semantic_fingerprint": "e136239ff3fa143f",
         "location_fingerprint": "27abe34ae70bd90d",
-        "detected_at": "2026-06-27T00:07:12.770081+01:00"
+        "detected_at": "2026-06-27T00:53:58.828092+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-jrmj-c5cx-3cw6",
@@ -253,7 +253,7 @@
         ],
         "semantic_fingerprint": "567089ec6b39d5b0",
         "location_fingerprint": "9b1eaf064bb69445",
-        "detected_at": "2026-06-27T00:07:12.770088+01:00"
+        "detected_at": "2026-06-27T00:53:58.828096+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-v4hv-rgfq-gp49",
@@ -277,7 +277,7 @@
         ],
         "semantic_fingerprint": "75a98b3f0b74e59a",
         "location_fingerprint": "83f494d1804470ff",
-        "detected_at": "2026-06-27T00:07:12.770094+01:00"
+        "detected_at": "2026-06-27T00:53:58.8281+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-692r-grfm-v8x7",
@@ -312,7 +312,7 @@
         ],
         "semantic_fingerprint": "6bbb4c0d4aa15b4b",
         "location_fingerprint": "20193886034e6572",
-        "detected_at": "2026-06-27T00:07:12.77011+01:00"
+        "detected_at": "2026-06-27T00:53:58.82811+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-f3m7-gqxr-g87x",
@@ -347,7 +347,7 @@
         ],
         "semantic_fingerprint": "777be933d9e07807",
         "location_fingerprint": "27abe34ae70bd90d",
-        "detected_at": "2026-06-27T00:07:12.770117+01:00"
+        "detected_at": "2026-06-27T00:53:58.828114+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-jrmj-c5cx-3cw6",
@@ -382,7 +382,7 @@
         ],
         "semantic_fingerprint": "6957f1dca2721a5a",
         "location_fingerprint": "9b1eaf064bb69445",
-        "detected_at": "2026-06-27T00:07:12.770122+01:00"
+        "detected_at": "2026-06-27T00:53:58.828119+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-prjf-86w9-mfqv",
@@ -417,7 +417,7 @@
         ],
         "semantic_fingerprint": "edd4008cce8f7613",
         "location_fingerprint": "12e9629468032570",
-        "detected_at": "2026-06-27T00:07:12.770133+01:00"
+        "detected_at": "2026-06-27T00:53:58.828126+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-rgjc-h3x7-9mwg",
@@ -452,7 +452,7 @@
         ],
         "semantic_fingerprint": "39430cd9d094a2f5",
         "location_fingerprint": "6f598f042a9b0986",
-        "detected_at": "2026-06-27T00:07:12.770139+01:00"
+        "detected_at": "2026-06-27T00:53:58.82813+01:00"
       },
       {
         "id": "sca-npm-@nguniversal/express-engine-GHSA-x288-3778-4hhx",
@@ -476,7 +476,7 @@
         ],
         "semantic_fingerprint": "b1efb952666f85f3",
         "location_fingerprint": "2feab751241ce717",
-        "detected_at": "2026-06-27T00:07:12.770146+01:00"
+        "detected_at": "2026-06-27T00:53:58.828135+01:00"
       },
       {
         "id": "sca-npm-karma-GHSA-7x7c-qm48-pq9c",
@@ -500,7 +500,7 @@
         ],
         "semantic_fingerprint": "f5a4104f22ba28e9",
         "location_fingerprint": "1dbb1d8c1a9de95d",
-        "detected_at": "2026-06-27T00:07:12.770151+01:00"
+        "detected_at": "2026-06-27T00:53:58.828139+01:00"
       },
       {
         "id": "sca-npm-karma-GHSA-rc3x-jf5g-xvc5",
@@ -524,7 +524,7 @@
         ],
         "semantic_fingerprint": "e9a58870cf9d5a7c",
         "location_fingerprint": "f94be5b5e810cbf4",
-        "detected_at": "2026-06-27T00:07:12.770156+01:00"
+        "detected_at": "2026-06-27T00:53:58.828143+01:00"
       },
       {
         "id": "sca-npm-body-parser-GHSA-qwcr-r2fm-qrc7",
@@ -549,7 +549,7 @@
         ],
         "semantic_fingerprint": "4ef58fde16348ac0",
         "location_fingerprint": "e4935a9747a92207",
-        "detected_at": "2026-06-27T00:07:12.770173+01:00"
+        "detected_at": "2026-06-27T00:53:58.828157+01:00"
       },
       {
         "id": "sca-npm-cross-spawn-GHSA-3xgq-45jj-v275",
@@ -573,7 +573,7 @@
         ],
         "semantic_fingerprint": "6fb05d7b75eaf4b1",
         "location_fingerprint": "0f90c2b89b716be1",
-        "detected_at": "2026-06-27T00:07:12.770184+01:00"
+        "detected_at": "2026-06-27T00:53:58.828164+01:00"
       },
       {
         "id": "sca-npm-dottie-GHSA-4gxf-g5gf-22h4",
@@ -597,7 +597,7 @@
         ],
         "semantic_fingerprint": "e2c4e33186ed8ccd",
         "location_fingerprint": "73f21abc1e8196ce",
-        "detected_at": "2026-06-27T00:07:12.770189+01:00"
+        "detected_at": "2026-06-27T00:53:58.828168+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-qw6h-vgh9-j6wx",
@@ -632,7 +632,7 @@
         ],
         "semantic_fingerprint": "80b0ce1b90dfe2f9",
         "location_fingerprint": "e6146ba4f6b6cc12",
-        "detected_at": "2026-06-27T00:07:12.770198+01:00"
+        "detected_at": "2026-06-27T00:53:58.828175+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-rv95-896h-c2vc",
@@ -667,7 +667,7 @@
         ],
         "semantic_fingerprint": "56a438c8344ca3d4",
         "location_fingerprint": "f056d74632225f4a",
-        "detected_at": "2026-06-27T00:07:12.770204+01:00"
+        "detected_at": "2026-06-27T00:53:58.828179+01:00"
       },
       {
         "id": "sca-npm-express-jwt-GHSA-6g6m-m6h5-w9gf",
@@ -692,7 +692,7 @@
         ],
         "semantic_fingerprint": "6cfe2236bd9d065c",
         "location_fingerprint": "c30aaba358a79e2a",
-        "detected_at": "2026-06-27T00:07:12.770209+01:00"
+        "detected_at": "2026-06-27T00:53:58.828182+01:00"
       },
       {
         "id": "sca-npm-file-type-GHSA-5v7r-6r5c-r473",
@@ -717,7 +717,7 @@
         ],
         "semantic_fingerprint": "6fef4404adb1fd66",
         "location_fingerprint": "2661b5f0d015348a",
-        "detected_at": "2026-06-27T00:07:12.770215+01:00"
+        "detected_at": "2026-06-27T00:53:58.828186+01:00"
       },
       {
         "id": "sca-npm-file-type-GHSA-mhxj-85r3-2x55",
@@ -742,7 +742,7 @@
         ],
         "semantic_fingerprint": "c1c636637d03ff5f",
         "location_fingerprint": "fbda4a4d81c19623",
-        "detected_at": "2026-06-27T00:07:12.77022+01:00"
+        "detected_at": "2026-06-27T00:53:58.82819+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-j383-35pm-c5h4",
@@ -766,7 +766,7 @@
         ],
         "semantic_fingerprint": "f0246475bfc83cd7",
         "location_fingerprint": "76f4c764686c1271",
-        "detected_at": "2026-06-27T00:07:12.770225+01:00"
+        "detected_at": "2026-06-27T00:53:58.828193+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-m5pj-vjjf-4m3h",
@@ -790,7 +790,7 @@
         ],
         "semantic_fingerprint": "3ccc72760b01683f",
         "location_fingerprint": "317c912f4e7fe8ac",
-        "detected_at": "2026-06-27T00:07:12.77023+01:00"
+        "detected_at": "2026-06-27T00:53:58.828196+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-rm36-94g8-835r",
@@ -814,7 +814,7 @@
         ],
         "semantic_fingerprint": "31943affa271095f",
         "location_fingerprint": "b571b08473f52c04",
-        "detected_at": "2026-06-27T00:07:12.770235+01:00"
+        "detected_at": "2026-06-27T00:53:58.8282+01:00"
       },
       {
         "id": "sca-npm-hbs-GHSA-7f5c-rpf4-86p8",
@@ -838,7 +838,7 @@
         ],
         "semantic_fingerprint": "c8faab3ec7106ed1",
         "location_fingerprint": "e97ba33750171577",
-        "detected_at": "2026-06-27T00:07:12.77024+01:00"
+        "detected_at": "2026-06-27T00:53:58.828204+01:00"
       },
       {
         "id": "sca-npm-js-yaml-GHSA-h67p-54hq-rp68",
@@ -868,7 +868,7 @@
         ],
         "semantic_fingerprint": "ce5431d41b23f11d",
         "location_fingerprint": "3ad44574c0f4780a",
-        "detected_at": "2026-06-27T00:07:12.770246+01:00"
+        "detected_at": "2026-06-27T00:53:58.828208+01:00"
       },
       {
         "id": "sca-npm-js-yaml-GHSA-mh29-5h37-fv8m",
@@ -898,7 +898,7 @@
         ],
         "semantic_fingerprint": "35e91d2888d8175c",
         "location_fingerprint": "f060dd1ff2089eae",
-        "detected_at": "2026-06-27T00:07:12.770251+01:00"
+        "detected_at": "2026-06-27T00:53:58.828211+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-8cf7-32gw-wr33",
@@ -926,7 +926,7 @@
         ],
         "semantic_fingerprint": "9367bd3cdf7bb7b3",
         "location_fingerprint": "1e511143f7fbe681",
-        "detected_at": "2026-06-27T00:07:12.770256+01:00"
+        "detected_at": "2026-06-27T00:53:58.828214+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-c7hr-j4mj-j2w6",
@@ -954,7 +954,7 @@
         ],
         "semantic_fingerprint": "a0049e16ce3a74a6",
         "location_fingerprint": "c0ffd3dd5a54fd17",
-        "detected_at": "2026-06-27T00:07:12.770258+01:00"
+        "detected_at": "2026-06-27T00:53:58.828216+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-hjrf-2m68-5959",
@@ -982,7 +982,7 @@
         ],
         "semantic_fingerprint": "d07bc78c505a4da4",
         "location_fingerprint": "b3c47ec950b59a6a",
-        "detected_at": "2026-06-27T00:07:12.770264+01:00"
+        "detected_at": "2026-06-27T00:53:58.828219+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-qwph-4952-7xr6",
@@ -1010,7 +1010,7 @@
         ],
         "semantic_fingerprint": "aa74076d88ed4711",
         "location_fingerprint": "2e676b75618f3787",
-        "detected_at": "2026-06-27T00:07:12.770274+01:00"
+        "detected_at": "2026-06-27T00:53:58.82823+01:00"
       },
       {
         "id": "sca-npm-libxmljs2-GHSA-78h3-pg4x-j8cv",
@@ -1035,7 +1035,7 @@
         ],
         "semantic_fingerprint": "d3bf83264839b97b",
         "location_fingerprint": "ab28efb82faf5ae4",
-        "detected_at": "2026-06-27T00:07:12.770286+01:00"
+        "detected_at": "2026-06-27T00:53:58.828238+01:00"
       },
       {
         "id": "sca-npm-libxmljs2-GHSA-mjr4-7xg5-pfvh",
@@ -1060,7 +1060,7 @@
         ],
         "semantic_fingerprint": "64a726bcd937160d",
         "location_fingerprint": "876b62429c1fe75d",
-        "detected_at": "2026-06-27T00:07:12.770297+01:00"
+        "detected_at": "2026-06-27T00:53:58.828244+01:00"
       },
       {
         "id": "sca-npm-marsdb-GHSA-5mrr-rgp6-x4gr",
@@ -1084,7 +1084,7 @@
         ],
         "semantic_fingerprint": "a3b3186034900221",
         "location_fingerprint": "00f8b7ccd8a77990",
-        "detected_at": "2026-06-27T00:07:12.770298+01:00"
+        "detected_at": "2026-06-27T00:53:58.828245+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-44fp-w29j-9vj5",
@@ -1109,7 +1109,7 @@
         ],
         "semantic_fingerprint": "192a7fb4e17b2842",
         "location_fingerprint": "ee6d07eaffca3ce3",
-        "detected_at": "2026-06-27T00:07:12.770304+01:00"
+        "detected_at": "2026-06-27T00:53:58.828249+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-4pg4-qvpc-4q3h",
@@ -1134,7 +1134,7 @@
         ],
         "semantic_fingerprint": "09af5df4a5d562e6",
         "location_fingerprint": "6ca7399b13af5a83",
-        "detected_at": "2026-06-27T00:07:12.770309+01:00"
+        "detected_at": "2026-06-27T00:53:58.828252+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-5528-5vmv-3xc2",
@@ -1159,7 +1159,7 @@
         ],
         "semantic_fingerprint": "c8fd74266c0b3f61",
         "location_fingerprint": "dc262658a4ee6313",
-        "detected_at": "2026-06-27T00:07:12.770315+01:00"
+        "detected_at": "2026-06-27T00:53:58.828256+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-72gw-mp4g-v24j",
@@ -1184,7 +1184,7 @@
         ],
         "semantic_fingerprint": "24451eea8f3c98d3",
         "location_fingerprint": "e9a617c2e6c6c47b",
-        "detected_at": "2026-06-27T00:07:12.770323+01:00"
+        "detected_at": "2026-06-27T00:53:58.82826+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-fjgf-rc76-4x9p",
@@ -1209,7 +1209,7 @@
         ],
         "semantic_fingerprint": "451ea4b210a1cb2a",
         "location_fingerprint": "2d70056c6bb8b5e7",
-        "detected_at": "2026-06-27T00:07:12.770328+01:00"
+        "detected_at": "2026-06-27T00:53:58.828264+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-g5hg-p3ph-g8qg",
@@ -1234,7 +1234,7 @@
         ],
         "semantic_fingerprint": "012ef34e58b7845d",
         "location_fingerprint": "0b3deb8c9d93a940",
-        "detected_at": "2026-06-27T00:07:12.770334+01:00"
+        "detected_at": "2026-06-27T00:53:58.828268+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-v52c-386h-88mc",
@@ -1259,7 +1259,7 @@
         ],
         "semantic_fingerprint": "ca68801cd03a22c4",
         "location_fingerprint": "cf89f8139e0555e9",
-        "detected_at": "2026-06-27T00:07:12.77034+01:00"
+        "detected_at": "2026-06-27T00:53:58.828272+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-xf7r-hgr6-v32p",
@@ -1284,7 +1284,7 @@
         ],
         "semantic_fingerprint": "6ae2232939ec815d",
         "location_fingerprint": "fd771531be6db4d1",
-        "detected_at": "2026-06-27T00:07:12.770346+01:00"
+        "detected_at": "2026-06-27T00:53:58.828276+01:00"
       },
       {
         "id": "sca-npm-node-fetch-GHSA-r683-j2x4-v87g",
@@ -1309,7 +1309,7 @@
         ],
         "semantic_fingerprint": "6f390d465c3f5525",
         "location_fingerprint": "9a0cb7f2d84dc941",
-        "detected_at": "2026-06-27T00:07:12.770351+01:00"
+        "detected_at": "2026-06-27T00:53:58.828279+01:00"
       },
       {
         "id": "sca-npm-notevil-GHSA-8g4m-cjm2-96wq",
@@ -1334,7 +1334,7 @@
         ],
         "semantic_fingerprint": "1b58773c3e8ab7b3",
         "location_fingerprint": "0450748ae72d1812",
-        "detected_at": "2026-06-27T00:07:12.770356+01:00"
+        "detected_at": "2026-06-27T00:53:58.828283+01:00"
       },
       {
         "id": "sca-npm-pug-GHSA-3965-hpx2-q597",
@@ -1360,7 +1360,7 @@
         ],
         "semantic_fingerprint": "258d72324f7fde8f",
         "location_fingerprint": "7ecb2be6fa9812a3",
-        "detected_at": "2026-06-27T00:07:12.770361+01:00"
+        "detected_at": "2026-06-27T00:53:58.828286+01:00"
       },
       {
         "id": "sca-npm-pug-GHSA-p493-635q-r6gr",
@@ -1386,7 +1386,7 @@
         ],
         "semantic_fingerprint": "72479cd893a3869d",
         "location_fingerprint": "b35d3cc6c554a5fc",
-        "detected_at": "2026-06-27T00:07:12.770366+01:00"
+        "detected_at": "2026-06-27T00:53:58.82829+01:00"
       },
       {
         "id": "sca-npm-request-GHSA-p8p7-x288-28g6",
@@ -1412,7 +1412,7 @@
         ],
         "semantic_fingerprint": "159e6579c8a4f2c6",
         "location_fingerprint": "fd3264daa979afaf",
-        "detected_at": "2026-06-27T00:07:12.770371+01:00"
+        "detected_at": "2026-06-27T00:53:58.828293+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-3j7m-hmh3-9jmp",
@@ -1438,7 +1438,7 @@
         ],
         "semantic_fingerprint": "36919c116ed4f658",
         "location_fingerprint": "188cc647be0219e4",
-        "detected_at": "2026-06-27T00:07:12.770376+01:00"
+        "detected_at": "2026-06-27T00:53:58.828297+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-cgfm-xwp7-2cvr",
@@ -1464,7 +1464,7 @@
         ],
         "semantic_fingerprint": "193395f186ec0e20",
         "location_fingerprint": "2e6a4b03044ecb1c",
-        "detected_at": "2026-06-27T00:07:12.770381+01:00"
+        "detected_at": "2026-06-27T00:53:58.8283+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-mjxr-4v3x-q3m4",
@@ -1490,7 +1490,7 @@
         ],
         "semantic_fingerprint": "026104b3d907d2e1",
         "location_fingerprint": "9f24b8fe9ece7ce8",
-        "detected_at": "2026-06-27T00:07:12.770388+01:00"
+        "detected_at": "2026-06-27T00:53:58.828303+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-qhxp-v273-g94h",
@@ -1516,7 +1516,7 @@
         ],
         "semantic_fingerprint": "c3d5b9d93e8629c4",
         "location_fingerprint": "9f47073df8e5aebb",
-        "detected_at": "2026-06-27T00:07:12.770393+01:00"
+        "detected_at": "2026-06-27T00:53:58.828307+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-rjqq-98f6-6j3r",
@@ -1542,7 +1542,7 @@
         ],
         "semantic_fingerprint": "9d569dc7fb2f41ea",
         "location_fingerprint": "b58d88f40e1073a0",
-        "detected_at": "2026-06-27T00:07:12.770397+01:00"
+        "detected_at": "2026-06-27T00:53:58.82831+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-rm97-x556-q36h",
@@ -1568,7 +1568,7 @@
         ],
         "semantic_fingerprint": "b01860b029a0988d",
         "location_fingerprint": "096c393b23d57464",
-        "detected_at": "2026-06-27T00:07:12.770402+01:00"
+        "detected_at": "2026-06-27T00:53:58.828313+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-xc6g-ggrc-qq4r",
@@ -1594,7 +1594,7 @@
         ],
         "semantic_fingerprint": "83eb3e9ad398443d",
         "location_fingerprint": "80b78cec238497fe",
-        "detected_at": "2026-06-27T00:07:12.770403+01:00"
+        "detected_at": "2026-06-27T00:53:58.828314+01:00"
       },
       {
         "id": "sca-npm-semver-GHSA-c2qf-rxjj-qqgw",
@@ -1620,7 +1620,7 @@
         ],
         "semantic_fingerprint": "e2cd5dc79b47ff9b",
         "location_fingerprint": "49044dfa3cd76608",
-        "detected_at": "2026-06-27T00:07:12.770409+01:00"
+        "detected_at": "2026-06-27T00:53:58.828317+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-6457-6jrx-69cr",
@@ -1653,7 +1653,7 @@
         ],
         "semantic_fingerprint": "99f1ea0d94afdc52",
         "location_fingerprint": "ebabe66cd7cfca26",
-        "detected_at": "2026-06-27T00:07:12.770414+01:00"
+        "detected_at": "2026-06-27T00:53:58.828323+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-8c25-f3mj-v6h8",
@@ -1686,7 +1686,7 @@
         ],
         "semantic_fingerprint": "912e8fc4f5c5ae69",
         "location_fingerprint": "cde466fe5d1debf1",
-        "detected_at": "2026-06-27T00:07:12.770419+01:00"
+        "detected_at": "2026-06-27T00:53:58.828326+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-f598-mfpv-gmfx",
@@ -1719,7 +1719,7 @@
         ],
         "semantic_fingerprint": "8bb186e8c91937ff",
         "location_fingerprint": "2f2c7c4dc23ad317",
-        "detected_at": "2026-06-27T00:07:12.77045+01:00"
+        "detected_at": "2026-06-27T00:53:58.828334+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-vqfx-gj96-3w95",
@@ -1752,7 +1752,7 @@
         ],
         "semantic_fingerprint": "e44038265417f308",
         "location_fingerprint": "79526ea2179c0c67",
-        "detected_at": "2026-06-27T00:07:12.770455+01:00"
+        "detected_at": "2026-06-27T00:53:58.828337+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-wrh9-cjv3-2hpw",
@@ -1785,7 +1785,7 @@
         ],
         "semantic_fingerprint": "a01caa682c345ff7",
         "location_fingerprint": "27ecd21ab5465ed9",
-        "detected_at": "2026-06-27T00:07:12.77046+01:00"
+        "detected_at": "2026-06-27T00:53:58.828341+01:00"
       },
       {
         "id": "sca-npm-shelljs-GHSA-4rq4-32rv-6wp6",
@@ -1809,7 +1809,7 @@
         ],
         "semantic_fingerprint": "92c430c7805929dd",
         "location_fingerprint": "1a2aeaca050409fe",
-        "detected_at": "2026-06-27T00:07:12.770465+01:00"
+        "detected_at": "2026-06-27T00:53:58.828344+01:00"
       },
       {
         "id": "sca-npm-shelljs-GHSA-64g7-mvw6-v9qj",
@@ -1832,7 +1832,7 @@
         ],
         "semantic_fingerprint": "0d277dac7df0b607",
         "location_fingerprint": "72b81337d93dadce",
-        "detected_at": "2026-06-27T00:07:12.770467+01:00"
+        "detected_at": "2026-06-27T00:53:58.828345+01:00"
       },
       {
         "id": "sca-npm-socket.io-GHSA-25hc-qcg6-38wj",
@@ -1857,7 +1857,7 @@
         ],
         "semantic_fingerprint": "865b0820c5d10cf1",
         "location_fingerprint": "9ae8b36dbf782904",
-        "detected_at": "2026-06-27T00:07:12.770476+01:00"
+        "detected_at": "2026-06-27T00:53:58.828352+01:00"
       },
       {
         "id": "sca-npm-sqlite3-GHSA-jqv5-7xpx-qj74",
@@ -1881,7 +1881,7 @@
         ],
         "semantic_fingerprint": "acba6de06425f0c9",
         "location_fingerprint": "467c3bf4bca839ba",
-        "detected_at": "2026-06-27T00:07:12.770481+01:00"
+        "detected_at": "2026-06-27T00:53:58.828355+01:00"
       },
       {
         "id": "pattern-JS006-Gruntfile.js-73",
@@ -1897,7 +1897,7 @@
         "evidence": "const md5 = crypto.createHash('md5')",
         "semantic_fingerprint": "fdec54132f80591f",
         "location_fingerprint": "d5f359f90f562898",
-        "detected_at": "2026-06-27T00:07:12.809094+01:00"
+        "detected_at": "2026-06-27T00:53:58.856136+01:00"
       },
       {
         "id": "pattern-JS030-Gruntfile.js-73",
@@ -1914,7 +1914,7 @@
         "evidence": "const md5 = crypto.createHash('md5')",
         "semantic_fingerprint": "e9e91d4280c9b3b0",
         "location_fingerprint": "96d32cf73f6f5d31",
-        "detected_at": "2026-06-27T00:07:12.809118+01:00"
+        "detected_at": "2026-06-27T00:53:58.856161+01:00"
       },
       {
         "id": "pattern-JS006-Gruntfile.js-74",
@@ -1930,7 +1930,7 @@
         "evidence": "md5.update(buffer)",
         "semantic_fingerprint": "cc5ad63ebb76976d",
         "location_fingerprint": "d072b2d58d2cc6c4",
-        "detected_at": "2026-06-27T00:07:12.809123+01:00"
+        "detected_at": "2026-06-27T00:53:58.856166+01:00"
       },
       {
         "id": "pattern-JS006-Gruntfile.js-75",
@@ -1946,7 +1946,7 @@
         "evidence": "const md5Hash = md5.digest('hex')",
         "semantic_fingerprint": "68c1c44a7b2b1f8d",
         "location_fingerprint": "344963a81a0bcae1",
-        "detected_at": "2026-06-27T00:07:12.809143+01:00"
+        "detected_at": "2026-06-27T00:53:58.856189+01:00"
       },
       {
         "id": "pattern-JS005-dbSchemaChallenge_3.ts-11",
@@ -1963,7 +1963,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)",
         "semantic_fingerprint": "abead21b7fae8ea4",
         "location_fingerprint": "66de957df568a7f2",
-        "detected_at": "2026-06-27T00:07:12.858952+01:00"
+        "detected_at": "2026-06-27T00:53:58.888538+01:00"
       },
       {
         "id": "pattern-JS029-localXssChallenge_3.ts-6",
@@ -1980,7 +1980,7 @@
         "evidence": "this.searchValue = this.sanitizer.bypassSecurityTrustScript(queryParam)",
         "semantic_fingerprint": "54fa53b6a8714854",
         "location_fingerprint": "5cf6815b2a9c9260",
-        "detected_at": "2026-06-27T00:07:12.873767+01:00"
+        "detected_at": "2026-06-27T00:53:58.896949+01:00"
       },
       {
         "id": "pattern-JS029-localXssChallenge_4.ts-6",
@@ -1997,41 +1997,7 @@
         "evidence": "this.searchValue = this.sanitizer.bypassSecurityTrustStyle(queryParam)",
         "semantic_fingerprint": "0c29095127d9837f",
         "location_fingerprint": "9ded2657e4ce9774",
-        "detected_at": "2026-06-27T00:07:12.875591+01:00"
-      },
-      {
-        "id": "pattern-JS005-loginAdminChallenge_1.ts-20",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "SQL query with string interpolation",
-        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
-        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
-        "line_start": 20,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS005",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
-        "semantic_fingerprint": "2033f6bc678af422",
-        "location_fingerprint": "8b8d246ce810848b",
-        "detected_at": "2026-06-27T00:07:12.877279+01:00"
-      },
-      {
-        "id": "pattern-JS016-loginAdminChallenge_1.ts-20",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "SQL injection via Sequelize.query with user input",
-        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
-        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
-        "line_start": 20,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS016",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
-        "semantic_fingerprint": "73b0dcf7c85d1804",
-        "location_fingerprint": "c37f2763a183a299",
-        "detected_at": "2026-06-27T00:07:12.877306+01:00"
+        "detected_at": "2026-06-27T00:53:58.89816+01:00"
       },
       {
         "id": "pattern-JS005-loginAdminChallenge_2.ts-17",
@@ -2048,7 +2014,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "8758ae2381537e7a",
         "location_fingerprint": "bbe7571f37cf52ab",
-        "detected_at": "2026-06-27T00:07:12.878271+01:00"
+        "detected_at": "2026-06-27T00:53:58.8987+01:00"
       },
       {
         "id": "pattern-JS016-loginAdminChallenge_2.ts-17",
@@ -2065,7 +2031,41 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "0a4447177213aa22",
         "location_fingerprint": "cb29f0a698946b53",
-        "detected_at": "2026-06-27T00:07:12.878315+01:00"
+        "detected_at": "2026-06-27T00:53:58.898719+01:00"
+      },
+      {
+        "id": "pattern-JS005-loginAdminChallenge_1.ts-20",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "SQL query with string interpolation",
+        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
+        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
+        "line_start": 20,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS005",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
+        "semantic_fingerprint": "2033f6bc678af422",
+        "location_fingerprint": "8b8d246ce810848b",
+        "detected_at": "2026-06-27T00:53:58.898285+01:00"
+      },
+      {
+        "id": "pattern-JS016-loginAdminChallenge_1.ts-20",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "SQL injection via Sequelize.query with user input",
+        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
+        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
+        "line_start": 20,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS016",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
+        "semantic_fingerprint": "73b0dcf7c85d1804",
+        "location_fingerprint": "c37f2763a183a299",
+        "detected_at": "2026-06-27T00:53:58.898576+01:00"
       },
       {
         "id": "pattern-JS005-loginBenderChallenge_4.ts-17",
@@ -2082,7 +2082,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
         "semantic_fingerprint": "827a691107694bfd",
         "location_fingerprint": "15880a5867e34768",
-        "detected_at": "2026-06-27T00:07:12.882702+01:00"
+        "detected_at": "2026-06-27T00:53:58.900967+01:00"
       },
       {
         "id": "pattern-JS016-loginBenderChallenge_4.ts-17",
@@ -2099,41 +2099,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
         "semantic_fingerprint": "c2570a67735c28fa",
         "location_fingerprint": "1721990d66554878",
-        "detected_at": "2026-06-27T00:07:12.882727+01:00"
-      },
-      {
-        "id": "pattern-JS005-loginBenderChallenge_1.ts-20",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "SQL query with string interpolation",
-        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
-        "file_path": "data/static/codefixes/loginBenderChallenge_1.ts",
-        "line_start": 20,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS005",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
-        "semantic_fingerprint": "0c8f7674dd1ba9e0",
-        "location_fingerprint": "6e9f85abf1405cdb",
-        "detected_at": "2026-06-27T00:07:12.882467+01:00"
-      },
-      {
-        "id": "pattern-JS016-loginBenderChallenge_1.ts-20",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "SQL injection via Sequelize.query with user input",
-        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
-        "file_path": "data/static/codefixes/loginBenderChallenge_1.ts",
-        "line_start": 20,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS016",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
-        "semantic_fingerprint": "0fdd57177b6687b1",
-        "location_fingerprint": "3d95ce8958a6d0be",
-        "detected_at": "2026-06-27T00:07:12.882524+01:00"
+        "detected_at": "2026-06-27T00:53:58.900993+01:00"
       },
       {
         "id": "pattern-JS005-loginBenderChallenge_3.ts-17",
@@ -2150,7 +2116,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "1afdba2c104bfd46",
         "location_fingerprint": "7e06ddbd13feedf0",
-        "detected_at": "2026-06-27T00:07:12.883211+01:00"
+        "detected_at": "2026-06-27T00:53:58.901262+01:00"
       },
       {
         "id": "pattern-JS016-loginBenderChallenge_3.ts-17",
@@ -2167,41 +2133,41 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "7dec4a611e368346",
         "location_fingerprint": "e0a5d194d0521ed8",
-        "detected_at": "2026-06-27T00:07:12.883254+01:00"
+        "detected_at": "2026-06-27T00:53:58.901304+01:00"
       },
       {
-        "id": "pattern-JS005-loginJimChallenge_2.ts-17",
+        "id": "pattern-JS005-loginBenderChallenge_1.ts-20",
         "type": "sast",
         "analyzer": "patterns-embedded",
         "severity": "high",
         "confidence": "medium",
         "title": "SQL query with string interpolation",
         "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
-        "file_path": "data/static/codefixes/loginJimChallenge_2.ts",
-        "line_start": 17,
+        "file_path": "data/static/codefixes/loginBenderChallenge_1.ts",
+        "line_start": 20,
         "cwe_id": "CWE-89",
         "rule_id": "JS005",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
-        "semantic_fingerprint": "76afc80445810a6b",
-        "location_fingerprint": "4e94c339e85371fc",
-        "detected_at": "2026-06-27T00:07:12.885197+01:00"
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
+        "semantic_fingerprint": "0c8f7674dd1ba9e0",
+        "location_fingerprint": "6e9f85abf1405cdb",
+        "detected_at": "2026-06-27T00:53:58.901477+01:00"
       },
       {
-        "id": "pattern-JS016-loginJimChallenge_2.ts-17",
+        "id": "pattern-JS016-loginBenderChallenge_1.ts-20",
         "type": "sast",
         "analyzer": "patterns-embedded",
         "severity": "high",
         "confidence": "high",
         "title": "SQL injection via Sequelize.query with user input",
         "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
-        "file_path": "data/static/codefixes/loginJimChallenge_2.ts",
-        "line_start": 17,
+        "file_path": "data/static/codefixes/loginBenderChallenge_1.ts",
+        "line_start": 20,
         "cwe_id": "CWE-89",
         "rule_id": "JS016",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
-        "semantic_fingerprint": "25cf8e0ffd1e0849",
-        "location_fingerprint": "467ec89507485de5",
-        "detected_at": "2026-06-27T00:07:12.885255+01:00"
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
+        "semantic_fingerprint": "0fdd57177b6687b1",
+        "location_fingerprint": "3d95ce8958a6d0be",
+        "detected_at": "2026-06-27T00:53:58.901533+01:00"
       },
       {
         "id": "pattern-JS005-loginJimChallenge_4.ts-20",
@@ -2218,7 +2184,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
         "semantic_fingerprint": "c79d4cac006e083e",
         "location_fingerprint": "3ec4be25c80d0ffc",
-        "detected_at": "2026-06-27T00:07:12.886544+01:00"
+        "detected_at": "2026-06-27T00:53:58.904314+01:00"
       },
       {
         "id": "pattern-JS016-loginJimChallenge_4.ts-20",
@@ -2235,7 +2201,41 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
         "semantic_fingerprint": "d885ec41a19b30e1",
         "location_fingerprint": "13ed828b801d663f",
-        "detected_at": "2026-06-27T00:07:12.886603+01:00"
+        "detected_at": "2026-06-27T00:53:58.90434+01:00"
+      },
+      {
+        "id": "pattern-JS005-loginJimChallenge_2.ts-17",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "SQL query with string interpolation",
+        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
+        "file_path": "data/static/codefixes/loginJimChallenge_2.ts",
+        "line_start": 17,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS005",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
+        "semantic_fingerprint": "76afc80445810a6b",
+        "location_fingerprint": "4e94c339e85371fc",
+        "detected_at": "2026-06-27T00:53:58.903855+01:00"
+      },
+      {
+        "id": "pattern-JS016-loginJimChallenge_2.ts-17",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "SQL injection via Sequelize.query with user input",
+        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
+        "file_path": "data/static/codefixes/loginJimChallenge_2.ts",
+        "line_start": 17,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS016",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
+        "semantic_fingerprint": "25cf8e0ffd1e0849",
+        "location_fingerprint": "467ec89507485de5",
+        "detected_at": "2026-06-27T00:53:58.903912+01:00"
       },
       {
         "id": "pattern-JS029-restfulXssChallenge_3.ts-45",
@@ -2252,7 +2252,7 @@
         "evidence": "tableData[i].description = this.sanitizer.bypassSecurityTrustHtml(tableData[i].description)",
         "semantic_fingerprint": "36381b95f2a815d4",
         "location_fingerprint": "f00e520dcf84b68f",
-        "detected_at": "2026-06-27T00:07:12.907864+01:00"
+        "detected_at": "2026-06-27T00:53:58.916967+01:00"
       },
       {
         "id": "pattern-JS029-restfulXssChallenge_4.ts-59",
@@ -2269,7 +2269,7 @@
         "evidence": "tableData[i].description = this.sanitizer.bypassSecurityTrustScript(tableData[i].description)",
         "semantic_fingerprint": "2cceb670574f1163",
         "location_fingerprint": "602eed768486c7f0",
-        "detected_at": "2026-06-27T00:07:12.911424+01:00"
+        "detected_at": "2026-06-27T00:53:58.917287+01:00"
       },
       {
         "id": "pattern-JS005-unionSqlInjectionChallenge_1.ts-6",
@@ -2286,7 +2286,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)",
         "semantic_fingerprint": "058ec988aba13db0",
         "location_fingerprint": "839c99cc7c50dc62",
-        "detected_at": "2026-06-27T00:07:12.91663+01:00"
+        "detected_at": "2026-06-27T00:53:58.922317+01:00"
       },
       {
         "id": "pattern-JS005-unionSqlInjectionChallenge_3.ts-10",
@@ -2303,7 +2303,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)",
         "semantic_fingerprint": "94980a9061c7a233",
         "location_fingerprint": "4a5f1a684e9cab75",
-        "detected_at": "2026-06-27T00:07:12.918839+01:00"
+        "detected_at": "2026-06-27T00:53:58.92319+01:00"
       },
       {
         "id": "pattern-K8S010-docker-compose.test.yml-8",
@@ -2319,7 +2319,7 @@
         "evidence": "image: bkimminich/juice-shop:latest-amd64",
         "semantic_fingerprint": "0dee2abd29568526",
         "location_fingerprint": "78ed31aa0f4a0fe2",
-        "detected_at": "2026-06-27T00:07:13.395881+01:00"
+        "detected_at": "2026-06-27T00:53:59.143577+01:00"
       },
       {
         "id": "pattern-JS029-about.component.ts-85",
@@ -2336,7 +2336,7 @@
         "evidence": "feedbacks[i].comment = this.sanitizer.bypassSecurityTrustHtml(feedbacks[i].comment)",
         "semantic_fingerprint": "9319543a26b3c3a1",
         "location_fingerprint": "e7706615251b85f9",
-        "detected_at": "2026-06-27T00:07:13.457428+01:00"
+        "detected_at": "2026-06-27T00:53:59.17426+01:00"
       },
       {
         "id": "pattern-JS029-administration.component.ts-51",
@@ -2353,7 +2353,7 @@
         "evidence": "user.email = this.sanitizer.bypassSecurityTrustHtml(`\u003cspan class=\"${user.token ? 'confirmation' : 'error'}\"\u003e${user.email}\u003c/span\u003e`)",
         "semantic_fingerprint": "527264a67ad5b463",
         "location_fingerprint": "e63c8d7240d3085b",
-        "detected_at": "2026-06-27T00:07:13.464633+01:00"
+        "detected_at": "2026-06-27T00:53:59.1785+01:00"
       },
       {
         "id": "pattern-JS029-administration.component.ts-66",
@@ -2370,7 +2370,7 @@
         "evidence": "feedback.comment = this.sanitizer.bypassSecurityTrustHtml(feedback.comment)",
         "semantic_fingerprint": "7da579a66b51a141",
         "location_fingerprint": "ab4a46aceb957703",
-        "detected_at": "2026-06-27T00:07:13.464944+01:00"
+        "detected_at": "2026-06-27T00:53:59.178815+01:00"
       },
       {
         "id": "pattern-JS032-chatbot.component.ts-78",
@@ -2387,7 +2387,7 @@
         "evidence": "localStorage.setItem('token', response.token)",
         "semantic_fingerprint": "fc545262a781213e",
         "location_fingerprint": "1c6b5a75e83d736c",
-        "detected_at": "2026-06-27T00:07:13.479634+01:00"
+        "detected_at": "2026-06-27T00:53:59.18592+01:00"
       },
       {
         "id": "pattern-JS008-code-fixes.component.ts-49",
@@ -2403,7 +2403,7 @@
         "evidence": "let randomRotation = Math.random() * 100",
         "semantic_fingerprint": "b9bfe7231823b7d6",
         "location_fingerprint": "d7c83b84f689c6d9",
-        "detected_at": "2026-06-27T00:07:13.479983+01:00"
+        "detected_at": "2026-06-27T00:53:59.188156+01:00"
       },
       {
         "id": "pattern-JS028-code-fixes.component.ts-49",
@@ -2420,7 +2420,7 @@
         "evidence": "let randomRotation = Math.random() * 100",
         "semantic_fingerprint": "cfd0b70978d29c92",
         "location_fingerprint": "d91d959d4f12b5bc",
-        "detected_at": "2026-06-27T00:07:13.480032+01:00"
+        "detected_at": "2026-06-27T00:53:59.188207+01:00"
       },
       {
         "id": "pattern-JS029-data-export.component.ts-45",
@@ -2437,7 +2437,7 @@
         "evidence": "this.captcha = this.sanitizer.bypassSecurityTrustHtml(data.image)",
         "semantic_fingerprint": "d404ca67754229cb",
         "location_fingerprint": "7672819fc2a136b0",
-        "detected_at": "2026-06-27T00:07:13.487659+01:00"
+        "detected_at": "2026-06-27T00:53:59.192193+01:00"
       },
       {
         "id": "pattern-JS029-last-login-ip.component.ts-36",
@@ -2454,24 +2454,7 @@
         "evidence": "this.lastLoginIp = this.sanitizer.bypassSecurityTrustHtml(`\u003csmall\u003e${payload.data.lastLoginIp}\u003c/small\u003e`)",
         "semantic_fingerprint": "676527ee30fd7aa1",
         "location_fingerprint": "0a80e1db4fbb7748",
-        "detected_at": "2026-06-27T00:07:13.493003+01:00"
-      },
-      {
-        "id": "pattern-JS032-login.component.ts-78",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Authentication token stored in localStorage",
-        "description": "Storing authentication tokens in localStorage exposes them to XSS attacks. Use httpOnly cookies for session tokens.",
-        "file_path": "frontend/src/app/login/login.component.ts",
-        "line_start": 78,
-        "cwe_id": "CWE-522",
-        "rule_id": "JS032",
-        "evidence": "localStorage.setItem('token', authentication.token)",
-        "semantic_fingerprint": "f99ae88127d54139",
-        "location_fingerprint": "843addc8c0b5315a",
-        "detected_at": "2026-06-27T00:07:13.495361+01:00"
+        "detected_at": "2026-06-27T00:53:59.200708+01:00"
       },
       {
         "id": "pattern-JS032-oauth.component.ts-36",
@@ -2488,7 +2471,24 @@
         "evidence": "localStorage.setItem('token', authentication.token)",
         "semantic_fingerprint": "686a760990f3f99e",
         "location_fingerprint": "31b501cf0e7f3b4a",
-        "detected_at": "2026-06-27T00:07:13.498151+01:00"
+        "detected_at": "2026-06-27T00:53:59.201761+01:00"
+      },
+      {
+        "id": "pattern-JS032-login.component.ts-78",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Authentication token stored in localStorage",
+        "description": "Storing authentication tokens in localStorage exposes them to XSS attacks. Use httpOnly cookies for session tokens.",
+        "file_path": "frontend/src/app/login/login.component.ts",
+        "line_start": 78,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS032",
+        "evidence": "localStorage.setItem('token', authentication.token)",
+        "semantic_fingerprint": "f99ae88127d54139",
+        "location_fingerprint": "843addc8c0b5315a",
+        "detected_at": "2026-06-27T00:53:59.202021+01:00"
       },
       {
         "id": "pattern-JS032-payment.component.ts-191",
@@ -2505,7 +2505,7 @@
         "evidence": "localStorage.setItem('token', data.token)",
         "semantic_fingerprint": "fe023a7040ec74ca",
         "location_fingerprint": "b8ad600752e5b841",
-        "detected_at": "2026-06-27T00:07:13.511808+01:00"
+        "detected_at": "2026-06-27T00:53:59.208961+01:00"
       },
       {
         "id": "pattern-JS029-search-result.component.ts-126",
@@ -2522,7 +2522,7 @@
         "evidence": "tableData[i].description = this.sanitizer.bypassSecurityTrustHtml(tableData[i].description) // vuln-code-snippet vuln-line restfulXssChallenge",
         "semantic_fingerprint": "61e1a110402c8e81",
         "location_fingerprint": "64d28d5d400c3646",
-        "detected_at": "2026-06-27T00:07:13.524198+01:00"
+        "detected_at": "2026-06-27T00:53:59.223389+01:00"
       },
       {
         "id": "pattern-JS029-search-result.component.ts-152",
@@ -2539,24 +2539,7 @@
         "evidence": "this.searchValue = this.sanitizer.bypassSecurityTrustHtml(queryParam) // vuln-code-snippet vuln-line localXssChallenge xssBonusChallenge",
         "semantic_fingerprint": "191a6eda9ada99dd",
         "location_fingerprint": "f3493d4d0c4e835a",
-        "detected_at": "2026-06-27T00:07:13.524732+01:00"
-      },
-      {
-        "id": "pattern-JS029-track-result.component.ts-42",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Angular XSS via bypassSecurityTrustHtml",
-        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
-        "file_path": "frontend/src/app/track-result/track-result.component.ts",
-        "line_start": 42,
-        "cwe_id": "CWE-79",
-        "rule_id": "JS029",
-        "evidence": "this.results.orderNo = this.sanitizer.bypassSecurityTrustHtml(`\u003ccode\u003e${results.data[0].orderId}\u003c/code\u003e`)",
-        "semantic_fingerprint": "32d77c812a9a1efb",
-        "location_fingerprint": "ab8ff1e533f9aa86",
-        "detected_at": "2026-06-27T00:07:13.528807+01:00"
+        "detected_at": "2026-06-27T00:53:59.224361+01:00"
       },
       {
         "id": "pattern-JS032-two-factor-auth-enter.component.ts-46",
@@ -2573,7 +2556,24 @@
         "evidence": "localStorage.setItem('token', authentication.token)",
         "semantic_fingerprint": "e3f33090049981fb",
         "location_fingerprint": "986b063263822c39",
-        "detected_at": "2026-06-27T00:07:13.532224+01:00"
+        "detected_at": "2026-06-27T00:53:59.229057+01:00"
+      },
+      {
+        "id": "pattern-JS029-track-result.component.ts-42",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/track-result/track-result.component.ts",
+        "line_start": 42,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "this.results.orderNo = this.sanitizer.bypassSecurityTrustHtml(`\u003ccode\u003e${results.data[0].orderId}\u003c/code\u003e`)",
+        "semantic_fingerprint": "32d77c812a9a1efb",
+        "location_fingerprint": "ab8ff1e533f9aa86",
+        "detected_at": "2026-06-27T00:53:59.229082+01:00"
       },
       {
         "id": "pattern-JS029-score-board.component.ts-217",
@@ -2590,7 +2590,7 @@
         "evidence": "challenge.description = this.sanitizer.bypassSecurityTrustHtml(challenge.description as string)",
         "semantic_fingerprint": "9d4c25ce41e62054",
         "location_fingerprint": "a3f8f9c658a83356",
-        "detected_at": "2026-06-27T00:07:13.526126+01:00"
+        "detected_at": "2026-06-27T00:53:59.22785+01:00"
       },
       {
         "id": "pattern-JS006-insecurity.ts-43",
@@ -2606,7 +2606,7 @@
         "evidence": "export const hash = (data: string) =\u003e crypto.createHash('md5').update(data).digest('hex')",
         "semantic_fingerprint": "18afeb111321be57",
         "location_fingerprint": "92939c4e4a59db83",
-        "detected_at": "2026-06-27T00:07:13.843042+01:00"
+        "detected_at": "2026-06-27T00:53:59.340131+01:00"
       },
       {
         "id": "pattern-JS030-insecurity.ts-43",
@@ -2623,7 +2623,7 @@
         "evidence": "export const hash = (data: string) =\u003e crypto.createHash('md5').update(data).digest('hex')",
         "semantic_fingerprint": "4098c60a1b63e622",
         "location_fingerprint": "735d3c0fe0c4fee8",
-        "detected_at": "2026-06-27T00:07:13.843084+01:00"
+        "detected_at": "2026-06-27T00:53:59.340174+01:00"
       },
       {
         "id": "pattern-JS033-insecurity.ts-44",
@@ -2640,7 +2640,7 @@
         "evidence": "export const hmac = (data: string) =\u003e crypto.createHmac('sha256', 'pa4qacea4VK9t9nGv7yZtwmj').update(data).digest('hex')",
         "semantic_fingerprint": "c83f419810e0684b",
         "location_fingerprint": "2cd0b903b156dc95",
-        "detected_at": "2026-06-27T00:07:13.843152+01:00"
+        "detected_at": "2026-06-27T00:53:59.340244+01:00"
       },
       {
         "id": "pattern-JS008-insecurity.ts-55",
@@ -2656,7 +2656,7 @@
         "evidence": "export const denyAll = () =\u003e expressJwt({ secret: '' + Math.random() } as any)",
         "semantic_fingerprint": "5f1239d1b0231f24",
         "location_fingerprint": "b3fc78cf6cffb2c5",
-        "detected_at": "2026-06-27T00:07:13.843317+01:00"
+        "detected_at": "2026-06-27T00:53:59.340414+01:00"
       },
       {
         "id": "pattern-JS028-insecurity.ts-55",
@@ -2673,7 +2673,7 @@
         "evidence": "export const denyAll = () =\u003e expressJwt({ secret: '' + Math.random() } as any)",
         "semantic_fingerprint": "e7ab12ccc4409980",
         "location_fingerprint": "5269eedaf8218502",
-        "detected_at": "2026-06-27T00:07:13.843352+01:00"
+        "detected_at": "2026-06-27T00:53:59.340448+01:00"
       },
       {
         "id": "pattern-JS024-insecurity.ts-56",
@@ -2689,7 +2689,7 @@
         "evidence": "export const authorize = (user = {}) =\u003e jwt.sign(user, privateKey, { expiresIn: '6h', algorithm: 'RS256' })",
         "semantic_fingerprint": "a4cfc0dafaabc50b",
         "location_fingerprint": "b7b5602dfe0d95da",
-        "detected_at": "2026-06-27T00:07:13.84339+01:00"
+        "detected_at": "2026-06-27T00:53:59.340485+01:00"
       },
       {
         "id": "pattern-API005-insecurity.ts-56",
@@ -2705,7 +2705,7 @@
         "evidence": "export const authorize = (user = {}) =\u003e jwt.sign(user, privateKey, { expiresIn: '6h', algorithm: 'RS256' })",
         "semantic_fingerprint": "a569ab8cce5a1a51",
         "location_fingerprint": "99e1f3c8281a952b",
-        "detected_at": "2026-06-27T00:07:13.843403+01:00"
+        "detected_at": "2026-06-27T00:53:59.340498+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-15",
@@ -2721,7 +2721,7 @@
         "evidence": "const firstTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "167142e6dc7096a1",
         "location_fingerprint": "4444f90bcab5e435",
-        "detected_at": "2026-06-27T00:07:13.919458+01:00"
+        "detected_at": "2026-06-27T00:53:59.382604+01:00"
       },
       {
         "id": "pattern-JS028-captcha.ts-15",
@@ -2738,7 +2738,7 @@
         "evidence": "const firstTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "74f02aa1ff24ace4",
         "location_fingerprint": "523346228885fc4a",
-        "detected_at": "2026-06-27T00:07:13.919485+01:00"
+        "detected_at": "2026-06-27T00:53:59.382634+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-16",
@@ -2754,7 +2754,7 @@
         "evidence": "const secondTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "4a08a08b06598b7d",
         "location_fingerprint": "991bee7fcd149675",
-        "detected_at": "2026-06-27T00:07:13.919495+01:00"
+        "detected_at": "2026-06-27T00:53:59.382644+01:00"
       },
       {
         "id": "pattern-JS028-captcha.ts-16",
@@ -2771,7 +2771,7 @@
         "evidence": "const secondTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "773881f9b51cada5",
         "location_fingerprint": "0087f4cc586e22ae",
-        "detected_at": "2026-06-27T00:07:13.919521+01:00"
+        "detected_at": "2026-06-27T00:53:59.382673+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-17",
@@ -2787,7 +2787,7 @@
         "evidence": "const thirdTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "8be529d96e017066",
         "location_fingerprint": "3ed2dfaf597f3a19",
-        "detected_at": "2026-06-27T00:07:13.91953+01:00"
+        "detected_at": "2026-06-27T00:53:59.382682+01:00"
       },
       {
         "id": "pattern-JS028-captcha.ts-17",
@@ -2804,7 +2804,7 @@
         "evidence": "const thirdTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "f978abadc226e267",
         "location_fingerprint": "5223d9b6b74dc577",
-        "detected_at": "2026-06-27T00:07:13.919556+01:00"
+        "detected_at": "2026-06-27T00:53:59.38271+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-19",
@@ -2820,7 +2820,7 @@
         "evidence": "const firstOperator = operators[Math.floor((Math.random() * 3))]",
         "semantic_fingerprint": "c748f55c2351274a",
         "location_fingerprint": "de5dbd84b141027e",
-        "detected_at": "2026-06-27T00:07:13.919568+01:00"
+        "detected_at": "2026-06-27T00:53:59.382722+01:00"
       },
       {
         "id": "pattern-JS028-captcha.ts-19",
@@ -2837,7 +2837,7 @@
         "evidence": "const firstOperator = operators[Math.floor((Math.random() * 3))]",
         "semantic_fingerprint": "31705e034541b671",
         "location_fingerprint": "a1c2b722e8ffc0fa",
-        "detected_at": "2026-06-27T00:07:13.919597+01:00"
+        "detected_at": "2026-06-27T00:53:59.382754+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-20",
@@ -2853,7 +2853,7 @@
         "evidence": "const secondOperator = operators[Math.floor((Math.random() * 3))]",
         "semantic_fingerprint": "92c9dd42b36c8dbf",
         "location_fingerprint": "193e392387551b00",
-        "detected_at": "2026-06-27T00:07:13.919607+01:00"
+        "detected_at": "2026-06-27T00:53:59.382764+01:00"
       },
       {
         "id": "pattern-JS028-captcha.ts-20",
@@ -2870,7 +2870,7 @@
         "evidence": "const secondOperator = operators[Math.floor((Math.random() * 3))]",
         "semantic_fingerprint": "0046b8e783f5d689",
         "location_fingerprint": "ec7a8ab660060384",
-        "detected_at": "2026-06-27T00:07:13.919638+01:00"
+        "detected_at": "2026-06-27T00:53:59.3828+01:00"
       },
       {
         "id": "pattern-JS001-captcha.ts-23",
@@ -2887,7 +2887,7 @@
         "evidence": "const answer = eval(expression).toString() // eslint-disable-line no-eval",
         "semantic_fingerprint": "3af06960a947d193",
         "location_fingerprint": "3d62052a15bc645a",
-        "detected_at": "2026-06-27T00:07:13.919709+01:00"
+        "detected_at": "2026-06-27T00:53:59.382875+01:00"
       },
       {
         "id": "pattern-JS005-login.ts-36",
@@ -2904,7 +2904,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge",
         "semantic_fingerprint": "8b31f5260a28baf8",
         "location_fingerprint": "4e05a665fb254d52",
-        "detected_at": "2026-06-27T00:07:13.947211+01:00"
+        "detected_at": "2026-06-27T00:53:59.407776+01:00"
       },
       {
         "id": "pattern-JS016-login.ts-36",
@@ -2921,24 +2921,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge",
         "semantic_fingerprint": "b437e9ad79824d8e",
         "location_fingerprint": "d9ec939ac71047f5",
-        "detected_at": "2026-06-27T00:07:13.947247+01:00"
-      },
-      {
-        "id": "pattern-JS022-showProductReviews.ts-34",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "NoSQL injection via $where with string concatenation",
-        "description": "MongoDB $where operator with string concatenation allows JavaScript injection. Use proper query operators.",
-        "file_path": "routes/showProductReviews.ts",
-        "line_start": 34,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS022",
-        "evidence": "db.reviews.find({ $where: 'this.product == ' + id }).then((reviews: Review[]) =\u003e {",
-        "semantic_fingerprint": "d512cba787180b11",
-        "location_fingerprint": "d8ea347ef4bc9fdf",
-        "detected_at": "2026-06-27T00:07:13.967719+01:00"
+        "detected_at": "2026-06-27T00:53:59.407811+01:00"
       },
       {
         "id": "pattern-JS005-search.ts-23",
@@ -2955,7 +2938,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge",
         "semantic_fingerprint": "5179b9a5da3e0e42",
         "location_fingerprint": "24e7e96cb9442f03",
-        "detected_at": "2026-06-27T00:07:13.966441+01:00"
+        "detected_at": "2026-06-27T00:53:59.424303+01:00"
       },
       {
         "id": "pattern-JS021-trackOrder.ts-18",
@@ -2972,7 +2955,24 @@
         "evidence": "db.orders.find({ $where: `this.orderId === '${id}'` }).then((order: any) =\u003e {",
         "semantic_fingerprint": "a90fcb25bf23d277",
         "location_fingerprint": "a2a38236d0d9e760",
-        "detected_at": "2026-06-27T00:07:13.969582+01:00"
+        "detected_at": "2026-06-27T00:53:59.431854+01:00"
+      },
+      {
+        "id": "pattern-JS022-showProductReviews.ts-34",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "NoSQL injection via $where with string concatenation",
+        "description": "MongoDB $where operator with string concatenation allows JavaScript injection. Use proper query operators.",
+        "file_path": "routes/showProductReviews.ts",
+        "line_start": 34,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS022",
+        "evidence": "db.reviews.find({ $where: 'this.product == ' + id }).then((reviews: Review[]) =\u003e {",
+        "semantic_fingerprint": "d512cba787180b11",
+        "location_fingerprint": "d8ea347ef4bc9fdf",
+        "detected_at": "2026-06-27T00:53:59.436252+01:00"
       },
       {
         "id": "pattern-JS001-userProfile.ts-36",
@@ -2989,7 +2989,7 @@
         "evidence": "username = eval(code) // eslint-disable-line no-eval",
         "semantic_fingerprint": "8cb80a1b02b5cccd",
         "location_fingerprint": "3502d091960f3626",
-        "detected_at": "2026-06-27T00:07:13.972084+01:00"
+        "detected_at": "2026-06-27T00:53:59.438972+01:00"
       },
       {
         "id": "pattern-JS020-server.ts-39",
@@ -3005,7 +3005,7 @@
         "evidence": "const bodyParser = require('body-parser')",
         "semantic_fingerprint": "a5cc28b55fcfeec9",
         "location_fingerprint": "c34c0d08d189f540",
-        "detected_at": "2026-06-27T00:07:13.991732+01:00"
+        "detected_at": "2026-06-27T00:53:59.453384+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6359",
@@ -3021,7 +3021,7 @@
         "evidence": "if (rnd \u003c= 0x02) rnd = 0x2000000 + (Math.random()*0x1000000)|0;",
         "semantic_fingerprint": "aff43a718391abc5",
         "location_fingerprint": "5427119d0c83358f",
-        "detected_at": "2026-06-27T00:07:13.909372+01:00"
+        "detected_at": "2026-06-27T00:53:59.414342+01:00"
       },
       {
         "id": "pattern-JS028-three.js-6359",
@@ -3038,7 +3038,7 @@
         "evidence": "if (rnd \u003c= 0x02) rnd = 0x2000000 + (Math.random()*0x1000000)|0;",
         "semantic_fingerprint": "c56b864ebb55c216",
         "location_fingerprint": "553f3d4605cafbc8",
-        "detected_at": "2026-06-27T00:07:13.909443+01:00"
+        "detected_at": "2026-06-27T00:53:59.414374+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6426",
@@ -3054,7 +3054,7 @@
         "evidence": "return ( 65280 * Math.random() + 255 * Math.random() ) / 65535;",
         "semantic_fingerprint": "69dadc9b1968985c",
         "location_fingerprint": "b0a11fe2b66285d6",
-        "detected_at": "2026-06-27T00:07:13.91068+01:00"
+        "detected_at": "2026-06-27T00:53:59.414912+01:00"
       },
       {
         "id": "pattern-JS028-three.js-6426",
@@ -3071,7 +3071,7 @@
         "evidence": "return ( 65280 * Math.random() + 255 * Math.random() ) / 65535;",
         "semantic_fingerprint": "892bf12983be400b",
         "location_fingerprint": "ed239c095f785502",
-        "detected_at": "2026-06-27T00:07:13.910748+01:00"
+        "detected_at": "2026-06-27T00:53:59.414943+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6434",
@@ -3087,7 +3087,7 @@
         "evidence": "return low + Math.floor( Math.random() * ( high - low + 1 ) );",
         "semantic_fingerprint": "92beb2c3a00ae5dc",
         "location_fingerprint": "7a971b5d3276daa3",
-        "detected_at": "2026-06-27T00:07:13.910845+01:00"
+        "detected_at": "2026-06-27T00:53:59.414987+01:00"
       },
       {
         "id": "pattern-JS028-three.js-6434",
@@ -3104,7 +3104,7 @@
         "evidence": "return low + Math.floor( Math.random() * ( high - low + 1 ) );",
         "semantic_fingerprint": "0043eecb286ad1e7",
         "location_fingerprint": "ebe6a46443f2a271",
-        "detected_at": "2026-06-27T00:07:13.910912+01:00"
+        "detected_at": "2026-06-27T00:53:59.415017+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6442",
@@ -3120,7 +3120,7 @@
         "evidence": "return low + Math.random() * ( high - low );",
         "semantic_fingerprint": "0b92ce92069f6b2a",
         "location_fingerprint": "7ef412131f34fd3d",
-        "detected_at": "2026-06-27T00:07:13.911008+01:00"
+        "detected_at": "2026-06-27T00:53:59.41506+01:00"
       },
       {
         "id": "pattern-JS028-three.js-6442",
@@ -3137,7 +3137,7 @@
         "evidence": "return low + Math.random() * ( high - low );",
         "semantic_fingerprint": "3468fda294e16adb",
         "location_fingerprint": "41daca05fd82d87b",
-        "detected_at": "2026-06-27T00:07:13.911056+01:00"
+        "detected_at": "2026-06-27T00:53:59.415083+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6450",
@@ -3153,7 +3153,7 @@
         "evidence": "return range * ( 0.5 - Math.random() );",
         "semantic_fingerprint": "c66347090f44f65a",
         "location_fingerprint": "1b2bfaef175e7e06",
-        "detected_at": "2026-06-27T00:07:13.911153+01:00"
+        "detected_at": "2026-06-27T00:53:59.415129+01:00"
       },
       {
         "id": "pattern-JS028-three.js-6450",
@@ -3170,7 +3170,7 @@
         "evidence": "return range * ( 0.5 - Math.random() );",
         "semantic_fingerprint": "c50dddda4a54bc85",
         "location_fingerprint": "23ebd4312f86d610",
-        "detected_at": "2026-06-27T00:07:13.911199+01:00"
+        "detected_at": "2026-06-27T00:53:59.41515+01:00"
       },
       {
         "id": "pattern-API007-three.js-15369",
@@ -3186,7 +3186,7 @@
         "evidence": "this.unpackAlignment = 4; // valid values: 1, 2, 4, 8 (see http://www.khronos.org/opengles/sdk/docs/man/xhtml/glPixelStorei.xml)",
         "semantic_fingerprint": "274ed2b1c8da3540",
         "location_fingerprint": "adbdfedd49074fcc",
-        "detected_at": "2026-06-27T00:07:14.075594+01:00"
+        "detected_at": "2026-06-27T00:53:59.552924+01:00"
       },
       {
         "id": "pattern-JS008-three.js-15504",
@@ -3202,7 +3202,7 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.ParticleSystemMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "ef78bb98a8acfc21",
         "location_fingerprint": "ff7bcafbe4e3129f",
-        "detected_at": "2026-06-27T00:07:14.077275+01:00"
+        "detected_at": "2026-06-27T00:53:59.554593+01:00"
       },
       {
         "id": "pattern-JS028-three.js-15504",
@@ -3219,7 +3219,7 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.ParticleSystemMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "04e7f31d22690523",
         "location_fingerprint": "a8c405e531566ceb",
-        "detected_at": "2026-06-27T00:07:14.077328+01:00"
+        "detected_at": "2026-06-27T00:53:59.554645+01:00"
       },
       {
         "id": "pattern-JS008-three.js-15534",
@@ -3235,7 +3235,7 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.LineBasicMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "1a1be04f21119a51",
         "location_fingerprint": "62b15c10985b3320",
-        "detected_at": "2026-06-27T00:07:14.077701+01:00"
+        "detected_at": "2026-06-27T00:53:59.555015+01:00"
       },
       {
         "id": "pattern-JS028-three.js-15534",
@@ -3252,7 +3252,7 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.LineBasicMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "a67dfc7baf8e7c29",
         "location_fingerprint": "86fa1b3cdc21ba47",
-        "detected_at": "2026-06-27T00:07:14.077751+01:00"
+        "detected_at": "2026-06-27T00:53:59.555064+01:00"
       },
       {
         "id": "pattern-JS008-three.js-15567",
@@ -3268,7 +3268,7 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.MeshBasicMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "f19812e75a8a6764",
         "location_fingerprint": "3bf47324638d40ad",
-        "detected_at": "2026-06-27T00:07:14.078131+01:00"
+        "detected_at": "2026-06-27T00:53:59.555425+01:00"
       },
       {
         "id": "pattern-JS028-three.js-15567",
@@ -3285,7 +3285,7 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.MeshBasicMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "7fbcaaa728873258",
         "location_fingerprint": "a7af3a21bfb4331e",
-        "detected_at": "2026-06-27T00:07:14.078181+01:00"
+        "detected_at": "2026-06-27T00:53:59.555474+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-3",
@@ -3301,7 +3301,7 @@
         "evidence": "  password: 'admin123'",
         "semantic_fingerprint": "888ff6e8c1af2829",
         "location_fingerprint": "6ae4ff82bd1cc33f",
-        "detected_at": "2026-06-27T00:07:13.392886+01:00"
+        "detected_at": "2026-06-27T00:53:59.143185+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-31",
@@ -3317,7 +3317,7 @@
         "evidence": "  password: 'ncc-1701'",
         "semantic_fingerprint": "ff87eed7689c1ad7",
         "location_fingerprint": "a65f9da138f91a55",
-        "detected_at": "2026-06-27T00:07:13.392993+01:00"
+        "detected_at": "2026-06-27T00:53:59.143293+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-63",
@@ -3333,7 +3333,7 @@
         "evidence": "  password: 'OhG0dPlease1nsertLiquor!'",
         "semantic_fingerprint": "d3603c2229933f12",
         "location_fingerprint": "5bef4c77ca245a20",
-        "detected_at": "2026-06-27T00:07:13.393126+01:00"
+        "detected_at": "2026-06-27T00:53:59.145615+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-88",
@@ -3349,7 +3349,7 @@
         "evidence": "  password: 'b[REDACTED]='",
         "semantic_fingerprint": "1262bf52f3a42569",
         "location_fingerprint": "f90cd8c66b3fbb81",
-        "detected_at": "2026-06-27T00:07:13.39324+01:00"
+        "detected_at": "2026-06-27T00:53:59.145972+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-107",
@@ -3365,7 +3365,7 @@
         "evidence": "  password: 'mDLx?94T~1CfVfZMzw@sJ9f?s3L6lbMqE70FfI8^54jbNikY5fymx7c!YbJb'",
         "semantic_fingerprint": "242dd4a225ed33e7",
         "location_fingerprint": "38f310f7346c2133",
-        "detected_at": "2026-06-27T00:07:13.393328+01:00"
+        "detected_at": "2026-06-27T00:53:59.146274+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-115",
@@ -3381,7 +3381,7 @@
         "evidence": "  password: 'J6aVjTgOpRs@?5l!Zkq2AYnCE@RF$P'",
         "semantic_fingerprint": "a493dd3f078b9ca6",
         "location_fingerprint": "91933aff57167872",
-        "detected_at": "2026-06-27T00:07:13.393368+01:00"
+        "detected_at": "2026-06-27T00:53:59.146342+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-123",
@@ -3397,7 +3397,7 @@
         "evidence": "  password: 'focusOnScienceMorty!focusOnScience'",
         "semantic_fingerprint": "8d4c14c8d06d55dd",
         "location_fingerprint": "33eaac9934d71a3f",
-        "detected_at": "2026-06-27T00:07:13.393412+01:00"
+        "detected_at": "2026-06-27T00:53:59.146399+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-140",
@@ -3413,7 +3413,7 @@
         "evidence": "  password: '0Y8rMnww$*9VFYE§59-!Fg1L6t\u00266lB'",
         "semantic_fingerprint": "ff6ba4db0ae9ae47",
         "location_fingerprint": "5136c236c27cdc80",
-        "detected_at": "2026-06-27T00:07:13.393493+01:00"
+        "detected_at": "2026-06-27T00:53:59.146513+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-149",
@@ -3429,7 +3429,7 @@
         "evidence": "  password: 'EinBelegtesBrotMitSchinkenSCHINKEN!'",
         "semantic_fingerprint": "548c79ca9c738de1",
         "location_fingerprint": "5047af5fbe9969c8",
-        "detected_at": "2026-06-27T00:07:13.393538+01:00"
+        "detected_at": "2026-06-27T00:53:59.146584+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-158",
@@ -3445,7 +3445,7 @@
         "evidence": "  password: 'K1f.....................'",
         "semantic_fingerprint": "94fe51d9528c2ef2",
         "location_fingerprint": "0434e9ec4eb0053e",
-        "detected_at": "2026-06-27T00:07:13.393583+01:00"
+        "detected_at": "2026-06-27T00:53:59.146655+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-237",
@@ -3461,7 +3461,7 @@
         "evidence": "  password: 'y\u0026x5Z#f6W532Z4445#Ae2HkwZVyDb7\u0026oCUaDzFU'",
         "semantic_fingerprint": "2adfcdfe319ee402",
         "location_fingerprint": "3bf40db7e3077856",
-        "detected_at": "2026-06-27T00:07:13.393933+01:00"
+        "detected_at": "2026-06-27T00:53:59.147803+01:00"
       },
       {
         "id": "secret-Generic-Password-assignment-users.yml-243",
@@ -3477,7 +3477,7 @@
         "evidence": "  password: 'y\u0026x5Z#f6W532ZUf$q3DsdgfgfgxxUsvoCUaDzFU'",
         "semantic_fingerprint": "06e90cf6d9eb59d4",
         "location_fingerprint": "81a57a52f1e406b3",
-        "detected_at": "2026-06-27T00:07:13.393963+01:00"
+        "detected_at": "2026-06-27T00:53:59.1479+01:00"
       },
       {
         "id": "secret-RSA-Private-Key-insecurity.ts-23",
@@ -3493,7 +3493,7 @@
         "evidence": "const privateKey = '-----BEGIN RSA PRIVATE KEY-----\\r\\nMIICXAIBAAKBgQDNwqLEe9wgTXCbC7+RPdDbBbeqjdbs4kOPOIGzqLpXvJXlxxW8iMz0EaM4BKUqYsIa+ndv3NAn2RxCd5ubVdJJcX43zO6Ko0TFEZx/65gY3BE0O6syCEmUP4qbSd6exou/F+WTISzbQ5FBVPVmhnYhG/kpwt/cIxK5iUn5hm+4tQIDAQABAoGBAI+8xiPoOrA+KMnG/T4jJsG6TsHQcDHvJi7o1IKC/hnIXha0atTX5AUkRRce95qSfvKFweXdJXSQ0JMGJyfuXgU6dI0TcseFRfewXAa/ssxAC+iUVR6KUMh1PE2wXLitfeI6JLvVtrBYswm2I7CtY0q8n5AGimHWVXJPLfGV7m0BAkEA+fqFt2LXbLtyg6wZyxMA/cnmt5Nt3U2dAu77MzFJvibANUNHE4HPLZxjGNXN+a6m0K6TD4kDdh5HfUYLWWRBYQJBANK3carmulBwqzcDBjsJ0YrIONBpCAsXxk8idXb8jL9aNIg15Wumm2enqqObahDHB5jnGOLmbasizvSVqypfM9UCQCQl8xIqy+YgURXzXCN+kwUgHinrutZms87Jyi+D8Br8NY0+Nlf+zHvXAomD2W5CsEK7C+8SLBr3k/TsnRWHJuECQHFE9RA2OP8WoaLPuGCyFXaxzICThSRZYluVnWkZtxsBhW2W8z1b8PvWUE7kMy7TnkzeJS2LSnaNHoyxi7IaPQUCQCwWU4U+v4lD7uYBw00Ga/xt+7+UqFPlPVdz1yyr4q24Zxaw0LgmuEvgU5dycq8N7JxjTubX0MIRR+G9fmDBBl8=\\r\\n-----END RSA PRIVATE KEY-----'",
         "semantic_fingerprint": "6835affcd84338af",
         "location_fingerprint": "f33b47a4f2d78c1d",
-        "detected_at": "2026-06-27T00:07:13.84675+01:00"
+        "detected_at": "2026-06-27T00:53:59.344181+01:00"
       },
       {
         "id": "ts-TS-JS006-Gruntfile.js-73",
@@ -3511,7 +3511,7 @@
         "recommendation": "Use crypto.createHash('sha256') or better.",
         "semantic_fingerprint": "e2330a74881a2e14",
         "location_fingerprint": "46094dee9fe7400d",
-        "detected_at": "2026-06-27T00:07:12.811139+01:00"
+        "detected_at": "2026-06-27T00:53:58.864612+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/Services/local-backup.service.ts-106",
@@ -3529,7 +3529,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "c1fac61d2c81985f",
         "location_fingerprint": "4bb7fd34517fd70b",
-        "detected_at": "2026-06-27T00:07:13.440153+01:00"
+        "detected_at": "2026-06-27T00:53:59.182646+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/chatbot/chatbot.component.ts-78",
@@ -3547,7 +3547,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "83121de8491a9099",
         "location_fingerprint": "ac120db7113d951a",
-        "detected_at": "2026-06-27T00:07:13.48481+01:00"
+        "detected_at": "2026-06-27T00:53:59.193151+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/data-export/data-export.component.ts-60",
@@ -3565,61 +3565,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "7595b4a9f8431947",
         "location_fingerprint": "952879ad91bccb80",
-        "detected_at": "2026-06-27T00:07:13.493201+01:00"
-      },
-      {
-        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-78",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "localStorage.setItem for tokens (AST-confirmed)",
-        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
-        "line_start": 78,
-        "cwe_id": "CWE-922",
-        "rule_id": "TS-JS020",
-        "evidence": "localStorage.setItem('token', authentication.token)",
-        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
-        "semantic_fingerprint": "d9eed772f6a81509",
-        "location_fingerprint": "081ae4a9139e0343",
-        "detected_at": "2026-06-27T00:07:13.500192+01:00"
-      },
-      {
-        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-88",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "localStorage.setItem for tokens (AST-confirmed)",
-        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
-        "line_start": 88,
-        "cwe_id": "CWE-922",
-        "rule_id": "TS-JS020",
-        "evidence": "localStorage.setItem('totp_tmp_token', error.data.tmpToken)",
-        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
-        "semantic_fingerprint": "7a7c5572291d5ad3",
-        "location_fingerprint": "04ea0e03b2b4cc78",
-        "detected_at": "2026-06-27T00:07:13.500277+01:00"
-      },
-      {
-        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-102",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "localStorage.setItem for tokens (AST-confirmed)",
-        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
-        "line_start": 102,
-        "cwe_id": "CWE-922",
-        "rule_id": "TS-JS020",
-        "evidence": "localStorage.setItem('email', this.user.email)",
-        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
-        "semantic_fingerprint": "5b4fc277f09d0492",
-        "location_fingerprint": "7d8d222a39399ad5",
-        "detected_at": "2026-06-27T00:07:13.500347+01:00"
+        "detected_at": "2026-06-27T00:53:59.198623+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/oauth/oauth.component.ts-36",
@@ -3637,25 +3583,61 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "45a5d84317cc4f6b",
         "location_fingerprint": "3e471d100b8f73ad",
-        "detected_at": "2026-06-27T00:07:13.505104+01:00"
+        "detected_at": "2026-06-27T00:53:59.204242+01:00"
       },
       {
-        "id": "ts-TS-JS020-frontend/src/app/payment/payment.component.ts-191",
+        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-78",
         "type": "sast",
         "analyzer": "treesitter-ast",
         "severity": "medium",
         "confidence": "medium",
         "title": "localStorage.setItem for tokens (AST-confirmed)",
         "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/payment/payment.component.ts",
-        "line_start": 191,
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
+        "line_start": 78,
         "cwe_id": "CWE-922",
         "rule_id": "TS-JS020",
-        "evidence": "localStorage.setItem('token', data.token)",
+        "evidence": "localStorage.setItem('token', authentication.token)",
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
-        "semantic_fingerprint": "a93769f9bc9fbd13",
-        "location_fingerprint": "2a3dcf3f1aa76718",
-        "detected_at": "2026-06-27T00:07:13.521706+01:00"
+        "semantic_fingerprint": "d9eed772f6a81509",
+        "location_fingerprint": "081ae4a9139e0343",
+        "detected_at": "2026-06-27T00:53:59.209108+01:00"
+      },
+      {
+        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-88",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "localStorage.setItem for tokens (AST-confirmed)",
+        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
+        "line_start": 88,
+        "cwe_id": "CWE-922",
+        "rule_id": "TS-JS020",
+        "evidence": "localStorage.setItem('totp_tmp_token', error.data.tmpToken)",
+        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
+        "semantic_fingerprint": "7a7c5572291d5ad3",
+        "location_fingerprint": "04ea0e03b2b4cc78",
+        "detected_at": "2026-06-27T00:53:59.209257+01:00"
+      },
+      {
+        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-102",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "localStorage.setItem for tokens (AST-confirmed)",
+        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
+        "line_start": 102,
+        "cwe_id": "CWE-922",
+        "rule_id": "TS-JS020",
+        "evidence": "localStorage.setItem('email', this.user.email)",
+        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
+        "semantic_fingerprint": "5b4fc277f09d0492",
+        "location_fingerprint": "7d8d222a39399ad5",
+        "detected_at": "2026-06-27T00:53:59.209383+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.ts-46",
@@ -3673,7 +3655,25 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "92a11648ae76e144",
         "location_fingerprint": "e08749b3d3aea4c2",
-        "detected_at": "2026-06-27T00:07:13.537625+01:00"
+        "detected_at": "2026-06-27T00:53:59.230384+01:00"
+      },
+      {
+        "id": "ts-TS-JS020-frontend/src/app/payment/payment.component.ts-191",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "localStorage.setItem for tokens (AST-confirmed)",
+        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/payment/payment.component.ts",
+        "line_start": 191,
+        "cwe_id": "CWE-922",
+        "rule_id": "TS-JS020",
+        "evidence": "localStorage.setItem('token', data.token)",
+        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
+        "semantic_fingerprint": "a93769f9bc9fbd13",
+        "location_fingerprint": "2a3dcf3f1aa76718",
+        "detected_at": "2026-06-27T00:53:59.234933+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-289",
@@ -3691,7 +3691,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "08c9e868af75a4e9",
         "location_fingerprint": "e71720e72a85f444",
-        "detected_at": "2026-06-27T00:07:13.573655+01:00"
+        "detected_at": "2026-06-27T00:53:59.254786+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-301",
@@ -3709,7 +3709,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "08c9e868af75a4e9",
         "location_fingerprint": "ba26ed7200803190",
-        "detected_at": "2026-06-27T00:07:13.573708+01:00"
+        "detected_at": "2026-06-27T00:53:59.254873+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-306",
@@ -3727,7 +3727,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "73db28e2a5a8f442",
         "location_fingerprint": "8c1745863801fe98",
-        "detected_at": "2026-06-27T00:07:13.573735+01:00"
+        "detected_at": "2026-06-27T00:53:59.25492+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-311",
@@ -3745,7 +3745,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "fbe08b9494a9d90c",
         "location_fingerprint": "2d6d68ee653942a0",
-        "detected_at": "2026-06-27T00:07:13.57376+01:00"
+        "detected_at": "2026-06-27T00:53:59.254963+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-316",
@@ -3763,7 +3763,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "431d4954d51e6e11",
         "location_fingerprint": "3d31515dfd4be764",
-        "detected_at": "2026-06-27T00:07:13.573784+01:00"
+        "detected_at": "2026-06-27T00:53:59.255011+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-336",
@@ -3781,7 +3781,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "fc70ca8bb2c2ce62",
         "location_fingerprint": "9fcff80cdce399b3",
-        "detected_at": "2026-06-27T00:07:13.573882+01:00"
+        "detected_at": "2026-06-27T00:53:59.255187+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-348",
@@ -3799,7 +3799,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "fc70ca8bb2c2ce62",
         "location_fingerprint": "62903a7f4786c707",
-        "detected_at": "2026-06-27T00:07:13.573928+01:00"
+        "detected_at": "2026-06-27T00:53:59.255267+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/stats.min.js-3",
@@ -3817,7 +3817,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "e34cb73820d1898d",
         "location_fingerprint": "750d9ebc53914a87",
-        "detected_at": "2026-06-27T00:07:13.796833+01:00"
+        "detected_at": "2026-06-27T00:53:59.314001+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/stats.min.js-4",
@@ -3835,7 +3835,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f43b83511091dd54",
         "location_fingerprint": "0a9688f183897cbb",
-        "detected_at": "2026-06-27T00:07:13.797029+01:00"
+        "detected_at": "2026-06-27T00:53:59.314173+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/hacking-instructor/index.ts-107",
@@ -3853,7 +3853,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "e397abba83a10e54",
         "location_fingerprint": "abc27accbd81c98b",
-        "detected_at": "2026-06-27T00:07:13.831869+01:00"
+        "detected_at": "2026-06-27T00:53:59.337481+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/hacking-instructor/index.ts-115",
@@ -3871,7 +3871,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "2eaee40d7286cefd",
         "location_fingerprint": "1db3a27613f8a264",
-        "detected_at": "2026-06-27T00:07:13.831963+01:00"
+        "detected_at": "2026-06-27T00:53:59.337519+01:00"
       },
       {
         "id": "ts-TS-JS006-lib/insecurity.ts-43",
@@ -3889,7 +3889,7 @@
         "recommendation": "Use crypto.createHash('sha256') or better.",
         "semantic_fingerprint": "a863ebf619b44544",
         "location_fingerprint": "97cd89c99f77a839",
-        "detected_at": "2026-06-27T00:07:13.860473+01:00"
+        "detected_at": "2026-06-27T00:53:59.351684+01:00"
       },
       {
         "id": "ts-TS-JS019-lib/insecurity.ts-56",
@@ -3907,7 +3907,7 @@
         "recommendation": "Load JWT secrets from environment variables or a secret manager.",
         "semantic_fingerprint": "f5a288c71a4e746f",
         "location_fingerprint": "d98ba984032fb475",
-        "detected_at": "2026-06-27T00:07:13.860725+01:00"
+        "detected_at": "2026-06-27T00:53:59.351796+01:00"
       },
       {
         "id": "ts-TS-JS001-routes/captcha.ts-23",
@@ -3925,7 +3925,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "0d63adae789747b4",
         "location_fingerprint": "b0efe8e505e843f9",
-        "detected_at": "2026-06-27T00:07:13.922299+01:00"
+        "detected_at": "2026-06-27T00:53:59.384665+01:00"
       },
       {
         "id": "ts-TS-JS018-routes/profileImageFileUpload.ts-44",
@@ -3943,7 +3943,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "07c16d3e0d958709",
         "location_fingerprint": "ec815120ab78f747",
-        "detected_at": "2026-06-27T00:07:13.959176+01:00"
+        "detected_at": "2026-06-27T00:53:59.416007+01:00"
       },
       {
         "id": "ts-TS-JS018-routes/redirect.ts-19",
@@ -3961,7 +3961,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "53ac3e54bda77105",
         "location_fingerprint": "eb289d027f6582a0",
-        "detected_at": "2026-06-27T00:07:13.961864+01:00"
+        "detected_at": "2026-06-27T00:53:59.42215+01:00"
       },
       {
         "id": "ts-TS-JS018-routes/profileImageUrlUpload.ts-40",
@@ -3979,7 +3979,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "8431dd9c7a93c2ff",
         "location_fingerprint": "5c280d07290ca194",
-        "detected_at": "2026-06-27T00:07:13.964983+01:00"
+        "detected_at": "2026-06-27T00:53:59.423493+01:00"
       },
       {
         "id": "ts-TS-JS018-routes/updateUserProfile.ts-33",
@@ -3997,7 +3997,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "e9632f867b20e80a",
         "location_fingerprint": "16d03db339f7f8af",
-        "detected_at": "2026-06-27T00:07:13.977093+01:00"
+        "detected_at": "2026-06-27T00:53:59.43548+01:00"
       },
       {
         "id": "ts-TS-JS001-routes/userProfile.ts-36",
@@ -4015,7 +4015,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "466f0ccb2a3cd598",
         "location_fingerprint": "fa52be79d62a8f2c",
-        "detected_at": "2026-06-27T00:07:13.981104+01:00"
+        "detected_at": "2026-06-27T00:53:59.450057+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-1",
@@ -4033,7 +4033,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "3d0c557ba3b84706",
         "location_fingerprint": "aa25796ec55e79af",
-        "detected_at": "2026-06-27T00:07:14.786202+01:00"
+        "detected_at": "2026-06-27T00:54:00.250332+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-13",
@@ -4051,7 +4051,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "393dc79c72c3bbd1",
         "location_fingerprint": "cd30ab3fc990f741",
-        "detected_at": "2026-06-27T00:07:14.787386+01:00"
+        "detected_at": "2026-06-27T00:54:00.251317+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-23",
@@ -4069,7 +4069,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "544c2f9c3496ed8a",
         "location_fingerprint": "646806e968fa572a",
-        "detected_at": "2026-06-27T00:07:14.788294+01:00"
+        "detected_at": "2026-06-27T00:54:00.252103+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-33",
@@ -4087,7 +4087,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "5707cdf60e38a3af",
         "location_fingerprint": "97eac5ab2c2e19b6",
-        "detected_at": "2026-06-27T00:07:14.789365+01:00"
+        "detected_at": "2026-06-27T00:54:00.253418+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-35",
@@ -4105,7 +4105,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f907124fc8e909d4",
         "location_fingerprint": "803bd96cae507332",
-        "detected_at": "2026-06-27T00:07:14.789547+01:00"
+        "detected_at": "2026-06-27T00:54:00.253576+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-39",
@@ -4123,7 +4123,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "bb3caa40a30b50f7",
         "location_fingerprint": "c3972dc2410ae0ed",
-        "detected_at": "2026-06-27T00:07:14.790023+01:00"
+        "detected_at": "2026-06-27T00:54:00.253984+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-40",
@@ -4141,7 +4141,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "6694afd705798f75",
         "location_fingerprint": "20ad31ad09b93334",
-        "detected_at": "2026-06-27T00:07:14.790176+01:00"
+        "detected_at": "2026-06-27T00:54:00.254118+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-41",
@@ -4159,7 +4159,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "4b9220b119927e7d",
         "location_fingerprint": "52ac6555733ecdf2",
-        "detected_at": "2026-06-27T00:07:14.790338+01:00"
+        "detected_at": "2026-06-27T00:54:00.254258+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/assets/private/dat.gui.min.js-45",
@@ -4177,7 +4177,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "ff17a86677943527",
         "location_fingerprint": "4b14ec987631079a",
-        "detected_at": "2026-06-27T00:07:14.790717+01:00"
+        "detected_at": "2026-06-27T00:54:00.254576+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-48",
@@ -4195,7 +4195,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "bfb5f36bd9cf5bd1",
         "location_fingerprint": "b8c5ba580f736140",
-        "detected_at": "2026-06-27T00:07:14.791034+01:00"
+        "detected_at": "2026-06-27T00:54:00.254845+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/assets/private/dat.gui.min.js-49",
@@ -4213,7 +4213,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "3877d4b3edd9456f",
         "location_fingerprint": "6e7e66d2a67f4162",
-        "detected_at": "2026-06-27T00:07:14.791142+01:00"
+        "detected_at": "2026-06-27T00:54:00.254931+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/three.js-11354",
@@ -4231,7 +4231,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "3fa12384a0b61c59",
         "location_fingerprint": "66256d0df13fe51e",
-        "detected_at": "2026-06-27T00:07:16.099042+01:00"
+        "detected_at": "2026-06-27T00:54:01.481427+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/three.js-11375",
@@ -4249,7 +4249,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f158f753cf5fd2e0",
         "location_fingerprint": "38b0ec89b2951ff8",
-        "detected_at": "2026-06-27T00:07:16.099527+01:00"
+        "detected_at": "2026-06-27T00:54:01.4819+01:00"
       }
     ],
     "dependencies": [
@@ -5921,24 +5921,24 @@
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 3046176917,
+        "duration": 3072977708,
         "findings": 68
       },
       {
         "engine": "sast",
-        "duration": 4941162041,
+        "duration": 4275269208,
         "findings": 139
       },
       {
         "engine": "reachability",
-        "duration": 78444458,
+        "duration": 75798500,
         "findings": 207
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 8067198666,
+    "duration": 7425461375,
     "version": "0.1.0"
   },
   "risk": {
@@ -5972,7 +5972,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "3fa12384a0b61c59",
         "location_fingerprint": "66256d0df13fe51e",
-        "detected_at": "2026-06-27T00:07:16.099042+01:00"
+        "detected_at": "2026-06-27T00:54:01.481427+01:00"
       },
       {
         "id": "pattern-JS005-login.ts-36",
@@ -5989,7 +5989,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge",
         "semantic_fingerprint": "8b31f5260a28baf8",
         "location_fingerprint": "4e05a665fb254d52",
-        "detected_at": "2026-06-27T00:07:13.947211+01:00"
+        "detected_at": "2026-06-27T00:53:59.407776+01:00"
       },
       {
         "id": "pattern-JS016-login.ts-36",
@@ -6006,24 +6006,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge",
         "semantic_fingerprint": "b437e9ad79824d8e",
         "location_fingerprint": "d9ec939ac71047f5",
-        "detected_at": "2026-06-27T00:07:13.947247+01:00"
-      },
-      {
-        "id": "pattern-JS022-showProductReviews.ts-34",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "NoSQL injection via $where with string concatenation",
-        "description": "MongoDB $where operator with string concatenation allows JavaScript injection. Use proper query operators.",
-        "file_path": "routes/showProductReviews.ts",
-        "line_start": 34,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS022",
-        "evidence": "db.reviews.find({ $where: 'this.product == ' + id }).then((reviews: Review[]) =\u003e {",
-        "semantic_fingerprint": "d512cba787180b11",
-        "location_fingerprint": "d8ea347ef4bc9fdf",
-        "detected_at": "2026-06-27T00:07:13.967719+01:00"
+        "detected_at": "2026-06-27T00:53:59.407811+01:00"
       },
       {
         "id": "pattern-JS005-search.ts-23",
@@ -6040,7 +6023,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge",
         "semantic_fingerprint": "5179b9a5da3e0e42",
         "location_fingerprint": "24e7e96cb9442f03",
-        "detected_at": "2026-06-27T00:07:13.966441+01:00"
+        "detected_at": "2026-06-27T00:53:59.424303+01:00"
       },
       {
         "id": "pattern-JS021-trackOrder.ts-18",
@@ -6057,7 +6040,24 @@
         "evidence": "db.orders.find({ $where: `this.orderId === '${id}'` }).then((order: any) =\u003e {",
         "semantic_fingerprint": "a90fcb25bf23d277",
         "location_fingerprint": "a2a38236d0d9e760",
-        "detected_at": "2026-06-27T00:07:13.969582+01:00"
+        "detected_at": "2026-06-27T00:53:59.431854+01:00"
+      },
+      {
+        "id": "pattern-JS022-showProductReviews.ts-34",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "NoSQL injection via $where with string concatenation",
+        "description": "MongoDB $where operator with string concatenation allows JavaScript injection. Use proper query operators.",
+        "file_path": "routes/showProductReviews.ts",
+        "line_start": 34,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS022",
+        "evidence": "db.reviews.find({ $where: 'this.product == ' + id }).then((reviews: Review[]) =\u003e {",
+        "semantic_fingerprint": "d512cba787180b11",
+        "location_fingerprint": "d8ea347ef4bc9fdf",
+        "detected_at": "2026-06-27T00:53:59.436252+01:00"
       },
       {
         "id": "pattern-JS001-userProfile.ts-36",
@@ -6074,7 +6074,7 @@
         "evidence": "username = eval(code) // eslint-disable-line no-eval",
         "semantic_fingerprint": "8cb80a1b02b5cccd",
         "location_fingerprint": "3502d091960f3626",
-        "detected_at": "2026-06-27T00:07:13.972084+01:00"
+        "detected_at": "2026-06-27T00:53:59.438972+01:00"
       },
       {
         "id": "pattern-JS020-server.ts-39",
@@ -6090,7 +6090,7 @@
         "evidence": "const bodyParser = require('body-parser')",
         "semantic_fingerprint": "a5cc28b55fcfeec9",
         "location_fingerprint": "c34c0d08d189f540",
-        "detected_at": "2026-06-27T00:07:13.991732+01:00"
+        "detected_at": "2026-06-27T00:53:59.453384+01:00"
       },
       {
         "id": "secret-RSA-Private-Key-insecurity.ts-23",
@@ -6106,7 +6106,7 @@
         "evidence": "const privateKey = '-----BEGIN RSA PRIVATE KEY-----\\r\\nMIICXAIBAAKBgQDNwqLEe9wgTXCbC7+RPdDbBbeqjdbs4kOPOIGzqLpXvJXlxxW8iMz0EaM4BKUqYsIa+ndv3NAn2RxCd5ubVdJJcX43zO6Ko0TFEZx/65gY3BE0O6syCEmUP4qbSd6exou/F+WTISzbQ5FBVPVmhnYhG/kpwt/cIxK5iUn5hm+4tQIDAQABAoGBAI+8xiPoOrA+KMnG/T4jJsG6TsHQcDHvJi7o1IKC/hnIXha0atTX5AUkRRce95qSfvKFweXdJXSQ0JMGJyfuXgU6dI0TcseFRfewXAa/ssxAC+iUVR6KUMh1PE2wXLitfeI6JLvVtrBYswm2I7CtY0q8n5AGimHWVXJPLfGV7m0BAkEA+fqFt2LXbLtyg6wZyxMA/cnmt5Nt3U2dAu77MzFJvibANUNHE4HPLZxjGNXN+a6m0K6TD4kDdh5HfUYLWWRBYQJBANK3carmulBwqzcDBjsJ0YrIONBpCAsXxk8idXb8jL9aNIg15Wumm2enqqObahDHB5jnGOLmbasizvSVqypfM9UCQCQl8xIqy+YgURXzXCN+kwUgHinrutZms87Jyi+D8Br8NY0+Nlf+zHvXAomD2W5CsEK7C+8SLBr3k/TsnRWHJuECQHFE9RA2OP8WoaLPuGCyFXaxzICThSRZYluVnWkZtxsBhW2W8z1b8PvWUE7kMy7TnkzeJS2LSnaNHoyxi7IaPQUCQCwWU4U+v4lD7uYBw00Ga/xt+7+UqFPlPVdz1yyr4q24Zxaw0LgmuEvgU5dycq8N7JxjTubX0MIRR+G9fmDBBl8=\\r\\n-----END RSA PRIVATE KEY-----'",
         "semantic_fingerprint": "6835affcd84338af",
         "location_fingerprint": "f33b47a4f2d78c1d",
-        "detected_at": "2026-06-27T00:07:13.84675+01:00"
+        "detected_at": "2026-06-27T00:53:59.344181+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/stats.min.js-3",
@@ -6124,7 +6124,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "e34cb73820d1898d",
         "location_fingerprint": "750d9ebc53914a87",
-        "detected_at": "2026-06-27T00:07:13.796833+01:00"
+        "detected_at": "2026-06-27T00:53:59.314001+01:00"
       }
     ]
   }

@@ -15,7 +15,7 @@
 | Confirmed true positives | 0 |
 | False positives | 0 |
 | Unknown / unreviewed | 971 |
-| Average scan time | 10.105s |
+| Average scan time | 7.521s |
 | Cache warm speedup | 0.0% |
 | SARIF valid | 6/6 |
 | Average recall | 100.0% |
@@ -24,12 +24,12 @@
 
 | Repo | Type | Language | LOC | Files | Findings | Cold | Warm | Speedup | SARIF | Exit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| juice-shop | intentionally-vulnerable | javascript | 121,638 | 845 | 207 | 8.299s | 8.299s | 0% | valid | 0 |
-| webgoat | intentionally-vulnerable | java | 90,541 | 585 | 260 | 14.688s | 14.688s | 0% | valid | 0 |
-| nodegoat | intentionally-vulnerable | javascript | 33,037 | 82 | 58 | 2.84s | 2.84s | 0% | valid | 0 |
-| railsgoat | intentionally-vulnerable | ruby | 11,878 | 166 | 168 | 19.494s | 19.494s | 0% | valid | 0 |
-| dvwa | intentionally-vulnerable | php | 12,514 | 200 | 138 | 6.577s | 6.577s | 0% | valid | 0 |
-| vulnerable-flask-app | intentionally-vulnerable | python | 744 | 12 | 140 | 8.732s | 8.732s | 0% | valid | 0 |
+| juice-shop | intentionally-vulnerable | javascript | 121,638 | 845 | 207 | 7.654s | 7.654s | 0% | valid | 0 |
+| webgoat | intentionally-vulnerable | java | 90,541 | 585 | 260 | 13.019s | 13.019s | 0% | valid | 0 |
+| nodegoat | intentionally-vulnerable | javascript | 33,037 | 82 | 58 | 2.023s | 2.023s | 0% | valid | 0 |
+| railsgoat | intentionally-vulnerable | ruby | 11,878 | 166 | 168 | 17.099s | 17.099s | 0% | valid | 0 |
+| dvwa | intentionally-vulnerable | php | 12,514 | 200 | 138 | 1.577s | 1.577s | 0% | valid | 0 |
+| vulnerable-flask-app | intentionally-vulnerable | python | 744 | 12 | 140 | 3.754s | 3.754s | 0% | valid | 0 |
 
 ### Findings by severity
 

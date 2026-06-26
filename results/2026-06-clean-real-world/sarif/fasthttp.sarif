@@ -7373,10 +7373,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:04:10Z",
-          "endTimeUtc": "2026-06-26T23:04:17Z",
+          "startTimeUtc": "2026-06-26T23:52:12Z",
+          "endTimeUtc": "2026-06-26T23:52:15Z",
           "properties": {
-            "scan_id": "20260626230417-@J[",
+            "scan_id": "20260626235215-P?U",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

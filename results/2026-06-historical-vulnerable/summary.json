@@ -4,15 +4,15 @@
   "patchflow_version": "0.1.0",
   "repos_scanned": 6,
   "total_loc": 386913,
-  "total_findings": 838,
+  "total_findings": 957,
   "confirmed_true_positives": 0,
   "false_positives": 0,
-  "unknown_unreviewed": 838,
-  "avg_scan_time": 7838023389,
+  "unknown_unreviewed": 957,
+  "avg_scan_time": 7843433451,
   "cache_warm_speedup_pct": 0,
   "sarif_valid_count": 6,
   "sarif_total_count": 6,
-  "avg_recall": 0.3611111111111111,
+  "avg_recall": 0.5277777777777778,
   "per_repo": [
     {
       "repo_name": "express-old",
@@ -20,9 +20,9 @@
       "language": "javascript",
       "loc": 14356,
       "files_scanned": 161,
-      "scan_duration": 3947484042,
-      "cold_duration": 3947484042,
-      "warm_duration": 3947484042,
+      "scan_duration": 3517150458,
+      "cold_duration": 3517150458,
+      "warm_duration": 3517150458,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
@@ -47,7 +47,7 @@
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 544,
+      "memory_mb": 109,
       "recall": 0.5,
       "expected_detected": [
         "CVE-2022-24999"
@@ -62,9 +62,9 @@
       "language": "javascript",
       "loc": 43440,
       "files_scanned": 33,
-      "scan_duration": 7605674542,
-      "cold_duration": 7605674542,
-      "warm_duration": 7605674542,
+      "scan_duration": 8501590333,
+      "cold_duration": 8501590333,
+      "warm_duration": 8501590333,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
@@ -86,7 +86,7 @@
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 889,
+      "memory_mb": 161,
       "recall": 1,
       "expected_detected": [
         "CVE-2019-10744",
@@ -100,9 +100,9 @@
       "language": "java",
       "loc": 301114,
       "files_scanned": 2730,
-      "scan_duration": 21540158750,
-      "cold_duration": 21540158750,
-      "warm_duration": 21540158750,
+      "scan_duration": 28219658042,
+      "cold_duration": 28219658042,
+      "warm_duration": 28219658042,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
@@ -127,7 +127,7 @@
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 2448,
+      "memory_mb": 225,
       "recall": 0.6666666666666666,
       "expected_detected": [
         "CVE-2021-45046",
@@ -143,33 +143,36 @@
       "language": "python",
       "loc": 8532,
       "files_scanned": 45,
-      "scan_duration": 11941918833,
-      "cold_duration": 11941918833,
-      "warm_duration": 11941918833,
+      "scan_duration": 4863410791,
+      "cold_duration": 4863410791,
+      "warm_duration": 4863410791,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
-        "sast"
+        "sast",
+        "reachability"
       ],
-      "total_findings": 16,
+      "total_findings": 135,
       "by_severity": {
-        "high": 7,
-        "low": 1,
-        "medium": 8
+        "high": 11,
+        "low": 9,
+        "medium": 115
       },
       "by_confidence": {
-        "high": 9,
+        "high": 128,
         "low": 1,
         "medium": 6
       },
       "by_type": {
-        "sast": 16
+        "sast": 16,
+        "sca": 119
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 998,
-      "expected_missed": [
+      "memory_mb": 114,
+      "recall": 1,
+      "expected_detected": [
         "CVE-2018-18074",
         "CVE-2023-32681"
       ]
@@ -180,9 +183,9 @@
       "language": "python",
       "loc": 16636,
       "files_scanned": 91,
-      "scan_duration": 1700855500,
-      "cold_duration": 1700855500,
-      "warm_duration": 1700855500,
+      "scan_duration": 1622084417,
+      "cold_duration": 1622084417,
+      "warm_duration": 1622084417,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
@@ -215,9 +218,9 @@
       "language": "go",
       "loc": 2835,
       "files_scanned": 34,
-      "scan_duration": 292048667,
-      "cold_duration": 292048667,
-      "warm_duration": 292048667,
+      "scan_duration": 336706667,
+      "cold_duration": 336706667,
+      "warm_duration": 336706667,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
@@ -237,7 +240,7 @@
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 144,
+      "memory_mb": 54,
       "expected_missed": [
         "CVE-2020-26160"
       ]

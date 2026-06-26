@@ -11,110 +11,6 @@
       },
       "results": [
         {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "HISTORY.md"
-                },
-                "region": {
-                  "startLine": 17
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "88ceb734d42f1db1",
-            "location_fingerprint": "2b7575a30dd2a9ae",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/user/advanced.rst"
-                },
-                "region": {
-                  "startLine": 630
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e017048db807734c",
-            "location_fingerprint": "f29f9b9faa2adc1c",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/user/advanced.rst"
-                },
-                "region": {
-                  "startLine": 633
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b5c8837e4db6f2b3",
-            "location_fingerprint": "fc98c1a15ea9ea58",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Password-in-URL",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Password in URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "docs/user/advanced.rst"
-                },
-                "region": {
-                  "startLine": 636
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "8cb2ae233fc31534",
-            "location_fingerprint": "37d28e6b0453d57e",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "PY009",
           "level": "warning",
           "message": {
@@ -323,6 +219,110 @@
           }
         },
         {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/user/advanced.rst"
+                },
+                "region": {
+                  "startLine": 630
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e017048db807734c",
+            "location_fingerprint": "f29f9b9faa2adc1c",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/user/advanced.rst"
+                },
+                "region": {
+                  "startLine": 633
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b5c8837e4db6f2b3",
+            "location_fingerprint": "fc98c1a15ea9ea58",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/user/advanced.rst"
+                },
+                "region": {
+                  "startLine": 636
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8cb2ae233fc31534",
+            "location_fingerprint": "37d28e6b0453d57e",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "HISTORY.md"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "88ceb734d42f1db1",
+            "location_fingerprint": "2b7575a30dd2a9ae",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "TS-PY007",
           "level": "warning",
           "message": {
@@ -487,10 +487,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:04:27Z",
-          "endTimeUtc": "2026-06-26T23:04:43Z",
+          "startTimeUtc": "2026-06-26T23:52:20Z",
+          "endTimeUtc": "2026-06-26T23:52:22Z",
           "properties": {
-            "scan_id": "20260626230443-0Io",
+            "scan_id": "20260626235222-XlN",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

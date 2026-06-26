@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626230536-@:]",
+    "scan_id": "20260626235225-80d",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask",
     "branch": "HEAD",
     "commit_sha": "3205b53c7cf69d17fee49cac6b84978175b7dd73",
     "base_branch": "",
-    "started_at": "2026-06-27T00:04:46.69319+01:00",
-    "completed_at": "2026-06-27T00:05:36.71541+01:00",
+    "started_at": "2026-06-27T00:52:24.531468+01:00",
+    "completed_at": "2026-06-27T00:52:25.871908+01:00",
     "findings": [
       {
         "id": "sca-PyPI-flask-GHSA-68rp-wp8r-4726",
@@ -41,7 +41,7 @@
         ],
         "semantic_fingerprint": "55b9d8bbadb82ce9",
         "location_fingerprint": "d4569435218a8a7a",
-        "detected_at": "2026-06-27T00:04:48.820576+01:00"
+        "detected_at": "2026-06-27T00:52:25.675258+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-cpwx-vrp4-4pq7",
@@ -69,7 +69,7 @@
         ],
         "semantic_fingerprint": "78a203f5d38eb88c",
         "location_fingerprint": "7c27689ae242bb2f",
-        "detected_at": "2026-06-27T00:04:48.820583+01:00"
+        "detected_at": "2026-06-27T00:52:25.675268+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-gmj6-6f8f-6699",
@@ -97,7 +97,7 @@
         ],
         "semantic_fingerprint": "8561b1094c9953ef",
         "location_fingerprint": "e2ee84fff75a1045",
-        "detected_at": "2026-06-27T00:04:48.820591+01:00"
+        "detected_at": "2026-06-27T00:52:25.67528+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-h5c8-rqwp-cp95",
@@ -125,7 +125,7 @@
         ],
         "semantic_fingerprint": "c5a9a7f3d40b0eac",
         "location_fingerprint": "17058aed9efcd694",
-        "detected_at": "2026-06-27T00:04:48.820605+01:00"
+        "detected_at": "2026-06-27T00:52:25.675296+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-h75v-3vvj-5mfj",
@@ -153,7 +153,7 @@
         ],
         "semantic_fingerprint": "d54b91dd58125f09",
         "location_fingerprint": "d07e0c954dc3415e",
-        "detected_at": "2026-06-27T00:04:48.82061+01:00"
+        "detected_at": "2026-06-27T00:52:25.675301+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-q2x7-8rv6-6q7h",
@@ -181,7 +181,7 @@
         ],
         "semantic_fingerprint": "d8e8abaa0fd1cc3a",
         "location_fingerprint": "84f25f6ba42f791a",
-        "detected_at": "2026-06-27T00:04:48.820625+01:00"
+        "detected_at": "2026-06-27T00:52:25.675316+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-29vq-49wr-vm6x",
@@ -216,7 +216,7 @@
         ],
         "semantic_fingerprint": "effb06fd8ef2ca7e",
         "location_fingerprint": "1621866a2a7faa48",
-        "detected_at": "2026-06-27T00:04:48.820629+01:00"
+        "detected_at": "2026-06-27T00:52:25.675322+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-2g68-c3qc-8985",
@@ -251,7 +251,7 @@
         ],
         "semantic_fingerprint": "71a7c35702f1d616",
         "location_fingerprint": "eaac00b712677595",
-        "detected_at": "2026-06-27T00:04:48.820636+01:00"
+        "detected_at": "2026-06-27T00:52:25.675327+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-87hc-h4r5-73f7",
@@ -286,7 +286,7 @@
         ],
         "semantic_fingerprint": "7ef84fdcd818e50c",
         "location_fingerprint": "fa160a56f04d3adf",
-        "detected_at": "2026-06-27T00:04:48.820644+01:00"
+        "detected_at": "2026-06-27T00:52:25.675336+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-f9vj-2wh5-fj8j",
@@ -321,7 +321,7 @@
         ],
         "semantic_fingerprint": "d7f56cf9a181f5e6",
         "location_fingerprint": "73f32adb1ae77c2d",
-        "detected_at": "2026-06-27T00:04:48.820656+01:00"
+        "detected_at": "2026-06-27T00:52:25.675349+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-hgf8-39gv-g3f2",
@@ -356,7 +356,7 @@
         ],
         "semantic_fingerprint": "306fb96acdfbb883",
         "location_fingerprint": "38984fd8ae21ad11",
-        "detected_at": "2026-06-27T00:04:48.820661+01:00"
+        "detected_at": "2026-06-27T00:52:25.675354+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-hrfv-mqp8-q5rw",
@@ -391,7 +391,7 @@
         ],
         "semantic_fingerprint": "a6687fa3eea69768",
         "location_fingerprint": "8ebb120fbb233442",
-        "detected_at": "2026-06-27T00:04:48.820665+01:00"
+        "detected_at": "2026-06-27T00:52:25.675361+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-q34m-jh98-gwm2",
@@ -426,7 +426,7 @@
         ],
         "semantic_fingerprint": "055fbea0236239c9",
         "location_fingerprint": "ff6196ed83f70706",
-        "detected_at": "2026-06-27T00:04:48.820672+01:00"
+        "detected_at": "2026-06-27T00:52:25.67537+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-PYSEC-2023-221",
@@ -461,39 +461,7 @@
         ],
         "semantic_fingerprint": "a6687fa3eea69768",
         "location_fingerprint": "6816f461fa2ba5c6",
-        "detected_at": "2026-06-27T00:04:48.820675+01:00"
-      },
-      {
-        "id": "pattern-PY019-app.py-645",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "Path traversal via open() with user input",
-        "description": "open() with a path derived from user input or request data may be vulnerable to path traversal. Validate and sanitize paths.",
-        "file_path": "src/flask/app.py",
-        "line_start": 645,
-        "rule_id": "PY019",
-        "evidence": "return open(os.path.join(self.instance_path, resource), mode)",
-        "semantic_fingerprint": "b7165f812c93f83f",
-        "location_fingerprint": "c007db83cc88b92e",
-        "detected_at": "2026-06-27T00:04:55.258103+01:00"
-      },
-      {
-        "id": "pattern-PY001-cli.py-964",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "Use of eval() with potential user input",
-        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
-        "file_path": "src/flask/cli.py",
-        "line_start": 964,
-        "rule_id": "PY001",
-        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
-        "semantic_fingerprint": "c0c410e094ffd25a",
-        "location_fingerprint": "5b94e621d5784e9c",
-        "detected_at": "2026-06-27T00:04:55.347875+01:00"
+        "detected_at": "2026-06-27T00:52:25.675375+01:00"
       },
       {
         "id": "pattern-PY002-config.py-189",
@@ -509,7 +477,23 @@
         "evidence": "exec(compile(config_file.read(), filename, \"exec\"), d.__dict__)",
         "semantic_fingerprint": "c5cf654ae89d8625",
         "location_fingerprint": "06e34aa5bcdee4ca",
-        "detected_at": "2026-06-27T00:04:55.388015+01:00"
+        "detected_at": "2026-06-27T00:52:25.744141+01:00"
+      },
+      {
+        "id": "pattern-PY001-cli.py-964",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Use of eval() with potential user input",
+        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
+        "file_path": "src/flask/cli.py",
+        "line_start": 964,
+        "rule_id": "PY001",
+        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
+        "semantic_fingerprint": "c0c410e094ffd25a",
+        "location_fingerprint": "5b94e621d5784e9c",
+        "detected_at": "2026-06-27T00:52:25.75994+01:00"
       },
       {
         "id": "pattern-PY019-scaffold.py-355",
@@ -525,43 +509,23 @@
         "evidence": "return open(os.path.join(self.root_path, resource), mode)",
         "semantic_fingerprint": "e4f6166692870f19",
         "location_fingerprint": "3003a37270b0bbaa",
-        "detected_at": "2026-06-27T00:04:55.470118+01:00"
+        "detected_at": "2026-06-27T00:52:25.760943+01:00"
       },
       {
-        "id": "ts-TS-PY001-src/flask/cli.py-964",
+        "id": "pattern-PY019-app.py-645",
         "type": "sast",
-        "analyzer": "treesitter-ast",
+        "analyzer": "patterns-embedded",
         "severity": "high",
-        "confidence": "high",
-        "title": "Use of eval() (AST-confirmed)",
-        "description": "eval() can execute arbitrary code. Confirmed via AST — the call is in actual code, not a string literal.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py",
-        "line_start": 964,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY001",
-        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
-        "recommendation": "Avoid eval() entirely. Use ast.literal_eval() for literals only.",
-        "semantic_fingerprint": "80dfafbe1daad0fb",
-        "location_fingerprint": "2cc10a44a7dcaa5c",
-        "detected_at": "2026-06-27T00:04:55.383931+01:00"
-      },
-      {
-        "id": "ts-TS-PY019-src/flask/cli.py-964",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
         "confidence": "medium",
-        "title": "compile() — code compilation (AST-confirmed)",
-        "description": "compile() can compile and execute arbitrary code strings.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py",
-        "line_start": 964,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY019",
-        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
-        "recommendation": "Avoid compile() with untrusted input.",
-        "semantic_fingerprint": "741d8fee03118bfd",
-        "location_fingerprint": "6e12d3d3cfde01de",
-        "detected_at": "2026-06-27T00:04:55.383951+01:00"
+        "title": "Path traversal via open() with user input",
+        "description": "open() with a path derived from user input or request data may be vulnerable to path traversal. Validate and sanitize paths.",
+        "file_path": "src/flask/app.py",
+        "line_start": 645,
+        "rule_id": "PY019",
+        "evidence": "return open(os.path.join(self.instance_path, resource), mode)",
+        "semantic_fingerprint": "b7165f812c93f83f",
+        "location_fingerprint": "c007db83cc88b92e",
+        "detected_at": "2026-06-27T00:52:25.752818+01:00"
       },
       {
         "id": "ts-TS-PY002-src/flask/config.py-189",
@@ -579,7 +543,7 @@
         "recommendation": "Avoid exec() entirely. Refactor to use proper function calls.",
         "semantic_fingerprint": "be3e60b47e1e658c",
         "location_fingerprint": "f7d65394bf7bf060",
-        "detected_at": "2026-06-27T00:04:55.405411+01:00"
+        "detected_at": "2026-06-27T00:52:25.759014+01:00"
       },
       {
         "id": "ts-TS-PY019-src/flask/config.py-189",
@@ -597,7 +561,43 @@
         "recommendation": "Avoid compile() with untrusted input.",
         "semantic_fingerprint": "6a5d0c2769b9c0f1",
         "location_fingerprint": "62dca41d1e9c4950",
-        "detected_at": "2026-06-27T00:04:55.405419+01:00"
+        "detected_at": "2026-06-27T00:52:25.759029+01:00"
+      },
+      {
+        "id": "ts-TS-PY001-src/flask/cli.py-964",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Use of eval() (AST-confirmed)",
+        "description": "eval() can execute arbitrary code. Confirmed via AST — the call is in actual code, not a string literal.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py",
+        "line_start": 964,
+        "cwe_id": "CWE-95",
+        "rule_id": "TS-PY001",
+        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
+        "recommendation": "Avoid eval() entirely. Use ast.literal_eval() for literals only.",
+        "semantic_fingerprint": "80dfafbe1daad0fb",
+        "location_fingerprint": "2cc10a44a7dcaa5c",
+        "detected_at": "2026-06-27T00:52:25.793225+01:00"
+      },
+      {
+        "id": "ts-TS-PY019-src/flask/cli.py-964",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "compile() — code compilation (AST-confirmed)",
+        "description": "compile() can compile and execute arbitrary code strings.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py",
+        "line_start": 964,
+        "cwe_id": "CWE-95",
+        "rule_id": "TS-PY019",
+        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
+        "recommendation": "Avoid compile() with untrusted input.",
+        "semantic_fingerprint": "741d8fee03118bfd",
+        "location_fingerprint": "6e12d3d3cfde01de",
+        "detected_at": "2026-06-27T00:52:25.793241+01:00"
       },
       {
         "id": "taint-pattern-TP-PY003-cli.py-963",
@@ -616,7 +616,7 @@
         "recommendation": "Ensure user input flowing into open is sanitized/validated.",
         "semantic_fingerprint": "9a970ba8109358db",
         "location_fingerprint": "da2ea2091650c63e",
-        "detected_at": "2026-06-27T00:04:55.391763+01:00"
+        "detected_at": "2026-06-27T00:52:25.80047+01:00"
       },
       {
         "id": "taint-pattern-TP-PY005-cli.py-964",
@@ -635,7 +635,7 @@
         "recommendation": "Ensure user input flowing into eval is sanitized/validated.",
         "semantic_fingerprint": "5ba50f879b5615de",
         "location_fingerprint": "c2cc8e042819c42b",
-        "detected_at": "2026-06-27T00:04:55.391767+01:00"
+        "detected_at": "2026-06-27T00:52:25.800472+01:00"
       }
     ],
     "dependencies": [
@@ -831,32 +831,32 @@
       "osv",
       "taint-ssa",
       "gosast-embedded",
+      "secrets-embedded",
       "patterns-embedded",
       "treesitter-ast",
-      "taint-patterns",
-      "secrets-embedded"
+      "taint-patterns"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 2127495542,
+        "duration": 1143928792,
         "findings": 14
       },
       {
         "engine": "sast",
-        "duration": 47874728375,
+        "duration": 184869750,
         "findings": 10
       },
       {
         "engine": "reachability",
-        "duration": 19015458,
+        "duration": 10662417,
         "findings": 24
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 50022458666,
+    "duration": 1340465292,
     "version": "0.1.0"
   },
   "risk": {
@@ -907,7 +907,7 @@
         ],
         "semantic_fingerprint": "a6687fa3eea69768",
         "location_fingerprint": "8ebb120fbb233442",
-        "detected_at": "2026-06-27T00:04:48.820665+01:00"
+        "detected_at": "2026-06-27T00:52:25.675361+01:00"
       },
       {
         "id": "taint-pattern-TP-PY005-cli.py-964",
@@ -926,7 +926,7 @@
         "recommendation": "Ensure user input flowing into eval is sanitized/validated.",
         "semantic_fingerprint": "5ba50f879b5615de",
         "location_fingerprint": "c2cc8e042819c42b",
-        "detected_at": "2026-06-27T00:04:55.391767+01:00"
+        "detected_at": "2026-06-27T00:52:25.800472+01:00"
       },
       {
         "id": "taint-pattern-TP-PY003-cli.py-963",
@@ -945,25 +945,7 @@
         "recommendation": "Ensure user input flowing into open is sanitized/validated.",
         "semantic_fingerprint": "9a970ba8109358db",
         "location_fingerprint": "da2ea2091650c63e",
-        "detected_at": "2026-06-27T00:04:55.391763+01:00"
-      },
-      {
-        "id": "ts-TS-PY002-src/flask/config.py-189",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of exec() (AST-confirmed)",
-        "description": "exec() can execute arbitrary code. Confirmed via AST analysis.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/config.py",
-        "line_start": 189,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY002",
-        "evidence": "exec(compile(config_file.read(), filename, \"exec\"), d.__dict__)",
-        "recommendation": "Avoid exec() entirely. Refactor to use proper function calls.",
-        "semantic_fingerprint": "be3e60b47e1e658c",
-        "location_fingerprint": "f7d65394bf7bf060",
-        "detected_at": "2026-06-27T00:04:55.405411+01:00"
+        "detected_at": "2026-06-27T00:52:25.80047+01:00"
       },
       {
         "id": "ts-TS-PY001-src/flask/cli.py-964",
@@ -981,55 +963,25 @@
         "recommendation": "Avoid eval() entirely. Use ast.literal_eval() for literals only.",
         "semantic_fingerprint": "80dfafbe1daad0fb",
         "location_fingerprint": "2cc10a44a7dcaa5c",
-        "detected_at": "2026-06-27T00:04:55.383931+01:00"
+        "detected_at": "2026-06-27T00:52:25.793225+01:00"
       },
       {
-        "id": "pattern-PY019-scaffold.py-355",
+        "id": "ts-TS-PY002-src/flask/config.py-189",
         "type": "sast",
-        "analyzer": "patterns-embedded",
+        "analyzer": "treesitter-ast",
         "severity": "high",
-        "confidence": "medium",
-        "title": "Path traversal via open() with user input",
-        "description": "open() with a path derived from user input or request data may be vulnerable to path traversal. Validate and sanitize paths.",
-        "file_path": "src/flask/scaffold.py",
-        "line_start": 355,
-        "rule_id": "PY019",
-        "evidence": "return open(os.path.join(self.root_path, resource), mode)",
-        "semantic_fingerprint": "e4f6166692870f19",
-        "location_fingerprint": "3003a37270b0bbaa",
-        "detected_at": "2026-06-27T00:04:55.470118+01:00"
-      },
-      {
-        "id": "pattern-PY002-config.py-189",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "Use of exec() with potential user input",
-        "description": "exec() can execute arbitrary code. Avoid using it, especially with user input.",
-        "file_path": "src/flask/config.py",
+        "confidence": "high",
+        "title": "Use of exec() (AST-confirmed)",
+        "description": "exec() can execute arbitrary code. Confirmed via AST analysis.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/config.py",
         "line_start": 189,
-        "rule_id": "PY002",
+        "cwe_id": "CWE-95",
+        "rule_id": "TS-PY002",
         "evidence": "exec(compile(config_file.read(), filename, \"exec\"), d.__dict__)",
-        "semantic_fingerprint": "c5cf654ae89d8625",
-        "location_fingerprint": "06e34aa5bcdee4ca",
-        "detected_at": "2026-06-27T00:04:55.388015+01:00"
-      },
-      {
-        "id": "pattern-PY001-cli.py-964",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "Use of eval() with potential user input",
-        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
-        "file_path": "src/flask/cli.py",
-        "line_start": 964,
-        "rule_id": "PY001",
-        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
-        "semantic_fingerprint": "c0c410e094ffd25a",
-        "location_fingerprint": "5b94e621d5784e9c",
-        "detected_at": "2026-06-27T00:04:55.347875+01:00"
+        "recommendation": "Avoid exec() entirely. Refactor to use proper function calls.",
+        "semantic_fingerprint": "be3e60b47e1e658c",
+        "location_fingerprint": "f7d65394bf7bf060",
+        "detected_at": "2026-06-27T00:52:25.759014+01:00"
       },
       {
         "id": "pattern-PY019-app.py-645",
@@ -1045,7 +997,55 @@
         "evidence": "return open(os.path.join(self.instance_path, resource), mode)",
         "semantic_fingerprint": "b7165f812c93f83f",
         "location_fingerprint": "c007db83cc88b92e",
-        "detected_at": "2026-06-27T00:04:55.258103+01:00"
+        "detected_at": "2026-06-27T00:52:25.752818+01:00"
+      },
+      {
+        "id": "pattern-PY019-scaffold.py-355",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Path traversal via open() with user input",
+        "description": "open() with a path derived from user input or request data may be vulnerable to path traversal. Validate and sanitize paths.",
+        "file_path": "src/flask/scaffold.py",
+        "line_start": 355,
+        "rule_id": "PY019",
+        "evidence": "return open(os.path.join(self.root_path, resource), mode)",
+        "semantic_fingerprint": "e4f6166692870f19",
+        "location_fingerprint": "3003a37270b0bbaa",
+        "detected_at": "2026-06-27T00:52:25.760943+01:00"
+      },
+      {
+        "id": "pattern-PY001-cli.py-964",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Use of eval() with potential user input",
+        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
+        "file_path": "src/flask/cli.py",
+        "line_start": 964,
+        "rule_id": "PY001",
+        "evidence": "eval(compile(f.read(), startup, \"exec\"), ctx)",
+        "semantic_fingerprint": "c0c410e094ffd25a",
+        "location_fingerprint": "5b94e621d5784e9c",
+        "detected_at": "2026-06-27T00:52:25.75994+01:00"
+      },
+      {
+        "id": "pattern-PY002-config.py-189",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Use of exec() with potential user input",
+        "description": "exec() can execute arbitrary code. Avoid using it, especially with user input.",
+        "file_path": "src/flask/config.py",
+        "line_start": 189,
+        "rule_id": "PY002",
+        "evidence": "exec(compile(config_file.read(), filename, \"exec\"), d.__dict__)",
+        "semantic_fingerprint": "c5cf654ae89d8625",
+        "location_fingerprint": "06e34aa5bcdee4ca",
+        "detected_at": "2026-06-27T00:52:25.744141+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-q34m-jh98-gwm2",
@@ -1080,7 +1080,7 @@
         ],
         "semantic_fingerprint": "055fbea0236239c9",
         "location_fingerprint": "ff6196ed83f70706",
-        "detected_at": "2026-06-27T00:04:48.820672+01:00"
+        "detected_at": "2026-06-27T00:52:25.67537+01:00"
       }
     ]
   }

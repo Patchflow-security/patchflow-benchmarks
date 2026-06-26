@@ -1,141 +1,13 @@
 {
   "analysis": {
-    "scan_id": "20260626230605-0H]",
+    "scan_id": "20260626235248-HJ7",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django",
     "branch": "HEAD",
     "commit_sha": "d254a54e7f65e83d8971bd817031bc6af32a7a46",
     "base_branch": "",
-    "started_at": "2026-06-27T00:06:00.913492+01:00",
-    "completed_at": "2026-06-27T00:06:05.047888+01:00",
+    "started_at": "2026-06-27T00:52:44.800022+01:00",
+    "completed_at": "2026-06-27T00:52:48.895679+01:00",
     "findings": [
-      {
-        "id": "secret-Password-in-URL-windows.txt-131",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Password in URL",
-        "description": "Potential Password in URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/howto/windows.txt",
-        "line_start": 131,
-        "rule_id": "SECRET-Password-in-URL",
-        "evidence": "    ...\\\u003e set http_proxy=http://username:password@proxyserver:proxyport",
-        "semantic_fingerprint": "bb81a06c0398cc39",
-        "location_fingerprint": "d88da1550e429e5a",
-        "detected_at": "2026-06-27T00:06:03.934992+01:00"
-      },
-      {
-        "id": "secret-Password-in-URL-windows.txt-132",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Password in URL",
-        "description": "Potential Password in URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/howto/windows.txt",
-        "line_start": 132,
-        "rule_id": "SECRET-Password-in-URL",
-        "evidence": "    ...\\\u003e set https_proxy=https://username:password@proxyserver:proxyport",
-        "semantic_fingerprint": "be8bc8c1b2e920eb",
-        "location_fingerprint": "8e8b74d3da014e50",
-        "detected_at": "2026-06-27T00:06:03.935016+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-1.0-porting-guide.txt-662",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/releases/1.0-porting-guide.txt",
-        "line_start": 662,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "    c.login(username=\"myuser\", password=\"mypassword\")",
-        "semantic_fingerprint": "dbb1e0e5db2f3be2",
-        "location_fingerprint": "1dff9a2e2ef368a3",
-        "detected_at": "2026-06-27T00:06:04.299592+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-customizing.txt-153",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/topics/auth/customizing.txt",
-        "line_start": 153,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "        ADMIN_PASSWORD = 'pbkdf2_sha256$30000$Vo0VlMnkR4Bk$qEvtdyZRWTcOsCnI/oQ7fVOu1XAURIZYoOZ3iq8Dr4M='",
-        "semantic_fingerprint": "753f96781b832f53",
-        "location_fingerprint": "c756e29aa400aa75",
-        "detected_at": "2026-06-27T00:06:04.616738+01:00"
-      },
-      {
-        "id": "secret-entropy-customizing.txt-797",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "High-entropy string near secret keyword",
-        "description": "High-entropy string (entropy: 5.78) detected near a secret-related keyword. This may be a hardcoded credential.",
-        "file_path": "docs/topics/auth/customizing.txt",
-        "line_start": 797,
-        "rule_id": "SECRET-HIGH-ENTROPY",
-        "evidence": "    .. method:: models.BaseUserManager.make_random_password(length=10, allowed_chars='a[REDACTED]9')",
-        "semantic_fingerprint": "172eaf0c7f17104d",
-        "location_fingerprint": "d2e72895d75b9715",
-        "detected_at": "2026-06-27T00:06:04.628589+01:00"
-      },
-      {
-        "id": "secret-Database-Connection-URL-cache.txt-208",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: Database Connection URL",
-        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/topics/cache.txt",
-        "line_start": 208,
-        "rule_id": "SECRET-Database-Connection-URL",
-        "evidence": "            \"LOCATION\": \"redis://username:password@127.0.0.1:6379\",",
-        "semantic_fingerprint": "ce1d4c3cc3ec05ec",
-        "location_fingerprint": "f12774db82633779",
-        "detected_at": "2026-06-27T00:06:04.626541+01:00"
-      },
-      {
-        "id": "secret-Password-in-URL-cache.txt-208",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Password in URL",
-        "description": "Potential Password in URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/topics/cache.txt",
-        "line_start": 208,
-        "rule_id": "SECRET-Password-in-URL",
-        "evidence": "            \"LOCATION\": \"redis://username:password@127.0.0.1:6379\",",
-        "semantic_fingerprint": "c97dc360e9fbf668",
-        "location_fingerprint": "f61ec7220d11fc20",
-        "detected_at": "2026-06-27T00:06:04.626554+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-advanced.txt-55",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/topics/testing/advanced.txt",
-        "line_start": 55,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "                username=\"jacob\", email=\"jacob@…\", password=\"top_secret\"",
-        "semantic_fingerprint": "51e14fb053eba369",
-        "location_fingerprint": "718ed44382bc365b",
-        "detected_at": "2026-06-27T00:06:04.882174+01:00"
-      },
       {
         "id": "pattern-PY035-global_settings.py-677",
         "type": "sast",
@@ -150,7 +22,7 @@
         "evidence": "SECURE_HSTS_SECONDS = 0",
         "semantic_fingerprint": "52f09600429407ee",
         "location_fingerprint": "29a09b1a904aca45",
-        "detected_at": "2026-06-27T00:06:01.746196+01:00"
+        "detected_at": "2026-06-27T00:52:46.064357+01:00"
       },
       {
         "id": "pattern-PY033-global_settings.py-681",
@@ -166,7 +38,7 @@
         "evidence": "SECURE_SSL_REDIRECT = False",
         "semantic_fingerprint": "548d0cebea2ab9fa",
         "location_fingerprint": "f7138dfc9084e56b",
-        "detected_at": "2026-06-27T00:06:01.746356+01:00"
+        "detected_at": "2026-06-27T00:52:46.064428+01:00"
       },
       {
         "id": "pattern-PY010-hashers.py-645",
@@ -182,7 +54,7 @@
         "evidence": "hash = hashlib.sha1((salt + password).encode()).hexdigest()",
         "semantic_fingerprint": "fa3a7e26b8c7d081",
         "location_fingerprint": "04001a42bc3f1b32",
-        "detected_at": "2026-06-27T00:06:02.436286+01:00"
+        "detected_at": "2026-06-27T00:52:46.884234+01:00"
       },
       {
         "id": "pattern-PY010-hashers.py-747",
@@ -198,7 +70,7 @@
         "evidence": "hash = hashlib.sha1(password.encode()).hexdigest()",
         "semantic_fingerprint": "7c01ce3941e12476",
         "location_fingerprint": "040e4332dfd5dee5",
-        "detected_at": "2026-06-27T00:06:02.439864+01:00"
+        "detected_at": "2026-06-27T00:52:46.89362+01:00"
       },
       {
         "id": "pattern-PY013-views.py-15",
@@ -214,55 +86,7 @@
         "evidence": "def serve(request, path, insecure=False, **kwargs):",
         "semantic_fingerprint": "417c8baf4bcbe711",
         "location_fingerprint": "a0025ff94e2efd7b",
-        "detected_at": "2026-06-27T00:06:02.945144+01:00"
-      },
-      {
-        "id": "pattern-PY005-filebased.py-36",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of pickle.loads()",
-        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
-        "file_path": "django/core/cache/backends/filebased.py",
-        "line_start": 36,
-        "rule_id": "PY005",
-        "evidence": "return pickle.loads(zlib.decompress(f.read()))",
-        "semantic_fingerprint": "9f188eb61f5a91f9",
-        "location_fingerprint": "b78ee43843e8e256",
-        "detected_at": "2026-06-27T00:06:02.95443+01:00"
-      },
-      {
-        "id": "pattern-PY005-filebased.py-69",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of pickle.loads()",
-        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
-        "file_path": "django/core/cache/backends/filebased.py",
-        "line_start": 69,
-        "rule_id": "PY005",
-        "evidence": "previous_value = pickle.loads(zlib.decompress(f.read()))",
-        "semantic_fingerprint": "48608804933e4e1b",
-        "location_fingerprint": "8570239cda6d3dad",
-        "detected_at": "2026-06-27T00:06:02.955228+01:00"
-      },
-      {
-        "id": "pattern-PY005-filebased.py-153",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of pickle.loads()",
-        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
-        "file_path": "django/core/cache/backends/filebased.py",
-        "line_start": 153,
-        "rule_id": "PY005",
-        "evidence": "exp = pickle.load(f)",
-        "semantic_fingerprint": "f229a0a6ada854cc",
-        "location_fingerprint": "3e31ac1395f9d873",
-        "detected_at": "2026-06-27T00:06:02.956578+01:00"
+        "detected_at": "2026-06-27T00:52:47.418374+01:00"
       },
       {
         "id": "pattern-PY005-locmem.py-42",
@@ -278,7 +102,7 @@
         "evidence": "return pickle.loads(pickled)",
         "semantic_fingerprint": "7298199fdbd549a8",
         "location_fingerprint": "e8fdee34c38ccda4",
-        "detected_at": "2026-06-27T00:06:02.958943+01:00"
+        "detected_at": "2026-06-27T00:52:47.42943+01:00"
       },
       {
         "id": "pattern-PY005-locmem.py-72",
@@ -294,7 +118,55 @@
         "evidence": "value = pickle.loads(pickled)",
         "semantic_fingerprint": "6a6ba18a0540ca05",
         "location_fingerprint": "6933cdfb914ebcff",
-        "detected_at": "2026-06-27T00:06:02.959845+01:00"
+        "detected_at": "2026-06-27T00:52:47.430999+01:00"
+      },
+      {
+        "id": "pattern-PY005-filebased.py-36",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/filebased.py",
+        "line_start": 36,
+        "rule_id": "PY005",
+        "evidence": "return pickle.loads(zlib.decompress(f.read()))",
+        "semantic_fingerprint": "9f188eb61f5a91f9",
+        "location_fingerprint": "b78ee43843e8e256",
+        "detected_at": "2026-06-27T00:52:47.428875+01:00"
+      },
+      {
+        "id": "pattern-PY005-filebased.py-69",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/filebased.py",
+        "line_start": 69,
+        "rule_id": "PY005",
+        "evidence": "previous_value = pickle.loads(zlib.decompress(f.read()))",
+        "semantic_fingerprint": "48608804933e4e1b",
+        "location_fingerprint": "8570239cda6d3dad",
+        "detected_at": "2026-06-27T00:52:47.429914+01:00"
+      },
+      {
+        "id": "pattern-PY005-filebased.py-153",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/filebased.py",
+        "line_start": 153,
+        "rule_id": "PY005",
+        "evidence": "exp = pickle.load(f)",
+        "semantic_fingerprint": "f229a0a6ada854cc",
+        "location_fingerprint": "3e31ac1395f9d873",
+        "detected_at": "2026-06-27T00:52:47.432149+01:00"
       },
       {
         "id": "pattern-PY005-db.py-95",
@@ -310,7 +182,7 @@
         "evidence": "value = pickle.loads(base64.b64decode(value.encode()))",
         "semantic_fingerprint": "a33265b4e3cec09c",
         "location_fingerprint": "89d9aa07020da192",
-        "detected_at": "2026-06-27T00:06:02.957509+01:00"
+        "detected_at": "2026-06-27T00:52:47.427574+01:00"
       },
       {
         "id": "pattern-PY005-redis.py-27",
@@ -326,7 +198,7 @@
         "evidence": "return pickle.loads(data)",
         "semantic_fingerprint": "3a93c0b4cf028392",
         "location_fingerprint": "7c696741fc25c8d4",
-        "detected_at": "2026-06-27T00:06:02.961951+01:00"
+        "detected_at": "2026-06-27T00:52:47.432948+01:00"
       },
       {
         "id": "pattern-PY011-redis.py-68",
@@ -342,7 +214,7 @@
         "evidence": "return random.randint(1, len(self._servers) - 1)",
         "semantic_fingerprint": "9f59b5e9bfff768c",
         "location_fingerprint": "5a41762fc2c1d940",
-        "detected_at": "2026-06-27T00:06:02.96342+01:00"
+        "detected_at": "2026-06-27T00:52:47.43371+01:00"
       },
       {
         "id": "pattern-PY002-shell.py-78",
@@ -358,7 +230,7 @@
         "evidence": "exec(compile(pythonrc_code, pythonrc, \"exec\"), imported_objects)",
         "semantic_fingerprint": "bdc125ab584cab63",
         "location_fingerprint": "89ce468bbb8c5597",
-        "detected_at": "2026-06-27T00:06:03.060651+01:00"
+        "detected_at": "2026-06-27T00:52:47.555854+01:00"
       },
       {
         "id": "pattern-PY002-shell.py-117",
@@ -374,7 +246,7 @@
         "evidence": "exec(options[\"command\"], globals())",
         "semantic_fingerprint": "51f8c3bcc16c5bb0",
         "location_fingerprint": "4db52726af05b720",
-        "detected_at": "2026-06-27T00:06:03.061169+01:00"
+        "detected_at": "2026-06-27T00:52:47.556856+01:00"
       },
       {
         "id": "pattern-PY002-shell.py-127",
@@ -390,23 +262,7 @@
         "evidence": "exec(sys.stdin.read(), globals())",
         "semantic_fingerprint": "9f34bef91bc95ba8",
         "location_fingerprint": "06cba24ec1b7d894",
-        "detected_at": "2026-06-27T00:06:03.061314+01:00"
-      },
-      {
-        "id": "pattern-PY005-base.py-33",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of pickle.loads()",
-        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
-        "file_path": "django/core/serializers/base.py",
-        "line_start": 33,
-        "rule_id": "PY005",
-        "evidence": "return pickle.loads(data)",
-        "semantic_fingerprint": "b5bfecf35a2c1767",
-        "location_fingerprint": "3d72c38f2c4a9053",
-        "detected_at": "2026-06-27T00:06:03.082066+01:00"
+        "detected_at": "2026-06-27T00:52:47.556994+01:00"
       },
       {
         "id": "pattern-PY006-pyyaml.py-78",
@@ -422,7 +278,23 @@
         "evidence": "yield from PythonDeserializer(yaml.load(stream, Loader=SafeLoader), **options)",
         "semantic_fingerprint": "7e1300f62179154a",
         "location_fingerprint": "8df51de9a614857e",
-        "detected_at": "2026-06-27T00:06:03.096062+01:00"
+        "detected_at": "2026-06-27T00:52:47.592726+01:00"
+      },
+      {
+        "id": "pattern-PY005-base.py-33",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/serializers/base.py",
+        "line_start": 33,
+        "rule_id": "PY005",
+        "evidence": "return pickle.loads(data)",
+        "semantic_fingerprint": "b5bfecf35a2c1767",
+        "location_fingerprint": "3d72c38f2c4a9053",
+        "detected_at": "2026-06-27T00:52:47.582094+01:00"
       },
       {
         "id": "pattern-PY023-base.py-34",
@@ -438,7 +310,7 @@
         "evidence": "kernel32 = ctypes.CDLL(\"kernel32\")",
         "semantic_fingerprint": "1a06384c2af0f5b2",
         "location_fingerprint": "9d8aa826e322dea2",
-        "detected_at": "2026-06-27T00:06:03.151608+01:00"
+        "detected_at": "2026-06-27T00:52:47.641021+01:00"
       },
       {
         "id": "pattern-PY012-creation.py-286",
@@ -454,7 +326,7 @@
         "evidence": "set_password = 'ALTER USER %(user)s IDENTIFIED BY \"%(password)s\"'",
         "semantic_fingerprint": "3b430a4a1cfe12ed",
         "location_fingerprint": "5c660fd224c0a274",
-        "detected_at": "2026-06-27T00:06:03.163481+01:00"
+        "detected_at": "2026-06-27T00:52:47.667003+01:00"
       },
       {
         "id": "pattern-PY001-questioner.py-162",
@@ -470,7 +342,7 @@
         "evidence": "return eval(code, {}, {\"datetime\": datetime, \"timezone\": timezone})",
         "semantic_fingerprint": "dcff65a9c4372088",
         "location_fingerprint": "22be415c4a170d51",
-        "detected_at": "2026-06-27T00:06:03.2676+01:00"
+        "detected_at": "2026-06-27T00:52:47.782756+01:00"
       },
       {
         "id": "pattern-PY019-writer.py-267",
@@ -486,7 +358,7 @@
         "evidence": "with open(os.path.join(base_dir, \"__init__.py\"), \"w\"):",
         "semantic_fingerprint": "633bc8f694fa1928",
         "location_fingerprint": "e61c12dd11ae2975",
-        "detected_at": "2026-06-27T00:06:03.283864+01:00"
+        "detected_at": "2026-06-27T00:52:47.832483+01:00"
       },
       {
         "id": "pattern-PY010-cached.py-96",
@@ -502,7 +374,7 @@
         "evidence": "return hashlib.sha1(\"|\".join(values).encode()).hexdigest()",
         "semantic_fingerprint": "8d7989f30f2bc3f9",
         "location_fingerprint": "00ccecacbfc85e43",
-        "detected_at": "2026-06-27T00:06:03.690458+01:00"
+        "detected_at": "2026-06-27T00:52:48.200844+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-58",
@@ -518,7 +390,7 @@
         "evidence": "def eval(self, context):",
         "semantic_fingerprint": "cc23053507999a82",
         "location_fingerprint": "69dec13d9a091d35",
-        "detected_at": "2026-06-27T00:06:03.695938+01:00"
+        "detected_at": "2026-06-27T00:52:48.207192+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-84",
@@ -534,7 +406,7 @@
         "evidence": "def eval(self, context):",
         "semantic_fingerprint": "cc23053507999a82",
         "location_fingerprint": "69a0e5b6831d8edf",
-        "detected_at": "2026-06-27T00:06:03.696524+01:00"
+        "detected_at": "2026-06-27T00:52:48.207787+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-97",
@@ -550,7 +422,7 @@
         "evidence": "\"or\": infix(6, lambda context, x, y: x.eval(context) or y.eval(context)),",
         "semantic_fingerprint": "658bcf5ba848f6a0",
         "location_fingerprint": "24459db71aad3863",
-        "detected_at": "2026-06-27T00:06:03.696807+01:00"
+        "detected_at": "2026-06-27T00:52:48.208073+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-98",
@@ -566,7 +438,7 @@
         "evidence": "\"and\": infix(7, lambda context, x, y: x.eval(context) and y.eval(context)),",
         "semantic_fingerprint": "1927dc982ecaad5e",
         "location_fingerprint": "ec71d0ed22a0feaf",
-        "detected_at": "2026-06-27T00:06:03.696864+01:00"
+        "detected_at": "2026-06-27T00:52:48.208177+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-99",
@@ -582,7 +454,7 @@
         "evidence": "\"not\": prefix(8, lambda context, x: not x.eval(context)),",
         "semantic_fingerprint": "4f699c64065caf29",
         "location_fingerprint": "65b8eecc31fbed38",
-        "detected_at": "2026-06-27T00:06:03.696913+01:00"
+        "detected_at": "2026-06-27T00:52:48.208281+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-100",
@@ -598,7 +470,7 @@
         "evidence": "\"in\": infix(9, lambda context, x, y: x.eval(context) in y.eval(context)),",
         "semantic_fingerprint": "5ce5aa75542a4cd0",
         "location_fingerprint": "9dbfd52a14a91ef1",
-        "detected_at": "2026-06-27T00:06:03.696951+01:00"
+        "detected_at": "2026-06-27T00:52:48.208363+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-101",
@@ -614,7 +486,7 @@
         "evidence": "\"not in\": infix(9, lambda context, x, y: x.eval(context) not in y.eval(context)),",
         "semantic_fingerprint": "6c9ef26458cb6954",
         "location_fingerprint": "87074817c1620872",
-        "detected_at": "2026-06-27T00:06:03.696998+01:00"
+        "detected_at": "2026-06-27T00:52:48.208465+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-102",
@@ -630,7 +502,7 @@
         "evidence": "\"is\": infix(10, lambda context, x, y: x.eval(context) is y.eval(context)),",
         "semantic_fingerprint": "ba35e821eabf4e30",
         "location_fingerprint": "4812a5948d5f7fcb",
-        "detected_at": "2026-06-27T00:06:03.697048+01:00"
+        "detected_at": "2026-06-27T00:52:48.208577+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-103",
@@ -646,7 +518,7 @@
         "evidence": "\"is not\": infix(10, lambda context, x, y: x.eval(context) is not y.eval(context)),",
         "semantic_fingerprint": "2ee4824b533a17de",
         "location_fingerprint": "09ff8335657742e1",
-        "detected_at": "2026-06-27T00:06:03.697095+01:00"
+        "detected_at": "2026-06-27T00:52:48.208695+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-104",
@@ -662,7 +534,7 @@
         "evidence": "\"==\": infix(10, lambda context, x, y: x.eval(context) == y.eval(context)),",
         "semantic_fingerprint": "a229a6540abfd788",
         "location_fingerprint": "f724591929091972",
-        "detected_at": "2026-06-27T00:06:03.697147+01:00"
+        "detected_at": "2026-06-27T00:52:48.208811+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-105",
@@ -678,7 +550,7 @@
         "evidence": "\"!=\": infix(10, lambda context, x, y: x.eval(context) != y.eval(context)),",
         "semantic_fingerprint": "c72915254d41a59d",
         "location_fingerprint": "2f51423417a162e4",
-        "detected_at": "2026-06-27T00:06:03.697194+01:00"
+        "detected_at": "2026-06-27T00:52:48.208914+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-106",
@@ -694,7 +566,7 @@
         "evidence": "\"\u003e\": infix(10, lambda context, x, y: x.eval(context) \u003e y.eval(context)),",
         "semantic_fingerprint": "61c0b90a2754f1a0",
         "location_fingerprint": "c1e1e9299d27557d",
-        "detected_at": "2026-06-27T00:06:03.69724+01:00"
+        "detected_at": "2026-06-27T00:52:48.209015+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-107",
@@ -710,7 +582,7 @@
         "evidence": "\"\u003e=\": infix(10, lambda context, x, y: x.eval(context) \u003e= y.eval(context)),",
         "semantic_fingerprint": "fe94e10dc81ed48b",
         "location_fingerprint": "2545388d7168b509",
-        "detected_at": "2026-06-27T00:06:03.697285+01:00"
+        "detected_at": "2026-06-27T00:52:48.209115+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-108",
@@ -726,7 +598,7 @@
         "evidence": "\"\u003c\": infix(10, lambda context, x, y: x.eval(context) \u003c y.eval(context)),",
         "semantic_fingerprint": "fb433ea8bbe66090",
         "location_fingerprint": "a6b04ff12bc52a34",
-        "detected_at": "2026-06-27T00:06:03.697331+01:00"
+        "detected_at": "2026-06-27T00:52:48.209216+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-109",
@@ -742,7 +614,7 @@
         "evidence": "\"\u003c=\": infix(10, lambda context, x, y: x.eval(context) \u003c= y.eval(context)),",
         "semantic_fingerprint": "82d791cce830843c",
         "location_fingerprint": "f1887d9a6df7851f",
-        "detected_at": "2026-06-27T00:06:03.697376+01:00"
+        "detected_at": "2026-06-27T00:52:48.209316+01:00"
       },
       {
         "id": "pattern-PY001-smartif.py-137",
@@ -758,7 +630,7 @@
         "evidence": "def eval(self, context):",
         "semantic_fingerprint": "cc23053507999a82",
         "location_fingerprint": "24f4dd71d43cf4d8",
-        "detected_at": "2026-06-27T00:06:03.69762+01:00"
+        "detected_at": "2026-06-27T00:52:48.20984+01:00"
       },
       {
         "id": "pattern-PY001-defaulttags.py-314",
@@ -774,7 +646,7 @@
         "evidence": "match = condition.eval(context)",
         "semantic_fingerprint": "902adbfd1be26923",
         "location_fingerprint": "ce6e8f5652b3233f",
-        "detected_at": "2026-06-27T00:06:03.683836+01:00"
+        "detected_at": "2026-06-27T00:52:48.190801+01:00"
       },
       {
         "id": "pattern-PY001-defaulttags.py-876",
@@ -790,7 +662,7 @@
         "evidence": "def eval(self, context):",
         "semantic_fingerprint": "af115b5896cb3aaa",
         "location_fingerprint": "03bae65e87d17fe5",
-        "detected_at": "2026-06-27T00:06:03.70588+01:00"
+        "detected_at": "2026-06-27T00:52:48.204397+01:00"
       },
       {
         "id": "pattern-PY009-crypto.py-90",
@@ -806,7 +678,7 @@
         "evidence": "return hashlib.md5(data)",
         "semantic_fingerprint": "d7954ab4286c6619",
         "location_fingerprint": "28c445ac068cd1d4",
-        "detected_at": "2026-06-27T00:06:03.741525+01:00"
+        "detected_at": "2026-06-27T00:52:48.244008+01:00"
       },
       {
         "id": "pattern-PY011-lorem_ipsum.py-235",
@@ -822,7 +694,7 @@
         "evidence": "\" \".join(random.sample(WORDS, random.randint(3, 12)))",
         "semantic_fingerprint": "519c5980c6d019af",
         "location_fingerprint": "ffd0a7558d018cc5",
-        "detected_at": "2026-06-27T00:06:03.784922+01:00"
+        "detected_at": "2026-06-27T00:52:48.290032+01:00"
       },
       {
         "id": "pattern-PY011-lorem_ipsum.py-236",
@@ -838,7 +710,7 @@
         "evidence": "for i in range(random.randint(1, 5))",
         "semantic_fingerprint": "f658695de9b2ca55",
         "location_fingerprint": "b30ca50bc8d7b9f4",
-        "detected_at": "2026-06-27T00:06:03.784961+01:00"
+        "detected_at": "2026-06-27T00:52:48.290072+01:00"
       },
       {
         "id": "pattern-PY011-lorem_ipsum.py-240",
@@ -854,7 +726,7 @@
         "evidence": "return \"%s%s%s\" % (s[0].upper(), s[1:], random.choice(\"?.\"))",
         "semantic_fingerprint": "8cc0e553c78123d6",
         "location_fingerprint": "19cd18c2114fd966",
-        "detected_at": "2026-06-27T00:06:03.785019+01:00"
+        "detected_at": "2026-06-27T00:52:48.29013+01:00"
       },
       {
         "id": "pattern-PY011-lorem_ipsum.py-249",
@@ -870,7 +742,7 @@
         "evidence": "return \" \".join(sentence() for i in range(random.randint(1, 4)))",
         "semantic_fingerprint": "5f1cd6943329a6af",
         "location_fingerprint": "2d9585ee1b1159d9",
-        "detected_at": "2026-06-27T00:06:03.78508+01:00"
+        "detected_at": "2026-06-27T00:52:48.29019+01:00"
       },
       {
         "id": "pattern-PY004-version.py-91",
@@ -886,7 +758,7 @@
         "evidence": "shell=True,",
         "semantic_fingerprint": "05c0ac982d3ae256",
         "location_fingerprint": "be40993674b38a5e",
-        "detected_at": "2026-06-27T00:06:03.810049+01:00"
+        "detected_at": "2026-06-27T00:52:48.319647+01:00"
       },
       {
         "id": "pattern-PY015-debug.py-26",
@@ -902,7 +774,7 @@
         "evidence": "debug=True,",
         "semantic_fingerprint": "44bfe7ba785561f6",
         "location_fingerprint": "5836ac4f536f4eb4",
-        "detected_at": "2026-06-27T00:06:03.817748+01:00"
+        "detected_at": "2026-06-27T00:52:48.323301+01:00"
       },
       {
         "id": "pattern-PY026-debug.py-26",
@@ -918,7 +790,7 @@
         "evidence": "debug=True,",
         "semantic_fingerprint": "faaa25d94d7d44fa",
         "location_fingerprint": "55c64209e0402afe",
-        "detected_at": "2026-06-27T00:06:03.817752+01:00"
+        "detected_at": "2026-06-27T00:52:48.323308+01:00"
       },
       {
         "id": "pattern-PY004-manage_translations.py-83",
@@ -934,7 +806,7 @@
         "evidence": "shell=True,",
         "semantic_fingerprint": "829d27cc20d2b72d",
         "location_fingerprint": "5f5ccccfa8c35573",
-        "detected_at": "2026-06-27T00:06:04.903256+01:00"
+        "detected_at": "2026-06-27T00:52:48.699407+01:00"
       },
       {
         "id": "pattern-PY001-manage_translations.py-219",
@@ -950,7 +822,135 @@
         "evidence": "eval(options.cmd[0])(options.resources, options.languages)",
         "semantic_fingerprint": "29552d901d9e8514",
         "location_fingerprint": "46a7e387f958f8ab",
-        "detected_at": "2026-06-27T00:06:04.916053+01:00"
+        "detected_at": "2026-06-27T00:52:48.703701+01:00"
+      },
+      {
+        "id": "secret-Password-in-URL-windows.txt-131",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Password in URL",
+        "description": "Potential Password in URL found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "docs/howto/windows.txt",
+        "line_start": 131,
+        "rule_id": "SECRET-Password-in-URL",
+        "evidence": "    ...\\\u003e set http_proxy=http://username:password@proxyserver:proxyport",
+        "semantic_fingerprint": "bb81a06c0398cc39",
+        "location_fingerprint": "d88da1550e429e5a",
+        "detected_at": "2026-06-27T00:52:48.379082+01:00"
+      },
+      {
+        "id": "secret-Password-in-URL-windows.txt-132",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Password in URL",
+        "description": "Potential Password in URL found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "docs/howto/windows.txt",
+        "line_start": 132,
+        "rule_id": "SECRET-Password-in-URL",
+        "evidence": "    ...\\\u003e set https_proxy=https://username:password@proxyserver:proxyport",
+        "semantic_fingerprint": "be8bc8c1b2e920eb",
+        "location_fingerprint": "8e8b74d3da014e50",
+        "detected_at": "2026-06-27T00:52:48.379102+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-1.0-porting-guide.txt-662",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "docs/releases/1.0-porting-guide.txt",
+        "line_start": 662,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "    c.login(username=\"myuser\", password=\"mypassword\")",
+        "semantic_fingerprint": "dbb1e0e5db2f3be2",
+        "location_fingerprint": "1dff9a2e2ef368a3",
+        "detected_at": "2026-06-27T00:52:48.538712+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-customizing.txt-153",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "docs/topics/auth/customizing.txt",
+        "line_start": 153,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "        ADMIN_PASSWORD = 'pbkdf2_sha256$30000$Vo0VlMnkR4Bk$qEvtdyZRWTcOsCnI/oQ7fVOu1XAURIZYoOZ3iq8Dr4M='",
+        "semantic_fingerprint": "753f96781b832f53",
+        "location_fingerprint": "c756e29aa400aa75",
+        "detected_at": "2026-06-27T00:52:48.618283+01:00"
+      },
+      {
+        "id": "secret-entropy-customizing.txt-797",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "High-entropy string near secret keyword",
+        "description": "High-entropy string (entropy: 5.78) detected near a secret-related keyword. This may be a hardcoded credential.",
+        "file_path": "docs/topics/auth/customizing.txt",
+        "line_start": 797,
+        "rule_id": "SECRET-HIGH-ENTROPY",
+        "evidence": "    .. method:: models.BaseUserManager.make_random_password(length=10, allowed_chars='a[REDACTED]9')",
+        "semantic_fingerprint": "172eaf0c7f17104d",
+        "location_fingerprint": "d2e72895d75b9715",
+        "detected_at": "2026-06-27T00:52:48.644233+01:00"
+      },
+      {
+        "id": "secret-Database-Connection-URL-cache.txt-208",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded secret detected: Database Connection URL",
+        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "docs/topics/cache.txt",
+        "line_start": 208,
+        "rule_id": "SECRET-Database-Connection-URL",
+        "evidence": "            \"LOCATION\": \"redis://username:password@127.0.0.1:6379\",",
+        "semantic_fingerprint": "ce1d4c3cc3ec05ec",
+        "location_fingerprint": "f12774db82633779",
+        "detected_at": "2026-06-27T00:52:48.621777+01:00"
+      },
+      {
+        "id": "secret-Password-in-URL-cache.txt-208",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Password in URL",
+        "description": "Potential Password in URL found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "docs/topics/cache.txt",
+        "line_start": 208,
+        "rule_id": "SECRET-Password-in-URL",
+        "evidence": "            \"LOCATION\": \"redis://username:password@127.0.0.1:6379\",",
+        "semantic_fingerprint": "c97dc360e9fbf668",
+        "location_fingerprint": "f61ec7220d11fc20",
+        "detected_at": "2026-06-27T00:52:48.621795+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-advanced.txt-55",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "docs/topics/testing/advanced.txt",
+        "line_start": 55,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "                username=\"jacob\", email=\"jacob@…\", password=\"top_secret\"",
+        "semantic_fingerprint": "51e14fb053eba369",
+        "location_fingerprint": "718ed44382bc365b",
+        "detected_at": "2026-06-27T00:52:48.692939+01:00"
       },
       {
         "id": "ts-TS-JS009-django/contrib/admin/static/admin/js/SelectBox.js-17",
@@ -968,7 +968,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "07dc20d56c929e86",
         "location_fingerprint": "ff324761f619b3ea",
-        "detected_at": "2026-06-27T00:06:02.282464+01:00"
+        "detected_at": "2026-06-27T00:52:46.706754+01:00"
       },
       {
         "id": "ts-TS-JS020-django/contrib/admin/static/admin/js/nav_sidebar.js-20",
@@ -986,7 +986,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "abb2b8d04c84d523",
         "location_fingerprint": "4e2ba7dabc20c6c1",
-        "detected_at": "2026-06-27T00:06:02.306973+01:00"
+        "detected_at": "2026-06-27T00:52:46.722049+01:00"
       },
       {
         "id": "ts-TS-JS020-django/contrib/admin/static/admin/js/theme.js-11",
@@ -1004,7 +1004,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "743f7a19f6cf1638",
         "location_fingerprint": "ce91630f7caadd45",
-        "detected_at": "2026-06-27T00:06:02.308965+01:00"
+        "detected_at": "2026-06-27T00:52:46.726096+01:00"
       },
       {
         "id": "ts-TS-PY008-django/contrib/auth/hashers.py-645",
@@ -1022,7 +1022,7 @@
         "recommendation": "Use hashlib.sha256() or better for security-sensitive operations.",
         "semantic_fingerprint": "d554199f71a21119",
         "location_fingerprint": "16b583b4bbbaa36e",
-        "detected_at": "2026-06-27T00:06:02.490137+01:00"
+        "detected_at": "2026-06-27T00:52:46.927787+01:00"
       },
       {
         "id": "ts-TS-PY008-django/contrib/auth/hashers.py-747",
@@ -1040,7 +1040,7 @@
         "recommendation": "Use hashlib.sha256() or better for security-sensitive operations.",
         "semantic_fingerprint": "a787cc50d94f6ffc",
         "location_fingerprint": "41af7999adce7b8f",
-        "detected_at": "2026-06-27T00:06:02.490554+01:00"
+        "detected_at": "2026-06-27T00:52:46.928321+01:00"
       },
       {
         "id": "ts-TS-PY018-django/contrib/auth/management/commands/createsuperuser.py-186",
@@ -1058,7 +1058,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "97ac5c4bafff6a89",
         "location_fingerprint": "2837266d60cecb47",
-        "detected_at": "2026-06-27T00:06:02.53204+01:00"
+        "detected_at": "2026-06-27T00:52:46.977073+01:00"
       },
       {
         "id": "ts-TS-PY018-django/contrib/auth/management/commands/createsuperuser.py-255",
@@ -1076,7 +1076,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "750997cefa265297",
         "location_fingerprint": "43126a07280b1bae",
-        "detected_at": "2026-06-27T00:06:02.532417+01:00"
+        "detected_at": "2026-06-27T00:52:46.977256+01:00"
       },
       {
         "id": "ts-TS-PY018-django/contrib/contenttypes/management/commands/remove_stale_contenttypes.py-88",
@@ -1094,7 +1094,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "6a870c4c4dfc9ff0",
         "location_fingerprint": "83db42bdc06252cb",
-        "detected_at": "2026-06-27T00:06:02.575872+01:00"
+        "detected_at": "2026-06-27T00:52:47.011509+01:00"
       },
       {
         "id": "ts-TS-PY005-django/core/cache/backends/locmem.py-42",
@@ -1112,7 +1112,7 @@
         "recommendation": "Use JSON or other safe serialization formats.",
         "semantic_fingerprint": "60238824d4941b99",
         "location_fingerprint": "9c3903a75ebf6b32",
-        "detected_at": "2026-06-27T00:06:02.962917+01:00"
+        "detected_at": "2026-06-27T00:52:47.436473+01:00"
       },
       {
         "id": "ts-TS-PY005-django/core/cache/backends/locmem.py-72",
@@ -1130,25 +1130,7 @@
         "recommendation": "Use JSON or other safe serialization formats.",
         "semantic_fingerprint": "017bde6783bbcb8e",
         "location_fingerprint": "acdc9244788baa66",
-        "detected_at": "2026-06-27T00:06:02.963075+01:00"
-      },
-      {
-        "id": "ts-TS-PY018-django/contrib/staticfiles/management/commands/collectstatic.py-206",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "input() in Python 2 — eval-like behavior (AST-confirmed)",
-        "description": "In Python 2, input() calls eval() on the user input, allowing arbitrary code execution.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/staticfiles/management/commands/collectstatic.py",
-        "line_start": 206,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY018",
-        "evidence": "if input(\"\".join(message)) != \"yes\":",
-        "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
-        "semantic_fingerprint": "6cac0613f786e471",
-        "location_fingerprint": "dd400caeadb3e376",
-        "detected_at": "2026-06-27T00:06:02.963+01:00"
+        "detected_at": "2026-06-27T00:52:47.436699+01:00"
       },
       {
         "id": "ts-TS-PY005-django/core/cache/backends/filebased.py-36",
@@ -1166,7 +1148,7 @@
         "recommendation": "Use JSON or other safe serialization formats.",
         "semantic_fingerprint": "71e9b7a0b6c0da8f",
         "location_fingerprint": "6a10121b44c3642f",
-        "detected_at": "2026-06-27T00:06:02.966794+01:00"
+        "detected_at": "2026-06-27T00:52:47.440381+01:00"
       },
       {
         "id": "ts-TS-PY005-django/core/cache/backends/filebased.py-69",
@@ -1184,25 +1166,25 @@
         "recommendation": "Use JSON or other safe serialization formats.",
         "semantic_fingerprint": "84e40b159ac2cf5a",
         "location_fingerprint": "0dd9e86dcd490c1f",
-        "detected_at": "2026-06-27T00:06:02.96715+01:00"
+        "detected_at": "2026-06-27T00:52:47.440621+01:00"
       },
       {
-        "id": "ts-TS-PY005-django/core/cache/backends/db.py-95",
+        "id": "ts-TS-PY018-django/contrib/staticfiles/management/commands/collectstatic.py-206",
         "type": "sast",
         "analyzer": "treesitter-ast",
         "severity": "high",
-        "confidence": "high",
-        "title": "Use of pickle.loads() (AST-confirmed)",
-        "description": "pickle.loads() can execute arbitrary code during deserialization.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/db.py",
-        "line_start": 95,
-        "cwe_id": "CWE-502",
-        "rule_id": "TS-PY005",
-        "evidence": "value = pickle.loads(base64.b64decode(value.encode()))",
-        "recommendation": "Use JSON or other safe serialization formats.",
-        "semantic_fingerprint": "211cca3cc178af50",
-        "location_fingerprint": "8f218fcb2585591c",
-        "detected_at": "2026-06-27T00:06:02.971382+01:00"
+        "confidence": "medium",
+        "title": "input() in Python 2 — eval-like behavior (AST-confirmed)",
+        "description": "In Python 2, input() calls eval() on the user input, allowing arbitrary code execution.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/staticfiles/management/commands/collectstatic.py",
+        "line_start": 206,
+        "cwe_id": "CWE-95",
+        "rule_id": "TS-PY018",
+        "evidence": "if input(\"\".join(message)) != \"yes\":",
+        "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
+        "semantic_fingerprint": "6cac0613f786e471",
+        "location_fingerprint": "dd400caeadb3e376",
+        "detected_at": "2026-06-27T00:52:47.444858+01:00"
       },
       {
         "id": "ts-TS-PY005-django/core/cache/backends/redis.py-27",
@@ -1220,7 +1202,7 @@
         "recommendation": "Use JSON or other safe serialization formats.",
         "semantic_fingerprint": "c1636ffa246df919",
         "location_fingerprint": "2fcbdeec051957da",
-        "detected_at": "2026-06-27T00:06:02.979933+01:00"
+        "detected_at": "2026-06-27T00:52:47.446322+01:00"
       },
       {
         "id": "ts-TS-PY017-django/core/cache/backends/redis.py-68",
@@ -1238,7 +1220,25 @@
         "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
         "semantic_fingerprint": "6ad2a67a502219ad",
         "location_fingerprint": "163b307a602877de",
-        "detected_at": "2026-06-27T00:06:02.980049+01:00"
+        "detected_at": "2026-06-27T00:52:47.446495+01:00"
+      },
+      {
+        "id": "ts-TS-PY005-django/core/cache/backends/db.py-95",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Use of pickle.loads() (AST-confirmed)",
+        "description": "pickle.loads() can execute arbitrary code during deserialization.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/db.py",
+        "line_start": 95,
+        "cwe_id": "CWE-502",
+        "rule_id": "TS-PY005",
+        "evidence": "value = pickle.loads(base64.b64decode(value.encode()))",
+        "recommendation": "Use JSON or other safe serialization formats.",
+        "semantic_fingerprint": "211cca3cc178af50",
+        "location_fingerprint": "8f218fcb2585591c",
+        "detected_at": "2026-06-27T00:52:47.448286+01:00"
       },
       {
         "id": "ts-TS-PY018-django/core/management/commands/flush.py-59",
@@ -1256,7 +1256,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "05a1963e43505349",
         "location_fingerprint": "bf51c1f1ba293122",
-        "detected_at": "2026-06-27T00:06:03.042818+01:00"
+        "detected_at": "2026-06-27T00:52:47.52673+01:00"
       },
       {
         "id": "ts-TS-PY002-django/core/management/commands/shell.py-78",
@@ -1274,7 +1274,7 @@
         "recommendation": "Avoid exec() entirely. Refactor to use proper function calls.",
         "semantic_fingerprint": "3d65893a4a8eb005",
         "location_fingerprint": "dba4defa70bfa6b5",
-        "detected_at": "2026-06-27T00:06:03.066791+01:00"
+        "detected_at": "2026-06-27T00:52:47.562159+01:00"
       },
       {
         "id": "ts-TS-PY019-django/core/management/commands/shell.py-78",
@@ -1292,7 +1292,7 @@
         "recommendation": "Avoid compile() with untrusted input.",
         "semantic_fingerprint": "fa335fbcf0db4d2b",
         "location_fingerprint": "8e29ce3f98924390",
-        "detected_at": "2026-06-27T00:06:03.066797+01:00"
+        "detected_at": "2026-06-27T00:52:47.562167+01:00"
       },
       {
         "id": "ts-TS-PY002-django/core/management/commands/shell.py-117",
@@ -1310,7 +1310,7 @@
         "recommendation": "Avoid exec() entirely. Refactor to use proper function calls.",
         "semantic_fingerprint": "cc7384ef5c05bb49",
         "location_fingerprint": "acbf41b3daf437e4",
-        "detected_at": "2026-06-27T00:06:03.066875+01:00"
+        "detected_at": "2026-06-27T00:52:47.562271+01:00"
       },
       {
         "id": "ts-TS-PY002-django/core/management/commands/shell.py-127",
@@ -1328,7 +1328,7 @@
         "recommendation": "Avoid exec() entirely. Refactor to use proper function calls.",
         "semantic_fingerprint": "54861ea2509e103b",
         "location_fingerprint": "5254ca9a657b1c7b",
-        "detected_at": "2026-06-27T00:06:03.066915+01:00"
+        "detected_at": "2026-06-27T00:52:47.562323+01:00"
       },
       {
         "id": "ts-TS-PY018-django/core/management/commands/squashmigrations.py-126",
@@ -1346,7 +1346,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "3b886cbada41c8f8",
         "location_fingerprint": "1cd62ed8113425fc",
-        "detected_at": "2026-06-27T00:06:03.086875+01:00"
+        "detected_at": "2026-06-27T00:52:47.589317+01:00"
       },
       {
         "id": "ts-TS-PY005-django/core/serializers/base.py-33",
@@ -1364,7 +1364,7 @@
         "recommendation": "Use JSON or other safe serialization formats.",
         "semantic_fingerprint": "447301102f29472a",
         "location_fingerprint": "dac852c81c7d1c0e",
-        "detected_at": "2026-06-27T00:06:03.103009+01:00"
+        "detected_at": "2026-06-27T00:52:47.605083+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/backends/base/creation.py-210",
@@ -1382,7 +1382,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "231b7ed7261b6e5f",
         "location_fingerprint": "6ab5e6a97b9ef2c2",
-        "detected_at": "2026-06-27T00:06:03.143127+01:00"
+        "detected_at": "2026-06-27T00:52:47.630317+01:00"
       },
       {
         "id": "ts-TS-PY020-django/db/backends/oracle/base.py-34",
@@ -1400,7 +1400,7 @@
         "recommendation": "Avoid loading untrusted shared libraries.",
         "semantic_fingerprint": "e2fec5411145513b",
         "location_fingerprint": "19d29e4514fb757e",
-        "detected_at": "2026-06-27T00:06:03.173892+01:00"
+        "detected_at": "2026-06-27T00:52:47.688988+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/backends/oracle/creation.py-43",
@@ -1418,7 +1418,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "ef10c2db6f693e3d",
         "location_fingerprint": "c189a5cf52dc651b",
-        "detected_at": "2026-06-27T00:06:03.186076+01:00"
+        "detected_at": "2026-06-27T00:52:47.690779+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/backends/oracle/creation.py-100",
@@ -1436,7 +1436,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "ef10c2db6f693e3d",
         "location_fingerprint": "ed579a99937af512",
-        "detected_at": "2026-06-27T00:06:03.186743+01:00"
+        "detected_at": "2026-06-27T00:52:47.691043+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/backends/oracle/creation.py-173",
@@ -1454,7 +1454,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "065271ced2e3ac78",
         "location_fingerprint": "846e2efa444d4672",
-        "detected_at": "2026-06-27T00:06:03.187229+01:00"
+        "detected_at": "2026-06-27T00:52:47.691414+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/backends/sqlite3/creation.py-39",
@@ -1472,7 +1472,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "c3b42339604c4d51",
         "location_fingerprint": "529b206a8787fe45",
-        "detected_at": "2026-06-27T00:06:03.211576+01:00"
+        "detected_at": "2026-06-27T00:52:47.724282+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/migrations/questioner.py-101",
@@ -1490,7 +1490,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "95c1c3071eb7d5a5",
         "location_fingerprint": "92023be4f8e77b0f",
-        "detected_at": "2026-06-27T00:06:03.288467+01:00"
+        "detected_at": "2026-06-27T00:52:47.800987+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/migrations/questioner.py-106",
@@ -1508,7 +1508,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "95c1c3071eb7d5a5",
         "location_fingerprint": "84c9463cfb262a9e",
-        "detected_at": "2026-06-27T00:06:03.298908+01:00"
+        "detected_at": "2026-06-27T00:52:47.801017+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/migrations/questioner.py-114",
@@ -1526,7 +1526,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "95c1c3071eb7d5a5",
         "location_fingerprint": "9e2b5ad035b33952",
-        "detected_at": "2026-06-27T00:06:03.299046+01:00"
+        "detected_at": "2026-06-27T00:52:47.801062+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/migrations/questioner.py-124",
@@ -1544,7 +1544,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "95c1c3071eb7d5a5",
         "location_fingerprint": "3ce69c4729de9664",
-        "detected_at": "2026-06-27T00:06:03.299126+01:00"
+        "detected_at": "2026-06-27T00:52:47.801091+01:00"
       },
       {
         "id": "ts-TS-PY018-django/db/migrations/questioner.py-151",
@@ -1562,7 +1562,7 @@
         "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
         "semantic_fingerprint": "7f27552007c074bd",
         "location_fingerprint": "315f653b96774584",
-        "detected_at": "2026-06-27T00:06:03.299282+01:00"
+        "detected_at": "2026-06-27T00:52:47.801152+01:00"
       },
       {
         "id": "ts-TS-PY001-django/db/migrations/questioner.py-162",
@@ -1580,7 +1580,7 @@
         "recommendation": "Avoid eval() entirely. Use ast.literal_eval() for literals only.",
         "semantic_fingerprint": "6cb99a9636336f6a",
         "location_fingerprint": "e5a45431b412360f",
-        "detected_at": "2026-06-27T00:06:03.299353+01:00"
+        "detected_at": "2026-06-27T00:52:47.801179+01:00"
       },
       {
         "id": "ts-TS-PY008-django/template/loaders/cached.py-96",
@@ -1598,7 +1598,7 @@
         "recommendation": "Use hashlib.sha256() or better for security-sensitive operations.",
         "semantic_fingerprint": "61ad126bdad8a5c4",
         "location_fingerprint": "4d954ab15015ecf9",
-        "detected_at": "2026-06-27T00:06:03.696118+01:00"
+        "detected_at": "2026-06-27T00:52:48.204247+01:00"
       },
       {
         "id": "ts-TS-PY007-django/utils/crypto.py-90",
@@ -1616,7 +1616,7 @@
         "recommendation": "Use hashlib.sha256() or better for security-sensitive operations.",
         "semantic_fingerprint": "4dfd04759afead4e",
         "location_fingerprint": "93b1c882d7aad3a7",
-        "detected_at": "2026-06-27T00:06:03.745649+01:00"
+        "detected_at": "2026-06-27T00:52:48.246847+01:00"
       },
       {
         "id": "ts-TS-PY017-django/utils/lorem_ipsum.py-235",
@@ -1634,7 +1634,7 @@
         "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
         "semantic_fingerprint": "f817d4b70ba81360",
         "location_fingerprint": "7ca7b0cca6c8c0a9",
-        "detected_at": "2026-06-27T00:06:03.794999+01:00"
+        "detected_at": "2026-06-27T00:52:48.295268+01:00"
       },
       {
         "id": "ts-TS-PY017-django/utils/lorem_ipsum.py-236",
@@ -1652,7 +1652,7 @@
         "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
         "semantic_fingerprint": "db936dfa40f8a552",
         "location_fingerprint": "93aaf114a1da70c7",
-        "detected_at": "2026-06-27T00:06:03.795029+01:00"
+        "detected_at": "2026-06-27T00:52:48.29528+01:00"
       },
       {
         "id": "ts-TS-PY017-django/utils/lorem_ipsum.py-249",
@@ -1670,7 +1670,7 @@
         "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
         "semantic_fingerprint": "f21828fcbca9693f",
         "location_fingerprint": "3bdbeb529690daa5",
-        "detected_at": "2026-06-27T00:06:03.795136+01:00"
+        "detected_at": "2026-06-27T00:52:48.295325+01:00"
       },
       {
         "id": "ts-TS-PY004-django/utils/version.py-88",
@@ -1688,7 +1688,7 @@
         "recommendation": "Use shell=False and pass arguments as a list.",
         "semantic_fingerprint": "44dfae323ce103da",
         "location_fingerprint": "8438b8eceae4ded2",
-        "detected_at": "2026-06-27T00:06:03.813919+01:00"
+        "detected_at": "2026-06-27T00:52:48.323783+01:00"
       },
       {
         "id": "ts-TS-PY001-scripts/manage_translations.py-219",
@@ -1706,7 +1706,7 @@
         "recommendation": "Avoid eval() entirely. Use ast.literal_eval() for literals only.",
         "semantic_fingerprint": "bdbf6ea27f5a659f",
         "location_fingerprint": "de6e5be179a1e77b",
-        "detected_at": "2026-06-27T00:06:04.924082+01:00"
+        "detected_at": "2026-06-27T00:52:48.710192+01:00"
       },
       {
         "id": "taint-pattern-TP-PY005-questioner.py-162",
@@ -1725,7 +1725,7 @@
         "recommendation": "Ensure user input flowing into eval is sanitized/validated.",
         "semantic_fingerprint": "4819510e66544dbf",
         "location_fingerprint": "e33b7dddbf83b543",
-        "detected_at": "2026-06-27T00:06:03.304883+01:00"
+        "detected_at": "2026-06-27T00:52:47.812724+01:00"
       },
       {
         "id": "taint-pattern-TP-PY006-i18n.py-45",
@@ -1744,7 +1744,7 @@
         "recommendation": "Ensure user input flowing into HttpResponseRedirect is sanitized/validated.",
         "semantic_fingerprint": "3529c61ea641228b",
         "location_fingerprint": "272081c07e999118",
-        "detected_at": "2026-06-27T00:06:03.852462+01:00"
+        "detected_at": "2026-06-27T00:52:48.35563+01:00"
       },
       {
         "id": "taint-pattern-TP-PY006-i18n.py-52",
@@ -1763,7 +1763,7 @@
         "recommendation": "Ensure user input flowing into HttpResponseRedirect is sanitized/validated.",
         "semantic_fingerprint": "94de9c83cb44e1bc",
         "location_fingerprint": "bd10b232f0bfdd51",
-        "detected_at": "2026-06-27T00:06:03.852472+01:00"
+        "detected_at": "2026-06-27T00:52:48.355647+01:00"
       }
     ],
     "dependencies": [
@@ -1852,33 +1852,35 @@
     "manifests": [
       "docs/requirements.txt",
       "package.json",
-      "pyproject.toml"
+      "pyproject.toml",
+      "setup.cfg",
+      "setup.py"
     ],
     "analyzers": [
       "osv",
-      "taint-ssa",
       "gosast-embedded",
-      "secrets-embedded",
+      "taint-ssa",
       "patterns-embedded",
+      "secrets-embedded",
       "treesitter-ast",
       "taint-patterns"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 639649500,
+        "duration": 1037070125,
         "findings": 0
       },
       {
         "engine": "sast",
-        "duration": 3493411875,
+        "duration": 3056921250,
         "findings": 104
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 4134416208,
+    "duration": 4095734708,
     "version": "0.1.0"
   },
   "risk": {
@@ -1897,36 +1899,57 @@
     },
     "top_findings": [
       {
-        "id": "pattern-PY001-smartif.py-98",
+        "id": "ts-TS-PY002-django/core/management/commands/shell.py-127",
         "type": "sast",
-        "analyzer": "patterns-embedded",
+        "analyzer": "treesitter-ast",
         "severity": "high",
-        "confidence": "medium",
-        "title": "Use of eval() with potential user input",
-        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
-        "file_path": "django/template/smartif.py",
-        "line_start": 98,
-        "rule_id": "PY001",
-        "evidence": "\"and\": infix(7, lambda context, x, y: x.eval(context) and y.eval(context)),",
-        "semantic_fingerprint": "1927dc982ecaad5e",
-        "location_fingerprint": "ec71d0ed22a0feaf",
-        "detected_at": "2026-06-27T00:06:03.696864+01:00"
+        "confidence": "high",
+        "title": "Use of exec() (AST-confirmed)",
+        "description": "exec() can execute arbitrary code. Confirmed via AST analysis.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/management/commands/shell.py",
+        "line_start": 127,
+        "cwe_id": "CWE-95",
+        "rule_id": "TS-PY002",
+        "evidence": "exec(sys.stdin.read(), globals())",
+        "recommendation": "Avoid exec() entirely. Refactor to use proper function calls.",
+        "semantic_fingerprint": "54861ea2509e103b",
+        "location_fingerprint": "5254ca9a657b1c7b",
+        "detected_at": "2026-06-27T00:52:47.562323+01:00"
       },
       {
-        "id": "pattern-PY001-smartif.py-99",
+        "id": "pattern-PY019-writer.py-267",
         "type": "sast",
         "analyzer": "patterns-embedded",
         "severity": "high",
         "confidence": "medium",
-        "title": "Use of eval() with potential user input",
-        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
-        "file_path": "django/template/smartif.py",
-        "line_start": 99,
-        "rule_id": "PY001",
-        "evidence": "\"not\": prefix(8, lambda context, x: not x.eval(context)),",
-        "semantic_fingerprint": "4f699c64065caf29",
-        "location_fingerprint": "65b8eecc31fbed38",
-        "detected_at": "2026-06-27T00:06:03.696913+01:00"
+        "title": "Path traversal via open() with user input",
+        "description": "open() with a path derived from user input or request data may be vulnerable to path traversal. Validate and sanitize paths.",
+        "file_path": "django/db/migrations/writer.py",
+        "line_start": 267,
+        "rule_id": "PY019",
+        "evidence": "with open(os.path.join(base_dir, \"__init__.py\"), \"w\"):",
+        "semantic_fingerprint": "633bc8f694fa1928",
+        "location_fingerprint": "e61c12dd11ae2975",
+        "detected_at": "2026-06-27T00:52:47.832483+01:00"
+      },
+      {
+        "id": "taint-pattern-TP-PY005-questioner.py-162",
+        "type": "sast",
+        "analyzer": "taint-patterns",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Code injection (tainted data in eval/exec)",
+        "description": "User input flows into eval() or exec(). Avoid dynamic code execution with untrusted input.",
+        "file_path": "django/db/migrations/questioner.py",
+        "line_start": 162,
+        "line_end": 162,
+        "cwe_id": "CWE-94",
+        "rule_id": "TP-PY005",
+        "evidence": "code",
+        "recommendation": "Ensure user input flowing into eval is sanitized/validated.",
+        "semantic_fingerprint": "4819510e66544dbf",
+        "location_fingerprint": "e33b7dddbf83b543",
+        "detected_at": "2026-06-27T00:52:47.812724+01:00"
       },
       {
         "id": "ts-TS-PY001-scripts/manage_translations.py-219",
@@ -1944,131 +1967,103 @@
         "recommendation": "Avoid eval() entirely. Use ast.literal_eval() for literals only.",
         "semantic_fingerprint": "bdbf6ea27f5a659f",
         "location_fingerprint": "de6e5be179a1e77b",
-        "detected_at": "2026-06-27T00:06:04.924082+01:00"
+        "detected_at": "2026-06-27T00:52:48.710192+01:00"
       },
       {
-        "id": "ts-TS-PY004-django/utils/version.py-88",
+        "id": "pattern-PY013-views.py-15",
         "type": "sast",
-        "analyzer": "treesitter-ast",
+        "analyzer": "patterns-embedded",
         "severity": "high",
         "confidence": "high",
-        "title": "subprocess with shell=True (AST-confirmed)",
-        "description": "subprocess with shell=True is vulnerable to command injection.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/utils/version.py",
-        "line_start": 88,
-        "cwe_id": "CWE-78",
-        "rule_id": "TS-PY004",
-        "evidence": "git_log = subprocess.run(",
-        "recommendation": "Use shell=False and pass arguments as a list.",
-        "semantic_fingerprint": "44dfae323ce103da",
-        "location_fingerprint": "8438b8eceae4ded2",
-        "detected_at": "2026-06-27T00:06:03.813919+01:00"
+        "title": "SSL verification disabled",
+        "description": "SSL certificate verification is disabled. This makes the connection vulnerable to MITM attacks.",
+        "file_path": "django/contrib/staticfiles/views.py",
+        "line_start": 15,
+        "rule_id": "PY013",
+        "evidence": "def serve(request, path, insecure=False, **kwargs):",
+        "semantic_fingerprint": "417c8baf4bcbe711",
+        "location_fingerprint": "a0025ff94e2efd7b",
+        "detected_at": "2026-06-27T00:52:47.418374+01:00"
       },
       {
-        "id": "ts-TS-PY001-django/db/migrations/questioner.py-162",
+        "id": "pattern-PY005-locmem.py-42",
         "type": "sast",
-        "analyzer": "treesitter-ast",
+        "analyzer": "patterns-embedded",
         "severity": "high",
         "confidence": "high",
-        "title": "Use of eval() (AST-confirmed)",
-        "description": "eval() can execute arbitrary code. Confirmed via AST — the call is in actual code, not a string literal.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py",
-        "line_start": 162,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY001",
-        "evidence": "return eval(code, {}, {\"datetime\": datetime, \"timezone\": timezone})",
-        "recommendation": "Avoid eval() entirely. Use ast.literal_eval() for literals only.",
-        "semantic_fingerprint": "6cb99a9636336f6a",
-        "location_fingerprint": "e5a45431b412360f",
-        "detected_at": "2026-06-27T00:06:03.299353+01:00"
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/locmem.py",
+        "line_start": 42,
+        "rule_id": "PY005",
+        "evidence": "return pickle.loads(pickled)",
+        "semantic_fingerprint": "7298199fdbd549a8",
+        "location_fingerprint": "e8fdee34c38ccda4",
+        "detected_at": "2026-06-27T00:52:47.42943+01:00"
       },
       {
-        "id": "secret-Database-Connection-URL-cache.txt-208",
+        "id": "pattern-PY005-locmem.py-72",
         "type": "sast",
-        "analyzer": "secrets-embedded",
+        "analyzer": "patterns-embedded",
         "severity": "high",
         "confidence": "high",
-        "title": "Hardcoded secret detected: Database Connection URL",
-        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "docs/topics/cache.txt",
-        "line_start": 208,
-        "rule_id": "SECRET-Database-Connection-URL",
-        "evidence": "            \"LOCATION\": \"redis://username:password@127.0.0.1:6379\",",
-        "semantic_fingerprint": "ce1d4c3cc3ec05ec",
-        "location_fingerprint": "f12774db82633779",
-        "detected_at": "2026-06-27T00:06:04.626541+01:00"
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/locmem.py",
+        "line_start": 72,
+        "rule_id": "PY005",
+        "evidence": "value = pickle.loads(pickled)",
+        "semantic_fingerprint": "6a6ba18a0540ca05",
+        "location_fingerprint": "6933cdfb914ebcff",
+        "detected_at": "2026-06-27T00:52:47.430999+01:00"
       },
       {
-        "id": "ts-TS-PY018-django/db/migrations/questioner.py-151",
+        "id": "pattern-PY005-filebased.py-36",
         "type": "sast",
-        "analyzer": "treesitter-ast",
+        "analyzer": "patterns-embedded",
         "severity": "high",
-        "confidence": "medium",
-        "title": "input() in Python 2 — eval-like behavior (AST-confirmed)",
-        "description": "In Python 2, input() calls eval() on the user input, allowing arbitrary code execution.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py",
-        "line_start": 151,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY018",
-        "evidence": "code = input()",
-        "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
-        "semantic_fingerprint": "7f27552007c074bd",
-        "location_fingerprint": "315f653b96774584",
-        "detected_at": "2026-06-27T00:06:03.299282+01:00"
+        "confidence": "high",
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/filebased.py",
+        "line_start": 36,
+        "rule_id": "PY005",
+        "evidence": "return pickle.loads(zlib.decompress(f.read()))",
+        "semantic_fingerprint": "9f188eb61f5a91f9",
+        "location_fingerprint": "b78ee43843e8e256",
+        "detected_at": "2026-06-27T00:52:47.428875+01:00"
       },
       {
-        "id": "ts-TS-PY018-django/db/migrations/questioner.py-124",
+        "id": "pattern-PY005-filebased.py-69",
         "type": "sast",
-        "analyzer": "treesitter-ast",
+        "analyzer": "patterns-embedded",
         "severity": "high",
-        "confidence": "medium",
-        "title": "input() in Python 2 — eval-like behavior (AST-confirmed)",
-        "description": "In Python 2, input() calls eval() on the user input, allowing arbitrary code execution.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py",
-        "line_start": 124,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY018",
-        "evidence": "result = input()",
-        "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
-        "semantic_fingerprint": "95c1c3071eb7d5a5",
-        "location_fingerprint": "3ce69c4729de9664",
-        "detected_at": "2026-06-27T00:06:03.299126+01:00"
+        "confidence": "high",
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/filebased.py",
+        "line_start": 69,
+        "rule_id": "PY005",
+        "evidence": "previous_value = pickle.loads(zlib.decompress(f.read()))",
+        "semantic_fingerprint": "48608804933e4e1b",
+        "location_fingerprint": "8570239cda6d3dad",
+        "detected_at": "2026-06-27T00:52:47.429914+01:00"
       },
       {
-        "id": "ts-TS-PY018-django/db/migrations/questioner.py-114",
+        "id": "pattern-PY005-filebased.py-153",
         "type": "sast",
-        "analyzer": "treesitter-ast",
+        "analyzer": "patterns-embedded",
         "severity": "high",
-        "confidence": "medium",
-        "title": "input() in Python 2 — eval-like behavior (AST-confirmed)",
-        "description": "In Python 2, input() calls eval() on the user input, allowing arbitrary code execution.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py",
-        "line_start": 114,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY018",
-        "evidence": "result = input()",
-        "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
-        "semantic_fingerprint": "95c1c3071eb7d5a5",
-        "location_fingerprint": "9e2b5ad035b33952",
-        "detected_at": "2026-06-27T00:06:03.299046+01:00"
-      },
-      {
-        "id": "ts-TS-PY018-django/db/migrations/questioner.py-106",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "input() in Python 2 — eval-like behavior (AST-confirmed)",
-        "description": "In Python 2, input() calls eval() on the user input, allowing arbitrary code execution.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py",
-        "line_start": 106,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-PY018",
-        "evidence": "result = input()",
-        "recommendation": "Use raw_input() in Python 2 or input() in Python 3.",
-        "semantic_fingerprint": "95c1c3071eb7d5a5",
-        "location_fingerprint": "84c9463cfb262a9e",
-        "detected_at": "2026-06-27T00:06:03.298908+01:00"
+        "confidence": "high",
+        "title": "Use of pickle.loads()",
+        "description": "pickle.loads() can execute arbitrary code during deserialization. Avoid unpickling untrusted data.",
+        "file_path": "django/core/cache/backends/filebased.py",
+        "line_start": 153,
+        "rule_id": "PY005",
+        "evidence": "exp = pickle.load(f)",
+        "semantic_fingerprint": "f229a0a6ada854cc",
+        "location_fingerprint": "3e31ac1395f9d873",
+        "detected_at": "2026-06-27T00:52:47.432149+01:00"
       }
     ]
   }

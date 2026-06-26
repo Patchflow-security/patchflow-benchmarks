@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626231029-0Z[",
+    "scan_id": "20260626235649-8]B",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old",
     "branch": "HEAD",
     "commit_sha": "06ea1031745cb8b3dab3f6a236daf2b0aa468b7e",
     "base_branch": "",
-    "started_at": "2026-06-27T00:10:29.243951+01:00",
-    "completed_at": "2026-06-27T00:10:29.49024+01:00",
+    "started_at": "2026-06-27T00:56:48.772766+01:00",
+    "completed_at": "2026-06-27T00:56:49.062301+01:00",
     "findings": [
       {
         "id": "sast-gosec-G304-app.go-86",
@@ -22,7 +22,7 @@
         "evidence": "85: \t} else {\n86: \t\tif f, err := os.Open(p); err == nil {\n87: \t\t\trdr = f\n",
         "semantic_fingerprint": "6bb151706413a8a2",
         "location_fingerprint": "e6c646d295d95284",
-        "detected_at": "2026-06-27T00:10:29.488868+01:00"
+        "detected_at": "2026-06-27T00:56:49.0607+01:00"
       },
       {
         "id": "sast-gosec-G104-extractor.go-41",
@@ -38,7 +38,7 @@
         "evidence": "40: \t// Make sure form is parsed\n41: \treq.ParseMultipartForm(10e6)\n42: \n",
         "semantic_fingerprint": "68f3a3db2b3d4185",
         "location_fingerprint": "01fa37ea900892b7",
-        "detected_at": "2026-06-27T00:10:29.48887+01:00"
+        "detected_at": "2026-06-27T00:56:49.060701+01:00"
       }
     ],
     "dependencies": null,
@@ -50,30 +50,28 @@
     "manifests": [],
     "analyzers": [
       "osv",
+      "patterns-embedded",
+      "secrets-embedded",
       "gosast-embedded",
       "taint-ssa",
-      "secrets-embedded",
-      "treesitter-ast",
-      "taint-patterns",
-      "patterns-embedded",
       "gosec"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 139125,
+        "duration": 170208,
         "findings": 0
       },
       {
         "engine": "sast",
-        "duration": 245023416,
+        "duration": 287973000,
         "findings": 2
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 246290125,
+    "duration": 289540291,
     "version": "0.1.0"
   },
   "risk": {
@@ -104,7 +102,7 @@
         "evidence": "85: \t} else {\n86: \t\tif f, err := os.Open(p); err == nil {\n87: \t\t\trdr = f\n",
         "semantic_fingerprint": "6bb151706413a8a2",
         "location_fingerprint": "e6c646d295d95284",
-        "detected_at": "2026-06-27T00:10:29.488868+01:00"
+        "detected_at": "2026-06-27T00:56:49.0607+01:00"
       },
       {
         "id": "sast-gosec-G104-extractor.go-41",
@@ -120,7 +118,7 @@
         "evidence": "40: \t// Make sure form is parsed\n41: \treq.ParseMultipartForm(10e6)\n42: \n",
         "semantic_fingerprint": "68f3a3db2b3d4185",
         "location_fingerprint": "01fa37ea900892b7",
-        "detected_at": "2026-06-27T00:10:29.48887+01:00"
+        "detected_at": "2026-06-27T00:56:49.060701+01:00"
       }
     ]
   }
