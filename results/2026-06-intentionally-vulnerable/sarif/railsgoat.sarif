@@ -2845,566 +2845,6 @@
           }
         },
         {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "db/seeds.rb"
-                },
-                "region": {
-                  "startLine": 10
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "afde11f1bd69e982",
-            "location_fingerprint": "81ef12f628381da2",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "db/seeds.rb"
-                },
-                "region": {
-                  "startLine": 19
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "5c5e72127fe72860",
-            "location_fingerprint": "45543288911deaf1",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "db/seeds.rb"
-                },
-                "region": {
-                  "startLine": 28
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d336f8e304cf3c34",
-            "location_fingerprint": "4a306d7056ef8e3f",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "db/seeds.rb"
-                },
-                "region": {
-                  "startLine": 37
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f732f78b6fab4aba",
-            "location_fingerprint": "596fc966c8369c97",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "db/seeds.rb"
-                },
-                "region": {
-                  "startLine": 46
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "cf2de6bd1b166648",
-            "location_fingerprint": "7912e0bd802f2259",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "db/seeds.rb"
-                },
-                "region": {
-                  "startLine": 55
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "9ade911ddfe67d2c",
-            "location_fingerprint": "ea87cb08c3966ea3",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "db/seeds.rb"
-                },
-                "region": {
-                  "startLine": 64
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "939ff8548e4cdec4",
-            "location_fingerprint": "24ce6296d843fd79",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
-          "ruleId": "TS-RB002",
-          "level": "error",
-          "message": {
-            "text": "Use of system() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/Guardfile"
-                },
-                "region": {
-                  "startLine": 13
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f60b4ee505c61470",
-            "location_fingerprint": "16a79511dd9ca102",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/alertify.min.js"
-                },
-                "region": {
-                  "startLine": 12
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "89d26e4cfb1523c0",
-            "location_fingerprint": "9aa6fc1d4ce7cced",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/images/fonts/lte-ie7.js"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "8933b38f8bbfbe3f",
-            "location_fingerprint": "91436076087b9821",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
-                },
-                "region": {
-                  "startLine": 5
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "77d6cdfe2bfa7d6d",
-            "location_fingerprint": "26202769e86fdce8",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "e872acc6dce344eb",
-            "location_fingerprint": "1f6678336c4e8ce7",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-RB009",
-          "level": "error",
-          "message": {
-            "text": "Use of Marshal.load (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/controllers/password_resets_controller.rb"
-                },
-                "region": {
-                  "startLine": 6
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "5442abf57b717d3f",
-            "location_fingerprint": "f37c6d7f2e4e3bf2",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-502"
-          }
-        },
-        {
-          "ruleId": "TS-RB002",
-          "level": "error",
-          "message": {
-            "text": "Use of system() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/models/benefits.rb"
-                },
-                "region": {
-                  "startLine": 15
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "72f615f0ffc7d2a7",
-            "location_fingerprint": "cfae9e180e6c7f63",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-78"
-          }
-        },
-        {
-          "ruleId": "TS-RB008",
-          "level": "warning",
-          "message": {
-            "text": "Use of send() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/config/initializers/strong_parameters.rb"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "f63951cc39f5e6d0",
-            "location_fingerprint": "28b4b3c254bdf269",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-913"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
-                },
-                "region": {
-                  "startLine": 556
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "871b141aea98aa4c",
-            "location_fingerprint": "92b995ac4b22fc93",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
-                },
-                "region": {
-                  "startLine": 594
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "8a16712ba7768a1c",
-            "location_fingerprint": "75c6e7d4188da79e",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS001",
-          "level": "error",
-          "message": {
-            "text": "Use of eval() (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
-                },
-                "region": {
-                  "startLine": 737
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a4a710606d6ffae9",
-            "location_fingerprint": "652706035a491387",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
-          "ruleId": "TS-JS010",
-          "level": "error",
-          "message": {
-            "text": "outerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "79101d9f2c59649b",
-            "location_fingerprint": "f4d60811e7ff478b",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS009",
-          "level": "error",
-          "message": {
-            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
-                },
-                "region": {
-                  "startLine": 2
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "5181862101cb9a46",
-            "location_fingerprint": "eb67ce3ce6bb1187",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "TS-JS002",
-          "level": "error",
-          "message": {
-            "text": "Use of Function constructor (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/bootstrap-editable.min.js"
-                },
-                "region": {
-                  "startLine": 5
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "b6609d13a9efd3ef",
-            "location_fingerprint": "4cdcbfeb76f2862b",
-            "analyzer": "treesitter-ast",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-95"
-          }
-        },
-        {
           "ruleId": "DOCKER005",
           "level": "note",
           "message": {
@@ -3691,32 +3131,6 @@
           }
         },
         {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.validate.min.js"
-                },
-                "region": {
-                  "startLine": 4
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6b7630f46a51b7c8",
-            "location_fingerprint": "cc2e35cfe61dd8c3",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "JS002",
           "level": "error",
           "message": {
@@ -3737,6 +3151,32 @@
           "properties": {
             "semantic_fingerprint": "1d1d26b17ea39bef",
             "location_fingerprint": "169003ac1c2f3fda",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.validate.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b7630f46a51b7c8",
+            "location_fingerprint": "cc2e35cfe61dd8c3",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium"
@@ -3796,6 +3236,33 @@
           }
         },
         {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a4b5eded3e6ae89",
+            "location_fingerprint": "fe7a5e87d445339e",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
           "ruleId": "JS008",
           "level": "warning",
           "message": {
@@ -3819,6 +3286,33 @@
             "analyzer": "patterns-embedded",
             "severity": "medium",
             "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 51
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d36c5b97686e4fae",
+            "location_fingerprint": "0371d289f9fddc03",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
           }
         },
         {
@@ -3846,6 +3340,32 @@
             "severity": "high",
             "confidence": "medium",
             "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/moment.min.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "748d8c120b1eba5f",
+            "location_fingerprint": "c5597e114ecbd4c0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
           }
         },
         {
@@ -3901,29 +3421,30 @@
           }
         },
         {
-          "ruleId": "JS020",
-          "level": "error",
+          "ruleId": "JS028",
+          "level": "warning",
           "message": {
-            "text": "Dynamic require with user input"
+            "text": "Insecure random number generation via Math.random"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "app/assets/javascripts/moment.min.js"
+                  "uri": "app/assets/javascripts/jquery.min.js"
                 },
                 "region": {
-                  "startLine": 1
+                  "startLine": 2
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "748d8c120b1eba5f",
-            "location_fingerprint": "c5597e114ecbd4c0",
+            "semantic_fingerprint": "4155d4c58eea49fb",
+            "location_fingerprint": "1b10f708eb8a895f",
             "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
           }
         },
         {
@@ -4322,14 +3843,574 @@
             "severity": "low",
             "confidence": "medium"
           }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "afde11f1bd69e982",
+            "location_fingerprint": "81ef12f628381da2",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5c5e72127fe72860",
+            "location_fingerprint": "45543288911deaf1",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d336f8e304cf3c34",
+            "location_fingerprint": "4a306d7056ef8e3f",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f732f78b6fab4aba",
+            "location_fingerprint": "596fc966c8369c97",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 46
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cf2de6bd1b166648",
+            "location_fingerprint": "7912e0bd802f2259",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ade911ddfe67d2c",
+            "location_fingerprint": "ea87cb08c3966ea3",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 64
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "939ff8548e4cdec4",
+            "location_fingerprint": "24ce6296d843fd79",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-RB002",
+          "level": "error",
+          "message": {
+            "text": "Use of system() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/Guardfile"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f60b4ee505c61470",
+            "location_fingerprint": "16a79511dd9ca102",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/images/fonts/lte-ie7.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8933b38f8bbfbe3f",
+            "location_fingerprint": "91436076087b9821",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/alertify.min.js"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "89d26e4cfb1523c0",
+            "location_fingerprint": "9aa6fc1d4ce7cced",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "77d6cdfe2bfa7d6d",
+            "location_fingerprint": "26202769e86fdce8",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e872acc6dce344eb",
+            "location_fingerprint": "1f6678336c4e8ce7",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-RB009",
+          "level": "error",
+          "message": {
+            "text": "Use of Marshal.load (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/controllers/password_resets_controller.rb"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5442abf57b717d3f",
+            "location_fingerprint": "f37c6d7f2e4e3bf2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-RB002",
+          "level": "error",
+          "message": {
+            "text": "Use of system() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/models/benefits.rb"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72f615f0ffc7d2a7",
+            "location_fingerprint": "cfae9e180e6c7f63",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-RB008",
+          "level": "warning",
+          "message": {
+            "text": "Use of send() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/config/initializers/strong_parameters.rb"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f63951cc39f5e6d0",
+            "location_fingerprint": "28b4b3c254bdf269",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-913"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 556
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "871b141aea98aa4c",
+            "location_fingerprint": "92b995ac4b22fc93",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 594
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8a16712ba7768a1c",
+            "location_fingerprint": "75c6e7d4188da79e",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 737
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a4a710606d6ffae9",
+            "location_fingerprint": "652706035a491387",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS010",
+          "level": "error",
+          "message": {
+            "text": "outerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "79101d9f2c59649b",
+            "location_fingerprint": "f4d60811e7ff478b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5181862101cb9a46",
+            "location_fingerprint": "eb67ce3ce6bb1187",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/bootstrap-editable.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b6609d13a9efd3ef",
+            "location_fingerprint": "4cdcbfeb76f2862b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T22:07:02Z",
-          "endTimeUtc": "2026-06-26T22:07:17Z",
+          "startTimeUtc": "2026-06-26T22:30:03Z",
+          "endTimeUtc": "2026-06-26T22:30:19Z",
           "properties": {
-            "scan_id": "20260626220717-XT^",
+            "scan_id": "20260626223019-`5R",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626220605-0Tm",
+    "scan_id": "20260626222914-85l",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop",
     "branch": "HEAD",
     "commit_sha": "6c95744753a77f7302f8db1e2c811e3c39d40ff7",
     "base_branch": "",
-    "started_at": "2026-06-26T23:05:58.542669+01:00",
-    "completed_at": "2026-06-26T23:06:05.3966+01:00",
+    "started_at": "2026-06-26T23:29:07.652227+01:00",
+    "completed_at": "2026-06-26T23:29:14.872989+01:00",
     "findings": [
       {
         "id": "sca-npm-@angular/common-GHSA-39pv-4j6c-2g6v",
@@ -37,7 +37,7 @@
         ],
         "semantic_fingerprint": "0c1b0073d2ecc64b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127947+01:00"
+        "detected_at": "2026-06-26T23:29:10.151718+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-48r7-hpm6-gfxm",
@@ -68,7 +68,7 @@
         ],
         "semantic_fingerprint": "0c1b0073d2ecc64b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.12795+01:00"
+        "detected_at": "2026-06-26T23:29:10.15172+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-58c5-g7wp-6w37",
@@ -99,7 +99,7 @@
         ],
         "semantic_fingerprint": "0c1b0073d2ecc64b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.12795+01:00"
+        "detected_at": "2026-06-26T23:29:10.151721+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-p3vc-36g9-x9gr",
@@ -130,7 +130,7 @@
         ],
         "semantic_fingerprint": "0c1b0073d2ecc64b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127954+01:00"
+        "detected_at": "2026-06-26T23:29:10.151732+01:00"
       },
       {
         "id": "sca-npm-@angular/common-GHSA-q6f4-qqrg-jv6x",
@@ -161,7 +161,7 @@
         ],
         "semantic_fingerprint": "0c1b0073d2ecc64b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127955+01:00"
+        "detected_at": "2026-06-26T23:29:10.151732+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-58w9-8g37-x9v5",
@@ -181,7 +181,7 @@
         ],
         "semantic_fingerprint": "3fa0e7a8237faa84",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.12796+01:00"
+        "detected_at": "2026-06-26T23:29:10.151742+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-f3m7-gqxr-g87x",
@@ -201,7 +201,7 @@
         ],
         "semantic_fingerprint": "3fa0e7a8237faa84",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.12796+01:00"
+        "detected_at": "2026-06-26T23:29:10.151743+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-jrmj-c5cx-3cw6",
@@ -221,7 +221,7 @@
         ],
         "semantic_fingerprint": "3fa0e7a8237faa84",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127961+01:00"
+        "detected_at": "2026-06-26T23:29:10.151743+01:00"
       },
       {
         "id": "sca-npm-@angular/compiler-GHSA-v4hv-rgfq-gp49",
@@ -241,7 +241,7 @@
         ],
         "semantic_fingerprint": "3fa0e7a8237faa84",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127961+01:00"
+        "detected_at": "2026-06-26T23:29:10.151744+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-692r-grfm-v8x7",
@@ -272,7 +272,7 @@
         ],
         "semantic_fingerprint": "20da32b864a9789b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127966+01:00"
+        "detected_at": "2026-06-26T23:29:10.151751+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-f3m7-gqxr-g87x",
@@ -303,7 +303,7 @@
         ],
         "semantic_fingerprint": "20da32b864a9789b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127966+01:00"
+        "detected_at": "2026-06-26T23:29:10.151751+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-jrmj-c5cx-3cw6",
@@ -334,7 +334,7 @@
         ],
         "semantic_fingerprint": "20da32b864a9789b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127967+01:00"
+        "detected_at": "2026-06-26T23:29:10.151752+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-prjf-86w9-mfqv",
@@ -365,7 +365,7 @@
         ],
         "semantic_fingerprint": "20da32b864a9789b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127968+01:00"
+        "detected_at": "2026-06-26T23:29:10.151752+01:00"
       },
       {
         "id": "sca-npm-@angular/core-GHSA-rgjc-h3x7-9mwg",
@@ -396,7 +396,7 @@
         ],
         "semantic_fingerprint": "20da32b864a9789b",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127968+01:00"
+        "detected_at": "2026-06-26T23:29:10.151753+01:00"
       },
       {
         "id": "sca-npm-@nguniversal/express-engine-GHSA-x288-3778-4hhx",
@@ -416,7 +416,7 @@
         ],
         "semantic_fingerprint": "64c22db812d527bf",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.127969+01:00"
+        "detected_at": "2026-06-26T23:29:10.151754+01:00"
       },
       {
         "id": "sca-npm-karma-GHSA-7x7c-qm48-pq9c",
@@ -436,7 +436,7 @@
         ],
         "semantic_fingerprint": "b72843f0054224ae",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.12797+01:00"
+        "detected_at": "2026-06-26T23:29:10.151755+01:00"
       },
       {
         "id": "sca-npm-karma-GHSA-rc3x-jf5g-xvc5",
@@ -456,7 +456,7 @@
         ],
         "semantic_fingerprint": "b72843f0054224ae",
         "location_fingerprint": "8fef6cee76c8a42f",
-        "detected_at": "2026-06-26T23:06:00.12797+01:00"
+        "detected_at": "2026-06-26T23:29:10.151756+01:00"
       },
       {
         "id": "sca-npm-body-parser-GHSA-qwcr-r2fm-qrc7",
@@ -477,7 +477,7 @@
         ],
         "semantic_fingerprint": "113df034ad0b5247",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127975+01:00"
+        "detected_at": "2026-06-26T23:29:10.15176+01:00"
       },
       {
         "id": "sca-npm-cross-spawn-GHSA-3xgq-45jj-v275",
@@ -497,7 +497,7 @@
         ],
         "semantic_fingerprint": "6a6740861f696037",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127976+01:00"
+        "detected_at": "2026-06-26T23:29:10.15176+01:00"
       },
       {
         "id": "sca-npm-dottie-GHSA-4gxf-g5gf-22h4",
@@ -517,7 +517,7 @@
         ],
         "semantic_fingerprint": "181e17a12b817c41",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127976+01:00"
+        "detected_at": "2026-06-26T23:29:10.151761+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-qw6h-vgh9-j6wx",
@@ -548,7 +548,7 @@
         ],
         "semantic_fingerprint": "907b0d4fafb101ef",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127977+01:00"
+        "detected_at": "2026-06-26T23:29:10.151762+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-rv95-896h-c2vc",
@@ -579,7 +579,7 @@
         ],
         "semantic_fingerprint": "907b0d4fafb101ef",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127979+01:00"
+        "detected_at": "2026-06-26T23:29:10.151766+01:00"
       },
       {
         "id": "sca-npm-express-jwt-GHSA-6g6m-m6h5-w9gf",
@@ -600,7 +600,7 @@
         ],
         "semantic_fingerprint": "0ecddd1c8736f656",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127979+01:00"
+        "detected_at": "2026-06-26T23:29:10.151766+01:00"
       },
       {
         "id": "sca-npm-file-type-GHSA-5v7r-6r5c-r473",
@@ -621,7 +621,7 @@
         ],
         "semantic_fingerprint": "d1ca6cb676d654a6",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.12798+01:00"
+        "detected_at": "2026-06-26T23:29:10.151767+01:00"
       },
       {
         "id": "sca-npm-file-type-GHSA-mhxj-85r3-2x55",
@@ -642,7 +642,7 @@
         ],
         "semantic_fingerprint": "d1ca6cb676d654a6",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127981+01:00"
+        "detected_at": "2026-06-26T23:29:10.151768+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-j383-35pm-c5h4",
@@ -662,7 +662,7 @@
         ],
         "semantic_fingerprint": "776441cc88b8a065",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127981+01:00"
+        "detected_at": "2026-06-26T23:29:10.15177+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-m5pj-vjjf-4m3h",
@@ -682,7 +682,7 @@
         ],
         "semantic_fingerprint": "776441cc88b8a065",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127982+01:00"
+        "detected_at": "2026-06-26T23:29:10.151771+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-rm36-94g8-835r",
@@ -702,7 +702,7 @@
         ],
         "semantic_fingerprint": "776441cc88b8a065",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127983+01:00"
+        "detected_at": "2026-06-26T23:29:10.151772+01:00"
       },
       {
         "id": "sca-npm-hbs-GHSA-7f5c-rpf4-86p8",
@@ -722,7 +722,7 @@
         ],
         "semantic_fingerprint": "82aa050d3cb10371",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127983+01:00"
+        "detected_at": "2026-06-26T23:29:10.151772+01:00"
       },
       {
         "id": "sca-npm-js-yaml-GHSA-h67p-54hq-rp68",
@@ -748,7 +748,7 @@
         ],
         "semantic_fingerprint": "1d1535f97f5ad623",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127984+01:00"
+        "detected_at": "2026-06-26T23:29:10.151773+01:00"
       },
       {
         "id": "sca-npm-js-yaml-GHSA-mh29-5h37-fv8m",
@@ -774,7 +774,7 @@
         ],
         "semantic_fingerprint": "1d1535f97f5ad623",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127984+01:00"
+        "detected_at": "2026-06-26T23:29:10.151773+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-8cf7-32gw-wr33",
@@ -798,7 +798,7 @@
         ],
         "semantic_fingerprint": "466c4227f38d59f2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127985+01:00"
+        "detected_at": "2026-06-26T23:29:10.151774+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-c7hr-j4mj-j2w6",
@@ -822,7 +822,7 @@
         ],
         "semantic_fingerprint": "466c4227f38d59f2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127986+01:00"
+        "detected_at": "2026-06-26T23:29:10.151776+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-hjrf-2m68-5959",
@@ -846,7 +846,7 @@
         ],
         "semantic_fingerprint": "466c4227f38d59f2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127986+01:00"
+        "detected_at": "2026-06-26T23:29:10.151776+01:00"
       },
       {
         "id": "sca-npm-jsonwebtoken-GHSA-qwph-4952-7xr6",
@@ -870,7 +870,7 @@
         ],
         "semantic_fingerprint": "466c4227f38d59f2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.12799+01:00"
+        "detected_at": "2026-06-26T23:29:10.151782+01:00"
       },
       {
         "id": "sca-npm-libxmljs2-GHSA-78h3-pg4x-j8cv",
@@ -891,7 +891,7 @@
         ],
         "semantic_fingerprint": "1f9ba9a21c0871d1",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127991+01:00"
+        "detected_at": "2026-06-26T23:29:10.151782+01:00"
       },
       {
         "id": "sca-npm-libxmljs2-GHSA-mjr4-7xg5-pfvh",
@@ -912,7 +912,7 @@
         ],
         "semantic_fingerprint": "1f9ba9a21c0871d1",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127991+01:00"
+        "detected_at": "2026-06-26T23:29:10.151783+01:00"
       },
       {
         "id": "sca-npm-marsdb-GHSA-5mrr-rgp6-x4gr",
@@ -933,7 +933,7 @@
         ],
         "semantic_fingerprint": "c36fa4c91596d7c2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127991+01:00"
+        "detected_at": "2026-06-26T23:29:10.151783+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-44fp-w29j-9vj5",
@@ -954,7 +954,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127992+01:00"
+        "detected_at": "2026-06-26T23:29:10.151784+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-4pg4-qvpc-4q3h",
@@ -975,7 +975,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127992+01:00"
+        "detected_at": "2026-06-26T23:29:10.151785+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-5528-5vmv-3xc2",
@@ -996,7 +996,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127993+01:00"
+        "detected_at": "2026-06-26T23:29:10.151785+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-72gw-mp4g-v24j",
@@ -1017,7 +1017,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127993+01:00"
+        "detected_at": "2026-06-26T23:29:10.151786+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-fjgf-rc76-4x9p",
@@ -1038,7 +1038,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127993+01:00"
+        "detected_at": "2026-06-26T23:29:10.151787+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-g5hg-p3ph-g8qg",
@@ -1059,7 +1059,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127994+01:00"
+        "detected_at": "2026-06-26T23:29:10.151787+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-v52c-386h-88mc",
@@ -1080,7 +1080,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127994+01:00"
+        "detected_at": "2026-06-26T23:29:10.151788+01:00"
       },
       {
         "id": "sca-npm-multer-GHSA-xf7r-hgr6-v32p",
@@ -1101,7 +1101,7 @@
         ],
         "semantic_fingerprint": "9097897d6195929c",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127995+01:00"
+        "detected_at": "2026-06-26T23:29:10.151788+01:00"
       },
       {
         "id": "sca-npm-node-fetch-GHSA-r683-j2x4-v87g",
@@ -1122,7 +1122,7 @@
         ],
         "semantic_fingerprint": "b1f793baf6598101",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127995+01:00"
+        "detected_at": "2026-06-26T23:29:10.151789+01:00"
       },
       {
         "id": "sca-npm-notevil-GHSA-8g4m-cjm2-96wq",
@@ -1143,7 +1143,7 @@
         ],
         "semantic_fingerprint": "f208adfd97aa1050",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127995+01:00"
+        "detected_at": "2026-06-26T23:29:10.151789+01:00"
       },
       {
         "id": "sca-npm-pug-GHSA-3965-hpx2-q597",
@@ -1165,7 +1165,7 @@
         ],
         "semantic_fingerprint": "b3cea47321d765dd",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127996+01:00"
+        "detected_at": "2026-06-26T23:29:10.15179+01:00"
       },
       {
         "id": "sca-npm-pug-GHSA-p493-635q-r6gr",
@@ -1187,7 +1187,7 @@
         ],
         "semantic_fingerprint": "b3cea47321d765dd",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127996+01:00"
+        "detected_at": "2026-06-26T23:29:10.151791+01:00"
       },
       {
         "id": "sca-npm-request-GHSA-p8p7-x288-28g6",
@@ -1209,7 +1209,7 @@
         ],
         "semantic_fingerprint": "436c3cc4861deb4b",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127996+01:00"
+        "detected_at": "2026-06-26T23:29:10.151791+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-3j7m-hmh3-9jmp",
@@ -1231,7 +1231,7 @@
         ],
         "semantic_fingerprint": "ae4809a34334276a",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127997+01:00"
+        "detected_at": "2026-06-26T23:29:10.151792+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-cgfm-xwp7-2cvr",
@@ -1253,7 +1253,7 @@
         ],
         "semantic_fingerprint": "ae4809a34334276a",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127997+01:00"
+        "detected_at": "2026-06-26T23:29:10.151793+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-mjxr-4v3x-q3m4",
@@ -1275,7 +1275,7 @@
         ],
         "semantic_fingerprint": "ae4809a34334276a",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127998+01:00"
+        "detected_at": "2026-06-26T23:29:10.151793+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-qhxp-v273-g94h",
@@ -1297,7 +1297,7 @@
         ],
         "semantic_fingerprint": "ae4809a34334276a",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127998+01:00"
+        "detected_at": "2026-06-26T23:29:10.151794+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-rjqq-98f6-6j3r",
@@ -1319,7 +1319,7 @@
         ],
         "semantic_fingerprint": "ae4809a34334276a",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127998+01:00"
+        "detected_at": "2026-06-26T23:29:10.151794+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-rm97-x556-q36h",
@@ -1341,7 +1341,7 @@
         ],
         "semantic_fingerprint": "ae4809a34334276a",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127999+01:00"
+        "detected_at": "2026-06-26T23:29:10.151795+01:00"
       },
       {
         "id": "sca-npm-sanitize-html-GHSA-xc6g-ggrc-qq4r",
@@ -1363,7 +1363,7 @@
         ],
         "semantic_fingerprint": "ae4809a34334276a",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127999+01:00"
+        "detected_at": "2026-06-26T23:29:10.151796+01:00"
       },
       {
         "id": "sca-npm-semver-GHSA-c2qf-rxjj-qqgw",
@@ -1385,7 +1385,7 @@
         ],
         "semantic_fingerprint": "5219f35e38ad5427",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.127999+01:00"
+        "detected_at": "2026-06-26T23:29:10.151796+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-6457-6jrx-69cr",
@@ -1414,7 +1414,7 @@
         ],
         "semantic_fingerprint": "c6ec2e88ad25d2b2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128+01:00"
+        "detected_at": "2026-06-26T23:29:10.151797+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-8c25-f3mj-v6h8",
@@ -1443,7 +1443,7 @@
         ],
         "semantic_fingerprint": "c6ec2e88ad25d2b2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128+01:00"
+        "detected_at": "2026-06-26T23:29:10.151797+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-f598-mfpv-gmfx",
@@ -1472,7 +1472,7 @@
         ],
         "semantic_fingerprint": "c6ec2e88ad25d2b2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128001+01:00"
+        "detected_at": "2026-06-26T23:29:10.151798+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-vqfx-gj96-3w95",
@@ -1501,7 +1501,7 @@
         ],
         "semantic_fingerprint": "c6ec2e88ad25d2b2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128001+01:00"
+        "detected_at": "2026-06-26T23:29:10.151798+01:00"
       },
       {
         "id": "sca-npm-sequelize-GHSA-wrh9-cjv3-2hpw",
@@ -1530,7 +1530,7 @@
         ],
         "semantic_fingerprint": "c6ec2e88ad25d2b2",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128001+01:00"
+        "detected_at": "2026-06-26T23:29:10.151799+01:00"
       },
       {
         "id": "sca-npm-shelljs-GHSA-4rq4-32rv-6wp6",
@@ -1550,7 +1550,7 @@
         ],
         "semantic_fingerprint": "eed97b45513f587b",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128002+01:00"
+        "detected_at": "2026-06-26T23:29:10.151799+01:00"
       },
       {
         "id": "sca-npm-shelljs-GHSA-64g7-mvw6-v9qj",
@@ -1570,7 +1570,7 @@
         ],
         "semantic_fingerprint": "eed97b45513f587b",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128002+01:00"
+        "detected_at": "2026-06-26T23:29:10.1518+01:00"
       },
       {
         "id": "sca-npm-socket.io-GHSA-25hc-qcg6-38wj",
@@ -1591,7 +1591,7 @@
         ],
         "semantic_fingerprint": "c1eddea22d23da06",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128002+01:00"
+        "detected_at": "2026-06-26T23:29:10.151801+01:00"
       },
       {
         "id": "sca-npm-sqlite3-GHSA-jqv5-7xpx-qj74",
@@ -1611,215 +1611,7 @@
         ],
         "semantic_fingerprint": "f5c85590f7de14ad",
         "location_fingerprint": "f4d3be0b80643feb",
-        "detected_at": "2026-06-26T23:06:00.128003+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-3",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 3,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'admin123'",
-        "semantic_fingerprint": "888ff6e8c1af2829",
-        "location_fingerprint": "6ae4ff82bd1cc33f",
-        "detected_at": "2026-06-26T23:06:00.768398+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-31",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 31,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'ncc-1701'",
-        "semantic_fingerprint": "ff87eed7689c1ad7",
-        "location_fingerprint": "a65f9da138f91a55",
-        "detected_at": "2026-06-26T23:06:00.768502+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-63",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 63,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'OhG0dPlease1nsertLiquor!'",
-        "semantic_fingerprint": "d3603c2229933f12",
-        "location_fingerprint": "5bef4c77ca245a20",
-        "detected_at": "2026-06-26T23:06:00.768632+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-88",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 88,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'b[REDACTED]='",
-        "semantic_fingerprint": "1262bf52f3a42569",
-        "location_fingerprint": "f90cd8c66b3fbb81",
-        "detected_at": "2026-06-26T23:06:00.768749+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-107",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 107,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'mDLx?94T~1CfVfZMzw@sJ9f?s3L6lbMqE70FfI8^54jbNikY5fymx7c!YbJb'",
-        "semantic_fingerprint": "242dd4a225ed33e7",
-        "location_fingerprint": "38f310f7346c2133",
-        "detected_at": "2026-06-26T23:06:00.768831+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-115",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 115,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'J6aVjTgOpRs@?5l!Zkq2AYnCE@RF$P'",
-        "semantic_fingerprint": "a493dd3f078b9ca6",
-        "location_fingerprint": "91933aff57167872",
-        "detected_at": "2026-06-26T23:06:00.768878+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-123",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 123,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'focusOnScienceMorty!focusOnScience'",
-        "semantic_fingerprint": "8d4c14c8d06d55dd",
-        "location_fingerprint": "33eaac9934d71a3f",
-        "detected_at": "2026-06-26T23:06:00.768921+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-140",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 140,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: '0Y8rMnww$*9VFYE§59-!Fg1L6t\u00266lB'",
-        "semantic_fingerprint": "ff6ba4db0ae9ae47",
-        "location_fingerprint": "5136c236c27cdc80",
-        "detected_at": "2026-06-26T23:06:00.769+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-149",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 149,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'EinBelegtesBrotMitSchinkenSCHINKEN!'",
-        "semantic_fingerprint": "548c79ca9c738de1",
-        "location_fingerprint": "5047af5fbe9969c8",
-        "detected_at": "2026-06-26T23:06:00.769119+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-158",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 158,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'K1f.....................'",
-        "semantic_fingerprint": "94fe51d9528c2ef2",
-        "location_fingerprint": "0434e9ec4eb0053e",
-        "detected_at": "2026-06-26T23:06:00.769212+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-237",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 237,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'y\u0026x5Z#f6W532Z4445#Ae2HkwZVyDb7\u0026oCUaDzFU'",
-        "semantic_fingerprint": "2adfcdfe319ee402",
-        "location_fingerprint": "3bf40db7e3077856",
-        "detected_at": "2026-06-26T23:06:00.769934+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-users.yml-243",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "data/static/users.yml",
-        "line_start": 243,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "  password: 'y\u0026x5Z#f6W532ZUf$q3DsdgfgfgxxUsvoCUaDzFU'",
-        "semantic_fingerprint": "06e90cf6d9eb59d4",
-        "location_fingerprint": "81a57a52f1e406b3",
-        "detected_at": "2026-06-26T23:06:00.769994+01:00"
-      },
-      {
-        "id": "secret-RSA-Private-Key-insecurity.ts-23",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: RSA Private Key",
-        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "lib/insecurity.ts",
-        "line_start": 23,
-        "rule_id": "SECRET-RSA-Private-Key",
-        "evidence": "const privateKey = '-----BEGIN RSA PRIVATE KEY-----\\r\\nMIICXAIBAAKBgQDNwqLEe9wgTXCbC7+RPdDbBbeqjdbs4kOPOIGzqLpXvJXlxxW8iMz0EaM4BKUqYsIa+ndv3NAn2RxCd5ubVdJJcX43zO6Ko0TFEZx/65gY3BE0O6syCEmUP4qbSd6exou/F+WTISzbQ5FBVPVmhnYhG/kpwt/cIxK5iUn5hm+4tQIDAQABAoGBAI+8xiPoOrA+KMnG/T4jJsG6TsHQcDHvJi7o1IKC/hnIXha0atTX5AUkRRce95qSfvKFweXdJXSQ0JMGJyfuXgU6dI0TcseFRfewXAa/ssxAC+iUVR6KUMh1PE2wXLitfeI6JLvVtrBYswm2I7CtY0q8n5AGimHWVXJPLfGV7m0BAkEA+fqFt2LXbLtyg6wZyxMA/cnmt5Nt3U2dAu77MzFJvibANUNHE4HPLZxjGNXN+a6m0K6TD4kDdh5HfUYLWWRBYQJBANK3carmulBwqzcDBjsJ0YrIONBpCAsXxk8idXb8jL9aNIg15Wumm2enqqObahDHB5jnGOLmbasizvSVqypfM9UCQCQl8xIqy+YgURXzXCN+kwUgHinrutZms87Jyi+D8Br8NY0+Nlf+zHvXAomD2W5CsEK7C+8SLBr3k/TsnRWHJuECQHFE9RA2OP8WoaLPuGCyFXaxzICThSRZYluVnWkZtxsBhW2W8z1b8PvWUE7kMy7TnkzeJS2LSnaNHoyxi7IaPQUCQCwWU4U+v4lD7uYBw00Ga/xt+7+UqFPlPVdz1yyr4q24Zxaw0LgmuEvgU5dycq8N7JxjTubX0MIRR+G9fmDBBl8=\\r\\n-----END RSA PRIVATE KEY-----'",
-        "semantic_fingerprint": "6835affcd84338af",
-        "location_fingerprint": "f33b47a4f2d78c1d",
-        "detected_at": "2026-06-26T23:06:01.256314+01:00"
+        "detected_at": "2026-06-26T23:29:10.151801+01:00"
       },
       {
         "id": "pattern-JS006-Gruntfile.js-73",
@@ -1835,7 +1627,24 @@
         "evidence": "const md5 = crypto.createHash('md5')",
         "semantic_fingerprint": "fdec54132f80591f",
         "location_fingerprint": "d5f359f90f562898",
-        "detected_at": "2026-06-26T23:06:00.166004+01:00"
+        "detected_at": "2026-06-26T23:29:10.194437+01:00"
+      },
+      {
+        "id": "pattern-JS030-Gruntfile.js-73",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Weak password hashing with MD5",
+        "description": "MD5 is cryptographically broken and should not be used for password hashing. Use bcrypt, scrypt, or Argon2 for password storage.",
+        "file_path": "Gruntfile.js",
+        "line_start": 73,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS030",
+        "evidence": "const md5 = crypto.createHash('md5')",
+        "semantic_fingerprint": "e9e91d4280c9b3b0",
+        "location_fingerprint": "96d32cf73f6f5d31",
+        "detected_at": "2026-06-26T23:29:10.194462+01:00"
       },
       {
         "id": "pattern-JS006-Gruntfile.js-74",
@@ -1851,7 +1660,7 @@
         "evidence": "md5.update(buffer)",
         "semantic_fingerprint": "cc5ad63ebb76976d",
         "location_fingerprint": "d072b2d58d2cc6c4",
-        "detected_at": "2026-06-26T23:06:00.166029+01:00"
+        "detected_at": "2026-06-26T23:29:10.194467+01:00"
       },
       {
         "id": "pattern-JS006-Gruntfile.js-75",
@@ -1867,7 +1676,7 @@
         "evidence": "const md5Hash = md5.digest('hex')",
         "semantic_fingerprint": "68c1c44a7b2b1f8d",
         "location_fingerprint": "344963a81a0bcae1",
-        "detected_at": "2026-06-26T23:06:00.166046+01:00"
+        "detected_at": "2026-06-26T23:29:10.194487+01:00"
       },
       {
         "id": "pattern-JS005-dbSchemaChallenge_3.ts-11",
@@ -1884,41 +1693,41 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)",
         "semantic_fingerprint": "abead21b7fae8ea4",
         "location_fingerprint": "66de957df568a7f2",
-        "detected_at": "2026-06-26T23:06:00.261073+01:00"
+        "detected_at": "2026-06-26T23:29:10.239505+01:00"
       },
       {
-        "id": "pattern-JS005-loginAdminChallenge_1.ts-20",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "SQL query with string interpolation",
-        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
-        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
-        "line_start": 20,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS005",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
-        "semantic_fingerprint": "2033f6bc678af422",
-        "location_fingerprint": "8b8d246ce810848b",
-        "detected_at": "2026-06-26T23:06:00.285451+01:00"
-      },
-      {
-        "id": "pattern-JS016-loginAdminChallenge_1.ts-20",
+        "id": "pattern-JS029-localXssChallenge_4.ts-6",
         "type": "sast",
         "analyzer": "patterns-embedded",
         "severity": "high",
         "confidence": "high",
-        "title": "SQL injection via Sequelize.query with user input",
-        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
-        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
-        "line_start": 20,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS016",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
-        "semantic_fingerprint": "73b0dcf7c85d1804",
-        "location_fingerprint": "c37f2763a183a299",
-        "detected_at": "2026-06-26T23:06:00.285477+01:00"
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "data/static/codefixes/localXssChallenge_4.ts",
+        "line_start": 6,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "this.searchValue = this.sanitizer.bypassSecurityTrustStyle(queryParam)",
+        "semantic_fingerprint": "0c29095127d9837f",
+        "location_fingerprint": "9ded2657e4ce9774",
+        "detected_at": "2026-06-26T23:29:10.250083+01:00"
+      },
+      {
+        "id": "pattern-JS029-localXssChallenge_3.ts-6",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "data/static/codefixes/localXssChallenge_3.ts",
+        "line_start": 6,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "this.searchValue = this.sanitizer.bypassSecurityTrustScript(queryParam)",
+        "semantic_fingerprint": "54fa53b6a8714854",
+        "location_fingerprint": "5cf6815b2a9c9260",
+        "detected_at": "2026-06-26T23:29:10.249982+01:00"
       },
       {
         "id": "pattern-JS005-loginAdminChallenge_2.ts-17",
@@ -1935,7 +1744,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "8758ae2381537e7a",
         "location_fingerprint": "bbe7571f37cf52ab",
-        "detected_at": "2026-06-26T23:06:00.286583+01:00"
+        "detected_at": "2026-06-26T23:29:10.251958+01:00"
       },
       {
         "id": "pattern-JS016-loginAdminChallenge_2.ts-17",
@@ -1952,7 +1761,41 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "0a4447177213aa22",
         "location_fingerprint": "cb29f0a698946b53",
-        "detected_at": "2026-06-26T23:06:00.286632+01:00"
+        "detected_at": "2026-06-26T23:29:10.251976+01:00"
+      },
+      {
+        "id": "pattern-JS005-loginAdminChallenge_1.ts-20",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "SQL query with string interpolation",
+        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
+        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
+        "line_start": 20,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS005",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
+        "semantic_fingerprint": "2033f6bc678af422",
+        "location_fingerprint": "8b8d246ce810848b",
+        "detected_at": "2026-06-26T23:29:10.252976+01:00"
+      },
+      {
+        "id": "pattern-JS016-loginAdminChallenge_1.ts-20",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "SQL injection via Sequelize.query with user input",
+        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
+        "file_path": "data/static/codefixes/loginAdminChallenge_1.ts",
+        "line_start": 20,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS016",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
+        "semantic_fingerprint": "73b0dcf7c85d1804",
+        "location_fingerprint": "c37f2763a183a299",
+        "detected_at": "2026-06-26T23:29:10.253037+01:00"
       },
       {
         "id": "pattern-JS005-loginBenderChallenge_3.ts-17",
@@ -1969,7 +1812,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "1afdba2c104bfd46",
         "location_fingerprint": "7e06ddbd13feedf0",
-        "detected_at": "2026-06-26T23:06:00.292519+01:00"
+        "detected_at": "2026-06-26T23:29:10.258039+01:00"
       },
       {
         "id": "pattern-JS016-loginBenderChallenge_3.ts-17",
@@ -1986,41 +1829,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,",
         "semantic_fingerprint": "7dec4a611e368346",
         "location_fingerprint": "e0a5d194d0521ed8",
-        "detected_at": "2026-06-26T23:06:00.292538+01:00"
-      },
-      {
-        "id": "pattern-JS005-loginBenderChallenge_4.ts-17",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "SQL query with string interpolation",
-        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
-        "file_path": "data/static/codefixes/loginBenderChallenge_4.ts",
-        "line_start": 17,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS005",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
-        "semantic_fingerprint": "827a691107694bfd",
-        "location_fingerprint": "15880a5867e34768",
-        "detected_at": "2026-06-26T23:06:00.293327+01:00"
-      },
-      {
-        "id": "pattern-JS016-loginBenderChallenge_4.ts-17",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "SQL injection via Sequelize.query with user input",
-        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
-        "file_path": "data/static/codefixes/loginBenderChallenge_4.ts",
-        "line_start": 17,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS016",
-        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
-        "semantic_fingerprint": "c2570a67735c28fa",
-        "location_fingerprint": "1721990d66554878",
-        "detected_at": "2026-06-26T23:06:00.293352+01:00"
+        "detected_at": "2026-06-26T23:29:10.258058+01:00"
       },
       {
         "id": "pattern-JS005-loginBenderChallenge_1.ts-20",
@@ -2037,7 +1846,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
         "semantic_fingerprint": "0c8f7674dd1ba9e0",
         "location_fingerprint": "6e9f85abf1405cdb",
-        "detected_at": "2026-06-26T23:06:00.293504+01:00"
+        "detected_at": "2026-06-26T23:29:10.257332+01:00"
       },
       {
         "id": "pattern-JS016-loginBenderChallenge_1.ts-20",
@@ -2054,7 +1863,41 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
         "semantic_fingerprint": "0fdd57177b6687b1",
         "location_fingerprint": "3d95ce8958a6d0be",
-        "detected_at": "2026-06-26T23:06:00.293562+01:00"
+        "detected_at": "2026-06-26T23:29:10.25739+01:00"
+      },
+      {
+        "id": "pattern-JS005-loginBenderChallenge_4.ts-17",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "SQL query with string interpolation",
+        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
+        "file_path": "data/static/codefixes/loginBenderChallenge_4.ts",
+        "line_start": 17,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS005",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
+        "semantic_fingerprint": "827a691107694bfd",
+        "location_fingerprint": "15880a5867e34768",
+        "detected_at": "2026-06-26T23:29:10.258462+01:00"
+      },
+      {
+        "id": "pattern-JS016-loginBenderChallenge_4.ts-17",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "SQL injection via Sequelize.query with user input",
+        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
+        "file_path": "data/static/codefixes/loginBenderChallenge_4.ts",
+        "line_start": 17,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS016",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
+        "semantic_fingerprint": "c2570a67735c28fa",
+        "location_fingerprint": "1721990d66554878",
+        "detected_at": "2026-06-26T23:29:10.258487+01:00"
       },
       {
         "id": "pattern-JS005-loginJimChallenge_2.ts-17",
@@ -2071,7 +1914,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
         "semantic_fingerprint": "76afc80445810a6b",
         "location_fingerprint": "4e94c339e85371fc",
-        "detected_at": "2026-06-26T23:06:00.296398+01:00"
+        "detected_at": "2026-06-26T23:29:10.261175+01:00"
       },
       {
         "id": "pattern-JS016-loginJimChallenge_2.ts-17",
@@ -2088,7 +1931,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })",
         "semantic_fingerprint": "25cf8e0ffd1e0849",
         "location_fingerprint": "467ec89507485de5",
-        "detected_at": "2026-06-26T23:06:00.296424+01:00"
+        "detected_at": "2026-06-26T23:29:10.261236+01:00"
       },
       {
         "id": "pattern-JS005-loginJimChallenge_4.ts-20",
@@ -2105,7 +1948,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
         "semantic_fingerprint": "c79d4cac006e083e",
         "location_fingerprint": "3ec4be25c80d0ffc",
-        "detected_at": "2026-06-26T23:06:00.29757+01:00"
+        "detected_at": "2026-06-26T23:29:10.262092+01:00"
       },
       {
         "id": "pattern-JS016-loginJimChallenge_4.ts-20",
@@ -2122,7 +1965,41 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })",
         "semantic_fingerprint": "d885ec41a19b30e1",
         "location_fingerprint": "13ed828b801d663f",
-        "detected_at": "2026-06-26T23:06:00.297594+01:00"
+        "detected_at": "2026-06-26T23:29:10.262116+01:00"
+      },
+      {
+        "id": "pattern-JS029-restfulXssChallenge_3.ts-45",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "data/static/codefixes/restfulXssChallenge_3.ts",
+        "line_start": 45,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "tableData[i].description = this.sanitizer.bypassSecurityTrustHtml(tableData[i].description)",
+        "semantic_fingerprint": "36381b95f2a815d4",
+        "location_fingerprint": "f00e520dcf84b68f",
+        "detected_at": "2026-06-26T23:29:10.295027+01:00"
+      },
+      {
+        "id": "pattern-JS029-restfulXssChallenge_4.ts-59",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "data/static/codefixes/restfulXssChallenge_4.ts",
+        "line_start": 59,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "tableData[i].description = this.sanitizer.bypassSecurityTrustScript(tableData[i].description)",
+        "semantic_fingerprint": "2cceb670574f1163",
+        "location_fingerprint": "602eed768486c7f0",
+        "detected_at": "2026-06-26T23:29:10.295524+01:00"
       },
       {
         "id": "pattern-JS005-unionSqlInjectionChallenge_1.ts-6",
@@ -2139,7 +2016,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)",
         "semantic_fingerprint": "058ec988aba13db0",
         "location_fingerprint": "839c99cc7c50dc62",
-        "detected_at": "2026-06-26T23:06:00.325722+01:00"
+        "detected_at": "2026-06-26T23:29:10.303746+01:00"
       },
       {
         "id": "pattern-JS005-unionSqlInjectionChallenge_3.ts-10",
@@ -2156,7 +2033,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)",
         "semantic_fingerprint": "94980a9061c7a233",
         "location_fingerprint": "4a5f1a684e9cab75",
-        "detected_at": "2026-06-26T23:06:00.32727+01:00"
+        "detected_at": "2026-06-26T23:29:10.30547+01:00"
       },
       {
         "id": "pattern-K8S010-docker-compose.test.yml-8",
@@ -2172,7 +2049,75 @@
         "evidence": "image: bkimminich/juice-shop:latest-amd64",
         "semantic_fingerprint": "0dee2abd29568526",
         "location_fingerprint": "78ed31aa0f4a0fe2",
-        "detected_at": "2026-06-26T23:06:00.774846+01:00"
+        "detected_at": "2026-06-26T23:29:10.729391+01:00"
+      },
+      {
+        "id": "pattern-JS029-about.component.ts-85",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/about/about.component.ts",
+        "line_start": 85,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "feedbacks[i].comment = this.sanitizer.bypassSecurityTrustHtml(feedbacks[i].comment)",
+        "semantic_fingerprint": "9319543a26b3c3a1",
+        "location_fingerprint": "e7706615251b85f9",
+        "detected_at": "2026-06-26T23:29:10.795967+01:00"
+      },
+      {
+        "id": "pattern-JS029-administration.component.ts-51",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/administration/administration.component.ts",
+        "line_start": 51,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "user.email = this.sanitizer.bypassSecurityTrustHtml(`\u003cspan class=\"${user.token ? 'confirmation' : 'error'}\"\u003e${user.email}\u003c/span\u003e`)",
+        "semantic_fingerprint": "527264a67ad5b463",
+        "location_fingerprint": "e63c8d7240d3085b",
+        "detected_at": "2026-06-26T23:29:10.802563+01:00"
+      },
+      {
+        "id": "pattern-JS029-administration.component.ts-66",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/administration/administration.component.ts",
+        "line_start": 66,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "feedback.comment = this.sanitizer.bypassSecurityTrustHtml(feedback.comment)",
+        "semantic_fingerprint": "7da579a66b51a141",
+        "location_fingerprint": "ab4a46aceb957703",
+        "detected_at": "2026-06-26T23:29:10.803316+01:00"
+      },
+      {
+        "id": "pattern-JS032-chatbot.component.ts-78",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Authentication token stored in localStorage",
+        "description": "Storing authentication tokens in localStorage exposes them to XSS attacks. Use httpOnly cookies for session tokens.",
+        "file_path": "frontend/src/app/chatbot/chatbot.component.ts",
+        "line_start": 78,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS032",
+        "evidence": "localStorage.setItem('token', response.token)",
+        "semantic_fingerprint": "fc545262a781213e",
+        "location_fingerprint": "1c6b5a75e83d736c",
+        "detected_at": "2026-06-26T23:29:10.809788+01:00"
       },
       {
         "id": "pattern-JS008-code-fixes.component.ts-49",
@@ -2188,7 +2133,194 @@
         "evidence": "let randomRotation = Math.random() * 100",
         "semantic_fingerprint": "b9bfe7231823b7d6",
         "location_fingerprint": "d7c83b84f689c6d9",
-        "detected_at": "2026-06-26T23:06:00.862318+01:00"
+        "detected_at": "2026-06-26T23:29:10.812204+01:00"
+      },
+      {
+        "id": "pattern-JS028-code-fixes.component.ts-49",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/app/code-fixes/code-fixes.component.ts",
+        "line_start": 49,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "let randomRotation = Math.random() * 100",
+        "semantic_fingerprint": "cfd0b70978d29c92",
+        "location_fingerprint": "d91d959d4f12b5bc",
+        "detected_at": "2026-06-26T23:29:10.812226+01:00"
+      },
+      {
+        "id": "pattern-JS029-data-export.component.ts-45",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/data-export/data-export.component.ts",
+        "line_start": 45,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "this.captcha = this.sanitizer.bypassSecurityTrustHtml(data.image)",
+        "semantic_fingerprint": "d404ca67754229cb",
+        "location_fingerprint": "7672819fc2a136b0",
+        "detected_at": "2026-06-26T23:29:10.819645+01:00"
+      },
+      {
+        "id": "pattern-JS029-last-login-ip.component.ts-36",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/last-login-ip/last-login-ip.component.ts",
+        "line_start": 36,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "this.lastLoginIp = this.sanitizer.bypassSecurityTrustHtml(`\u003csmall\u003e${payload.data.lastLoginIp}\u003c/small\u003e`)",
+        "semantic_fingerprint": "676527ee30fd7aa1",
+        "location_fingerprint": "0a80e1db4fbb7748",
+        "detected_at": "2026-06-26T23:29:10.825149+01:00"
+      },
+      {
+        "id": "pattern-JS032-login.component.ts-78",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Authentication token stored in localStorage",
+        "description": "Storing authentication tokens in localStorage exposes them to XSS attacks. Use httpOnly cookies for session tokens.",
+        "file_path": "frontend/src/app/login/login.component.ts",
+        "line_start": 78,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS032",
+        "evidence": "localStorage.setItem('token', authentication.token)",
+        "semantic_fingerprint": "f99ae88127d54139",
+        "location_fingerprint": "843addc8c0b5315a",
+        "detected_at": "2026-06-26T23:29:10.82791+01:00"
+      },
+      {
+        "id": "pattern-JS032-oauth.component.ts-36",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Authentication token stored in localStorage",
+        "description": "Storing authentication tokens in localStorage exposes them to XSS attacks. Use httpOnly cookies for session tokens.",
+        "file_path": "frontend/src/app/oauth/oauth.component.ts",
+        "line_start": 36,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS032",
+        "evidence": "localStorage.setItem('token', authentication.token)",
+        "semantic_fingerprint": "686a760990f3f99e",
+        "location_fingerprint": "31b501cf0e7f3b4a",
+        "detected_at": "2026-06-26T23:29:10.829575+01:00"
+      },
+      {
+        "id": "pattern-JS032-payment.component.ts-191",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Authentication token stored in localStorage",
+        "description": "Storing authentication tokens in localStorage exposes them to XSS attacks. Use httpOnly cookies for session tokens.",
+        "file_path": "frontend/src/app/payment/payment.component.ts",
+        "line_start": 191,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS032",
+        "evidence": "localStorage.setItem('token', data.token)",
+        "semantic_fingerprint": "fe023a7040ec74ca",
+        "location_fingerprint": "b8ad600752e5b841",
+        "detected_at": "2026-06-26T23:29:10.843508+01:00"
+      },
+      {
+        "id": "pattern-JS029-search-result.component.ts-126",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/search-result/search-result.component.ts",
+        "line_start": 126,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "tableData[i].description = this.sanitizer.bypassSecurityTrustHtml(tableData[i].description) // vuln-code-snippet vuln-line restfulXssChallenge",
+        "semantic_fingerprint": "61e1a110402c8e81",
+        "location_fingerprint": "64d28d5d400c3646",
+        "detected_at": "2026-06-26T23:29:10.856404+01:00"
+      },
+      {
+        "id": "pattern-JS029-search-result.component.ts-152",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/search-result/search-result.component.ts",
+        "line_start": 152,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "this.searchValue = this.sanitizer.bypassSecurityTrustHtml(queryParam) // vuln-code-snippet vuln-line localXssChallenge xssBonusChallenge",
+        "semantic_fingerprint": "191a6eda9ada99dd",
+        "location_fingerprint": "f3493d4d0c4e835a",
+        "detected_at": "2026-06-26T23:29:10.856935+01:00"
+      },
+      {
+        "id": "pattern-JS032-two-factor-auth-enter.component.ts-46",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Authentication token stored in localStorage",
+        "description": "Storing authentication tokens in localStorage exposes them to XSS attacks. Use httpOnly cookies for session tokens.",
+        "file_path": "frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.ts",
+        "line_start": 46,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS032",
+        "evidence": "localStorage.setItem('token', authentication.token)",
+        "semantic_fingerprint": "e3f33090049981fb",
+        "location_fingerprint": "986b063263822c39",
+        "detected_at": "2026-06-26T23:29:10.868795+01:00"
+      },
+      {
+        "id": "pattern-JS029-score-board.component.ts-217",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/score-board/score-board.component.ts",
+        "line_start": 217,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "challenge.description = this.sanitizer.bypassSecurityTrustHtml(challenge.description as string)",
+        "semantic_fingerprint": "9d4c25ce41e62054",
+        "location_fingerprint": "a3f8f9c658a83356",
+        "detected_at": "2026-06-26T23:29:10.865376+01:00"
+      },
+      {
+        "id": "pattern-JS029-track-result.component.ts-42",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Angular XSS via bypassSecurityTrustHtml",
+        "description": "bypassSecurityTrustHtml bypasses Angular's built-in XSS protection, allowing injection of untrusted HTML. Avoid using bypassSecurityTrustHtml with user-controlled data.",
+        "file_path": "frontend/src/app/track-result/track-result.component.ts",
+        "line_start": 42,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS029",
+        "evidence": "this.results.orderNo = this.sanitizer.bypassSecurityTrustHtml(`\u003ccode\u003e${results.data[0].orderId}\u003c/code\u003e`)",
+        "semantic_fingerprint": "32d77c812a9a1efb",
+        "location_fingerprint": "ab8ff1e533f9aa86",
+        "detected_at": "2026-06-26T23:29:10.868716+01:00"
       },
       {
         "id": "pattern-JS006-insecurity.ts-43",
@@ -2204,7 +2336,41 @@
         "evidence": "export const hash = (data: string) =\u003e crypto.createHash('md5').update(data).digest('hex')",
         "semantic_fingerprint": "18afeb111321be57",
         "location_fingerprint": "92939c4e4a59db83",
-        "detected_at": "2026-06-26T23:06:01.248042+01:00"
+        "detected_at": "2026-06-26T23:29:11.168326+01:00"
+      },
+      {
+        "id": "pattern-JS030-insecurity.ts-43",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Weak password hashing with MD5",
+        "description": "MD5 is cryptographically broken and should not be used for password hashing. Use bcrypt, scrypt, or Argon2 for password storage.",
+        "file_path": "lib/insecurity.ts",
+        "line_start": 43,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS030",
+        "evidence": "export const hash = (data: string) =\u003e crypto.createHash('md5').update(data).digest('hex')",
+        "semantic_fingerprint": "4098c60a1b63e622",
+        "location_fingerprint": "735d3c0fe0c4fee8",
+        "detected_at": "2026-06-26T23:29:11.168371+01:00"
+      },
+      {
+        "id": "pattern-JS033-insecurity.ts-44",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded HMAC secret key",
+        "description": "Hardcoding HMAC secret keys in source code exposes credentials. Use environment variables or a secrets manager.",
+        "file_path": "lib/insecurity.ts",
+        "line_start": 44,
+        "cwe_id": "CWE-522",
+        "rule_id": "JS033",
+        "evidence": "export const hmac = (data: string) =\u003e crypto.createHmac('sha256', 'pa4qacea4VK9t9nGv7yZtwmj').update(data).digest('hex')",
+        "semantic_fingerprint": "c83f419810e0684b",
+        "location_fingerprint": "2cd0b903b156dc95",
+        "detected_at": "2026-06-26T23:29:11.168442+01:00"
       },
       {
         "id": "pattern-JS008-insecurity.ts-55",
@@ -2220,7 +2386,24 @@
         "evidence": "export const denyAll = () =\u003e expressJwt({ secret: '' + Math.random() } as any)",
         "semantic_fingerprint": "5f1239d1b0231f24",
         "location_fingerprint": "b3fc78cf6cffb2c5",
-        "detected_at": "2026-06-26T23:06:01.248304+01:00"
+        "detected_at": "2026-06-26T23:29:11.16862+01:00"
+      },
+      {
+        "id": "pattern-JS028-insecurity.ts-55",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "lib/insecurity.ts",
+        "line_start": 55,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "export const denyAll = () =\u003e expressJwt({ secret: '' + Math.random() } as any)",
+        "semantic_fingerprint": "e7ab12ccc4409980",
+        "location_fingerprint": "5269eedaf8218502",
+        "detected_at": "2026-06-26T23:29:11.168657+01:00"
       },
       {
         "id": "pattern-JS024-insecurity.ts-56",
@@ -2236,7 +2419,7 @@
         "evidence": "export const authorize = (user = {}) =\u003e jwt.sign(user, privateKey, { expiresIn: '6h', algorithm: 'RS256' })",
         "semantic_fingerprint": "a4cfc0dafaabc50b",
         "location_fingerprint": "b7b5602dfe0d95da",
-        "detected_at": "2026-06-26T23:06:01.248371+01:00"
+        "detected_at": "2026-06-26T23:29:11.168696+01:00"
       },
       {
         "id": "pattern-API005-insecurity.ts-56",
@@ -2252,7 +2435,7 @@
         "evidence": "export const authorize = (user = {}) =\u003e jwt.sign(user, privateKey, { expiresIn: '6h', algorithm: 'RS256' })",
         "semantic_fingerprint": "a569ab8cce5a1a51",
         "location_fingerprint": "99e1f3c8281a952b",
-        "detected_at": "2026-06-26T23:06:01.248385+01:00"
+        "detected_at": "2026-06-26T23:29:11.16871+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-15",
@@ -2268,7 +2451,24 @@
         "evidence": "const firstTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "167142e6dc7096a1",
         "location_fingerprint": "4444f90bcab5e435",
-        "detected_at": "2026-06-26T23:06:01.324539+01:00"
+        "detected_at": "2026-06-26T23:29:11.246803+01:00"
+      },
+      {
+        "id": "pattern-JS028-captcha.ts-15",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "routes/captcha.ts",
+        "line_start": 15,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "const firstTerm = Math.floor((Math.random() * 10) + 1)",
+        "semantic_fingerprint": "74f02aa1ff24ace4",
+        "location_fingerprint": "523346228885fc4a",
+        "detected_at": "2026-06-26T23:29:11.24683+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-16",
@@ -2284,7 +2484,24 @@
         "evidence": "const secondTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "4a08a08b06598b7d",
         "location_fingerprint": "991bee7fcd149675",
-        "detected_at": "2026-06-26T23:06:01.324573+01:00"
+        "detected_at": "2026-06-26T23:29:11.24684+01:00"
+      },
+      {
+        "id": "pattern-JS028-captcha.ts-16",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "routes/captcha.ts",
+        "line_start": 16,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "const secondTerm = Math.floor((Math.random() * 10) + 1)",
+        "semantic_fingerprint": "773881f9b51cada5",
+        "location_fingerprint": "0087f4cc586e22ae",
+        "detected_at": "2026-06-26T23:29:11.246867+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-17",
@@ -2300,7 +2517,24 @@
         "evidence": "const thirdTerm = Math.floor((Math.random() * 10) + 1)",
         "semantic_fingerprint": "8be529d96e017066",
         "location_fingerprint": "3ed2dfaf597f3a19",
-        "detected_at": "2026-06-26T23:06:01.324607+01:00"
+        "detected_at": "2026-06-26T23:29:11.246876+01:00"
+      },
+      {
+        "id": "pattern-JS028-captcha.ts-17",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "routes/captcha.ts",
+        "line_start": 17,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "const thirdTerm = Math.floor((Math.random() * 10) + 1)",
+        "semantic_fingerprint": "f978abadc226e267",
+        "location_fingerprint": "5223d9b6b74dc577",
+        "detected_at": "2026-06-26T23:29:11.246903+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-19",
@@ -2316,7 +2550,24 @@
         "evidence": "const firstOperator = operators[Math.floor((Math.random() * 3))]",
         "semantic_fingerprint": "c748f55c2351274a",
         "location_fingerprint": "de5dbd84b141027e",
-        "detected_at": "2026-06-26T23:06:01.324644+01:00"
+        "detected_at": "2026-06-26T23:29:11.246914+01:00"
+      },
+      {
+        "id": "pattern-JS028-captcha.ts-19",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "routes/captcha.ts",
+        "line_start": 19,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "const firstOperator = operators[Math.floor((Math.random() * 3))]",
+        "semantic_fingerprint": "31705e034541b671",
+        "location_fingerprint": "a1c2b722e8ffc0fa",
+        "detected_at": "2026-06-26T23:29:11.246944+01:00"
       },
       {
         "id": "pattern-JS008-captcha.ts-20",
@@ -2332,7 +2583,24 @@
         "evidence": "const secondOperator = operators[Math.floor((Math.random() * 3))]",
         "semantic_fingerprint": "92c9dd42b36c8dbf",
         "location_fingerprint": "193e392387551b00",
-        "detected_at": "2026-06-26T23:06:01.324685+01:00"
+        "detected_at": "2026-06-26T23:29:11.246954+01:00"
+      },
+      {
+        "id": "pattern-JS028-captcha.ts-20",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "routes/captcha.ts",
+        "line_start": 20,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "const secondOperator = operators[Math.floor((Math.random() * 3))]",
+        "semantic_fingerprint": "0046b8e783f5d689",
+        "location_fingerprint": "ec7a8ab660060384",
+        "detected_at": "2026-06-26T23:29:11.246985+01:00"
       },
       {
         "id": "pattern-JS001-captcha.ts-23",
@@ -2349,7 +2617,7 @@
         "evidence": "const answer = eval(expression).toString() // eslint-disable-line no-eval",
         "semantic_fingerprint": "3af06960a947d193",
         "location_fingerprint": "3d62052a15bc645a",
-        "detected_at": "2026-06-26T23:06:01.324786+01:00"
+        "detected_at": "2026-06-26T23:29:11.247058+01:00"
       },
       {
         "id": "pattern-JS005-login.ts-36",
@@ -2366,7 +2634,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge",
         "semantic_fingerprint": "8b31f5260a28baf8",
         "location_fingerprint": "4e05a665fb254d52",
-        "detected_at": "2026-06-26T23:06:01.355065+01:00"
+        "detected_at": "2026-06-26T23:29:11.2697+01:00"
       },
       {
         "id": "pattern-JS016-login.ts-36",
@@ -2383,7 +2651,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge",
         "semantic_fingerprint": "b437e9ad79824d8e",
         "location_fingerprint": "d9ec939ac71047f5",
-        "detected_at": "2026-06-26T23:06:01.3551+01:00"
+        "detected_at": "2026-06-26T23:29:11.269779+01:00"
       },
       {
         "id": "pattern-JS005-search.ts-23",
@@ -2400,24 +2668,7 @@
         "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge",
         "semantic_fingerprint": "5179b9a5da3e0e42",
         "location_fingerprint": "24e7e96cb9442f03",
-        "detected_at": "2026-06-26T23:06:01.395985+01:00"
-      },
-      {
-        "id": "pattern-JS022-showProductReviews.ts-34",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "NoSQL injection via $where with string concatenation",
-        "description": "MongoDB $where operator with string concatenation allows JavaScript injection. Use proper query operators.",
-        "file_path": "routes/showProductReviews.ts",
-        "line_start": 34,
-        "cwe_id": "CWE-89",
-        "rule_id": "JS022",
-        "evidence": "db.reviews.find({ $where: 'this.product == ' + id }).then((reviews: Review[]) =\u003e {",
-        "semantic_fingerprint": "d512cba787180b11",
-        "location_fingerprint": "d8ea347ef4bc9fdf",
-        "detected_at": "2026-06-26T23:06:01.398435+01:00"
+        "detected_at": "2026-06-26T23:29:11.286605+01:00"
       },
       {
         "id": "pattern-JS021-trackOrder.ts-18",
@@ -2434,7 +2685,24 @@
         "evidence": "db.orders.find({ $where: `this.orderId === '${id}'` }).then((order: any) =\u003e {",
         "semantic_fingerprint": "a90fcb25bf23d277",
         "location_fingerprint": "a2a38236d0d9e760",
-        "detected_at": "2026-06-26T23:06:01.400837+01:00"
+        "detected_at": "2026-06-26T23:29:11.290595+01:00"
+      },
+      {
+        "id": "pattern-JS022-showProductReviews.ts-34",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "NoSQL injection via $where with string concatenation",
+        "description": "MongoDB $where operator with string concatenation allows JavaScript injection. Use proper query operators.",
+        "file_path": "routes/showProductReviews.ts",
+        "line_start": 34,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS022",
+        "evidence": "db.reviews.find({ $where: 'this.product == ' + id }).then((reviews: Review[]) =\u003e {",
+        "semantic_fingerprint": "d512cba787180b11",
+        "location_fingerprint": "d8ea347ef4bc9fdf",
+        "detected_at": "2026-06-26T23:29:11.291129+01:00"
       },
       {
         "id": "pattern-JS001-userProfile.ts-36",
@@ -2451,7 +2719,7 @@
         "evidence": "username = eval(code) // eslint-disable-line no-eval",
         "semantic_fingerprint": "8cb80a1b02b5cccd",
         "location_fingerprint": "3502d091960f3626",
-        "detected_at": "2026-06-26T23:06:01.401702+01:00"
+        "detected_at": "2026-06-26T23:29:11.311725+01:00"
       },
       {
         "id": "pattern-JS020-server.ts-39",
@@ -2467,7 +2735,7 @@
         "evidence": "const bodyParser = require('body-parser')",
         "semantic_fingerprint": "a5cc28b55fcfeec9",
         "location_fingerprint": "c34c0d08d189f540",
-        "detected_at": "2026-06-26T23:06:01.413506+01:00"
+        "detected_at": "2026-06-26T23:29:11.317448+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6359",
@@ -2483,7 +2751,24 @@
         "evidence": "if (rnd \u003c= 0x02) rnd = 0x2000000 + (Math.random()*0x1000000)|0;",
         "semantic_fingerprint": "aff43a718391abc5",
         "location_fingerprint": "5427119d0c83358f",
-        "detected_at": "2026-06-26T23:06:01.302461+01:00"
+        "detected_at": "2026-06-26T23:29:11.237143+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-6359",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 6359,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "if (rnd \u003c= 0x02) rnd = 0x2000000 + (Math.random()*0x1000000)|0;",
+        "semantic_fingerprint": "c56b864ebb55c216",
+        "location_fingerprint": "553f3d4605cafbc8",
+        "detected_at": "2026-06-26T23:29:11.237174+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6426",
@@ -2499,7 +2784,24 @@
         "evidence": "return ( 65280 * Math.random() + 255 * Math.random() ) / 65535;",
         "semantic_fingerprint": "69dadc9b1968985c",
         "location_fingerprint": "b0a11fe2b66285d6",
-        "detected_at": "2026-06-26T23:06:01.303059+01:00"
+        "detected_at": "2026-06-26T23:29:11.237704+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-6426",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 6426,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "return ( 65280 * Math.random() + 255 * Math.random() ) / 65535;",
+        "semantic_fingerprint": "892bf12983be400b",
+        "location_fingerprint": "ed239c095f785502",
+        "detected_at": "2026-06-26T23:29:11.237734+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6434",
@@ -2515,7 +2817,24 @@
         "evidence": "return low + Math.floor( Math.random() * ( high - low + 1 ) );",
         "semantic_fingerprint": "92beb2c3a00ae5dc",
         "location_fingerprint": "7a971b5d3276daa3",
-        "detected_at": "2026-06-26T23:06:01.303132+01:00"
+        "detected_at": "2026-06-26T23:29:11.237777+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-6434",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 6434,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "return low + Math.floor( Math.random() * ( high - low + 1 ) );",
+        "semantic_fingerprint": "0043eecb286ad1e7",
+        "location_fingerprint": "ebe6a46443f2a271",
+        "detected_at": "2026-06-26T23:29:11.237807+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6442",
@@ -2531,7 +2850,24 @@
         "evidence": "return low + Math.random() * ( high - low );",
         "semantic_fingerprint": "0b92ce92069f6b2a",
         "location_fingerprint": "7ef412131f34fd3d",
-        "detected_at": "2026-06-26T23:06:01.303205+01:00"
+        "detected_at": "2026-06-26T23:29:11.237849+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-6442",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 6442,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "return low + Math.random() * ( high - low );",
+        "semantic_fingerprint": "3468fda294e16adb",
+        "location_fingerprint": "41daca05fd82d87b",
+        "detected_at": "2026-06-26T23:29:11.23787+01:00"
       },
       {
         "id": "pattern-JS008-three.js-6450",
@@ -2547,7 +2883,24 @@
         "evidence": "return range * ( 0.5 - Math.random() );",
         "semantic_fingerprint": "c66347090f44f65a",
         "location_fingerprint": "1b2bfaef175e7e06",
-        "detected_at": "2026-06-26T23:06:01.303273+01:00"
+        "detected_at": "2026-06-26T23:29:11.237913+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-6450",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 6450,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "return range * ( 0.5 - Math.random() );",
+        "semantic_fingerprint": "c50dddda4a54bc85",
+        "location_fingerprint": "23ebd4312f86d610",
+        "detected_at": "2026-06-26T23:29:11.237934+01:00"
       },
       {
         "id": "pattern-API007-three.js-15369",
@@ -2563,7 +2916,7 @@
         "evidence": "this.unpackAlignment = 4; // valid values: 1, 2, 4, 8 (see http://www.khronos.org/opengles/sdk/docs/man/xhtml/glPixelStorei.xml)",
         "semantic_fingerprint": "274ed2b1c8da3540",
         "location_fingerprint": "adbdfedd49074fcc",
-        "detected_at": "2026-06-26T23:06:01.476921+01:00"
+        "detected_at": "2026-06-26T23:29:11.409951+01:00"
       },
       {
         "id": "pattern-JS008-three.js-15504",
@@ -2579,7 +2932,24 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.ParticleSystemMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "ef78bb98a8acfc21",
         "location_fingerprint": "ff7bcafbe4e3129f",
-        "detected_at": "2026-06-26T23:06:01.478519+01:00"
+        "detected_at": "2026-06-26T23:29:11.411632+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-15504",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 15504,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "this.material = material !== undefined ? material : new THREE.ParticleSystemMaterial( { color: Math.random() * 0xffffff } );",
+        "semantic_fingerprint": "04e7f31d22690523",
+        "location_fingerprint": "a8c405e531566ceb",
+        "detected_at": "2026-06-26T23:29:11.411685+01:00"
       },
       {
         "id": "pattern-JS008-three.js-15534",
@@ -2595,7 +2965,24 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.LineBasicMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "1a1be04f21119a51",
         "location_fingerprint": "62b15c10985b3320",
-        "detected_at": "2026-06-26T23:06:01.478922+01:00"
+        "detected_at": "2026-06-26T23:29:11.412058+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-15534",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 15534,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "this.material = material !== undefined ? material : new THREE.LineBasicMaterial( { color: Math.random() * 0xffffff } );",
+        "semantic_fingerprint": "a67dfc7baf8e7c29",
+        "location_fingerprint": "86fa1b3cdc21ba47",
+        "detected_at": "2026-06-26T23:29:11.412108+01:00"
       },
       {
         "id": "pattern-JS008-three.js-15567",
@@ -2611,7 +2998,232 @@
         "evidence": "this.material = material !== undefined ? material : new THREE.MeshBasicMaterial( { color: Math.random() * 0xffffff } );",
         "semantic_fingerprint": "f19812e75a8a6764",
         "location_fingerprint": "3bf47324638d40ad",
-        "detected_at": "2026-06-26T23:06:01.479322+01:00"
+        "detected_at": "2026-06-26T23:29:11.412476+01:00"
+      },
+      {
+        "id": "pattern-JS028-three.js-15567",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Insecure random number generation via Math.random",
+        "description": "Math.random() is not cryptographically secure. Use crypto.randomBytes() or crypto.getRandomValues() for security-sensitive values like tokens, session IDs, or passwords.",
+        "file_path": "frontend/src/assets/private/three.js",
+        "line_start": 15567,
+        "cwe_id": "CWE-611",
+        "rule_id": "JS028",
+        "evidence": "this.material = material !== undefined ? material : new THREE.MeshBasicMaterial( { color: Math.random() * 0xffffff } );",
+        "semantic_fingerprint": "7fbcaaa728873258",
+        "location_fingerprint": "a7af3a21bfb4331e",
+        "detected_at": "2026-06-26T23:29:11.412526+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-3",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 3,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'admin123'",
+        "semantic_fingerprint": "888ff6e8c1af2829",
+        "location_fingerprint": "6ae4ff82bd1cc33f",
+        "detected_at": "2026-06-26T23:29:10.727186+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-31",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 31,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'ncc-1701'",
+        "semantic_fingerprint": "ff87eed7689c1ad7",
+        "location_fingerprint": "a65f9da138f91a55",
+        "detected_at": "2026-06-26T23:29:10.727291+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-63",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 63,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'OhG0dPlease1nsertLiquor!'",
+        "semantic_fingerprint": "d3603c2229933f12",
+        "location_fingerprint": "5bef4c77ca245a20",
+        "detected_at": "2026-06-26T23:29:10.727423+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-88",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 88,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'b[REDACTED]='",
+        "semantic_fingerprint": "1262bf52f3a42569",
+        "location_fingerprint": "f90cd8c66b3fbb81",
+        "detected_at": "2026-06-26T23:29:10.727533+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-107",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 107,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'mDLx?94T~1CfVfZMzw@sJ9f?s3L6lbMqE70FfI8^54jbNikY5fymx7c!YbJb'",
+        "semantic_fingerprint": "242dd4a225ed33e7",
+        "location_fingerprint": "38f310f7346c2133",
+        "detected_at": "2026-06-26T23:29:10.727612+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-115",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 115,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'J6aVjTgOpRs@?5l!Zkq2AYnCE@RF$P'",
+        "semantic_fingerprint": "a493dd3f078b9ca6",
+        "location_fingerprint": "91933aff57167872",
+        "detected_at": "2026-06-26T23:29:10.727651+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-123",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 123,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'focusOnScienceMorty!focusOnScience'",
+        "semantic_fingerprint": "8d4c14c8d06d55dd",
+        "location_fingerprint": "33eaac9934d71a3f",
+        "detected_at": "2026-06-26T23:29:10.727693+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-140",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 140,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: '0Y8rMnww$*9VFYE§59-!Fg1L6t\u00266lB'",
+        "semantic_fingerprint": "ff6ba4db0ae9ae47",
+        "location_fingerprint": "5136c236c27cdc80",
+        "detected_at": "2026-06-26T23:29:10.727769+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-149",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 149,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'EinBelegtesBrotMitSchinkenSCHINKEN!'",
+        "semantic_fingerprint": "548c79ca9c738de1",
+        "location_fingerprint": "5047af5fbe9969c8",
+        "detected_at": "2026-06-26T23:29:10.727816+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-158",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 158,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'K1f.....................'",
+        "semantic_fingerprint": "94fe51d9528c2ef2",
+        "location_fingerprint": "0434e9ec4eb0053e",
+        "detected_at": "2026-06-26T23:29:10.727858+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-237",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 237,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'y\u0026x5Z#f6W532Z4445#Ae2HkwZVyDb7\u0026oCUaDzFU'",
+        "semantic_fingerprint": "2adfcdfe319ee402",
+        "location_fingerprint": "3bf40db7e3077856",
+        "detected_at": "2026-06-26T23:29:10.728175+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-users.yml-243",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "data/static/users.yml",
+        "line_start": 243,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "  password: 'y\u0026x5Z#f6W532ZUf$q3DsdgfgfgxxUsvoCUaDzFU'",
+        "semantic_fingerprint": "06e90cf6d9eb59d4",
+        "location_fingerprint": "81a57a52f1e406b3",
+        "detected_at": "2026-06-26T23:29:10.728203+01:00"
+      },
+      {
+        "id": "secret-RSA-Private-Key-insecurity.ts-23",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded secret detected: RSA Private Key",
+        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "lib/insecurity.ts",
+        "line_start": 23,
+        "rule_id": "SECRET-RSA-Private-Key",
+        "evidence": "const privateKey = '-----BEGIN RSA PRIVATE KEY-----\\r\\nMIICXAIBAAKBgQDNwqLEe9wgTXCbC7+RPdDbBbeqjdbs4kOPOIGzqLpXvJXlxxW8iMz0EaM4BKUqYsIa+ndv3NAn2RxCd5ubVdJJcX43zO6Ko0TFEZx/65gY3BE0O6syCEmUP4qbSd6exou/F+WTISzbQ5FBVPVmhnYhG/kpwt/cIxK5iUn5hm+4tQIDAQABAoGBAI+8xiPoOrA+KMnG/T4jJsG6TsHQcDHvJi7o1IKC/hnIXha0atTX5AUkRRce95qSfvKFweXdJXSQ0JMGJyfuXgU6dI0TcseFRfewXAa/ssxAC+iUVR6KUMh1PE2wXLitfeI6JLvVtrBYswm2I7CtY0q8n5AGimHWVXJPLfGV7m0BAkEA+fqFt2LXbLtyg6wZyxMA/cnmt5Nt3U2dAu77MzFJvibANUNHE4HPLZxjGNXN+a6m0K6TD4kDdh5HfUYLWWRBYQJBANK3carmulBwqzcDBjsJ0YrIONBpCAsXxk8idXb8jL9aNIg15Wumm2enqqObahDHB5jnGOLmbasizvSVqypfM9UCQCQl8xIqy+YgURXzXCN+kwUgHinrutZms87Jyi+D8Br8NY0+Nlf+zHvXAomD2W5CsEK7C+8SLBr3k/TsnRWHJuECQHFE9RA2OP8WoaLPuGCyFXaxzICThSRZYluVnWkZtxsBhW2W8z1b8PvWUE7kMy7TnkzeJS2LSnaNHoyxi7IaPQUCQCwWU4U+v4lD7uYBw00Ga/xt+7+UqFPlPVdz1yyr4q24Zxaw0LgmuEvgU5dycq8N7JxjTubX0MIRR+G9fmDBBl8=\\r\\n-----END RSA PRIVATE KEY-----'",
+        "semantic_fingerprint": "6835affcd84338af",
+        "location_fingerprint": "f33b47a4f2d78c1d",
+        "detected_at": "2026-06-26T23:29:11.184976+01:00"
       },
       {
         "id": "ts-TS-JS006-Gruntfile.js-73",
@@ -2629,7 +3241,7 @@
         "recommendation": "Use crypto.createHash('sha256') or better.",
         "semantic_fingerprint": "e2330a74881a2e14",
         "location_fingerprint": "46094dee9fe7400d",
-        "detected_at": "2026-06-26T23:06:00.169295+01:00"
+        "detected_at": "2026-06-26T23:29:10.196448+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/Services/local-backup.service.ts-106",
@@ -2647,7 +3259,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "c1fac61d2c81985f",
         "location_fingerprint": "4bb7fd34517fd70b",
-        "detected_at": "2026-06-26T23:06:00.814629+01:00"
+        "detected_at": "2026-06-26T23:29:10.788104+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/chatbot/chatbot.component.ts-78",
@@ -2665,7 +3277,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "83121de8491a9099",
         "location_fingerprint": "ac120db7113d951a",
-        "detected_at": "2026-06-26T23:06:00.866951+01:00"
+        "detected_at": "2026-06-26T23:29:10.816648+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/data-export/data-export.component.ts-60",
@@ -2683,61 +3295,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "7595b4a9f8431947",
         "location_fingerprint": "952879ad91bccb80",
-        "detected_at": "2026-06-26T23:06:00.87839+01:00"
-      },
-      {
-        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-78",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "localStorage.setItem for tokens (AST-confirmed)",
-        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
-        "line_start": 78,
-        "cwe_id": "CWE-922",
-        "rule_id": "TS-JS020",
-        "evidence": "localStorage.setItem('token', authentication.token)",
-        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
-        "semantic_fingerprint": "d9eed772f6a81509",
-        "location_fingerprint": "081ae4a9139e0343",
-        "detected_at": "2026-06-26T23:06:00.882629+01:00"
-      },
-      {
-        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-88",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "localStorage.setItem for tokens (AST-confirmed)",
-        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
-        "line_start": 88,
-        "cwe_id": "CWE-922",
-        "rule_id": "TS-JS020",
-        "evidence": "localStorage.setItem('totp_tmp_token', error.data.tmpToken)",
-        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
-        "semantic_fingerprint": "7a7c5572291d5ad3",
-        "location_fingerprint": "04ea0e03b2b4cc78",
-        "detected_at": "2026-06-26T23:06:00.882715+01:00"
-      },
-      {
-        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-102",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "localStorage.setItem for tokens (AST-confirmed)",
-        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
-        "line_start": 102,
-        "cwe_id": "CWE-922",
-        "rule_id": "TS-JS020",
-        "evidence": "localStorage.setItem('email', this.user.email)",
-        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
-        "semantic_fingerprint": "5b4fc277f09d0492",
-        "location_fingerprint": "7d8d222a39399ad5",
-        "detected_at": "2026-06-26T23:06:00.882786+01:00"
+        "detected_at": "2026-06-26T23:29:10.823373+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/oauth/oauth.component.ts-36",
@@ -2755,7 +3313,61 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "45a5d84317cc4f6b",
         "location_fingerprint": "3e471d100b8f73ad",
-        "detected_at": "2026-06-26T23:06:00.887368+01:00"
+        "detected_at": "2026-06-26T23:29:10.832756+01:00"
+      },
+      {
+        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-78",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "localStorage.setItem for tokens (AST-confirmed)",
+        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
+        "line_start": 78,
+        "cwe_id": "CWE-922",
+        "rule_id": "TS-JS020",
+        "evidence": "localStorage.setItem('token', authentication.token)",
+        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
+        "semantic_fingerprint": "d9eed772f6a81509",
+        "location_fingerprint": "081ae4a9139e0343",
+        "detected_at": "2026-06-26T23:29:10.832792+01:00"
+      },
+      {
+        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-88",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "localStorage.setItem for tokens (AST-confirmed)",
+        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
+        "line_start": 88,
+        "cwe_id": "CWE-922",
+        "rule_id": "TS-JS020",
+        "evidence": "localStorage.setItem('totp_tmp_token', error.data.tmpToken)",
+        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
+        "semantic_fingerprint": "7a7c5572291d5ad3",
+        "location_fingerprint": "04ea0e03b2b4cc78",
+        "detected_at": "2026-06-26T23:29:10.832879+01:00"
+      },
+      {
+        "id": "ts-TS-JS020-frontend/src/app/login/login.component.ts-102",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "localStorage.setItem for tokens (AST-confirmed)",
+        "description": "Storing tokens in localStorage makes them accessible to JavaScript, vulnerable to XSS attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/app/login/login.component.ts",
+        "line_start": 102,
+        "cwe_id": "CWE-922",
+        "rule_id": "TS-JS020",
+        "evidence": "localStorage.setItem('email', this.user.email)",
+        "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
+        "semantic_fingerprint": "5b4fc277f09d0492",
+        "location_fingerprint": "7d8d222a39399ad5",
+        "detected_at": "2026-06-26T23:29:10.832952+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/payment/payment.component.ts-191",
@@ -2773,7 +3385,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "a93769f9bc9fbd13",
         "location_fingerprint": "2a3dcf3f1aa76718",
-        "detected_at": "2026-06-26T23:06:00.903029+01:00"
+        "detected_at": "2026-06-26T23:29:10.863131+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/two-factor-auth-enter/two-factor-auth-enter.component.ts-46",
@@ -2791,7 +3403,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "92a11648ae76e144",
         "location_fingerprint": "e08749b3d3aea4c2",
-        "detected_at": "2026-06-26T23:06:00.914285+01:00"
+        "detected_at": "2026-06-26T23:29:10.871714+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-289",
@@ -2809,7 +3421,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "08c9e868af75a4e9",
         "location_fingerprint": "e71720e72a85f444",
-        "detected_at": "2026-06-26T23:06:00.939042+01:00"
+        "detected_at": "2026-06-26T23:29:10.90048+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-301",
@@ -2827,7 +3439,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "08c9e868af75a4e9",
         "location_fingerprint": "ba26ed7200803190",
-        "detected_at": "2026-06-26T23:06:00.939093+01:00"
+        "detected_at": "2026-06-26T23:29:10.900597+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-306",
@@ -2845,7 +3457,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "73db28e2a5a8f442",
         "location_fingerprint": "8c1745863801fe98",
-        "detected_at": "2026-06-26T23:06:00.939118+01:00"
+        "detected_at": "2026-06-26T23:29:10.901289+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-311",
@@ -2863,7 +3475,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "fbe08b9494a9d90c",
         "location_fingerprint": "2d6d68ee653942a0",
-        "detected_at": "2026-06-26T23:06:00.939142+01:00"
+        "detected_at": "2026-06-26T23:29:10.901347+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-316",
@@ -2881,7 +3493,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "431d4954d51e6e11",
         "location_fingerprint": "3d31515dfd4be764",
-        "detected_at": "2026-06-26T23:06:00.939166+01:00"
+        "detected_at": "2026-06-26T23:29:10.901401+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-336",
@@ -2899,7 +3511,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "fc70ca8bb2c2ce62",
         "location_fingerprint": "9fcff80cdce399b3",
-        "detected_at": "2026-06-26T23:06:00.939264+01:00"
+        "detected_at": "2026-06-26T23:29:10.901655+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/app/score-board/score-board.component.ts-348",
@@ -2917,7 +3529,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "fc70ca8bb2c2ce62",
         "location_fingerprint": "62903a7f4786c707",
-        "detected_at": "2026-06-26T23:06:00.939311+01:00"
+        "detected_at": "2026-06-26T23:29:10.901764+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/stats.min.js-3",
@@ -2935,7 +3547,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "e34cb73820d1898d",
         "location_fingerprint": "750d9ebc53914a87",
-        "detected_at": "2026-06-26T23:06:01.176108+01:00"
+        "detected_at": "2026-06-26T23:29:11.117756+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/stats.min.js-4",
@@ -2953,7 +3565,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f43b83511091dd54",
         "location_fingerprint": "0a9688f183897cbb",
-        "detected_at": "2026-06-26T23:06:01.176203+01:00"
+        "detected_at": "2026-06-26T23:29:11.117955+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/hacking-instructor/index.ts-107",
@@ -2971,7 +3583,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "e397abba83a10e54",
         "location_fingerprint": "abc27accbd81c98b",
-        "detected_at": "2026-06-26T23:06:01.237777+01:00"
+        "detected_at": "2026-06-26T23:29:11.154811+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/hacking-instructor/index.ts-115",
@@ -2989,7 +3601,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "2eaee40d7286cefd",
         "location_fingerprint": "1db3a27613f8a264",
-        "detected_at": "2026-06-26T23:06:01.237824+01:00"
+        "detected_at": "2026-06-26T23:29:11.154855+01:00"
       },
       {
         "id": "ts-TS-JS006-lib/insecurity.ts-43",
@@ -3007,7 +3619,7 @@
         "recommendation": "Use crypto.createHash('sha256') or better.",
         "semantic_fingerprint": "a863ebf619b44544",
         "location_fingerprint": "97cd89c99f77a839",
-        "detected_at": "2026-06-26T23:06:01.266185+01:00"
+        "detected_at": "2026-06-26T23:29:11.193119+01:00"
       },
       {
         "id": "ts-TS-JS019-lib/insecurity.ts-56",
@@ -3025,7 +3637,7 @@
         "recommendation": "Load JWT secrets from environment variables or a secret manager.",
         "semantic_fingerprint": "f5a288c71a4e746f",
         "location_fingerprint": "d98ba984032fb475",
-        "detected_at": "2026-06-26T23:06:01.266386+01:00"
+        "detected_at": "2026-06-26T23:29:11.193309+01:00"
       },
       {
         "id": "ts-TS-JS001-routes/captcha.ts-23",
@@ -3043,7 +3655,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "0d63adae789747b4",
         "location_fingerprint": "b0efe8e505e843f9",
-        "detected_at": "2026-06-26T23:06:01.327621+01:00"
+        "detected_at": "2026-06-26T23:29:11.256004+01:00"
       },
       {
         "id": "ts-TS-JS018-routes/profileImageUrlUpload.ts-40",
@@ -3061,25 +3673,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "8431dd9c7a93c2ff",
         "location_fingerprint": "5c280d07290ca194",
-        "detected_at": "2026-06-26T23:06:01.386481+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-routes/redirect.ts-19",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/routes/redirect.ts",
-        "line_start": 19,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect(toUrl as string)",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "53ac3e54bda77105",
-        "location_fingerprint": "eb289d027f6582a0",
-        "detected_at": "2026-06-26T23:06:01.395047+01:00"
+        "detected_at": "2026-06-26T23:29:11.282043+01:00"
       },
       {
         "id": "ts-TS-JS018-routes/profileImageFileUpload.ts-44",
@@ -3097,7 +3691,25 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "07c16d3e0d958709",
         "location_fingerprint": "ec815120ab78f747",
-        "detected_at": "2026-06-26T23:06:01.400196+01:00"
+        "detected_at": "2026-06-26T23:29:11.284863+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-routes/redirect.ts-19",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/routes/redirect.ts",
+        "line_start": 19,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect(toUrl as string)",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "53ac3e54bda77105",
+        "location_fingerprint": "eb289d027f6582a0",
+        "detected_at": "2026-06-26T23:29:11.285481+01:00"
       },
       {
         "id": "ts-TS-JS018-routes/updateUserProfile.ts-33",
@@ -3115,7 +3727,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "e9632f867b20e80a",
         "location_fingerprint": "16d03db339f7f8af",
-        "detected_at": "2026-06-26T23:06:01.403229+01:00"
+        "detected_at": "2026-06-26T23:29:11.297845+01:00"
       },
       {
         "id": "ts-TS-JS001-routes/userProfile.ts-36",
@@ -3133,7 +3745,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "466f0ccb2a3cd598",
         "location_fingerprint": "fa52be79d62a8f2c",
-        "detected_at": "2026-06-26T23:06:01.405735+01:00"
+        "detected_at": "2026-06-26T23:29:11.321524+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-1",
@@ -3151,7 +3763,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "3d0c557ba3b84706",
         "location_fingerprint": "aa25796ec55e79af",
-        "detected_at": "2026-06-26T23:06:02.395492+01:00"
+        "detected_at": "2026-06-26T23:29:12.093829+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-13",
@@ -3169,7 +3781,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "393dc79c72c3bbd1",
         "location_fingerprint": "cd30ab3fc990f741",
-        "detected_at": "2026-06-26T23:06:02.396909+01:00"
+        "detected_at": "2026-06-26T23:29:12.095006+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-23",
@@ -3187,7 +3799,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "544c2f9c3496ed8a",
         "location_fingerprint": "646806e968fa572a",
-        "detected_at": "2026-06-26T23:06:02.39785+01:00"
+        "detected_at": "2026-06-26T23:29:12.095924+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-33",
@@ -3205,7 +3817,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "5707cdf60e38a3af",
         "location_fingerprint": "97eac5ab2c2e19b6",
-        "detected_at": "2026-06-26T23:06:02.398981+01:00"
+        "detected_at": "2026-06-26T23:29:12.09702+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-35",
@@ -3223,7 +3835,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f907124fc8e909d4",
         "location_fingerprint": "803bd96cae507332",
-        "detected_at": "2026-06-26T23:06:02.399167+01:00"
+        "detected_at": "2026-06-26T23:29:12.097209+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-39",
@@ -3241,7 +3853,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "bb3caa40a30b50f7",
         "location_fingerprint": "c3972dc2410ae0ed",
-        "detected_at": "2026-06-26T23:06:02.399658+01:00"
+        "detected_at": "2026-06-26T23:29:12.097695+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-40",
@@ -3259,7 +3871,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "6694afd705798f75",
         "location_fingerprint": "20ad31ad09b93334",
-        "detected_at": "2026-06-26T23:06:02.399816+01:00"
+        "detected_at": "2026-06-26T23:29:12.097854+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-41",
@@ -3277,7 +3889,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "4b9220b119927e7d",
         "location_fingerprint": "52ac6555733ecdf2",
-        "detected_at": "2026-06-26T23:06:02.399981+01:00"
+        "detected_at": "2026-06-26T23:29:12.098019+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/assets/private/dat.gui.min.js-45",
@@ -3295,7 +3907,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "ff17a86677943527",
         "location_fingerprint": "4b14ec987631079a",
-        "detected_at": "2026-06-26T23:06:02.400366+01:00"
+        "detected_at": "2026-06-26T23:29:12.098404+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-48",
@@ -3313,7 +3925,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "bfb5f36bd9cf5bd1",
         "location_fingerprint": "b8c5ba580f736140",
-        "detected_at": "2026-06-26T23:06:02.400694+01:00"
+        "detected_at": "2026-06-26T23:29:12.098741+01:00"
       },
       {
         "id": "ts-TS-JS020-frontend/src/assets/private/dat.gui.min.js-49",
@@ -3331,7 +3943,7 @@
         "recommendation": "Use httpOnly cookies for token storage instead of localStorage.",
         "semantic_fingerprint": "3877d4b3edd9456f",
         "location_fingerprint": "6e7e66d2a67f4162",
-        "detected_at": "2026-06-26T23:06:02.400806+01:00"
+        "detected_at": "2026-06-26T23:29:12.098845+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/three.js-11354",
@@ -3349,7 +3961,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "3fa12384a0b61c59",
         "location_fingerprint": "66256d0df13fe51e",
-        "detected_at": "2026-06-26T23:06:03.676076+01:00"
+        "detected_at": "2026-06-26T23:29:13.321524+01:00"
       },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/three.js-11375",
@@ -3367,7 +3979,7 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f158f753cf5fd2e0",
         "location_fingerprint": "38b0ec89b2951ff8",
-        "detected_at": "2026-06-26T23:06:03.676547+01:00"
+        "detected_at": "2026-06-26T23:29:13.322002+01:00"
       }
     ],
     "dependencies": [
@@ -5031,32 +5643,32 @@
       "osv",
       "gosast-embedded",
       "taint-ssa",
-      "secrets-embedded",
       "patterns-embedded",
+      "secrets-embedded",
       "treesitter-ast",
       "taint-patterns"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 1585318708,
+        "duration": 2499579959,
         "findings": 68
       },
       {
         "engine": "sast",
-        "duration": 5175321042,
-        "findings": 103
+        "duration": 4639865250,
+        "findings": 139
       },
       {
         "engine": "reachability",
-        "duration": 91649875,
-        "findings": 171
+        "duration": 80032958,
+        "findings": 207
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 6853864333,
+    "duration": 7220775708,
     "version": "0.1.0"
   },
   "risk": {
@@ -5069,27 +5681,11 @@
     "sensitivity_points": 0,
     "reachability_bonus": 10,
     "findings_by_severity": {
-      "high": 44,
+      "high": 60,
       "low": 1,
-      "medium": 126
+      "medium": 146
     },
     "top_findings": [
-      {
-        "id": "secret-RSA-Private-Key-insecurity.ts-23",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: RSA Private Key",
-        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "lib/insecurity.ts",
-        "line_start": 23,
-        "rule_id": "SECRET-RSA-Private-Key",
-        "evidence": "const privateKey = '-----BEGIN RSA PRIVATE KEY-----\\r\\nMIICXAIBAAKBgQDNwqLEe9wgTXCbC7+RPdDbBbeqjdbs4kOPOIGzqLpXvJXlxxW8iMz0EaM4BKUqYsIa+ndv3NAn2RxCd5ubVdJJcX43zO6Ko0TFEZx/65gY3BE0O6syCEmUP4qbSd6exou/F+WTISzbQ5FBVPVmhnYhG/kpwt/cIxK5iUn5hm+4tQIDAQABAoGBAI+8xiPoOrA+KMnG/T4jJsG6TsHQcDHvJi7o1IKC/hnIXha0atTX5AUkRRce95qSfvKFweXdJXSQ0JMGJyfuXgU6dI0TcseFRfewXAa/ssxAC+iUVR6KUMh1PE2wXLitfeI6JLvVtrBYswm2I7CtY0q8n5AGimHWVXJPLfGV7m0BAkEA+fqFt2LXbLtyg6wZyxMA/cnmt5Nt3U2dAu77MzFJvibANUNHE4HPLZxjGNXN+a6m0K6TD4kDdh5HfUYLWWRBYQJBANK3carmulBwqzcDBjsJ0YrIONBpCAsXxk8idXb8jL9aNIg15Wumm2enqqObahDHB5jnGOLmbasizvSVqypfM9UCQCQl8xIqy+YgURXzXCN+kwUgHinrutZms87Jyi+D8Br8NY0+Nlf+zHvXAomD2W5CsEK7C+8SLBr3k/TsnRWHJuECQHFE9RA2OP8WoaLPuGCyFXaxzICThSRZYluVnWkZtxsBhW2W8z1b8PvWUE7kMy7TnkzeJS2LSnaNHoyxi7IaPQUCQCwWU4U+v4lD7uYBw00Ga/xt+7+UqFPlPVdz1yyr4q24Zxaw0LgmuEvgU5dycq8N7JxjTubX0MIRR+G9fmDBBl8=\\r\\n-----END RSA PRIVATE KEY-----'",
-        "semantic_fingerprint": "6835affcd84338af",
-        "location_fingerprint": "f33b47a4f2d78c1d",
-        "detected_at": "2026-06-26T23:06:01.256314+01:00"
-      },
       {
         "id": "ts-TS-JS009-frontend/src/assets/private/three.js-11375",
         "type": "sast",
@@ -5106,151 +5702,159 @@
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
         "semantic_fingerprint": "f158f753cf5fd2e0",
         "location_fingerprint": "38b0ec89b2951ff8",
-        "detected_at": "2026-06-26T23:06:03.676547+01:00"
+        "detected_at": "2026-06-26T23:29:13.322002+01:00"
       },
       {
-        "id": "ts-TS-JS009-frontend/src/assets/private/three.js-11354",
+        "id": "pattern-JS001-captcha.ts-23",
         "type": "sast",
-        "analyzer": "treesitter-ast",
+        "analyzer": "patterns-embedded",
         "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/three.js",
-        "line_start": 11354,
-        "cwe_id": "CWE-79",
-        "rule_id": "TS-JS009",
-        "evidence": "e.innerHTML = \"Loading ...\";",
-        "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "3fa12384a0b61c59",
-        "location_fingerprint": "66256d0df13fe51e",
-        "detected_at": "2026-06-26T23:06:03.676076+01:00"
-      },
-      {
-        "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-48",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/dat.gui.min.js",
-        "line_start": 48,
-        "cwe_id": "CWE-79",
-        "rule_id": "TS-JS009",
-        "evidence": "b);c.revert()}},width:{get:function(){return a.width},set:function(b){a.width=b;F(c,b)}},name:{get:function(){return a.name},set:function(b){a.name=b;q\u0026\u0026(q.innerHTML=a.name)}},closed:{get:function(){return a.closed},set:function(b){a.closed=b;a.closed?g.addClass(c.__ul,m.CLASS_CLOSED):g.removeClass(c.__ul,m.CLASS_CLOSED);this.onResize();c.__closeButton\u0026\u0026(c.__closeButton.innerHTML=b?m.TEXT_OPEN:m.TEXT_CLOSED)}},load:{get:function(){return a.load}},useLocalStorage:{get:function(){return e},set:function(a){w\u0026\u0026",
-        "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "bfb5f36bd9cf5bd1",
-        "location_fingerprint": "b8c5ba580f736140",
-        "detected_at": "2026-06-26T23:06:02.400694+01:00"
-      },
-      {
-        "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-41",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/dat.gui.min.js",
-        "line_start": 41,
-        "cwe_id": "CWE-79",
-        "rule_id": "TS-JS009",
-        "evidence": "localStorage.getItem(document.location.href+\".isLocal\")\u0026\u0026b.setAttribute(\"checked\",\"checked\");var k=function(){n.style.display=a.useLocalStorage?\"block\":\"none\"};k();g.bind(b,\"change\",function(){a.useLocalStorage=!a.useLocalStorage;k()})}var r=document.getElementById(\"dg-new-constructor\");g.bind(r,\"keydown\",function(a){!a.metaKey||67!==a.which\u0026\u002667!=a.keyCode||A.hide()});g.bind(d,\"click\",function(){r.innerHTML=JSON.stringify(a.getSaveObject(),void 0,2);A.show();r.focus();r.select()});g.bind(c,\"click\",",
-        "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "4b9220b119927e7d",
-        "location_fingerprint": "52ac6555733ecdf2",
-        "detected_at": "2026-06-26T23:06:02.399981+01:00"
-      },
-      {
-        "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-40",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/dat.gui.min.js",
-        "line_start": 40,
-        "cwe_id": "CWE-79",
-        "rule_id": "TS-JS009",
-        "evidence": "a.load.remembered?h.each(a.load.remembered,function(b,d){E(a,d,d==a.preset)}):E(a,z,!1);g.bind(q,\"change\",function(){for(var b=0;b\u003ca.__preset_select.length;b++)a.__preset_select[b].innerHTML=a.__preset_select[b].value;a.preset=this.value});b.appendChild(q);b.appendChild(d);b.appendChild(c);b.appendChild(e);b.appendChild(f);if(w){var b=document.getElementById(\"dg-save-locally\"),n=document.getElementById(\"dg-local-explain\");b.style.display=\"block\";b=document.getElementById(\"dg-local-storage\");\"true\"===",
-        "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "6694afd705798f75",
-        "location_fingerprint": "20ad31ad09b93334",
-        "detected_at": "2026-06-26T23:06:02.399816+01:00"
-      },
-      {
-        "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-39",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/dat.gui.min.js",
-        "line_start": 39,
-        "cwe_id": "CWE-79",
-        "rule_id": "TS-JS009",
-        "evidence": "a.__ul.firstChild);g.addClass(b,\"save-row\");var d=document.createElement(\"span\");d.innerHTML=\"\u0026nbsp;\";g.addClass(d,\"button gears\");var c=document.createElement(\"span\");c.innerHTML=\"Save\";g.addClass(c,\"button\");g.addClass(c,\"save\");var e=document.createElement(\"span\");e.innerHTML=\"New\";g.addClass(e,\"button\");g.addClass(e,\"save-as\");var f=document.createElement(\"span\");f.innerHTML=\"Revert\";g.addClass(f,\"button\");g.addClass(f,\"revert\");var q=a.__preset_select=document.createElement(\"select\");a.load\u0026\u0026",
-        "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "bb3caa40a30b50f7",
-        "location_fingerprint": "c3972dc2410ae0ed",
-        "detected_at": "2026-06-26T23:06:02.399658+01:00"
-      },
-      {
-        "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-35",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/dat.gui.min.js",
-        "line_start": 35,
-        "cwe_id": "CWE-79",
-        "rule_id": "TS-JS009",
-        "evidence": "{before:b.__li.nextElementSibling,factoryArgs:[d]})},name:function(a){b.__li.firstElementChild.firstElementChild.innerHTML=a;return b},listen:function(){b.__gui.listen(b);return b},remove:function(){b.__gui.remove(b);return b}});if(b instanceof l){var e=new k(b.object,b.property,{min:b.__min,max:b.__max,step:b.__step});h.each([\"updateDisplay\",\"onChange\",\"onFinishChange\"],function(a){var d=b[a],J=e[a];b[a]=e[a]=function(){var a=Array.prototype.slice.call(arguments);d.apply(b,a);return J.apply(e,a)}});",
-        "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "f907124fc8e909d4",
-        "location_fingerprint": "803bd96cae507332",
-        "detected_at": "2026-06-26T23:06:02.399167+01:00"
-      },
-      {
-        "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-33",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/dat.gui.min.js",
-        "line_start": 33,
-        "cwe_id": "CWE-79",
-        "rule_id": "TS-JS009",
-        "evidence": "dat.GUI=dat.gui.GUI=function(e,a,b,d,f,c,p,k,l,q,n,r,y,g,h){function t(a,c,b,e){if(void 0===c[b])throw Error(\"Object \"+c+' has no property \"'+b+'\"');e.color?c=new n(c,b):(c=[c,b].concat(e.factoryArgs),c=d.apply(a,c));e.before instanceof f\u0026\u0026(e.before=e.before.__li);v(a,c);g.addClass(c.domElement,\"c\");b=document.createElement(\"span\");g.addClass(b,\"property-name\");b.innerHTML=c.property;var q=document.createElement(\"div\");q.appendChild(b);q.appendChild(c.domElement);e=u(a,q,e.before);g.addClass(e,m.CLASS_CONTROLLER_ROW);",
-        "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "5707cdf60e38a3af",
-        "location_fingerprint": "97eac5ab2c2e19b6",
-        "detected_at": "2026-06-26T23:06:02.398981+01:00"
-      },
-      {
-        "id": "ts-TS-JS009-frontend/src/assets/private/dat.gui.min.js-23",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
-        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/dat.gui.min.js",
+        "confidence": "medium",
+        "title": "Use of eval()",
+        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
+        "file_path": "routes/captcha.ts",
         "line_start": 23,
+        "cwe_id": "CWE-94",
+        "rule_id": "JS001",
+        "evidence": "const answer = eval(expression).toString() // eslint-disable-line no-eval",
+        "semantic_fingerprint": "3af06960a947d193",
+        "location_fingerprint": "3d62052a15bc645a",
+        "detected_at": "2026-06-26T23:29:11.247058+01:00"
+      },
+      {
+        "id": "pattern-JS016-login.ts-36",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "SQL injection via Sequelize.query with user input",
+        "description": "sequelize.query with user-controlled input is vulnerable to SQL injection. Use parameterized queries or replacements.",
+        "file_path": "routes/login.ts",
+        "line_start": 36,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS016",
+        "evidence": "models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge",
+        "semantic_fingerprint": "b437e9ad79824d8e",
+        "location_fingerprint": "d9ec939ac71047f5",
+        "detected_at": "2026-06-26T23:29:11.269779+01:00"
+      },
+      {
+        "id": "pattern-JS005-search.ts-23",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "SQL query with string interpolation",
+        "description": "SQL query with template literals or string concatenation is vulnerable to SQL injection. Use parameterized queries.",
+        "file_path": "routes/search.ts",
+        "line_start": 23,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS005",
+        "evidence": "models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge",
+        "semantic_fingerprint": "5179b9a5da3e0e42",
+        "location_fingerprint": "24e7e96cb9442f03",
+        "detected_at": "2026-06-26T23:29:11.286605+01:00"
+      },
+      {
+        "id": "pattern-JS021-trackOrder.ts-18",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "NoSQL injection via $where with template literal",
+        "description": "MongoDB $where operator with template literal interpolation allows JavaScript injection into the query. Use proper query operators instead of $where.",
+        "file_path": "routes/trackOrder.ts",
+        "line_start": 18,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS021",
+        "evidence": "db.orders.find({ $where: `this.orderId === '${id}'` }).then((order: any) =\u003e {",
+        "semantic_fingerprint": "a90fcb25bf23d277",
+        "location_fingerprint": "a2a38236d0d9e760",
+        "detected_at": "2026-06-26T23:29:11.290595+01:00"
+      },
+      {
+        "id": "pattern-JS022-showProductReviews.ts-34",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "NoSQL injection via $where with string concatenation",
+        "description": "MongoDB $where operator with string concatenation allows JavaScript injection. Use proper query operators.",
+        "file_path": "routes/showProductReviews.ts",
+        "line_start": 34,
+        "cwe_id": "CWE-89",
+        "rule_id": "JS022",
+        "evidence": "db.reviews.find({ $where: 'this.product == ' + id }).then((reviews: Review[]) =\u003e {",
+        "semantic_fingerprint": "d512cba787180b11",
+        "location_fingerprint": "d8ea347ef4bc9fdf",
+        "detected_at": "2026-06-26T23:29:11.291129+01:00"
+      },
+      {
+        "id": "pattern-JS001-userProfile.ts-36",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Use of eval()",
+        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
+        "file_path": "routes/userProfile.ts",
+        "line_start": 36,
+        "cwe_id": "CWE-94",
+        "rule_id": "JS001",
+        "evidence": "username = eval(code) // eslint-disable-line no-eval",
+        "semantic_fingerprint": "8cb80a1b02b5cccd",
+        "location_fingerprint": "3502d091960f3626",
+        "detected_at": "2026-06-26T23:29:11.311725+01:00"
+      },
+      {
+        "id": "pattern-JS020-server.ts-39",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Dynamic require with user input",
+        "description": "require() with user-controlled input can lead to arbitrary module loading and code execution. Avoid dynamic requires with user input.",
+        "file_path": "server.ts",
+        "line_start": 39,
+        "rule_id": "JS020",
+        "evidence": "const bodyParser = require('body-parser')",
+        "semantic_fingerprint": "a5cc28b55fcfeec9",
+        "location_fingerprint": "c34c0d08d189f540",
+        "detected_at": "2026-06-26T23:29:11.317448+01:00"
+      },
+      {
+        "id": "secret-RSA-Private-Key-insecurity.ts-23",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded secret detected: RSA Private Key",
+        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "lib/insecurity.ts",
+        "line_start": 23,
+        "rule_id": "SECRET-RSA-Private-Key",
+        "evidence": "const privateKey = '-----BEGIN RSA PRIVATE KEY-----\\r\\nMIICXAIBAAKBgQDNwqLEe9wgTXCbC7+RPdDbBbeqjdbs4kOPOIGzqLpXvJXlxxW8iMz0EaM4BKUqYsIa+ndv3NAn2RxCd5ubVdJJcX43zO6Ko0TFEZx/65gY3BE0O6syCEmUP4qbSd6exou/F+WTISzbQ5FBVPVmhnYhG/kpwt/cIxK5iUn5hm+4tQIDAQABAoGBAI+8xiPoOrA+KMnG/T4jJsG6TsHQcDHvJi7o1IKC/hnIXha0atTX5AUkRRce95qSfvKFweXdJXSQ0JMGJyfuXgU6dI0TcseFRfewXAa/ssxAC+iUVR6KUMh1PE2wXLitfeI6JLvVtrBYswm2I7CtY0q8n5AGimHWVXJPLfGV7m0BAkEA+fqFt2LXbLtyg6wZyxMA/cnmt5Nt3U2dAu77MzFJvibANUNHE4HPLZxjGNXN+a6m0K6TD4kDdh5HfUYLWWRBYQJBANK3carmulBwqzcDBjsJ0YrIONBpCAsXxk8idXb8jL9aNIg15Wumm2enqqObahDHB5jnGOLmbasizvSVqypfM9UCQCQl8xIqy+YgURXzXCN+kwUgHinrutZms87Jyi+D8Br8NY0+Nlf+zHvXAomD2W5CsEK7C+8SLBr3k/TsnRWHJuECQHFE9RA2OP8WoaLPuGCyFXaxzICThSRZYluVnWkZtxsBhW2W8z1b8PvWUE7kMy7TnkzeJS2LSnaNHoyxi7IaPQUCQCwWU4U+v4lD7uYBw00Ga/xt+7+UqFPlPVdz1yyr4q24Zxaw0LgmuEvgU5dycq8N7JxjTubX0MIRR+G9fmDBBl8=\\r\\n-----END RSA PRIVATE KEY-----'",
+        "semantic_fingerprint": "6835affcd84338af",
+        "location_fingerprint": "f33b47a4f2d78c1d",
+        "detected_at": "2026-06-26T23:29:11.184976+01:00"
+      },
+      {
+        "id": "ts-TS-JS009-frontend/src/assets/private/stats.min.js-3",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "high",
+        "confidence": "high",
+        "title": "innerHTML assignment — XSS risk (AST-confirmed)",
+        "description": "Setting innerHTML with untrusted data can lead to XSS attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/frontend/src/assets/private/stats.min.js",
+        "line_start": 3,
         "cwe_id": "CWE-79",
         "rule_id": "TS-JS009",
-        "evidence": "dat.controllers.FunctionController=function(e,a,b){var d=function(b,c,e){d.superclass.call(this,b,c);var k=this;this.__button=document.createElement(\"div\");this.__button.innerHTML=void 0===e?\"Fire\":e;a.bind(this.__button,\"click\",function(a){a.preventDefault();k.fire();return!1});a.addClass(this.__button,\"button\");this.domElement.appendChild(this.__button)};d.superclass=e;b.extend(d.prototype,e.prototype,{fire:function(){this.__onChange\u0026\u0026this.__onChange.call(this);this.__onFinishChange\u0026\u0026this.__onFinishChange.call(this,",
+        "evidence": "i.innerHTML=\"FPS\";a.appendChild(i);var c=document.createElement(\"div\");c.id=\"fpsGraph\";c.style.cssText=\"position:relative;width:74px;height:30px;background-color:#0ff\";for(a.appendChild(c);74\u003ec.children.length;){var j=document.createElement(\"span\");j.style.cssText=\"width:1px;height:30px;float:left;background-color:#113\";c.appendChild(j)}var d=document.createElement(\"div\");d.id=\"ms\";d.style.cssText=\"padding:0 0 3px 3px;text-align:left;background-color:#020;display:none\";f.appendChild(d);var k=document.createElement(\"div\");",
         "recommendation": "Use textContent, or sanitize HTML with DOMPurify before assignment.",
-        "semantic_fingerprint": "544c2f9c3496ed8a",
-        "location_fingerprint": "646806e968fa572a",
-        "detected_at": "2026-06-26T23:06:02.39785+01:00"
+        "semantic_fingerprint": "e34cb73820d1898d",
+        "location_fingerprint": "750d9ebc53914a87",
+        "detected_at": "2026-06-26T23:29:11.117756+01:00"
       }
     ]
   }

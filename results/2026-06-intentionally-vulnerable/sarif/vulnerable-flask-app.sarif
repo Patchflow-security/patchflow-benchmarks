@@ -3214,6 +3214,33 @@
           }
         },
         {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83f02bb0fb578710",
+            "location_fingerprint": "00e8d78ec8b89b55",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
           "ruleId": "JS001",
           "level": "error",
           "message": {
@@ -3294,6 +3321,33 @@
           }
         },
         {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4b9510753b85a41",
+            "location_fingerprint": "b9b0bf3b78aa5c20",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
           "ruleId": "JS008",
           "level": "warning",
           "message": {
@@ -3317,6 +3371,33 @@
             "analyzer": "patterns-embedded",
             "severity": "medium",
             "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "79b7422cc4d8d48b",
+            "location_fingerprint": "1b0fc3d8429bd0b4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
           }
         },
         {
@@ -3346,6 +3427,33 @@
           }
         },
         {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 119
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "92c6aca841e7f70e",
+            "location_fingerprint": "bc84b0269d51a4b9",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
           "ruleId": "JS008",
           "level": "warning",
           "message": {
@@ -3369,6 +3477,33 @@
             "analyzer": "patterns-embedded",
             "severity": "medium",
             "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 155
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8f9762e8605596fe",
+            "location_fingerprint": "a875bf1103787ece",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
           }
         },
         {
@@ -3536,10 +3671,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T22:07:24Z",
-          "endTimeUtc": "2026-06-26T22:07:25Z",
+          "startTimeUtc": "2026-06-26T22:30:27Z",
+          "endTimeUtc": "2026-06-26T22:30:28Z",
           "properties": {
-            "scan_id": "20260626220725-`VK",
+            "scan_id": "20260626223028-X0Z",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

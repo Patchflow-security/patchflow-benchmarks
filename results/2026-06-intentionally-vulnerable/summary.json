@@ -4,15 +4,15 @@
   "patchflow_version": "0.1.0",
   "repos_scanned": 6,
   "total_loc": 270352,
-  "total_findings": 915,
+  "total_findings": 971,
   "confirmed_true_positives": 0,
   "false_positives": 0,
-  "unknown_unreviewed": 915,
-  "avg_scan_time": 6666219708,
+  "unknown_unreviewed": 971,
+  "avg_scan_time": 6840994104,
   "cache_warm_speedup_pct": 0,
   "sarif_valid_count": 6,
   "sarif_total_count": 6,
-  "avg_recall": 0.861111111111111,
+  "avg_recall": 1,
   "per_repo": [
     {
       "repo_name": "juice-shop",
@@ -20,39 +20,37 @@
       "language": "javascript",
       "loc": 121638,
       "files_scanned": 845,
-      "scan_duration": 7098788125,
-      "cold_duration": 7098788125,
-      "warm_duration": 7098788125,
+      "scan_duration": 7448882583,
+      "cold_duration": 7448882583,
+      "warm_duration": 7448882583,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 171,
+      "total_findings": 207,
       "by_severity": {
-        "high": 44,
+        "high": 60,
         "low": 1,
-        "medium": 126
+        "medium": 146
       },
       "by_confidence": {
-        "high": 103,
-        "medium": 68
+        "high": 119,
+        "medium": 88
       },
       "by_type": {
-        "sast": 103,
+        "sast": 139,
         "sca": 68
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 4180,
-      "recall": 0.5,
+      "memory_mb": 3335,
+      "recall": 1,
       "expected_detected": [
         "CWE-79",
-        "CWE-89"
-      ],
-      "expected_missed": [
+        "CWE-89",
         "CWE-79-XSS",
         "CWE-522"
       ]
@@ -63,34 +61,34 @@
       "language": "java",
       "loc": 90541,
       "files_scanned": 585,
-      "scan_duration": 12766336750,
-      "cold_duration": 12766336750,
-      "warm_duration": 12766336750,
+      "scan_duration": 11700440750,
+      "cold_duration": 11700440750,
+      "warm_duration": 11700440750,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 255,
+      "total_findings": 260,
       "by_severity": {
         "high": 118,
         "low": 10,
-        "medium": 127
+        "medium": 132
       },
       "by_confidence": {
         "high": 166,
         "low": 3,
-        "medium": 86
+        "medium": 91
       },
       "by_type": {
-        "sast": 159,
+        "sast": 164,
         "sca": 96
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 3691,
+      "memory_mb": 3983,
       "recall": 1,
       "expected_detected": [
         "CWE-79",
@@ -105,38 +103,36 @@
       "language": "javascript",
       "loc": 33037,
       "files_scanned": 82,
-      "scan_duration": 2032822792,
-      "cold_duration": 2032822792,
-      "warm_duration": 2032822792,
+      "scan_duration": 1908078583,
+      "cold_duration": 1908078583,
+      "warm_duration": 1908078583,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 51,
+      "total_findings": 58,
       "by_severity": {
         "high": 18,
-        "medium": 33
+        "medium": 40
       },
       "by_confidence": {
         "high": 29,
-        "medium": 22
+        "medium": 29
       },
       "by_type": {
-        "sast": 35,
+        "sast": 42,
         "sca": 16
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 894,
-      "recall": 0.6666666666666666,
+      "memory_mb": 889,
+      "recall": 1,
       "expected_detected": [
         "CWE-89",
-        "CWE-79"
-      ],
-      "expected_missed": [
+        "CWE-79",
         "CWE-611"
       ]
     },
@@ -146,33 +142,33 @@
       "language": "ruby",
       "loc": 11878,
       "files_scanned": 166,
-      "scan_duration": 15048690500,
-      "cold_duration": 15048690500,
-      "warm_duration": 15048690500,
+      "scan_duration": 16435570250,
+      "cold_duration": 16435570250,
+      "warm_duration": 16435570250,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 165,
+      "total_findings": 168,
       "by_severity": {
         "high": 30,
         "low": 8,
-        "medium": 127
+        "medium": 130
       },
       "by_confidence": {
         "high": 129,
-        "medium": 36
+        "medium": 39
       },
       "by_type": {
-        "sast": 56,
+        "sast": 59,
         "sca": 109
       },
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 1279,
+      "memory_mb": 1237,
       "recall": 1,
       "expected_detected": [
         "CWE-79",
@@ -186,9 +182,9 @@
       "language": "php",
       "loc": 12514,
       "files_scanned": 200,
-      "scan_duration": 1692294791,
-      "cold_duration": 1692294791,
-      "warm_duration": 1692294791,
+      "scan_duration": 2124102125,
+      "cold_duration": 2124102125,
+      "warm_duration": 2124102125,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
@@ -211,7 +207,7 @@
       "sarif_generated": true,
       "sarif_valid": true,
       "exit_code": 0,
-      "memory_mb": 1089,
+      "memory_mb": 1152,
       "recall": 1,
       "expected_detected": [
         "CWE-79",
@@ -226,27 +222,27 @@
       "language": "python",
       "loc": 744,
       "files_scanned": 12,
-      "scan_duration": 1358385291,
-      "cold_duration": 1358385291,
-      "warm_duration": 1358385291,
+      "scan_duration": 1428890334,
+      "cold_duration": 1428890334,
+      "warm_duration": 1428890334,
       "cache_speedup_pct": 0,
       "engines_used": [
         "osv-sca",
         "sast",
         "reachability"
       ],
-      "total_findings": 135,
+      "total_findings": 140,
       "by_severity": {
         "high": 12,
         "low": 2,
-        "medium": 121
+        "medium": 126
       },
       "by_confidence": {
         "high": 116,
-        "medium": 19
+        "medium": 24
       },
       "by_type": {
-        "sast": 25,
+        "sast": 30,
         "sca": 110
       },
       "sarif_generated": true,
