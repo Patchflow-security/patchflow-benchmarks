@@ -1,0 +1,2196 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "junit:junit@4.12: TemporaryFolder on unix-like systems does not limit access to created files"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "601d16ee9bbee2d7",
+            "location_fingerprint": "cab5467100d44a77",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "junit:junit",
+            "package_version": "4.12",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-io:commons-io@2.6: Apache Commons IO: Possible denial of service attack on untrusted input to XmlS…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "66d33a039f797a22",
+            "location_fingerprint": "d9b081f8effc540c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-io:commons-io",
+            "package_version": "2.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-io:commons-io@2.6: Path Traversal and Improper Input Validation in Apache Commons IO"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "188b88e209fcdcea",
+            "location_fingerprint": "3640585d7793b1d8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-io:commons-io",
+            "package_version": "2.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.jboss.remoting:jboss-remoting@4.0.19.Final: Uncontrolled Resource Consumption in jboss-remoting"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d7082359ff73e4cc",
+            "location_fingerprint": "5f59a6ea260b770a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.jboss.remoting:jboss-remoting",
+            "package_version": "4.0.19.Final",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-collections:commons-collections@3.1: Insecure Deserialization in Apache Commons Collection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f8b9402863816d1b",
+            "location_fingerprint": "4eb0c26b07381b9d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-collections:commons-collections",
+            "package_version": "3.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-collections:commons-collections@3.1: Deserialization of Untrusted Data in Apache commons collections"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8852f020fd4def94",
+            "location_fingerprint": "da412cfe946fe750",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-collections:commons-collections",
+            "package_version": "3.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-beanutils:commons-beanutils@1.9.2: Insecure Deserialization in Apache Commons Beanutils"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1a020ea46a6f7fc1",
+            "location_fingerprint": "8321067b8f3796ba",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-beanutils:commons-beanutils",
+            "package_version": "1.9.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-beanutils:commons-beanutils@1.9.2: Arbitrary code execution in Apache Commons BeanUtils"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bf9ff609b0f9323c",
+            "location_fingerprint": "fb1597d6cb20fc44",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-beanutils:commons-beanutils",
+            "package_version": "1.9.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-beanutils:commons-beanutils@1.9.2: Apache Commons Improper Access Control vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e2a19b0b809d3e1f",
+            "location_fingerprint": "b1aa6b1b6de4ebe6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-beanutils:commons-beanutils",
+            "package_version": "1.9.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.apache.commons:commons-collections4@4.0: Insecure Deserialization in Apache Commons Collection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "56be618e17ec6822",
+            "location_fingerprint": "4eb0c26b07381b9d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.apache.commons:commons-collections4",
+            "package_version": "4.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.apache.commons:commons-collections4@4.0: Deserialization of Untrusted Data in Apache commons collections"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "039d841635907f4d",
+            "location_fingerprint": "da412cfe946fe750",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.apache.commons:commons-collections4",
+            "package_version": "4.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.codehaus.groovy:groovy@2.3.9: Improper Neutralization of Special Elements in Output Used by a Downstream Comp…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c50bf6c059c28672",
+            "location_fingerprint": "d6f83df99cd76aba",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.codehaus.groovy:groovy",
+            "package_version": "2.3.9",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.codehaus.groovy:groovy@2.3.9: Information Disclosure in Apache Groovy"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "286664ea08a10b16",
+            "location_fingerprint": "fd1e540361ddb566",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.codehaus.groovy:groovy",
+            "package_version": "2.3.9",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.codehaus.groovy:groovy@2.3.9: Deserialization of Untrusted Data in Groovy"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9c0f8f05d2f14f5e",
+            "location_fingerprint": "1cd619958c17b386",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.codehaus.groovy:groovy",
+            "package_version": "2.3.9",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-core@4.1.4.RELEASE: Possible privilege escalation in org.springframework:spring-core"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c69407fe1e1c1afc",
+            "location_fingerprint": "ae9ae4cfdb8dec0e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-core",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-core@4.1.4.RELEASE: Moderate severity vulnerability that affects org.springframework:spring-core"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "53bf51da419144bf",
+            "location_fingerprint": "10981c37cfcbaca0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-core",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-core@4.1.4.RELEASE: Spring Security and Spring Framework may not recognize certain paths that shoul…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5e654c59f87dd9a9",
+            "location_fingerprint": "07482427d915ccbe",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-core",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-core@4.1.4.RELEASE: Path Traversal in org.springframework:spring-core"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "edf056c716dd7609",
+            "location_fingerprint": "42b97ccab3c2e990",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-core",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-core@4.1.4.RELEASE: Files or Directories Accessible to External Parties in org.springframework:spri…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "88763b5c4b9f9609",
+            "location_fingerprint": "14fa411e509fc762",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-core",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-core@4.1.4.RELEASE: Denial of Service in org.springframework:spring-core"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "088c682bfbcabd8c",
+            "location_fingerprint": "c6f3954b7940f2a1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-core",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-beans@4.1.4.RELEASE: Remote Code Execution in Spring Framework"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c5c8774cdcd8f50c",
+            "location_fingerprint": "16798464e22b56ae",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-beans",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.springframework:spring-beans@4.1.4.RELEASE: Denial of service in Spring Framework"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "adcbcf3eca80d027",
+            "location_fingerprint": "f446e968910ae096",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.springframework:spring-beans",
+            "package_version": "4.1.4.RELEASE",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.hibernate:hibernate-core@4.3.11.Final: SQL Injection in Hibernate ORM"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "165e63198fb292a6",
+            "location_fingerprint": "93e54fc78b66d30f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.hibernate:hibernate-core",
+            "package_version": "4.3.11.Final",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.hibernate:hibernate-core@4.3.11.Final: SQL injection in hibernate-core"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f783ab8b1154eec1",
+            "location_fingerprint": "627cfd10274f7d73",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.hibernate:hibernate-core",
+            "package_version": "4.3.11.Final",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net.sf.json-lib:json-lib@unknown: JSON-lib mishandles an unbalanced comment string"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a962be3362c4a407",
+            "location_fingerprint": "8917736e44401b18",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net.sf.json-lib:json-lib",
+            "package_version": "unknown",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-fileupload:commons-fileupload@1.3: Improper Access Control in commons-fileupload"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1717a23d86fbb2e2",
+            "location_fingerprint": "039531070b04545c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-fileupload:commons-fileupload",
+            "package_version": "1.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "commons-fileupload:commons-fileupload@1.3: High severity vulnerability that affects commons-fileupload:commons-fileupload"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aebbe8c01cb6dcd1",
+            "location_fingerprint": "e82ceecd85aa390c",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "commons-fileupload:commons-fileupload",
+            "package_version": "1.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-fileupload:commons-fileupload@1.3: Apache Commons FileUpload denial of service vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "630dc17277152853",
+            "location_fingerprint": "23ce598413b71317",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-fileupload:commons-fileupload",
+            "package_version": "1.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-fileupload:commons-fileupload@1.3: Arbitrary file write in Apache Commons Fileupload"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "082e6ff495654dc3",
+            "location_fingerprint": "53bcb94b58856aa8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-fileupload:commons-fileupload",
+            "package_version": "1.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-fileupload:commons-fileupload@1.3: Apache Commons FileUpload, Apache Commons FileUpload: FileUpload DoS via part h…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "21a8384131ac7ddb",
+            "location_fingerprint": "9f4519915a50053b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-fileupload:commons-fileupload",
+            "package_version": "1.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "commons-fileupload:commons-fileupload@1.3: Commons FileUpload Denial of service vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ea68f549ea4c788e",
+            "location_fingerprint": "d72bc49791333d48",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "commons-fileupload:commons-fileupload",
+            "package_version": "1.3",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.mchange:c3p0@0.9.5.2: c3p0 vulnerable to Remote Code Execution via unsafe deserialization of userOver…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "68fcf1ac8eb6b994",
+            "location_fingerprint": "89ae8cf4db161adc",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.mchange:c3p0",
+            "package_version": "0.9.5.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.mchange:c3p0@0.9.5.2: Billion laughs attack in c3p0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8166f622843b2b63",
+            "location_fingerprint": "c7f05ea8df731eb4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.mchange:c3p0",
+            "package_version": "0.9.5.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.mchange:c3p0@0.9.5.2: XML External Entity Reference in mchange:c3p0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f11a683e6b3fca4f",
+            "location_fingerprint": "ef88e2303222abcb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.mchange:c3p0",
+            "package_version": "0.9.5.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "xalan:xalan@2.7.2: Apache Xalan Java XSLT library integer truncation issue when processing malicio…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5fd415f817ef13ab",
+            "location_fingerprint": "70ed740ab220c4ac",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "xalan:xalan",
+            "package_version": "2.7.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.python:jython-standalone@2.5.2: Deserialization of Untrusted Data in Jython"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a00808b739dcd015",
+            "location_fingerprint": "f04bdb574f0a91a0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.python:jython-standalone",
+            "package_version": "2.5.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.python:jython-standalone@2.5.2: Jython Improper Access Restrictions vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b82247a7741e8055",
+            "location_fingerprint": "ada400180c2f1eb2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.python:jython-standalone",
+            "package_version": "2.5.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.clojure:clojure@1.8.0: Clojure classes can be used to craft a serialized object that runs arbitrary co…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "af5c9d72b7a1f726",
+            "location_fingerprint": "af715b4dbb302877",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.clojure:clojure",
+            "package_version": "1.8.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.clojure:clojure@1.8.0: Reading specially crafted serializable objects from an untrusted source may cau…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "12f985e825cdc566",
+            "location_fingerprint": "fcb7e0a383b9e618",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.clojure:clojure",
+            "package_version": "1.8.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.vaadin:vaadin-server@7.7.14: Regular expression denial of service (ReDoS) in EmailValidator class in Vaadin 7"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0af73db0b96beb91",
+            "location_fingerprint": "100481d2e8cbded9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.vaadin:vaadin-server",
+            "package_version": "7.7.14",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.vaadin:vaadin-server@7.7.14: Timing side channel vulnerability in UIDL request handler in Vaadin 7 and 8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8d1667a1f72369f3",
+            "location_fingerprint": "6644902e7b31c5ee",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.vaadin:vaadin-server",
+            "package_version": "7.7.14",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.vaadin:vaadin-server@7.7.14: Vaadin vulnerable to Cross-site Scripting"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "54ec54c5c5c9ba57",
+            "location_fingerprint": "a2951794745f6b2a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.vaadin:vaadin-server",
+            "package_version": "7.7.14",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.vaadin:vaadin-server@7.7.14: Vaadin Framework possible file bypass via upload validation on the server-side"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3f16be5c6ccf7348",
+            "location_fingerprint": "cf2495b5b507074f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.vaadin:vaadin-server",
+            "package_version": "7.7.14",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "com.vaadin:vaadin-server@7.7.14: Stored cross-site scripting in Grid component in Vaadin 7 and 8"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "51251f4d845703a9",
+            "location_fingerprint": "e23e93c3a0575a1b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "com.vaadin:vaadin-server",
+            "package_version": "7.7.14",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.hibernate:hibernate-core@5.0.7.Final: SQL Injection in Hibernate ORM"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "11c4f30242993874",
+            "location_fingerprint": "93e54fc78b66d30f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.hibernate:hibernate-core",
+            "package_version": "5.0.7.Final",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "org.hibernate:hibernate-core@5.0.7.Final: SQL injection in hibernate-core"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pom.xml"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b5b7f1362787146c",
+            "location_fingerprint": "627cfd10274f7d73",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "org.hibernate:hibernate-core",
+            "package_version": "5.0.7.Final",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "JAVA005",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/Deserializer.java"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dbc46c697f49dbcb",
+            "location_fingerprint": "e7502dd72514fccd",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/GeneratePayload.java"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0a27012e1477c8ff",
+            "location_fingerprint": "bb1a1f8d0fd92dde",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/GeneratePayload.java"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0a27012e1477c8ff",
+            "location_fingerprint": "d4805dd3ace64e96",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/GeneratePayload.java"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aae31c9bcd5cc3d2",
+            "location_fingerprint": "5b61c14c93d7a974",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/GeneratePayload.java"
+                },
+                "region": {
+                  "startLine": 43
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "59d36a7f8e306888",
+            "location_fingerprint": "211d517f323c76d5",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JRMPClassLoadingListener.java"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f14de069cc5b3ba3",
+            "location_fingerprint": "dd3f483f75c201a7",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JMXInvokeMBean.java"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "09369c622a9ca16b",
+            "location_fingerprint": "5558888a6443e996",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JSF.java"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6bc0deaa7910975c",
+            "location_fingerprint": "cc2f98a6e2aa9c1f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA023",
+          "level": "error",
+          "message": {
+            "text": "Java SSRF via URL.openConnection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JSF.java"
+                },
+                "region": {
+                  "startLine": 49
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "52012aa7f2dfa321",
+            "location_fingerprint": "d70d373b40cae33a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JRMPClient.java"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "43550050298bee51",
+            "location_fingerprint": "c5462cbd2b81fd3c",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA009",
+          "level": "error",
+          "message": {
+            "text": "TrustAllCerts / X509TrustManager with no check"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/RMIRegistryExploit.java"
+                },
+                "region": {
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "134c6e694c321177",
+            "location_fingerprint": "2f7a3f9531defe62",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-295"
+          }
+        },
+        {
+          "ruleId": "JAVA009",
+          "level": "error",
+          "message": {
+            "text": "TrustAllCerts / X509TrustManager with no check"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/RMIRegistryExploit.java"
+                },
+                "region": {
+                  "startLine": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6baf392db44de33e",
+            "location_fingerprint": "e2ea604ed0e0a282",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-295"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JRMPListener.java"
+                },
+                "region": {
+                  "startLine": 109
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "44faacd32efbb175",
+            "location_fingerprint": "d7f18a905bf82d59",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA017",
+          "level": "error",
+          "message": {
+            "text": "Java SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JRMPListener.java"
+                },
+                "region": {
+                  "startLine": 137
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "40bbb31531aa60f6",
+            "location_fingerprint": "4dc8990b9cff1828",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JAVA005",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JRMPListener.java"
+                },
+                "region": {
+                  "startLine": 245
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2fe49dca3f2d1f87",
+            "location_fingerprint": "c06456b36d4f355a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JenkinsReverse.java"
+                },
+                "region": {
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "de497a806c0e04a8",
+            "location_fingerprint": "6f47b7b24ac46a5a",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JenkinsReverse.java"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "af08cb56843c1839",
+            "location_fingerprint": "8b7494b7932d483b",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "JAVA026",
+          "level": "warning",
+          "message": {
+            "text": "Java weak random number generator"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JenkinsReverse.java"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f9a529d2466bde58",
+            "location_fingerprint": "d4d75d6e4872d206",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JBoss.java"
+                },
+                "region": {
+                  "startLine": 105
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b80b2177b513fff7",
+            "location_fingerprint": "75c54b2d1c299ea3",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JBoss.java"
+                },
+                "region": {
+                  "startLine": 113
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a535bc574fcdfe94",
+            "location_fingerprint": "efe214ba0d916997",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JAVA012",
+          "level": "error",
+          "message": {
+            "text": "Spring hardcoded password in properties"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JBoss.java"
+                },
+                "region": {
+                  "startLine": 118
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b6aa80d4975b0371",
+            "location_fingerprint": "610fa9074d83841e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JBoss.java"
+                },
+                "region": {
+                  "startLine": 122
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b80b2177b513fff7",
+            "location_fingerprint": "e2a39dcb4a3fed0f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JBoss.java"
+                },
+                "region": {
+                  "startLine": 241
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b80b2177b513fff7",
+            "location_fingerprint": "ff370ce8350f1460",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JenkinsCLI.java"
+                },
+                "region": {
+                  "startLine": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ce470f70a1bfa061",
+            "location_fingerprint": "97b66747a81090e8",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA023",
+          "level": "error",
+          "message": {
+            "text": "Java SSRF via URL.openConnection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JenkinsCLI.java"
+                },
+                "region": {
+                  "startLine": 88
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2cc6bc92b0e3f538",
+            "location_fingerprint": "79e0f275620b54c7",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JenkinsListener.java"
+                },
+                "region": {
+                  "startLine": 57
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "773affa48ce50f73",
+            "location_fingerprint": "a237b8be250b21ca",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA021",
+          "level": "warning",
+          "message": {
+            "text": "Java System.exit in web app"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/exploit/JenkinsListener.java"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "773affa48ce50f73",
+            "location_fingerprint": "934c4585a3d6ec1d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "low",
+            "cwe_id": "CWE-400"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/payloads/JRMPClient.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "925d1aa6e37d06a0",
+            "location_fingerprint": "fc10b35f7afbca47",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "JAVA026",
+          "level": "warning",
+          "message": {
+            "text": "Java weak random number generator"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/payloads/JRMPClient.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b73887b27c53ac25",
+            "location_fingerprint": "3787a5a53a522779",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "JAVA008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/payloads/JRMPClient.java"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9790733112f6b0e1",
+            "location_fingerprint": "0a455a65b214f6f9",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "JAVA026",
+          "level": "warning",
+          "message": {
+            "text": "Java weak random number generator"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/ysoserial/payloads/JRMPClient.java"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fc706f623a295e47",
+            "location_fingerprint": "63727b2c48411ccc",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA002",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/ysoserial/src/main/java/ysoserial/Deserializer.java"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ac74aa7d85931f07",
+            "location_fingerprint": "f67d64754eed21f3",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA002",
+          "level": "error",
+          "message": {
+            "text": "ObjectInputStream deserialization (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/ysoserial/src/main/java/ysoserial/exploit/JRMPListener.java"
+                },
+                "region": {
+                  "startLine": 245
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "747d12c8d5547d03",
+            "location_fingerprint": "a2d470ed8c04735e",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/ysoserial/src/main/java/ysoserial/exploit/JenkinsReverse.java"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7efc265469735fc6",
+            "location_fingerprint": "c2b81dfe4fda7723",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/ysoserial/src/main/java/ysoserial/payloads/JRMPClient.java"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "06806ed94a5bc030",
+            "location_fingerprint": "40adf35d9dfbb6bf",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-JAVA006",
+          "level": "note",
+          "message": {
+            "text": "java.util.Random (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/ysoserial/src/main/java/ysoserial/payloads/JRMPClient.java"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e8e88eeb1239b526",
+            "location_fingerprint": "fa83730a743f88b7",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:34:38Z",
+          "endTimeUtc": "2026-06-27T01:34:40Z",
+          "properties": {
+            "scan_id": "20260627013440-XFh",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

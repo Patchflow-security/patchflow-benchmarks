@@ -1,0 +1,125 @@
+{
+  "analysis": {
+    "scan_id": "20260627010943-`JU",
+    "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old",
+    "branch": "HEAD",
+    "commit_sha": "06ea1031745cb8b3dab3f6a236daf2b0aa468b7e",
+    "base_branch": "",
+    "started_at": "2026-06-27T02:09:42.954255+01:00",
+    "completed_at": "2026-06-27T02:09:43.185726+01:00",
+    "findings": [
+      {
+        "id": "sast-gosec-G304-app.go-86",
+        "type": "sast",
+        "analyzer": "gosec",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "Potential file inclusion via variable",
+        "description": "Potential file inclusion via variable",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old/cmd/jwt/app.go",
+        "line_start": 86,
+        "rule_id": "G304",
+        "evidence": "85: \t} else {\n86: \t\tif f, err := os.Open(p); err == nil {\n87: \t\t\trdr = f\n",
+        "semantic_fingerprint": "6bb151706413a8a2",
+        "location_fingerprint": "e6c646d295d95284",
+        "detected_at": "2026-06-27T02:09:43.183795+01:00"
+      },
+      {
+        "id": "sast-gosec-G104-extractor.go-41",
+        "type": "sast",
+        "analyzer": "gosec",
+        "severity": "low",
+        "confidence": "high",
+        "title": "Errors unhandled",
+        "description": "Errors unhandled",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old/request/extractor.go",
+        "line_start": 41,
+        "rule_id": "G104",
+        "evidence": "40: \t// Make sure form is parsed\n41: \treq.ParseMultipartForm(10e6)\n42: \n",
+        "semantic_fingerprint": "68f3a3db2b3d4185",
+        "location_fingerprint": "01fa37ea900892b7",
+        "detected_at": "2026-06-27T02:09:43.1838+01:00"
+      }
+    ],
+    "dependencies": null,
+    "risk_score": 10,
+    "risk_level": "minimal",
+    "files_changed": 0,
+    "added_lines": 0,
+    "deleted_lines": 0,
+    "manifests": [],
+    "analyzers": [
+      "osv",
+      "secrets-embedded",
+      "patterns-embedded",
+      "gosast-embedded",
+      "taint-ssa",
+      "gosec"
+    ],
+    "engine_timings": [
+      {
+        "engine": "osv-sca",
+        "duration": 147750,
+        "findings": 0
+      },
+      {
+        "engine": "sast",
+        "duration": 229672000,
+        "findings": 2
+      }
+    ],
+    "profile": "standard",
+    "mode": "full",
+    "governance_profile": "ci",
+    "duration": 231474667,
+    "version": "0.1.0"
+  },
+  "risk": {
+    "score": 10,
+    "level": "minimal",
+    "vulnerability_points": 0,
+    "sast_points": 10,
+    "secret_points": 0,
+    "change_points": 0,
+    "sensitivity_points": 0,
+    "reachability_bonus": 0,
+    "findings_by_severity": {
+      "low": 1,
+      "medium": 1
+    },
+    "top_findings": [
+      {
+        "id": "sast-gosec-G304-app.go-86",
+        "type": "sast",
+        "analyzer": "gosec",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "Potential file inclusion via variable",
+        "description": "Potential file inclusion via variable",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old/cmd/jwt/app.go",
+        "line_start": 86,
+        "rule_id": "G304",
+        "evidence": "85: \t} else {\n86: \t\tif f, err := os.Open(p); err == nil {\n87: \t\t\trdr = f\n",
+        "semantic_fingerprint": "6bb151706413a8a2",
+        "location_fingerprint": "e6c646d295d95284",
+        "detected_at": "2026-06-27T02:09:43.183795+01:00"
+      },
+      {
+        "id": "sast-gosec-G104-extractor.go-41",
+        "type": "sast",
+        "analyzer": "gosec",
+        "severity": "low",
+        "confidence": "high",
+        "title": "Errors unhandled",
+        "description": "Errors unhandled",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old/request/extractor.go",
+        "line_start": 41,
+        "rule_id": "G104",
+        "evidence": "40: \t// Make sure form is parsed\n41: \treq.ParseMultipartForm(10e6)\n42: \n",
+        "semantic_fingerprint": "68f3a3db2b3d4185",
+        "location_fingerprint": "01fa37ea900892b7",
+        "detected_at": "2026-06-27T02:09:43.1838+01:00"
+      }
+    ]
+  }
+}

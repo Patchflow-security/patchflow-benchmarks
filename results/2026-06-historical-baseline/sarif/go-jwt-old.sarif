@@ -1,0 +1,80 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old/cmd/jwt/app.go"
+                },
+                "region": {
+                  "startLine": 86
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6bb151706413a8a2",
+            "location_fingerprint": "e6c646d295d95284",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/go-jwt-old/request/extractor.go"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "68f3a3db2b3d4185",
+            "location_fingerprint": "01fa37ea900892b7",
+            "analyzer": "gosec",
+            "severity": "low",
+            "confidence": "high"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:09:42Z",
+          "endTimeUtc": "2026-06-27T01:09:43Z",
+          "properties": {
+            "scan_id": "20260627010943-`JU",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

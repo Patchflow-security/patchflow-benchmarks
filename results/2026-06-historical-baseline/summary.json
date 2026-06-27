@@ -1,0 +1,254 @@
+{
+  "suite": "patchflow-historical-benchmark",
+  "date": "2026-06-26",
+  "patchflow_version": "0.1.0",
+  "repos_scanned": 6,
+  "total_loc": 386913,
+  "total_findings": 928,
+  "confirmed_true_positives": 0,
+  "false_positives": 0,
+  "unknown_unreviewed": 928,
+  "avg_scan_time": 5706810298,
+  "cache_warm_speedup_pct": 0,
+  "sarif_valid_count": 6,
+  "sarif_total_count": 6,
+  "avg_recall": 0.7777777777777778,
+  "per_repo": [
+    {
+      "repo_name": "express-old",
+      "repo_type": "historical-vulnerable",
+      "language": "javascript",
+      "loc": 14356,
+      "files_scanned": 161,
+      "scan_duration": 2855020833,
+      "cold_duration": 2855020833,
+      "warm_duration": 2855020833,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 57,
+      "by_severity": {
+        "high": 11,
+        "low": 7,
+        "medium": 39
+      },
+      "by_confidence": {
+        "high": 31,
+        "low": 5,
+        "medium": 21
+      },
+      "by_type": {
+        "sast": 34,
+        "sca": 23
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 117,
+      "recall": 1,
+      "expected_detected": [
+        "CVE-2022-24999",
+        "CVE-2024-29041"
+      ]
+    },
+    {
+      "repo_name": "lodash-old",
+      "repo_type": "historical-vulnerable",
+      "language": "javascript",
+      "loc": 43440,
+      "files_scanned": 33,
+      "scan_duration": 8334716625,
+      "cold_duration": 8334716625,
+      "warm_duration": 8334716625,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 32,
+      "by_severity": {
+        "high": 2,
+        "medium": 30
+      },
+      "by_confidence": {
+        "high": 32
+      },
+      "by_type": {
+        "sast": 2,
+        "sca": 30
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 166,
+      "recall": 1,
+      "expected_detected": [
+        "CVE-2019-10744",
+        "CVE-2020-8203",
+        "CVE-2021-23337"
+      ]
+    },
+    {
+      "repo_name": "log4j-old",
+      "repo_type": "historical-vulnerable",
+      "language": "java",
+      "loc": 301114,
+      "files_scanned": 2730,
+      "scan_duration": 15667518459,
+      "cold_duration": 15667518459,
+      "warm_duration": 15667518459,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 670,
+      "by_severity": {
+        "high": 63,
+        "low": 54,
+        "medium": 553
+      },
+      "by_confidence": {
+        "high": 571,
+        "low": 20,
+        "medium": 79
+      },
+      "by_type": {
+        "sast": 121,
+        "sca": 549
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 262,
+      "recall": 1,
+      "expected_detected": [
+        "CVE-2021-44228",
+        "CVE-2021-45046",
+        "CVE-2021-45105"
+      ]
+    },
+    {
+      "repo_name": "requests-old",
+      "repo_type": "historical-vulnerable",
+      "language": "python",
+      "loc": 8532,
+      "files_scanned": 45,
+      "scan_duration": 4845130958,
+      "cold_duration": 4845130958,
+      "warm_duration": 4845130958,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 138,
+      "by_severity": {
+        "high": 11,
+        "low": 9,
+        "medium": 118
+      },
+      "by_confidence": {
+        "high": 131,
+        "low": 1,
+        "medium": 6
+      },
+      "by_type": {
+        "sast": 19,
+        "sca": 119
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 129,
+      "recall": 1,
+      "expected_detected": [
+        "CVE-2018-18074",
+        "CVE-2023-32681"
+      ]
+    },
+    {
+      "repo_name": "urllib3-old",
+      "repo_type": "historical-vulnerable",
+      "language": "python",
+      "loc": 16636,
+      "files_scanned": 91,
+      "scan_duration": 2261922291,
+      "cold_duration": 2261922291,
+      "warm_duration": 2261922291,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 29,
+      "by_severity": {
+        "high": 1,
+        "low": 3,
+        "medium": 25
+      },
+      "by_confidence": {
+        "high": 29
+      },
+      "by_type": {
+        "sca": 29
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 34,
+      "recall": 0.6666666666666666,
+      "expected_detected": [
+        "CVE-2019-11324",
+        "CVE-2020-26137"
+      ],
+      "expected_missed": [
+        "CVE-2021-33503"
+      ]
+    },
+    {
+      "repo_name": "go-jwt-old",
+      "repo_type": "historical-vulnerable",
+      "language": "go",
+      "loc": 2835,
+      "files_scanned": 34,
+      "scan_duration": 276552625,
+      "cold_duration": 276552625,
+      "warm_duration": 276552625,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast"
+      ],
+      "total_findings": 2,
+      "by_severity": {
+        "low": 1,
+        "medium": 1
+      },
+      "by_confidence": {
+        "high": 2
+      },
+      "by_type": {
+        "sast": 2
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 53,
+      "expected_missed": [
+        "CVE-2020-26160"
+      ]
+    }
+  ],
+  "hardware": "darwin/arm64",
+  "limitations": [
+    "Precision/noise not computed: no triaged findings. Run `benchmark triage` or supply a review file."
+  ]
+}

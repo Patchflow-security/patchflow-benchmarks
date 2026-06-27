@@ -1,0 +1,1539 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "body-parser@1.18.2: body-parser vulnerable to denial of service when url encoding is enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "278de789cd1c3a8b",
+            "location_fingerprint": "e4935a9747a92207",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "body-parser",
+            "package_version": "1.18.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "cookie@0.3.1: cookie accepts cookie name, path, and domain with out of bounds characters"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4706f321a4ef1c20",
+            "location_fingerprint": "c0cfc22472d01bbe",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "cookie",
+            "package_version": "0.3.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "ejs@2.5.7: ejs lacks certain pollution protection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "31c73dce30be6ebe",
+            "location_fingerprint": "7bdcb29fe326cd58",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "ejs",
+            "package_version": "2.5.7",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "ejs@2.5.7: ejs template injection vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "55612e9e2375890a",
+            "location_fingerprint": "6533728cdf78c619",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "ejs",
+            "package_version": "2.5.7",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "express@4.16.0: express vulnerable to XSS via response.redirect()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2f09510f3fef60d0",
+            "location_fingerprint": "e6146ba4f6b6cc12",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "express",
+            "package_version": "4.16.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "express@4.16.0: Express.js Open Redirect in malformed URLs"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6abc46e0b7200773",
+            "location_fingerprint": "f056d74632225f4a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "express",
+            "package_version": "4.16.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "hbs@4.0.1: Insertion of Sensitive Information into Externally-Accessible File or Directory…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ae2784ce5232b1f2",
+            "location_fingerprint": "e97ba33750171577",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "hbs",
+            "package_version": "4.0.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.6: Inefficient Regular Expression Complexity in marked"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4a971c5fd4d78a7",
+            "location_fingerprint": "8d06b0bc8d00f99c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.6",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.6: Marked vulnerable to XSS from data URIs"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "293ccfabef1a23f7",
+            "location_fingerprint": "4630972729778605",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.6",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "marked@0.3.6: Marked allows Regular Expression Denial of Service (ReDoS) attacks"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7f99f950f093669c",
+            "location_fingerprint": "af3e3e395383ea2f",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.6",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.6: Inefficient Regular Expression Complexity in marked"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d521a12a99138661",
+            "location_fingerprint": "5db4d662a0903ed7",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.6",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "marked@0.3.6: Regular Expression Denial of Service in marked"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "53564bc0b72a2e2f",
+            "location_fingerprint": "fc88e1146c1d3e87",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "marked",
+            "package_version": "0.3.6",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "morgan@1.9.0: Code Injection in morgan"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "455b384c23b59303",
+            "location_fingerprint": "10ea3831e1d3c31e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "morgan",
+            "package_version": "1.9.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "multiparty@4.1.3: multiparty vulnerable to ReDoS via filename parsing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "973e61c940d88439",
+            "location_fingerprint": "011864b14ea1c115",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "multiparty",
+            "package_version": "4.1.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "multiparty@4.1.3: multiparty: Denial of Service via Prototype Pollution leads to Uncaught Excepti…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f9dbae3c17696489",
+            "location_fingerprint": "8bfe390ac636b80e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "multiparty",
+            "package_version": "4.1.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "multiparty@4.1.3: multiparty vulnerable to Denial of Service via Uncaught Exception in filename* …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f23f8be40e203c4f",
+            "location_fingerprint": "8104e2c7457d3bcc",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "multiparty",
+            "package_version": "4.1.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "path-to-regexp@0.1.7: path-to-regexp vulnerable to Regular Expression Denial of Service via multiple …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0876e839d0551893",
+            "location_fingerprint": "40d91d72c47a94aa",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "path-to-regexp",
+            "package_version": "0.1.7",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "path-to-regexp@0.1.7: path-to-regexp outputs backtracking regular expressions"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d22f0e243b749dd6",
+            "location_fingerprint": "491638dbe83796db",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "path-to-regexp",
+            "package_version": "0.1.7",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "path-to-regexp@0.1.7: path-to-regexp contains a ReDoS"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "99801a53774a143a",
+            "location_fingerprint": "71e0b1f32b4e6400",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "path-to-regexp",
+            "package_version": "0.1.7",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "qs@6.5.1: qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "099cc5cd6a8c6542",
+            "location_fingerprint": "cdcb7e45a9ed6f48",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "qs",
+            "package_version": "6.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "qs@6.5.1: qs vulnerable to Prototype Pollution"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7e6516780bd8f381",
+            "location_fingerprint": "b8a1cf004a526df4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "qs",
+            "package_version": "6.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "send@0.16.0: send vulnerable to template injection that can lead to XSS"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b24152f5e51f827",
+            "location_fingerprint": "570ae34217dae539",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "send",
+            "package_version": "0.16.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "serve-static@1.13.0: serve-static vulnerable to template injection that can lead to XSS"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8219acd8593837dc",
+            "location_fingerprint": "23d17aa4892983fe",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "serve-static",
+            "package_version": "1.13.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "JS022",
+          "level": "error",
+          "message": {
+            "text": "Express session with hardcoded secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/cookie-sessions/index.js"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "18b91db7dfa604ac",
+            "location_fingerprint": "7612019d66b903fe",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "JS038",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded password/secret in source"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/cookie-sessions/index.js"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a772f45b7cbab541",
+            "location_fingerprint": "8f2f081f9818ce39",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JS018",
+          "level": "note",
+          "message": {
+            "text": "Insecure cookie settings"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/cookies/index.js"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d5c3c5f6afb4337",
+            "location_fingerprint": "8d5a4163f84ea251",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "JS023",
+          "level": "note",
+          "message": {
+            "text": "Express cookie without secure flag"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/cookies/index.js"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "94925a0fa0f16164",
+            "location_fingerprint": "97222a745b26fb53",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "JS038",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded password/secret in source"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "557a6c84e6bf0726",
+            "location_fingerprint": "0c7f3b1c56fabbe8",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JS038",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded password/secret in source"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 48
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "289634951f5f92e8",
+            "location_fingerprint": "5f1f00c475de615a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JS038",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded password/secret in source"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/mvc/index.js"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5bff8f32501f2561",
+            "location_fingerprint": "09bde7f2e7d65b2f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/route-map/index.js"
+                },
+                "region": {
+                  "startLine": 48
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "74c5b3f10ce341f9",
+            "location_fingerprint": "4ed5b7e031c641fe",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS038",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded password/secret in source"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/session/index.js"
+                },
+                "region": {
+                  "startLine": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0e205ba2a4bdfccf",
+            "location_fingerprint": "d5ed6c4994627989",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JS038",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded password/secret in source"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/session/redis.js"
+                },
+                "region": {
+                  "startLine": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "06526a492a4c9bf8",
+            "location_fingerprint": "ac69c4e002066bdc",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "XLANG001",
+          "level": "note",
+          "message": {
+            "text": "Hardcoded IP address"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/vhost/index.js"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6bff4eec441586dc",
+            "location_fingerprint": "2a6c45193e67f13c",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "XLANG001",
+          "level": "note",
+          "message": {
+            "text": "Hardcoded IP address"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/vhost/index.js"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0c08c31c0e4afdba",
+            "location_fingerprint": "45d032f58fce3cd4",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "XLANG001",
+          "level": "note",
+          "message": {
+            "text": "Hardcoded IP address"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/vhost/index.js"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e946f4c2d1eb401f",
+            "location_fingerprint": "f49aa95dfb8a2237",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "lib/express.js"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "24bcf3d257a07f63",
+            "location_fingerprint": "0272953ec0482184",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "lib/express.js"
+                },
+                "region": {
+                  "startLine": 79
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bc14f78fd786d77f",
+            "location_fingerprint": "c4f4fdb904426364",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "lib/application.js"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ed9f40da78c305cb",
+            "location_fingerprint": "03f4b1d0098e1ea4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b0d5d21640f10e5f",
+            "location_fingerprint": "f1c8228901282562",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/cookies/index.js"
+                },
+                "region": {
+                  "startLine": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b0d5d21640f10e5f",
+            "location_fingerprint": "59ae6326e2d1b40a",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/main/index.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "208aba65888c6d60",
+            "location_fingerprint": "ea805cbb051cf2de",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ec8e87eb65d556f",
+            "location_fingerprint": "bcc00e6a064f4418",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 83
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ec8e87eb65d556f",
+            "location_fingerprint": "357510666a081207",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 94
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "adb8ccdb8b01c731",
+            "location_fingerprint": "d04227513ae67ca0",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 115
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ea169494975447a2",
+            "location_fingerprint": "47ae1681e8e87a44",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/auth/index.js"
+                },
+                "region": {
+                  "startLine": 121
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ec8e87eb65d556f",
+            "location_fingerprint": "b729d1b5013e50f2",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/pet/index.js"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0b565023a5b24176",
+            "location_fingerprint": "e041372c4c68fa97",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user/index.js"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "09719d2979d9dbb3",
+            "location_fingerprint": "3fe4ac820b01410a",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c86b3ea41f5dae0e",
+            "location_fingerprint": "3a6a017c3c4b98e9",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-middleware/index.js"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "935922911494a68a",
+            "location_fingerprint": "99ed65cc60ebf855",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js"
+                },
+                "region": {
+                  "startLine": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2530a5461706f41e",
+            "location_fingerprint": "4dbbbc160d6503d5",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/vhost/index.js"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "140c9ab4b8623149",
+            "location_fingerprint": "c761369d11169459",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TP-JS007",
+          "level": "warning",
+          "message": {
+            "text": "Open redirect (tainted data in redirect)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/mvc/controllers/user-pet/index.js"
+                },
+                "region": {
+                  "startLine": 19,
+                  "endLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "39750062356b1487",
+            "location_fingerprint": "c37ed902c2ae73ed",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TP-JS003",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in response send)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/params/index.js"
+                },
+                "region": {
+                  "startLine": 71,
+                  "endLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "85d2883501be200b",
+            "location_fingerprint": "43a8fb5072b06bb7",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TP-JS003",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in response send)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/web-service/index.js"
+                },
+                "region": {
+                  "startLine": 84,
+                  "endLine": 84
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "060f80db782b85d8",
+            "location_fingerprint": "1e7d57f729f21111",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TP-JS003",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in response send)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "lib/response.js"
+                },
+                "region": {
+                  "startLine": 335,
+                  "endLine": 335
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "00dffbf1863e9544",
+            "location_fingerprint": "a7cda5e5f1ecf3d3",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:34:50Z",
+          "endTimeUtc": "2026-06-27T01:34:52Z",
+          "properties": {
+            "scan_id": "20260627013452-0nD",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

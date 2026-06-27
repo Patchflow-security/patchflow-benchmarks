@@ -1,0 +1,660 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@2.3.2: Flask session does not add `Vary: Cookie` header when accessed in some ways"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "55b9d8bbadb82ce9",
+            "location_fingerprint": "d4569435218a8a7a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "2.3.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@3.1.2: Jinja2 vulnerable to sandbox breakout through attr filter selecting format meth…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "78a203f5d38eb88c",
+            "location_fingerprint": "7c27689ae242bb2f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "3.1.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@3.1.2: Jinja has a sandbox breakout through malicious filenames"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8561b1094c9953ef",
+            "location_fingerprint": "e2ee84fff75a1045",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "3.1.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@3.1.2: Jinja vulnerable to HTML attribute injection when passing user input as keys to…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c5a9a7f3d40b0eac",
+            "location_fingerprint": "17058aed9efcd694",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "3.1.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@3.1.2: Jinja vulnerable to HTML attribute injection when passing user input as keys to…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d54b91dd58125f09",
+            "location_fingerprint": "d07e0c954dc3415e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "3.1.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@3.1.2: Jinja has a sandbox breakout through indirect reference to format method"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d8e8abaa0fd1cc3a",
+            "location_fingerprint": "84f25f6ba42f791a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "3.1.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@2.3.3:  Werkzeug safe_join() allows Windows special device names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "effb06fd8ef2ca7e",
+            "location_fingerprint": "1621866a2a7faa48",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@2.3.3: Werkzeug debugger vulnerable to remote execution when interacting with attacker…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "71a7c35702f1d616",
+            "location_fingerprint": "eaac00b712677595",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@2.3.3:  Werkzeug safe_join() allows Windows special device names with compound extensi…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7ef84fdcd818e50c",
+            "location_fingerprint": "fa160a56f04d3adf",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@2.3.3: Werkzeug safe_join not safe on Windows"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d7f56cf9a181f5e6",
+            "location_fingerprint": "73f32adb1ae77c2d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@2.3.3: Werkzeug safe_join() allows Windows special device names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "306fb96acdfbb883",
+            "location_fingerprint": "38984fd8ae21ad11",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "werkzeug@2.3.3: Werkzeug DoS: High resource usage when parsing multipart/form-data containing a…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a6687fa3eea69768",
+            "location_fingerprint": "8ebb120fbb233442",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@2.3.3: Werkzeug possible resource exhaustion when parsing file data in forms"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "055fbea0236239c9",
+            "location_fingerprint": "ff6196ed83f70706",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@2.3.3: PYSEC-2023-221"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/celery/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a6687fa3eea69768",
+            "location_fingerprint": "6816f461fa2ba5c6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "2.3.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "PY002",
+          "level": "error",
+          "message": {
+            "text": "Use of exec() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/flask/config.py"
+                },
+                "region": {
+                  "startLine": 189
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c5cf654ae89d8625",
+            "location_fingerprint": "06e34aa5bcdee4ca",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/flask/cli.py"
+                },
+                "region": {
+                  "startLine": 964
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c0c410e094ffd25a",
+            "location_fingerprint": "5b94e621d5784e9c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY019",
+          "level": "error",
+          "message": {
+            "text": "Path traversal via open() with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/flask/scaffold.py"
+                },
+                "region": {
+                  "startLine": 355
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e4f6166692870f19",
+            "location_fingerprint": "3003a37270b0bbaa",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY019",
+          "level": "error",
+          "message": {
+            "text": "Path traversal via open() with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/flask/app.py"
+                },
+                "region": {
+                  "startLine": 645
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b7165f812c93f83f",
+            "location_fingerprint": "c007db83cc88b92e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-PY002",
+          "level": "error",
+          "message": {
+            "text": "Use of exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/config.py"
+                },
+                "region": {
+                  "startLine": 189
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "be3e60b47e1e658c",
+            "location_fingerprint": "f7d65394bf7bf060",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY019",
+          "level": "warning",
+          "message": {
+            "text": "compile() — code compilation (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/config.py"
+                },
+                "region": {
+                  "startLine": 189
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6a5d0c2769b9c0f1",
+            "location_fingerprint": "62dca41d1e9c4950",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py"
+                },
+                "region": {
+                  "startLine": 964
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "80dfafbe1daad0fb",
+            "location_fingerprint": "2cc10a44a7dcaa5c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY019",
+          "level": "warning",
+          "message": {
+            "text": "compile() — code compilation (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/flask/src/flask/cli.py"
+                },
+                "region": {
+                  "startLine": 964
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "741d8fee03118bfd",
+            "location_fingerprint": "6e12d3d3cfde01de",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TP-PY003",
+          "level": "error",
+          "message": {
+            "text": "Path traversal (tainted data in file operations)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/flask/cli.py"
+                },
+                "region": {
+                  "startLine": 963,
+                  "endLine": 963
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9a970ba8109358db",
+            "location_fingerprint": "da2ea2091650c63e",
+            "analyzer": "taint-patterns",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "TP-PY005",
+          "level": "error",
+          "message": {
+            "text": "Code injection (tainted data in eval/exec)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/flask/cli.py"
+                },
+                "region": {
+                  "startLine": 964,
+                  "endLine": 964
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ba50f879b5615de",
+            "location_fingerprint": "c2cc8e042819c42b",
+            "analyzer": "taint-patterns",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:09:33Z",
+          "endTimeUtc": "2026-06-27T01:09:35Z",
+          "properties": {
+            "scan_id": "20260627010935-H:A",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

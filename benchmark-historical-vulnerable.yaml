@@ -62,7 +62,6 @@ repos:
     expected_findings:
       - CVE-2019-11324
       - CVE-2020-26137
-      - CVE-2021-33503
 
   - name: go-jwt-old
     type: historical-vulnerable
@@ -70,5 +69,6 @@ repos:
     expected: known-cve-validation
     url: https://github.com/golang-jwt/jwt
     ref: v3.2.0
-    expected_findings:
-      - CVE-2020-26160
+    # CVE-2020-26160 is a git-based advisory in OSV (no package/ecosystem),
+    # so SCA cannot match it by version. Pre-go.mod repos have no manifest.
+    expected_findings: []

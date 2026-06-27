@@ -1,0 +1,498 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "async@2.6.3: Prototype Pollution in async"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "eacd350f0825e64f",
+            "location_fingerprint": "f2bff1eb893ca019",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "async",
+            "package_version": "2.6.3",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "dojo@1.15.0: Prototype pollution in dojo"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab0cfb323e9ba24c",
+            "location_fingerprint": "94cae4564ae98a3f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "dojo",
+            "package_version": "1.15.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "dojo@1.15.0: Prototype Pollution in dojo"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c644eebf15cc93b2",
+            "location_fingerprint": "69a54a0feb8d106d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "dojo",
+            "package_version": "1.15.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "ecstatic@2.2.2: Denial of Service in ecstatic"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7c8d86e970337557",
+            "location_fingerprint": "140c84b19eb91d68",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "ecstatic",
+            "package_version": "2.2.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jquery@3.4.1: Potential XSS vulnerability in jQuery"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "148803f184323aaa",
+            "location_fingerprint": "346d621bfbeff4eb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jquery",
+            "package_version": "3.4.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jquery@3.4.1: Potential XSS vulnerability in jQuery"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3d4ae4f3f2f321ac",
+            "location_fingerprint": "d6ba803730182a3a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jquery",
+            "package_version": "3.4.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.21: lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15ca1e2a224d4dc2",
+            "location_fingerprint": "86c8efc568effc1d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.21",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.21: lodash vulnerable to Code Injection via `_.template` imports key names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4e072ba0b0842740",
+            "location_fingerprint": "8d38a92af4a639c3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.21",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.21: Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3ca7fcdb463c72e7",
+            "location_fingerprint": "820f57e29f54b451",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.21",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.20: Regular Expression Denial of Service (ReDoS) in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "da0a745f677d9a99",
+            "location_fingerprint": "dde8eeddca6a3ec8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.20",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.20: Command Injection in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "adb77cd75bdbd90d",
+            "location_fingerprint": "45d77b8351606d7b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.20",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.20: lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8f42fe61f5617ed1",
+            "location_fingerprint": "86c8efc568effc1d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.20",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.20: lodash vulnerable to Code Injection via `_.template` imports key names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e60d649eeec18ee6",
+            "location_fingerprint": "8d38a92af4a639c3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.20",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.20: Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bc135855957e2291",
+            "location_fingerprint": "820f57e29f54b451",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.20",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "request@2.88.0: Server-Side Request Forgery in Request"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0f69b59dc6033fc5",
+            "location_fingerprint": "fd3264daa979afaf",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "request",
+            "package_version": "2.88.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requirejs@2.3.6: jrburke requirejs vulnerable to prototype pollution"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "07e8b0428648c913",
+            "location_fingerprint": "aaf4a9a28b31d41c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requirejs",
+            "package_version": "2.3.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/lodash/perf/asset/perf-ui.js"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7a558b8114a79c79",
+            "location_fingerprint": "2248040b9fd6c4b6",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/lodash/perf/asset/perf-ui.js"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f33ac944e8203709",
+            "location_fingerprint": "7d6c65b7cf6291fa",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:10:02Z",
+          "endTimeUtc": "2026-06-27T01:10:08Z",
+          "properties": {
+            "scan_id": "20260627011008-022",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

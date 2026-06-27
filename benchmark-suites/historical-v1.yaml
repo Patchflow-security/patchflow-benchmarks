@@ -1,0 +1,74 @@
+suite: patchflow-historical-benchmark
+date: "2026-06-26"
+
+patchflow:
+  binary: /Users/digitalcenter/patchflow-cli/patchflow
+  profile: standard
+  fail_on: ""
+  no_reachability: false
+
+# Historical vulnerable versions of real projects with known CVEs.
+# Purpose: validate real-world recall — can we find actual vulnerabilities
+# in real production code, not just toy intentionally-vulnerable apps?
+repos:
+  - name: express-old
+    type: historical-vulnerable
+    language: javascript
+    expected: known-cve-validation
+    url: https://github.com/expressjs/express
+    ref: 4.16.0
+    expected_findings:
+      - CVE-2022-24999
+      - CVE-2024-29041
+
+  - name: lodash-old
+    type: historical-vulnerable
+    language: javascript
+    expected: known-cve-validation
+    url: https://github.com/lodash/lodash
+    ref: 4.17.10
+    expected_findings:
+      - CVE-2019-10744
+      - CVE-2020-8203
+      - CVE-2021-23337
+
+  - name: log4j-old
+    type: historical-vulnerable
+    language: java
+    expected: known-cve-validation
+    url: https://github.com/apache/logging-log4j2
+    ref: log4j-2.14.0-rc1
+    expected_findings:
+      - CVE-2021-44228
+      - CVE-2021-45046
+      - CVE-2021-45105
+
+  - name: requests-old
+    type: historical-vulnerable
+    language: python
+    expected: known-cve-validation
+    url: https://github.com/psf/requests
+    ref: v2.19.0
+    expected_findings:
+      - CVE-2018-18074
+      - CVE-2023-32681
+
+  - name: urllib3-old
+    type: historical-vulnerable
+    language: python
+    expected: known-cve-validation
+    url: https://github.com/urllib3/urllib3
+    ref: 1.24.1
+    expected_findings:
+      - CVE-2019-11324
+      - CVE-2020-26137
+
+  - name: go-jwt-old
+    type: historical-vulnerable
+    language: go
+    expected: known-cve-validation
+    url: https://github.com/golang-jwt/jwt
+    ref: v3.2.0
+    # CVE-2020-26160 is a git-based advisory in OSV (no package/ecosystem),
+    # so SCA cannot match it by version. Pre-go.mod repos have no manifest.
+    expected_findings: []

@@ -1,0 +1,556 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "TF009",
+          "level": "note",
+          "message": {
+            "text": "Lambda with excessive timeout"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/elb.tf"
+                },
+                "region": {
+                  "startLine": 24
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aff4d56410a67e39",
+            "location_fingerprint": "b439fdf92c71ab71",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "TF009",
+          "level": "note",
+          "message": {
+            "text": "Lambda with excessive timeout"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/elb.tf"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cd4db352291ccbd3",
+            "location_fingerprint": "5f161f3735d09f97",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "TF007b",
+          "level": "error",
+          "message": {
+            "text": "IAM policy with wildcard action in JSON"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/iam.tf"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e032502059c33104",
+            "location_fingerprint": "935035608e8adbe4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-284"
+          }
+        },
+        {
+          "ruleId": "TF001",
+          "level": "note",
+          "message": {
+            "text": "AWS S3 bucket without versioning"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/ec2.tf"
+                },
+                "region": {
+                  "startLine": 251
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fed19725a4b51e95",
+            "location_fingerprint": "16d51598f1abbeb2",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TF006",
+          "level": "warning",
+          "message": {
+            "text": "S3 bucket without encryption"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/ec2.tf"
+                },
+                "region": {
+                  "startLine": 251
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "222ac52c06af1fa4",
+            "location_fingerprint": "848fb2ff303432d8",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TF004",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded credentials in Terraform"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/lambda.tf"
+                },
+                "region": {
+                  "startLine": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c2b9998678e4dba9",
+            "location_fingerprint": "63fd5a5449c26dda",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "TF004",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded credentials in Terraform"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/lambda.tf"
+                },
+                "region": {
+                  "startLine": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aa5193026520d38a",
+            "location_fingerprint": "66676d636341ab1b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "TF005",
+          "level": "error",
+          "message": {
+            "text": "RDS instance publicly accessible"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/db-app.tf"
+                },
+                "region": {
+                  "startLine": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4480ccd0cc25428e",
+            "location_fingerprint": "c9de970175194d92",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "TF007b",
+          "level": "error",
+          "message": {
+            "text": "IAM policy with wildcard action in JSON"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/db-app.tf"
+                },
+                "region": {
+                  "startLine": 220
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3c073df3a35e292b",
+            "location_fingerprint": "add71720dc61ac18",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-284"
+          }
+        },
+        {
+          "ruleId": "TF004",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded credentials in Terraform"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/providers.tf"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a79522716069a3b2",
+            "location_fingerprint": "96c1a7fc61ed0116",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "TF004",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded credentials in Terraform"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/providers.tf"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "14fb189124798027",
+            "location_fingerprint": "08fecf3ebaf6ca1a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "TF001",
+          "level": "note",
+          "message": {
+            "text": "AWS S3 bucket without versioning"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/s3.tf"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c10db52069a8f40",
+            "location_fingerprint": "9e86db795f8fda17",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TF006",
+          "level": "warning",
+          "message": {
+            "text": "S3 bucket without encryption"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/s3.tf"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b2d8303bae6f6445",
+            "location_fingerprint": "9d44c64d5f2d5753",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TF004",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded credentials in Terraform"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/azure/sql.tf"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8e68e2d253f524a3",
+            "location_fingerprint": "3747df3dbe6c1036",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "TF004",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded credentials in Terraform"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/azure/sql.tf"
+                },
+                "region": {
+                  "startLine": 83
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8e68e2d253f524a3",
+            "location_fingerprint": "c705dc887232dd9a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "SECRET-HIGH-ENTROPY",
+          "level": "warning",
+          "message": {
+            "text": "High-entropy string near secret keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/lambda.tf"
+                },
+                "region": {
+                  "startLine": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7728c23ee79a707c",
+            "location_fingerprint": "b65ae9a73e037eb9",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-HIGH-ENTROPY",
+          "level": "warning",
+          "message": {
+            "text": "High-entropy string near secret keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/providers.tf"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "152d75f48b1c6c6d",
+            "location_fingerprint": "f2c2311172e8d953",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-AWS-Access-Key-ID",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: AWS Access Key ID"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/aws/ec2.tf"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d6024027fb796151",
+            "location_fingerprint": "e8bc4279c65f4da8",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/azure/sql.tf"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "efd960ea52ee6a95",
+            "location_fingerprint": "adcaf46aaf6bd546",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "terraform/azure/sql.tf"
+                },
+                "region": {
+                  "startLine": 83
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "efd960ea52ee6a95",
+            "location_fingerprint": "1d9a2444d151cf7d",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:34:40Z",
+          "endTimeUtc": "2026-06-27T01:34:40Z",
+          "properties": {
+            "scan_id": "20260627013440-P:;",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

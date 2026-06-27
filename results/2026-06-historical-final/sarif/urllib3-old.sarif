@@ -1,0 +1,782 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: Exposure of Sensitive Information to an Unauthorized Actor in Requests"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f07710205479265e",
+            "location_fingerprint": "3b902c40da0f417d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: Requests vulnerable to .netrc credentials leak via malicious URLs"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9a36b139b0abb1fd",
+            "location_fingerprint": "de5d9dd75c1cc04b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: Requests `Session` object does not verify requests after making first request w…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "756761534b4b3f39",
+            "location_fingerprint": "3653f21b9e128b44",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: Exposure of Sensitive Information to an Unauthorized Actor in Requests"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8c2f45f1de77077e",
+            "location_fingerprint": "fef6ea21d79364a4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility fun…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d4ef5c877ac22468",
+            "location_fingerprint": "fe407065d4dcfe0c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: Insufficiently Protected Credentials in Requests"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3f5e2a922107b30d",
+            "location_fingerprint": "b4e522eb4a64e07d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: PYSEC-2014-13"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8c2f45f1de77077e",
+            "location_fingerprint": "b777664dacb7ec66",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: PYSEC-2014-14"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f07710205479265e",
+            "location_fingerprint": "fb7da2f6884d1bb3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: PYSEC-2015-17"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3ef29452dd91ac65",
+            "location_fingerprint": "7c5778bd4861f295",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.0: PYSEC-2018-28"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3f5e2a922107b30d",
+            "location_fingerprint": "7b08cd60e9ae40f9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.0",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "urllib3@1.24.1: urllib3 streaming API improperly handles highly compressed data"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dde464f7a18a008b",
+            "location_fingerprint": "78e427ee4baa2b6d",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: urllib3's Proxy-Authorization request header isn't stripped during cross-origin…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9144579f9ed77f64",
+            "location_fingerprint": "d17842c9ae181ce9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "urllib3@1.24.1: Decompression-bomb safeguards bypassed when following HTTP redirects (streaming…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "60e65ca99f0f1d41",
+            "location_fingerprint": "9ee691713bc77bea",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: urllib3's request body not stripped after redirect from 303 status changes requ…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c8b6bb81811eb6aa",
+            "location_fingerprint": "8c4ea278e7838cc2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "urllib3@1.24.1: urllib3 allows an unbounded number of links in the decompression chain"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "415832cb59de69e9",
+            "location_fingerprint": "52eade657d21a213",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: Authorization Header forwarded on redirect"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8d3fd522bb6db176",
+            "location_fingerprint": "6ab227a6a8116ce1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: Improper Certificate Validation in urllib3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "643df23b1b2cd777",
+            "location_fingerprint": "095bba1c83882e54",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: urllib3 redirects are not disabled when retries are disabled on PoolManager ins…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8bc02deba13896a5",
+            "location_fingerprint": "d0c5e9f0c2cca8ea",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "urllib3@1.24.1: urllib3: Sensitive headers forwarded across origins in proxied low-level redire…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "07b441af9bd2a750",
+            "location_fingerprint": "8619b9a71e49d39a",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: Improper Neutralization of CRLF Sequences in urllib3 library for Python"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4fba3753c6ff78af",
+            "location_fingerprint": "da328a8cba4f4f03",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: `Cookie` HTTP header isn't stripped on cross-origin redirects"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "39fbe418720ae75d",
+            "location_fingerprint": "7e6f26a3c8561bac",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: CRLF injection in urllib3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "358ce0bc6baa118a",
+            "location_fingerprint": "2d1a37504c045661",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: PYSEC-2019-132"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4fba3753c6ff78af",
+            "location_fingerprint": "6dfe14e150ac3e68",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: PYSEC-2019-133"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "643df23b1b2cd777",
+            "location_fingerprint": "da772210ffc49faf",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: PYSEC-2020-148"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "358ce0bc6baa118a",
+            "location_fingerprint": "de6c0369b1508bac",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: PYSEC-2023-192"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "39fbe418720ae75d",
+            "location_fingerprint": "f3896fe1192ca8c8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: PYSEC-2023-207"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8d3fd522bb6db176",
+            "location_fingerprint": "95230cb170b53792",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: PYSEC-2023-212"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c8b6bb81811eb6aa",
+            "location_fingerprint": "79cd46cd1465288d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.24.1: PYSEC-2026-141"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup.py"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "07b441af9bd2a750",
+            "location_fingerprint": "3b478be104e4fe32",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.24.1",
+            "reachability": "high"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:35:18Z",
+          "endTimeUtc": "2026-06-27T01:35:19Z",
+          "properties": {
+            "scan_id": "20260627013519-HTK",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

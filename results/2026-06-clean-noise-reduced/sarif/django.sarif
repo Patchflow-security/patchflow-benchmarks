@@ -1,0 +1,3212 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "PY035",
+          "level": "note",
+          "message": {
+            "text": "Django SECURE_HSTS_SECONDS = 0"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/conf/global_settings.py"
+                },
+                "region": {
+                  "startLine": 677
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "52f09600429407ee",
+            "location_fingerprint": "29a09b1a904aca45",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY033",
+          "level": "note",
+          "message": {
+            "text": "Django SECURE_SSL_REDIRECT disabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/conf/global_settings.py"
+                },
+                "region": {
+                  "startLine": 681
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "548d0cebea2ab9fa",
+            "location_fingerprint": "f7138dfc9084e56b",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY010",
+          "level": "warning",
+          "message": {
+            "text": "Use of SHA1 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/contrib/auth/hashers.py"
+                },
+                "region": {
+                  "startLine": 645
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fa3a7e26b8c7d081",
+            "location_fingerprint": "04001a42bc3f1b32",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/contrib/auth/hashers.py"
+                },
+                "region": {
+                  "startLine": 645
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83fa29bc9537a439",
+            "location_fingerprint": "c7cb9ca5d3cd8ba6",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "PY010",
+          "level": "warning",
+          "message": {
+            "text": "Use of SHA1 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/contrib/auth/hashers.py"
+                },
+                "region": {
+                  "startLine": 747
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7c01ce3941e12476",
+            "location_fingerprint": "040e4332dfd5dee5",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/contrib/auth/hashers.py"
+                },
+                "region": {
+                  "startLine": 747
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b5fb6ef3bc8b150f",
+            "location_fingerprint": "5c1808d826d4f182",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/contrib/auth/views.py"
+                },
+                "region": {
+                  "startLine": 259
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "89d48ca2c0838f77",
+            "location_fingerprint": "e04ec13c94bab1f3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/contrib/auth/views.py"
+                },
+                "region": {
+                  "startLine": 271
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "be73be97000dc4e6",
+            "location_fingerprint": "2fa94fa8154c06a7",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY013",
+          "level": "error",
+          "message": {
+            "text": "SSL verification disabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/contrib/staticfiles/views.py"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "417c8baf4bcbe711",
+            "location_fingerprint": "a0025ff94e2efd7b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/filebased.py"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f188eb61f5a91f9",
+            "location_fingerprint": "b78ee43843e8e256",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/filebased.py"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "48608804933e4e1b",
+            "location_fingerprint": "8570239cda6d3dad",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/filebased.py"
+                },
+                "region": {
+                  "startLine": 153
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f229a0a6ada854cc",
+            "location_fingerprint": "3e31ac1395f9d873",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/locmem.py"
+                },
+                "region": {
+                  "startLine": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7298199fdbd549a8",
+            "location_fingerprint": "e8fdee34c38ccda4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/locmem.py"
+                },
+                "region": {
+                  "startLine": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6a6ba18a0540ca05",
+            "location_fingerprint": "6933cdfb914ebcff",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/db.py"
+                },
+                "region": {
+                  "startLine": 95
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a33265b4e3cec09c",
+            "location_fingerprint": "89d9aa07020da192",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/redis.py"
+                },
+                "region": {
+                  "startLine": 27
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a93c0b4cf028392",
+            "location_fingerprint": "7c696741fc25c8d4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/redis.py"
+                },
+                "region": {
+                  "startLine": 68
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f59b5e9bfff768c",
+            "location_fingerprint": "5a41762fc2c1d940",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY044",
+          "level": "warning",
+          "message": {
+            "text": "Python weak random for security context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/cache/backends/redis.py"
+                },
+                "region": {
+                  "startLine": 68
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3b5af9bd3eff05ff",
+            "location_fingerprint": "e39042565565ee29",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "PY002",
+          "level": "warning",
+          "message": {
+            "text": "Use of exec() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/management/commands/shell.py"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bdc125ab584cab63",
+            "location_fingerprint": "89ce468bbb8c5597",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY002",
+          "level": "warning",
+          "message": {
+            "text": "Use of exec() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/management/commands/shell.py"
+                },
+                "region": {
+                  "startLine": 117
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "51f8c3bcc16c5bb0",
+            "location_fingerprint": "4db52726af05b720",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY002",
+          "level": "warning",
+          "message": {
+            "text": "Use of exec() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/management/commands/shell.py"
+                },
+                "region": {
+                  "startLine": 127
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f34bef91bc95ba8",
+            "location_fingerprint": "06cba24ec1b7d894",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/serializers/base.py"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b5bfecf35a2c1767",
+            "location_fingerprint": "3d72c38f2c4a9053",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY006",
+          "level": "error",
+          "message": {
+            "text": "Use of yaml.load() without SafeLoader"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/core/serializers/pyyaml.py"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7e1300f62179154a",
+            "location_fingerprint": "8df51de9a614857e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY023",
+          "level": "warning",
+          "message": {
+            "text": "Use of ctypes.CDLL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/db/backends/oracle/base.py"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1a06384c2af0f5b2",
+            "location_fingerprint": "9d8aa826e322dea2",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY012",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded password"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/db/backends/oracle/creation.py"
+                },
+                "region": {
+                  "startLine": 286
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3b430a4a1cfe12ed",
+            "location_fingerprint": "5c660fd224c0a274",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/db/backends/oracle/creation.py"
+                },
+                "region": {
+                  "startLine": 286
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "be6c6388cf79b9f4",
+            "location_fingerprint": "fd876c4edf32ce6a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 162
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dcff65a9c4372088",
+            "location_fingerprint": "22be415c4a170d51",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY019",
+          "level": "error",
+          "message": {
+            "text": "Path traversal via open() with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/db/migrations/writer.py"
+                },
+                "region": {
+                  "startLine": 267
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "633bc8f694fa1928",
+            "location_fingerprint": "e61c12dd11ae2975",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY010",
+          "level": "warning",
+          "message": {
+            "text": "Use of SHA1 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/loaders/cached.py"
+                },
+                "region": {
+                  "startLine": 96
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8d7989f30f2bc3f9",
+            "location_fingerprint": "00ccecacbfc85e43",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/loaders/cached.py"
+                },
+                "region": {
+                  "startLine": 96
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7bf53fd2db5ddc71",
+            "location_fingerprint": "594e0987a99aa1f6",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cc23053507999a82",
+            "location_fingerprint": "69dec13d9a091d35",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 84
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cc23053507999a82",
+            "location_fingerprint": "69a0e5b6831d8edf",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 97
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "658bcf5ba848f6a0",
+            "location_fingerprint": "24459db71aad3863",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 98
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1927dc982ecaad5e",
+            "location_fingerprint": "ec71d0ed22a0feaf",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 99
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4f699c64065caf29",
+            "location_fingerprint": "65b8eecc31fbed38",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ce5aa75542a4cd0",
+            "location_fingerprint": "9dbfd52a14a91ef1",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 101
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c9ef26458cb6954",
+            "location_fingerprint": "87074817c1620872",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 102
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ba35e821eabf4e30",
+            "location_fingerprint": "4812a5948d5f7fcb",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 103
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2ee4824b533a17de",
+            "location_fingerprint": "09ff8335657742e1",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 104
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a229a6540abfd788",
+            "location_fingerprint": "f724591929091972",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 105
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c72915254d41a59d",
+            "location_fingerprint": "2f51423417a162e4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 106
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61c0b90a2754f1a0",
+            "location_fingerprint": "c1e1e9299d27557d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 107
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fe94e10dc81ed48b",
+            "location_fingerprint": "2545388d7168b509",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 108
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fb433ea8bbe66090",
+            "location_fingerprint": "a6b04ff12bc52a34",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 109
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "82d791cce830843c",
+            "location_fingerprint": "f1887d9a6df7851f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 137
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cc23053507999a82",
+            "location_fingerprint": "24f4dd71d43cf4d8",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 165
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f1be44c58779f2d5",
+            "location_fingerprint": "d26666eb9670d633",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/smartif.py"
+                },
+                "region": {
+                  "startLine": 168
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3310a7a27acd0d93",
+            "location_fingerprint": "d5b90bb3abb04c8a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/defaulttags.py"
+                },
+                "region": {
+                  "startLine": 314
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "902adbfd1be26923",
+            "location_fingerprint": "ce6e8f5652b3233f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/template/defaulttags.py"
+                },
+                "region": {
+                  "startLine": 876
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "af115b5896cb3aaa",
+            "location_fingerprint": "03bae65e87d17fe5",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY009",
+          "level": "warning",
+          "message": {
+            "text": "Use of MD5 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/crypto.py"
+                },
+                "region": {
+                  "startLine": 90
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d7954ab4286c6619",
+            "location_fingerprint": "28c445ac068cd1d4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/crypto.py"
+                },
+                "region": {
+                  "startLine": 90
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "37209201bcad333c",
+            "location_fingerprint": "f6c0cf3826d5d2fc",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 235
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "519c5980c6d019af",
+            "location_fingerprint": "ffd0a7558d018cc5",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY044",
+          "level": "warning",
+          "message": {
+            "text": "Python weak random for security context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 235
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ed8cb73376e82608",
+            "location_fingerprint": "f4e1dc617e5e1bb9",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 236
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f658695de9b2ca55",
+            "location_fingerprint": "b30ca50bc8d7b9f4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY044",
+          "level": "warning",
+          "message": {
+            "text": "Python weak random for security context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 236
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c4d33baf8b6a2f56",
+            "location_fingerprint": "1dc93e2f95f8b099",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 240
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8cc0e553c78123d6",
+            "location_fingerprint": "19cd18c2114fd966",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY044",
+          "level": "warning",
+          "message": {
+            "text": "Python weak random for security context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 240
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2a1776f4f4c6264e",
+            "location_fingerprint": "877047d2add3cb39",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 249
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5f1cd6943329a6af",
+            "location_fingerprint": "2d9585ee1b1159d9",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY044",
+          "level": "warning",
+          "message": {
+            "text": "Python weak random for security context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 249
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cd5000447445faff",
+            "location_fingerprint": "3b5b2a3846aaf1a7",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "PY004",
+          "level": "error",
+          "message": {
+            "text": "subprocess with shell=True"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/utils/version.py"
+                },
+                "region": {
+                  "startLine": 91
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05c0ac982d3ae256",
+            "location_fingerprint": "be40993674b38a5e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY015",
+          "level": "warning",
+          "message": {
+            "text": "Debug mode enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/views/debug.py"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "44bfe7ba785561f6",
+            "location_fingerprint": "5836ac4f536f4eb4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY026",
+          "level": "error",
+          "message": {
+            "text": "Django DEBUG=True in settings"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/views/debug.py"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "faaa25d94d7d44fa",
+            "location_fingerprint": "55c64209e0402afe",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/_ext/djangodocs.py"
+                },
+                "region": {
+                  "startLine": 321
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "79e4a4b55edc8952",
+            "location_fingerprint": "4af554f4b5a79afd",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/_ext/djangodocs.py"
+                },
+                "region": {
+                  "startLine": 324
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29998af458705249",
+            "location_fingerprint": "46cf032e85f022f0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY004",
+          "level": "error",
+          "message": {
+            "text": "subprocess with shell=True"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scripts/manage_translations.py"
+                },
+                "region": {
+                  "startLine": 83
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "829d27cc20d2b72d",
+            "location_fingerprint": "5f5ccccfa8c35573",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() with potential user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scripts/manage_translations.py"
+                },
+                "region": {
+                  "startLine": 219
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29552d901d9e8514",
+            "location_fingerprint": "46a7e387f958f8ab",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/howto/windows.txt"
+                },
+                "region": {
+                  "startLine": 131
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bb81a06c0398cc39",
+            "location_fingerprint": "d88da1550e429e5a",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/howto/windows.txt"
+                },
+                "region": {
+                  "startLine": 132
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "be8bc8c1b2e920eb",
+            "location_fingerprint": "8e8b74d3da014e50",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/releases/1.0-porting-guide.txt"
+                },
+                "region": {
+                  "startLine": 662
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dbb1e0e5db2f3be2",
+            "location_fingerprint": "1dff9a2e2ef368a3",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/auth/customizing.txt"
+                },
+                "region": {
+                  "startLine": 153
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "753f96781b832f53",
+            "location_fingerprint": "c756e29aa400aa75",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-HIGH-ENTROPY",
+          "level": "warning",
+          "message": {
+            "text": "High-entropy string near secret keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/auth/customizing.txt"
+                },
+                "region": {
+                  "startLine": 797
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "172eaf0c7f17104d",
+            "location_fingerprint": "d2e72895d75b9715",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Database-Connection-URL",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: Database Connection URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/cache.txt"
+                },
+                "region": {
+                  "startLine": 208
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ce1d4c3cc3ec05ec",
+            "location_fingerprint": "f12774db82633779",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/cache.txt"
+                },
+                "region": {
+                  "startLine": 208
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c97dc360e9fbf668",
+            "location_fingerprint": "f61ec7220d11fc20",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/topics/testing/advanced.txt"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "51e14fb053eba369",
+            "location_fingerprint": "718ed44382bc365b",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/admin/static/admin/js/SelectBox.js"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "07dc20d56c929e86",
+            "location_fingerprint": "ff324761f619b3ea",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS020",
+          "level": "warning",
+          "message": {
+            "text": "localStorage.setItem for tokens (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/admin/static/admin/js/theme.js"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "743f7a19f6cf1638",
+            "location_fingerprint": "ce91630f7caadd45",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-922"
+          }
+        },
+        {
+          "ruleId": "TS-JS020",
+          "level": "warning",
+          "message": {
+            "text": "localStorage.setItem for tokens (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/admin/static/admin/js/nav_sidebar.js"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "abb2b8d04c84d523",
+            "location_fingerprint": "4e2ba7dabc20c6c1",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-922"
+          }
+        },
+        {
+          "ruleId": "TS-PY008",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.sha1() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/auth/hashers.py"
+                },
+                "region": {
+                  "startLine": 645
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d554199f71a21119",
+            "location_fingerprint": "16b583b4bbbaa36e",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY008",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.sha1() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/auth/hashers.py"
+                },
+                "region": {
+                  "startLine": 747
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a787cc50d94f6ffc",
+            "location_fingerprint": "41af7999adce7b8f",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/auth/management/commands/createsuperuser.py"
+                },
+                "region": {
+                  "startLine": 186
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "97ac5c4bafff6a89",
+            "location_fingerprint": "2837266d60cecb47",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/auth/management/commands/createsuperuser.py"
+                },
+                "region": {
+                  "startLine": 255
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "750997cefa265297",
+            "location_fingerprint": "43126a07280b1bae",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/contenttypes/management/commands/remove_stale_contenttypes.py"
+                },
+                "region": {
+                  "startLine": 88
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6a870c4c4dfc9ff0",
+            "location_fingerprint": "83db42bdc06252cb",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/filebased.py"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "71e9b7a0b6c0da8f",
+            "location_fingerprint": "6a10121b44c3642f",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/filebased.py"
+                },
+                "region": {
+                  "startLine": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "84e40b159ac2cf5a",
+            "location_fingerprint": "0dd9e86dcd490c1f",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/locmem.py"
+                },
+                "region": {
+                  "startLine": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "60238824d4941b99",
+            "location_fingerprint": "9c3903a75ebf6b32",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/locmem.py"
+                },
+                "region": {
+                  "startLine": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "017bde6783bbcb8e",
+            "location_fingerprint": "acdc9244788baa66",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/contrib/staticfiles/management/commands/collectstatic.py"
+                },
+                "region": {
+                  "startLine": 206
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6cac0613f786e471",
+            "location_fingerprint": "dd400caeadb3e376",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/redis.py"
+                },
+                "region": {
+                  "startLine": 27
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c1636ffa246df919",
+            "location_fingerprint": "2fcbdeec051957da",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/redis.py"
+                },
+                "region": {
+                  "startLine": 68
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6ad2a67a502219ad",
+            "location_fingerprint": "163b307a602877de",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/cache/backends/db.py"
+                },
+                "region": {
+                  "startLine": 95
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "211cca3cc178af50",
+            "location_fingerprint": "8f218fcb2585591c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/management/commands/flush.py"
+                },
+                "region": {
+                  "startLine": 59
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05a1963e43505349",
+            "location_fingerprint": "bf51c1f1ba293122",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY002",
+          "level": "warning",
+          "message": {
+            "text": "Use of exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/management/commands/shell.py"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3d65893a4a8eb005",
+            "location_fingerprint": "dba4defa70bfa6b5",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY019",
+          "level": "warning",
+          "message": {
+            "text": "compile() — code compilation (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/management/commands/shell.py"
+                },
+                "region": {
+                  "startLine": 78
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fa335fbcf0db4d2b",
+            "location_fingerprint": "8e29ce3f98924390",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY002",
+          "level": "warning",
+          "message": {
+            "text": "Use of exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/management/commands/shell.py"
+                },
+                "region": {
+                  "startLine": 117
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cc7384ef5c05bb49",
+            "location_fingerprint": "acbf41b3daf437e4",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY002",
+          "level": "warning",
+          "message": {
+            "text": "Use of exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/management/commands/shell.py"
+                },
+                "region": {
+                  "startLine": 127
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "54861ea2509e103b",
+            "location_fingerprint": "5254ca9a657b1c7b",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/management/commands/squashmigrations.py"
+                },
+                "region": {
+                  "startLine": 126
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3b886cbada41c8f8",
+            "location_fingerprint": "1cd62ed8113425fc",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY005",
+          "level": "error",
+          "message": {
+            "text": "Use of pickle.loads() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/core/serializers/base.py"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "447301102f29472a",
+            "location_fingerprint": "dac852c81c7d1c0e",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/backends/base/creation.py"
+                },
+                "region": {
+                  "startLine": 210
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "231b7ed7261b6e5f",
+            "location_fingerprint": "6ab5e6a97b9ef2c2",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY020",
+          "level": "warning",
+          "message": {
+            "text": "ctypes.CDLL() — native code loading (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/backends/oracle/base.py"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e2fec5411145513b",
+            "location_fingerprint": "19d29e4514fb757e",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-114"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/backends/oracle/creation.py"
+                },
+                "region": {
+                  "startLine": 43
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ef10c2db6f693e3d",
+            "location_fingerprint": "c189a5cf52dc651b",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/backends/oracle/creation.py"
+                },
+                "region": {
+                  "startLine": 100
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ef10c2db6f693e3d",
+            "location_fingerprint": "ed579a99937af512",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/backends/oracle/creation.py"
+                },
+                "region": {
+                  "startLine": 173
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "065271ced2e3ac78",
+            "location_fingerprint": "846e2efa444d4672",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/backends/sqlite3/creation.py"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c3b42339604c4d51",
+            "location_fingerprint": "529b206a8787fe45",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 101
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "95c1c3071eb7d5a5",
+            "location_fingerprint": "92023be4f8e77b0f",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 106
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "95c1c3071eb7d5a5",
+            "location_fingerprint": "84c9463cfb262a9e",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 114
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "95c1c3071eb7d5a5",
+            "location_fingerprint": "9e2b5ad035b33952",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 124
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "95c1c3071eb7d5a5",
+            "location_fingerprint": "3ce69c4729de9664",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY018",
+          "level": "warning",
+          "message": {
+            "text": "input() in Python 2 — eval-like behavior (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 151
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7f27552007c074bd",
+            "location_fingerprint": "315f653b96774584",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 162
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6cb99a9636336f6a",
+            "location_fingerprint": "e5a45431b412360f",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PY008",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.sha1() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/template/loaders/cached.py"
+                },
+                "region": {
+                  "startLine": 96
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61ad126bdad8a5c4",
+            "location_fingerprint": "4d954ab15015ecf9",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY007",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.md5() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/utils/crypto.py"
+                },
+                "region": {
+                  "startLine": 90
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dfd04759afead4e",
+            "location_fingerprint": "93b1c882d7aad3a7",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 235
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f817d4b70ba81360",
+            "location_fingerprint": "7ca7b0cca6c8c0a9",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 236
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "db936dfa40f8a552",
+            "location_fingerprint": "93aaf114a1da70c7",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/utils/lorem_ipsum.py"
+                },
+                "region": {
+                  "startLine": 249
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f21828fcbca9693f",
+            "location_fingerprint": "3bdbeb529690daa5",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY004",
+          "level": "error",
+          "message": {
+            "text": "subprocess with shell=True (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/django/utils/version.py"
+                },
+                "region": {
+                  "startLine": 88
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "44dfae323ce103da",
+            "location_fingerprint": "8438b8eceae4ded2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PY001",
+          "level": "warning",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/django/scripts/manage_translations.py"
+                },
+                "region": {
+                  "startLine": 219
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bdbf6ea27f5a659f",
+            "location_fingerprint": "de6e5be179a1e77b",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TP-PY005",
+          "level": "error",
+          "message": {
+            "text": "Code injection (tainted data in eval/exec)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/db/migrations/questioner.py"
+                },
+                "region": {
+                  "startLine": 162,
+                  "endLine": 162
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4819510e66544dbf",
+            "location_fingerprint": "e33b7dddbf83b543",
+            "analyzer": "taint-patterns",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "TP-PY006",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in template rendering)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/views/i18n.py"
+                },
+                "region": {
+                  "startLine": 45,
+                  "endLine": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3529c61ea641228b",
+            "location_fingerprint": "272081c07e999118",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TP-PY006",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in template rendering)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "django/views/i18n.py"
+                },
+                "region": {
+                  "startLine": 52,
+                  "endLine": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "94de9c83cb44e1bc",
+            "location_fingerprint": "bd10b232f0bfdd51",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:33:47Z",
+          "endTimeUtc": "2026-06-27T01:33:50Z",
+          "properties": {
+            "scan_id": "20260627013350-Pcd",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

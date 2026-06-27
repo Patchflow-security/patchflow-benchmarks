@@ -1,0 +1,865 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "G201",
+          "level": "warning",
+          "message": {
+            "text": "SQL query construction using format string"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/bash_completions.go"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9a0bd8543ad52c48",
+            "location_fingerprint": "46e16b921118a114",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G201",
+          "level": "warning",
+          "message": {
+            "text": "SQL query construction using format string"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/bash_completionsV2.go"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "08afb30874fa7223",
+            "location_fingerprint": "471b8be7c7eedb7f",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/cobra.go"
+                },
+                "region": {
+                  "startLine": 124
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "47053d83a95c2fbb",
+            "location_fingerprint": "c13c98bd2e4bbaf5",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/cobra.go"
+                },
+                "region": {
+                  "startLine": 135
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "47053d83a95c2fbb",
+            "location_fingerprint": "37d7cab9e7107395",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/command.go"
+                },
+                "region": {
+                  "startLine": 1199
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c3ed294b6fc4ab15",
+            "location_fingerprint": "0658be31f1a754ac",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/command.go"
+                },
+                "region": {
+                  "startLine": 1225
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c3ed294b6fc4ab15",
+            "location_fingerprint": "bfb0f5842f43a600",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G302",
+          "level": "warning",
+          "message": {
+            "text": "Expect file permissions to be 0600 or less"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/completions.go"
+                },
+                "region": {
+                  "startLine": 877
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d4de6e8fd28291a5",
+            "location_fingerprint": "338f715df257e364",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "File path provided as taint input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/completions.go"
+                },
+                "region": {
+                  "startLine": 877
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "74da326d9f2ccfdb",
+            "location_fingerprint": "6f7905ea1acc834f",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/completions.go"
+                },
+                "region": {
+                  "startLine": 326
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "30a2dd8fd3979124",
+            "location_fingerprint": "120a9116c3fdfeb6",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G201",
+          "level": "warning",
+          "message": {
+            "text": "SQL query construction using format string"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/fish_completions.go"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f41c298d9ab19cb2",
+            "location_fingerprint": "0ccee3ad2e6550f2",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/flag_groups.go"
+                },
+                "region": {
+                  "startLine": 247
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ad7fa04c4d0ecf80",
+            "location_fingerprint": "05109863e3a5caf7",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G104",
+          "level": "note",
+          "message": {
+            "text": "Errors unhandled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/flag_groups.go"
+                },
+                "region": {
+                  "startLine": 268
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ad7fa04c4d0ecf80",
+            "location_fingerprint": "465d94ed0444250c",
+            "analyzer": "gosast-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G201",
+          "level": "warning",
+          "message": {
+            "text": "SQL query construction using format string"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/powershell_completions.go"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "feeb98cd55d1b9a5",
+            "location_fingerprint": "4918dcbdc0a9f6cc",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G201",
+          "level": "warning",
+          "message": {
+            "text": "SQL query construction using format string"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/zsh_completions.go"
+                },
+                "region": {
+                  "startLine": 92
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ffe512f8023065f4",
+            "location_fingerprint": "a5a02546c9e631cd",
+            "analyzer": "gosast-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G703",
+          "level": "error",
+          "message": {
+            "text": "Path traversal: tainted data in os.OpenFile"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/completions.go"
+                },
+                "region": {
+                  "startLine": 877
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3062ee2573181837",
+            "location_fingerprint": "ff143af8cc53a913",
+            "analyzer": "taint-ssa",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "G703",
+          "level": "error",
+          "message": {
+            "text": "Path traversal: tainted data in os.Create"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/yaml_docs.go"
+                },
+                "region": {
+                  "startLine": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "eea340e4ccf8195c",
+            "location_fingerprint": "41c3c32b29463fab",
+            "analyzer": "taint-ssa",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "G703",
+          "level": "error",
+          "message": {
+            "text": "Path traversal: tainted data in os.Create"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/rest_docs.go"
+                },
+                "region": {
+                  "startLine": 157
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "592230c1f033bcde",
+            "location_fingerprint": "1626a18f76525126",
+            "analyzer": "taint-ssa",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "G703",
+          "level": "error",
+          "message": {
+            "text": "Path traversal: tainted data in os.Create"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/man_docs.go"
+                },
+                "region": {
+                  "startLine": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6447b09afa244a00",
+            "location_fingerprint": "501446f4eda9370f",
+            "analyzer": "taint-ssa",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "G703",
+          "level": "error",
+          "message": {
+            "text": "Path traversal: tainted data in os.Create"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/md_docs.go"
+                },
+                "region": {
+                  "startLine": 145
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f7de6ad26e58b1e3",
+            "location_fingerprint": "51d85a3bb8c2197b",
+            "analyzer": "taint-ssa",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "G708",
+          "level": "error",
+          "message": {
+            "text": "Server-side template injection via taint analysis"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/cobra.go"
+                },
+                "region": {
+                  "startLine": 183
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ce2a50d68eda29b9",
+            "location_fingerprint": "36f4caed0293d3c6",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G703",
+          "level": "error",
+          "message": {
+            "text": "Path traversal via taint analysis"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/completions.go"
+                },
+                "region": {
+                  "startLine": 877
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "94c854771134e965",
+            "location_fingerprint": "66c8aa19bff9f373",
+            "analyzer": "gosec",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/zsh_completions.go"
+                },
+                "region": {
+                  "startLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "94f8beb44ac61bee",
+            "location_fingerprint": "c708982812c6ded0",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/powershell_completions.go"
+                },
+                "region": {
+                  "startLine": 296
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "37b2d9ea410887a5",
+            "location_fingerprint": "c6e96f5a0d7ac646",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/fish_completions.go"
+                },
+                "region": {
+                  "startLine": 285
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83880b42aad617cc",
+            "location_fingerprint": "5bb1f1677777dc5b",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/yaml_docs.go"
+                },
+                "region": {
+                  "startLine": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a87af715c4b5dad4",
+            "location_fingerprint": "7d11b5160c0a2de5",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/rest_docs.go"
+                },
+                "region": {
+                  "startLine": 157
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2ca793c33fed8f93",
+            "location_fingerprint": "775eaa11e0d857a3",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/md_docs.go"
+                },
+                "region": {
+                  "startLine": 145
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46dda88793e5575e",
+            "location_fingerprint": "97da1fc81eb92407",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/doc/man_docs.go"
+                },
+                "region": {
+                  "startLine": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "09caa2bc71d85518",
+            "location_fingerprint": "5c72355377c5e21b",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/completions.go"
+                },
+                "region": {
+                  "startLine": 877
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "045198fcf045f194",
+            "location_fingerprint": "88a640ec9d1b7b18",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/bash_completionsV2.go"
+                },
+                "region": {
+                  "startLine": 383
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "db989ea981cdf303",
+            "location_fingerprint": "2b1516ce04913700",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G304",
+          "level": "warning",
+          "message": {
+            "text": "Potential file inclusion via variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/bash_completions.go"
+                },
+                "region": {
+                  "startLine": 702
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fbbbb8a2e7005076",
+            "location_fingerprint": "b09238e22d273eab",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "G302",
+          "level": "warning",
+          "message": {
+            "text": "Expect file permissions to be 0600 or less"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/cobra/completions.go"
+                },
+                "region": {
+                  "startLine": 877
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7cf9dfb0216dce00",
+            "location_fingerprint": "0225366399945673",
+            "analyzer": "gosec",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:08:47Z",
+          "endTimeUtc": "2026-06-27T01:08:49Z",
+          "properties": {
+            "scan_id": "20260627010849-8@`",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

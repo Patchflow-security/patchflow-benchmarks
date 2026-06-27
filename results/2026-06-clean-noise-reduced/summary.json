@@ -1,0 +1,350 @@
+{
+  "suite": "patchflow-fp-benchmark",
+  "date": "2026-06-26",
+  "patchflow_version": "0.1.0",
+  "repos_scanned": 10,
+  "total_loc": 720123,
+  "total_findings": 1080,
+  "confirmed_true_positives": 0,
+  "false_positives": 0,
+  "unknown_unreviewed": 1080,
+  "avg_scan_time": 4033627454,
+  "cache_warm_speedup_pct": 0,
+  "sarif_valid_count": 10,
+  "sarif_total_count": 10,
+  "per_repo": [
+    {
+      "repo_name": "cobra",
+      "repo_type": "clean-real-world",
+      "language": "go",
+      "loc": 13756,
+      "files_scanned": 47,
+      "scan_duration": 1341537167,
+      "cold_duration": 1341537167,
+      "warm_duration": 1341537167,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast"
+      ],
+      "total_findings": 32,
+      "by_severity": {
+        "high": 7,
+        "info": 7,
+        "low": 1,
+        "medium": 17
+      },
+      "by_confidence": {
+        "high": 26,
+        "low": 1,
+        "medium": 5
+      },
+      "by_type": {
+        "sast": 32
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 343
+    },
+    {
+      "repo_name": "zap",
+      "repo_type": "clean-real-world",
+      "language": "go",
+      "loc": 21637,
+      "files_scanned": 184,
+      "scan_duration": 3058356834,
+      "cold_duration": 3058356834,
+      "warm_duration": 3058356834,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 53,
+      "by_severity": {
+        "info": 13,
+        "low": 32,
+        "medium": 8
+      },
+      "by_confidence": {
+        "high": 21,
+        "medium": 32
+      },
+      "by_type": {
+        "sast": 47,
+        "sca": 6
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 666
+    },
+    {
+      "repo_name": "cli",
+      "repo_type": "clean-real-world",
+      "language": "go",
+      "loc": 147227,
+      "files_scanned": 783,
+      "scan_duration": 15901620292,
+      "cold_duration": 15901620292,
+      "warm_duration": 15901620292,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 451,
+      "by_severity": {
+        "high": 17,
+        "info": 222,
+        "low": 50,
+        "medium": 162
+      },
+      "by_confidence": {
+        "high": 361,
+        "low": 20,
+        "medium": 70
+      },
+      "by_type": {
+        "sast": 404,
+        "sca": 47
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 1666
+    },
+    {
+      "repo_name": "gin",
+      "repo_type": "clean-real-world",
+      "language": "go",
+      "loc": 15896,
+      "files_scanned": 126,
+      "scan_duration": 3385549292,
+      "cold_duration": 3385549292,
+      "warm_duration": 3385549292,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 85,
+      "by_severity": {
+        "high": 1,
+        "info": 7,
+        "low": 18,
+        "medium": 59
+      },
+      "by_confidence": {
+        "high": 75,
+        "low": 1,
+        "medium": 9
+      },
+      "by_type": {
+        "sast": 37,
+        "sca": 48
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 924
+    },
+    {
+      "repo_name": "fasthttp",
+      "repo_type": "clean-real-world",
+      "language": "go",
+      "loc": 38157,
+      "files_scanned": 144,
+      "scan_duration": 3736261334,
+      "cold_duration": 3736261334,
+      "warm_duration": 3736261334,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 283,
+      "by_severity": {
+        "high": 4,
+        "info": 191,
+        "low": 37,
+        "medium": 51
+      },
+      "by_confidence": {
+        "high": 255,
+        "medium": 28
+      },
+      "by_type": {
+        "sast": 242,
+        "sca": 41
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 1014
+    },
+    {
+      "repo_name": "requests",
+      "repo_type": "clean-real-world",
+      "language": "python",
+      "loc": 9379,
+      "files_scanned": 49,
+      "scan_duration": 799102416,
+      "cold_duration": 799102416,
+      "warm_duration": 799102416,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast"
+      ],
+      "total_findings": 14,
+      "by_severity": {
+        "low": 1,
+        "medium": 13
+      },
+      "by_confidence": {
+        "high": 9,
+        "low": 1,
+        "medium": 4
+      },
+      "by_type": {
+        "sast": 14
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 134
+    },
+    {
+      "repo_name": "flask",
+      "repo_type": "clean-real-world",
+      "language": "python",
+      "loc": 14217,
+      "files_scanned": 147,
+      "scan_duration": 1925758125,
+      "cold_duration": 1925758125,
+      "warm_duration": 1925758125,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 24,
+      "by_severity": {
+        "high": 5,
+        "low": 3,
+        "medium": 16
+      },
+      "by_confidence": {
+        "high": 17,
+        "medium": 7
+      },
+      "by_type": {
+        "sast": 10,
+        "sca": 14
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 142
+    },
+    {
+      "repo_name": "django",
+      "repo_type": "clean-real-world",
+      "language": "python",
+      "loc": 409218,
+      "files_scanned": 3304,
+      "scan_duration": 3388255583,
+      "cold_duration": 3388255583,
+      "warm_duration": 3388255583,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast"
+      ],
+      "total_findings": 120,
+      "by_severity": {
+        "high": 32,
+        "low": 6,
+        "medium": 82
+      },
+      "by_confidence": {
+        "high": 48,
+        "medium": 72
+      },
+      "by_type": {
+        "sast": 120
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 347
+    },
+    {
+      "repo_name": "lodash",
+      "repo_type": "clean-real-world",
+      "language": "javascript",
+      "loc": 49593,
+      "files_scanned": 62,
+      "scan_duration": 5957270583,
+      "cold_duration": 5957270583,
+      "warm_duration": 5957270583,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 18,
+      "by_severity": {
+        "high": 2,
+        "medium": 16
+      },
+      "by_confidence": {
+        "high": 18
+      },
+      "by_type": {
+        "sast": 2,
+        "sca": 16
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 165
+    },
+    {
+      "repo_name": "chalk",
+      "repo_type": "clean-real-world",
+      "language": "javascript",
+      "loc": 1043,
+      "files_scanned": 27,
+      "scan_duration": 842562917,
+      "cold_duration": 842562917,
+      "warm_duration": 842562917,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast"
+      ],
+      "total_findings": 0,
+      "by_severity": {},
+      "by_confidence": {},
+      "by_type": {},
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 61
+    }
+  ],
+  "hardware": "darwin/arm64",
+  "limitations": [
+    "Recall not computed: no repos declared expected_findings.",
+    "Precision/noise not computed: no triaged findings. Run `benchmark triage` or supply a review file."
+  ]
+}

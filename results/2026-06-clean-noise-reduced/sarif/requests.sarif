@@ -1,0 +1,398 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "PY009",
+          "level": "warning",
+          "message": {
+            "text": "Use of MD5 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requests/auth.py"
+                },
+                "region": {
+                  "startLine": 148
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2fccc3683db04c09",
+            "location_fingerprint": "fcb5ccfc2704dacc",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requests/auth.py"
+                },
+                "region": {
+                  "startLine": 148
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b2af6ebde17cbfb",
+            "location_fingerprint": "1ca4446cd2866bce",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "PY010",
+          "level": "warning",
+          "message": {
+            "text": "Use of SHA1 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requests/auth.py"
+                },
+                "region": {
+                  "startLine": 156
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "98ddc12640b1e3f3",
+            "location_fingerprint": "a33c0d5da2b3b2f4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requests/auth.py"
+                },
+                "region": {
+                  "startLine": 156
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a1cc8761f7aaaf4d",
+            "location_fingerprint": "c834496d09cb4821",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "PY010",
+          "level": "warning",
+          "message": {
+            "text": "Use of SHA1 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requests/auth.py"
+                },
+                "region": {
+                  "startLine": 205
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "891533a188ec3a26",
+            "location_fingerprint": "f5fde6e93c949e0a",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requests/auth.py"
+                },
+                "region": {
+                  "startLine": 205
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9d16a97f0c3ea438",
+            "location_fingerprint": "3ccfe764fe96d085",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "XLANG002",
+          "level": "note",
+          "message": {
+            "text": "TODO/FIXME security comment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requests/auth.py"
+                },
+                "region": {
+                  "startLine": 215
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "643cc463fa17f127",
+            "location_fingerprint": "61b7eda84b1581f1",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "low"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/user/advanced.rst"
+                },
+                "region": {
+                  "startLine": 630
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e017048db807734c",
+            "location_fingerprint": "f29f9b9faa2adc1c",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/user/advanced.rst"
+                },
+                "region": {
+                  "startLine": 633
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b5c8837e4db6f2b3",
+            "location_fingerprint": "fc98c1a15ea9ea58",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "docs/user/advanced.rst"
+                },
+                "region": {
+                  "startLine": 636
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8cb2ae233fc31534",
+            "location_fingerprint": "37d28e6b0453d57e",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Password-in-URL",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Password in URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "HISTORY.md"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "88ceb734d42f1db1",
+            "location_fingerprint": "2b7575a30dd2a9ae",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-PY007",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.md5() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/requests/requests/auth.py"
+                },
+                "region": {
+                  "startLine": 148
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5296396fbf3c8c63",
+            "location_fingerprint": "c1ada771e6f343b8",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY008",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.sha1() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/requests/requests/auth.py"
+                },
+                "region": {
+                  "startLine": 156
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c9f3c61ddbebd98",
+            "location_fingerprint": "8bbc221dd2f67e44",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY008",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.sha1() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/requests/requests/auth.py"
+                },
+                "region": {
+                  "startLine": 205
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7077d4e54c228847",
+            "location_fingerprint": "18a1723a6b0118b2",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:33:43Z",
+          "endTimeUtc": "2026-06-27T01:33:44Z",
+          "properties": {
+            "scan_id": "20260627013344-@?7",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

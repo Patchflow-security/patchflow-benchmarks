@@ -1,0 +1,148 @@
+{
+  "analysis": {
+    "scan_id": "20260627011011-`EK",
+    "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/chalk",
+    "branch": "HEAD",
+    "commit_sha": "72c742d4716b1f94bb24bbda86d96fbb247ca646",
+    "base_branch": "",
+    "started_at": "2026-06-27T02:10:10.130577+01:00",
+    "completed_at": "2026-06-27T02:10:11.00171+01:00",
+    "findings": [],
+    "dependencies": [
+      {
+        "name": "@types/node",
+        "version": "16.11.10",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "ava",
+        "version": "3.15.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "c8",
+        "version": "7.10.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "chalk",
+        "version": "5.3.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_root": true
+      },
+      {
+        "name": "color-convert",
+        "version": "2.0.1",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "execa",
+        "version": "6.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "log-update",
+        "version": "5.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "matcha",
+        "version": "0.7.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "tsd",
+        "version": "0.19.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "xo",
+        "version": "0.53.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      },
+      {
+        "name": "yoctodelay",
+        "version": "2.0.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_dev": true
+      }
+    ],
+    "risk_score": 0,
+    "risk_level": "minimal",
+    "files_changed": 0,
+    "added_lines": 0,
+    "deleted_lines": 0,
+    "manifests": [
+      "package.json"
+    ],
+    "analyzers": [
+      "osv",
+      "taint-ssa",
+      "gosast-embedded",
+      "secrets-embedded",
+      "treesitter-ast",
+      "taint-patterns",
+      "patterns-embedded"
+    ],
+    "engine_timings": [
+      {
+        "engine": "osv-sca",
+        "duration": 814178292,
+        "findings": 0
+      },
+      {
+        "engine": "sast",
+        "duration": 55707875,
+        "findings": 0
+      }
+    ],
+    "profile": "standard",
+    "mode": "full",
+    "governance_profile": "ci",
+    "duration": 871144750,
+    "version": "0.1.0"
+  },
+  "risk": {
+    "score": 0,
+    "level": "minimal",
+    "vulnerability_points": 0,
+    "sast_points": 0,
+    "secret_points": 0,
+    "change_points": 0,
+    "sensitivity_points": 0,
+    "reachability_bonus": 0,
+    "findings_by_severity": {},
+    "top_findings": []
+  }
+}
