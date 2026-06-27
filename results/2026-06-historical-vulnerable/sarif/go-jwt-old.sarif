@@ -65,10 +65,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:56:48Z",
-          "endTimeUtc": "2026-06-26T23:56:49Z",
+          "startTimeUtc": "2026-06-27T00:14:42Z",
+          "endTimeUtc": "2026-06-27T00:14:42Z",
           "properties": {
-            "scan_id": "20260626235649-8]B",
+            "scan_id": "20260627001442-hID",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

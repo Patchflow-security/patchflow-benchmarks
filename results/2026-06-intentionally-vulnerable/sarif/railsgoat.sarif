@@ -3157,32 +3157,6 @@
           }
         },
         {
-          "ruleId": "JS020",
-          "level": "error",
-          "message": {
-            "text": "Dynamic require with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/assets/javascripts/jquery.validate.min.js"
-                },
-                "region": {
-                  "startLine": 4
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "6b7630f46a51b7c8",
-            "location_fingerprint": "cc2e35cfe61dd8c3",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "JS001",
           "level": "error",
           "message": {
@@ -3260,6 +3234,32 @@
             "severity": "medium",
             "confidence": "medium",
             "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.validate.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b7630f46a51b7c8",
+            "location_fingerprint": "cc2e35cfe61dd8c3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
           }
         },
         {
@@ -4407,10 +4407,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:54:42Z",
-          "endTimeUtc": "2026-06-26T23:54:59Z",
+          "startTimeUtc": "2026-06-27T00:17:53Z",
+          "endTimeUtc": "2026-06-27T00:18:13Z",
           "properties": {
-            "scan_id": "20260626235459-XZ0",
+            "scan_id": "20260627001813-@j`",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

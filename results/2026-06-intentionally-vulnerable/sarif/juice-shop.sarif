@@ -1920,7 +1920,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "data/static/codefixes/localXssChallenge_3.ts"
+                  "uri": "data/static/codefixes/localXssChallenge_4.ts"
                 },
                 "region": {
                   "startLine": 6
@@ -1929,8 +1929,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "54fa53b6a8714854",
-            "location_fingerprint": "5cf6815b2a9c9260",
+            "semantic_fingerprint": "0c29095127d9837f",
+            "location_fingerprint": "9ded2657e4ce9774",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -1947,7 +1947,7 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "data/static/codefixes/localXssChallenge_4.ts"
+                  "uri": "data/static/codefixes/localXssChallenge_3.ts"
                 },
                 "region": {
                   "startLine": 6
@@ -1956,8 +1956,8 @@
             }
           ],
           "properties": {
-            "semantic_fingerprint": "0c29095127d9837f",
-            "location_fingerprint": "9ded2657e4ce9774",
+            "semantic_fingerprint": "54fa53b6a8714854",
+            "location_fingerprint": "5cf6815b2a9c9260",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -2028,6 +2028,60 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
+                  "uri": "data/static/codefixes/loginBenderChallenge_1.ts"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0c8f7674dd1ba9e0",
+            "location_fingerprint": "6e9f85abf1405cdb",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS016",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via Sequelize.query with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "data/static/codefixes/loginBenderChallenge_1.ts"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0fdd57177b6687b1",
+            "location_fingerprint": "3d95ce8958a6d0be",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS005",
+          "level": "error",
+          "message": {
+            "text": "SQL query with string interpolation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
                   "uri": "data/static/codefixes/loginAdminChallenge_1.ts"
                 },
                 "region": {
@@ -2066,60 +2120,6 @@
           "properties": {
             "semantic_fingerprint": "73b0dcf7c85d1804",
             "location_fingerprint": "c37f2763a183a299",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JS005",
-          "level": "error",
-          "message": {
-            "text": "SQL query with string interpolation"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "data/static/codefixes/loginBenderChallenge_4.ts"
-                },
-                "region": {
-                  "startLine": 17
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "827a691107694bfd",
-            "location_fingerprint": "15880a5867e34768",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JS016",
-          "level": "error",
-          "message": {
-            "text": "SQL injection via Sequelize.query with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "data/static/codefixes/loginBenderChallenge_4.ts"
-                },
-                "region": {
-                  "startLine": 17
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c2570a67735c28fa",
-            "location_fingerprint": "1721990d66554878",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -2190,17 +2190,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "data/static/codefixes/loginBenderChallenge_1.ts"
+                  "uri": "data/static/codefixes/loginBenderChallenge_4.ts"
                 },
                 "region": {
-                  "startLine": 20
+                  "startLine": 17
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "0c8f7674dd1ba9e0",
-            "location_fingerprint": "6e9f85abf1405cdb",
+            "semantic_fingerprint": "827a691107694bfd",
+            "location_fingerprint": "15880a5867e34768",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "medium",
@@ -2217,71 +2217,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "data/static/codefixes/loginBenderChallenge_1.ts"
+                  "uri": "data/static/codefixes/loginBenderChallenge_4.ts"
                 },
                 "region": {
-                  "startLine": 20
+                  "startLine": 17
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "0fdd57177b6687b1",
-            "location_fingerprint": "3d95ce8958a6d0be",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JS005",
-          "level": "error",
-          "message": {
-            "text": "SQL query with string interpolation"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "data/static/codefixes/loginJimChallenge_4.ts"
-                },
-                "region": {
-                  "startLine": 20
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c79d4cac006e083e",
-            "location_fingerprint": "3ec4be25c80d0ffc",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "medium",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
-          "ruleId": "JS016",
-          "level": "error",
-          "message": {
-            "text": "SQL injection via Sequelize.query with user input"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "data/static/codefixes/loginJimChallenge_4.ts"
-                },
-                "region": {
-                  "startLine": 20
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "d885ec41a19b30e1",
-            "location_fingerprint": "13ed828b801d663f",
+            "semantic_fingerprint": "c2570a67735c28fa",
+            "location_fingerprint": "1721990d66554878",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -2343,30 +2289,57 @@
           }
         },
         {
-          "ruleId": "JS029",
+          "ruleId": "JS005",
           "level": "error",
           "message": {
-            "text": "Angular XSS via bypassSecurityTrustHtml"
+            "text": "SQL query with string interpolation"
           },
           "locations": [
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "data/static/codefixes/restfulXssChallenge_3.ts"
+                  "uri": "data/static/codefixes/loginJimChallenge_4.ts"
                 },
                 "region": {
-                  "startLine": 45
+                  "startLine": 20
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "36381b95f2a815d4",
-            "location_fingerprint": "f00e520dcf84b68f",
+            "semantic_fingerprint": "c79d4cac006e083e",
+            "location_fingerprint": "3ec4be25c80d0ffc",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS016",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via Sequelize.query with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "data/static/codefixes/loginJimChallenge_4.ts"
+                },
+                "region": {
+                  "startLine": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d885ec41a19b30e1",
+            "location_fingerprint": "13ed828b801d663f",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
-            "cwe_id": "CWE-79"
+            "cwe_id": "CWE-89"
           }
         },
         {
@@ -2390,6 +2363,33 @@
           "properties": {
             "semantic_fingerprint": "2cceb670574f1163",
             "location_fingerprint": "602eed768486c7f0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "JS029",
+          "level": "error",
+          "message": {
+            "text": "Angular XSS via bypassSecurityTrustHtml"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "data/static/codefixes/restfulXssChallenge_3.ts"
+                },
+                "region": {
+                  "startLine": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "36381b95f2a815d4",
+            "location_fingerprint": "f00e520dcf84b68f",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -2782,44 +2782,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "frontend/src/app/search-result/search-result.component.ts"
+                  "uri": "frontend/src/app/track-result/track-result.component.ts"
                 },
                 "region": {
-                  "startLine": 126
+                  "startLine": 42
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "61e1a110402c8e81",
-            "location_fingerprint": "64d28d5d400c3646",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
-          "ruleId": "JS029",
-          "level": "error",
-          "message": {
-            "text": "Angular XSS via bypassSecurityTrustHtml"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "frontend/src/app/search-result/search-result.component.ts"
-                },
-                "region": {
-                  "startLine": 152
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "191a6eda9ada99dd",
-            "location_fingerprint": "f3493d4d0c4e835a",
+            "semantic_fingerprint": "32d77c812a9a1efb",
+            "location_fingerprint": "ab8ff1e533f9aa86",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -2863,17 +2836,44 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "frontend/src/app/track-result/track-result.component.ts"
+                  "uri": "frontend/src/app/search-result/search-result.component.ts"
                 },
                 "region": {
-                  "startLine": 42
+                  "startLine": 126
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "32d77c812a9a1efb",
-            "location_fingerprint": "ab8ff1e533f9aa86",
+            "semantic_fingerprint": "61e1a110402c8e81",
+            "location_fingerprint": "64d28d5d400c3646",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "JS029",
+          "level": "error",
+          "message": {
+            "text": "Angular XSS via bypassSecurityTrustHtml"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "frontend/src/app/search-result/search-result.component.ts"
+                },
+                "region": {
+                  "startLine": 152
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "191a6eda9ada99dd",
+            "location_fingerprint": "f3493d4d0c4e835a",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -3466,33 +3466,6 @@
           }
         },
         {
-          "ruleId": "JS021",
-          "level": "error",
-          "message": {
-            "text": "NoSQL injection via $where with template literal"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "routes/trackOrder.ts"
-                },
-                "region": {
-                  "startLine": 18
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "a90fcb25bf23d277",
-            "location_fingerprint": "a2a38236d0d9e760",
-            "analyzer": "patterns-embedded",
-            "severity": "high",
-            "confidence": "high",
-            "cwe_id": "CWE-89"
-          }
-        },
-        {
           "ruleId": "JS022",
           "level": "error",
           "message": {
@@ -3513,6 +3486,33 @@
           "properties": {
             "semantic_fingerprint": "d512cba787180b11",
             "location_fingerprint": "d8ea347ef4bc9fdf",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS021",
+          "level": "error",
+          "message": {
+            "text": "NoSQL injection via $where with template literal"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "routes/trackOrder.ts"
+                },
+                "region": {
+                  "startLine": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a90fcb25bf23d277",
+            "location_fingerprint": "a2a38236d0d9e760",
             "analyzer": "patterns-embedded",
             "severity": "high",
             "confidence": "high",
@@ -5018,17 +5018,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/routes/profileImageFileUpload.ts"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/routes/redirect.ts"
                 },
                 "region": {
-                  "startLine": 44
+                  "startLine": 19
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "07c16d3e0d958709",
-            "location_fingerprint": "ec815120ab78f747",
+            "semantic_fingerprint": "53ac3e54bda77105",
+            "location_fingerprint": "eb289d027f6582a0",
             "analyzer": "treesitter-ast",
             "severity": "medium",
             "confidence": "medium",
@@ -5045,17 +5045,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/routes/redirect.ts"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/juice-shop/routes/profileImageFileUpload.ts"
                 },
                 "region": {
-                  "startLine": 19
+                  "startLine": 44
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "53ac3e54bda77105",
-            "location_fingerprint": "eb289d027f6582a0",
+            "semantic_fingerprint": "07c16d3e0d958709",
+            "location_fingerprint": "ec815120ab78f747",
             "analyzer": "treesitter-ast",
             "severity": "medium",
             "confidence": "medium",
@@ -5497,10 +5497,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:53:55Z",
-          "endTimeUtc": "2026-06-26T23:54:03Z",
+          "startTimeUtc": "2026-06-27T00:17:02Z",
+          "endTimeUtc": "2026-06-27T00:17:10Z",
           "properties": {
-            "scan_id": "20260626235403-P\\3",
+            "scan_id": "20260627001710-XA]",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

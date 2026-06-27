@@ -118,6 +118,58 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
+            "text": "express@4.16.0: express vulnerable to XSS via response.redirect()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2f09510f3fef60d0",
+            "location_fingerprint": "e6146ba4f6b6cc12",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "express",
+            "package_version": "4.16.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "express@4.16.0: Express.js Open Redirect in malformed URLs"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6abc46e0b7200773",
+            "location_fingerprint": "f056d74632225f4a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "express",
+            "package_version": "4.16.0",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
             "text": "hbs@4.0.1: Insertion of Sensitive Information into Externally-Accessible File or Directory…"
           },
           "locations": [
@@ -809,33 +861,6 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js"
-                },
-                "region": {
-                  "startLine": 19
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c86b3ea41f5dae0e",
-            "location_fingerprint": "3a6a017c3c4b98e9",
-            "analyzer": "treesitter-ast",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-601"
-          }
-        },
-        {
-          "ruleId": "TS-JS018",
-          "level": "warning",
-          "message": {
-            "text": "res.redirect with user input — open redirect (AST-confirmed)"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
                   "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user/index.js"
                 },
                 "region": {
@@ -863,17 +888,17 @@
             {
               "physicalLocation": {
                 "artifactLocation": {
-                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js"
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js"
                 },
                 "region": {
-                  "startLine": 44
+                  "startLine": 19
                 }
               }
             }
           ],
           "properties": {
-            "semantic_fingerprint": "2530a5461706f41e",
-            "location_fingerprint": "4dbbbc160d6503d5",
+            "semantic_fingerprint": "c86b3ea41f5dae0e",
+            "location_fingerprint": "3a6a017c3c4b98e9",
             "analyzer": "treesitter-ast",
             "severity": "medium",
             "confidence": "medium",
@@ -901,6 +926,33 @@
           "properties": {
             "semantic_fingerprint": "935922911494a68a",
             "location_fingerprint": "99ed65cc60ebf855",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-601"
+          }
+        },
+        {
+          "ruleId": "TS-JS018",
+          "level": "warning",
+          "message": {
+            "text": "res.redirect with user input — open redirect (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js"
+                },
+                "region": {
+                  "startLine": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2530a5461706f41e",
+            "location_fingerprint": "4dbbbc160d6503d5",
             "analyzer": "treesitter-ast",
             "severity": "medium",
             "confidence": "medium",
@@ -1283,10 +1335,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:55:40Z",
-          "endTimeUtc": "2026-06-26T23:55:43Z",
+          "startTimeUtc": "2026-06-27T00:13:14Z",
+          "endTimeUtc": "2026-06-27T00:13:19Z",
           "properties": {
-            "scan_id": "20260626235543-H?E",
+            "scan_id": "20260627001319-XI]",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

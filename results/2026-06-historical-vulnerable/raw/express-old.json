@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626235543-H?E",
+    "scan_id": "20260627001319-XI]",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old",
     "branch": "HEAD",
     "commit_sha": "f974d22c66d3cd91634ddaba1ef8bcaa8e49daf4",
     "base_branch": "",
-    "started_at": "2026-06-27T00:55:40.446433+01:00",
-    "completed_at": "2026-06-27T00:55:43.916511+01:00",
+    "started_at": "2026-06-27T01:13:14.531006+01:00",
+    "completed_at": "2026-06-27T01:13:19.808969+01:00",
     "findings": [
       {
         "id": "sca-npm-body-parser-GHSA-qwcr-r2fm-qrc7",
@@ -31,7 +31,7 @@
         ],
         "semantic_fingerprint": "278de789cd1c3a8b",
         "location_fingerprint": "e4935a9747a92207",
-        "detected_at": "2026-06-27T00:55:43.715509+01:00"
+        "detected_at": "2026-06-27T01:13:19.611452+01:00"
       },
       {
         "id": "sca-npm-cookie-GHSA-pxg6-pf52-xh8x",
@@ -57,7 +57,7 @@
         ],
         "semantic_fingerprint": "4706f321a4ef1c20",
         "location_fingerprint": "c0cfc22472d01bbe",
-        "detected_at": "2026-06-27T00:55:43.715513+01:00"
+        "detected_at": "2026-06-27T01:13:19.611465+01:00"
       },
       {
         "id": "sca-npm-ejs-GHSA-ghr5-ch3p-vcr6",
@@ -83,7 +83,7 @@
         ],
         "semantic_fingerprint": "31c73dce30be6ebe",
         "location_fingerprint": "7bdcb29fe326cd58",
-        "detected_at": "2026-06-27T00:55:43.715529+01:00"
+        "detected_at": "2026-06-27T01:13:19.61148+01:00"
       },
       {
         "id": "sca-npm-ejs-GHSA-phwq-j96m-2c2q",
@@ -109,7 +109,57 @@
         ],
         "semantic_fingerprint": "55612e9e2375890a",
         "location_fingerprint": "6533728cdf78c619",
-        "detected_at": "2026-06-27T00:55:43.71555+01:00"
+        "detected_at": "2026-06-27T01:13:19.611493+01:00"
+      },
+      {
+        "id": "sca-npm-express-GHSA-qw6h-vgh9-j6wx",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "express@4.16.0: express vulnerable to XSS via response.redirect()",
+        "description": "### Impact\n\nIn express \u003c4.20.0, passing untrusted user input - even after sanitizing it - to `response.redirect()` may execute untrusted code\n\n### Patches\n\nthis issue is patched in express 4.20.0\n\n### Workarounds\n\nusers are encouraged to upgrade to the patched version of express, but otherwise can workaround this issue by making sure any untrusted inputs are safe, ideally by validating them against an explicit allowlist\n\n### Details\n\nsuccessful exploitation of this vector requires the following:\n\n1. The attacker MUST control the input to response.redirect()\n1. express MUST NOT redirect before the template appears\n1. the browser MUST NOT complete redirection before:\n1. the user MUST click on the link in the template\n",
+        "file_path": "package.json",
+        "package_name": "express",
+        "package_version": "4.16.0",
+        "cve_id": "CVE-2024-43796",
+        "advisory_url": "https://github.com/expressjs/express/security/advisories/GHSA-qw6h-vgh9-j6wx",
+        "evidence": "express vulnerable to XSS via response.redirect() (Aliases: CVE-2024-43796)",
+        "recommendation": "Review advisory for express — no fixed version available yet (https://github.com/expressjs/express/security/advisories/GHSA-qw6h-vgh9-j6wx)",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - lib/application.js"
+        ],
+        "semantic_fingerprint": "2f09510f3fef60d0",
+        "location_fingerprint": "e6146ba4f6b6cc12",
+        "detected_at": "2026-06-27T01:13:19.611508+01:00"
+      },
+      {
+        "id": "sca-npm-express-GHSA-rv95-896h-c2vc",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "express@4.16.0: Express.js Open Redirect in malformed URLs",
+        "description": "### Impact\n\nVersions of Express.js prior to 4.19.2 and pre-release alpha and beta versions before 5.0.0-beta.3 are affected by an open redirect vulnerability using malformed URLs.\n\nWhen a user of Express performs a redirect using a user-provided URL Express performs an encode [using `encodeurl`](https://github.com/pillarjs/encodeurl) on the contents before passing it to the `location` header. This can cause malformed URLs to be evaluated in unexpected ways by common redirect allow list implementations in Express applications, leading to an Open Redirect via bypass of a properly implemented allow list.\n\nThe main method impacted is `res.location()` but this is also called from within `res.redirect()`.\n\n### Patches\n\nhttps://github.com/expressjs/express/commit/0867302ddbde0e9463d0564fea5861feb708c2dd\nhttps://github.com/expressjs/express/commit/0b746953c4bd8e377123527db11f9cd866e39f94\n\nAn initial fix went out with `express@4.19.0`, we then patched a feature regression in `4.19.1` and added improved handling for the bypass in `4.19.2`.\n\n### Workarounds\n\nThe fix for this involves pre-parsing the url string with either `require('node:url').parse` or `new URL`. These are steps you can take on your own before passing the user input string to `res.location` or `res.redirect`.\n\n### Resources\n\nhttps://github.com/expressjs/express/pull/5539\nhttps://github.com/koajs/koa/issues/1800\nhttps://expressjs.com/en/4x/api.html#res.location",
+        "file_path": "package.json",
+        "package_name": "express",
+        "package_version": "4.16.0",
+        "cve_id": "CVE-2024-29041",
+        "advisory_url": "https://github.com/expressjs/express/security/advisories/GHSA-rv95-896h-c2vc",
+        "evidence": "Express.js Open Redirect in malformed URLs (Aliases: CVE-2024-29041)",
+        "recommendation": "Review advisory for express — no fixed version available yet (https://github.com/expressjs/express/security/advisories/GHSA-rv95-896h-c2vc)",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - lib/application.js"
+        ],
+        "semantic_fingerprint": "6abc46e0b7200773",
+        "location_fingerprint": "f056d74632225f4a",
+        "detected_at": "2026-06-27T01:13:19.61152+01:00"
       },
       {
         "id": "sca-npm-hbs-GHSA-7f5c-rpf4-86p8",
@@ -133,7 +183,7 @@
         ],
         "semantic_fingerprint": "ae2784ce5232b1f2",
         "location_fingerprint": "e97ba33750171577",
-        "detected_at": "2026-06-27T00:55:43.71556+01:00"
+        "detected_at": "2026-06-27T01:13:19.611534+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-5v2h-r2cx-5xgj",
@@ -159,7 +209,7 @@
         ],
         "semantic_fingerprint": "b4a971c5fd4d78a7",
         "location_fingerprint": "8d06b0bc8d00f99c",
-        "detected_at": "2026-06-27T00:55:43.715585+01:00"
+        "detected_at": "2026-06-27T01:13:19.611541+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
@@ -185,7 +235,7 @@
         ],
         "semantic_fingerprint": "293ccfabef1a23f7",
         "location_fingerprint": "4630972729778605",
-        "detected_at": "2026-06-27T00:55:43.715591+01:00"
+        "detected_at": "2026-06-27T01:13:19.611547+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-p9wx-2529-fp83",
@@ -211,7 +261,7 @@
         ],
         "semantic_fingerprint": "7f99f950f093669c",
         "location_fingerprint": "af3e3e395383ea2f",
-        "detected_at": "2026-06-27T00:55:43.715599+01:00"
+        "detected_at": "2026-06-27T01:13:19.611568+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
@@ -237,7 +287,7 @@
         ],
         "semantic_fingerprint": "d521a12a99138661",
         "location_fingerprint": "5db4d662a0903ed7",
-        "detected_at": "2026-06-27T00:55:43.715605+01:00"
+        "detected_at": "2026-06-27T01:13:19.611575+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-x5pg-88wf-qq4p",
@@ -263,7 +313,7 @@
         ],
         "semantic_fingerprint": "53564bc0b72a2e2f",
         "location_fingerprint": "fc88e1146c1d3e87",
-        "detected_at": "2026-06-27T00:55:43.715619+01:00"
+        "detected_at": "2026-06-27T01:13:19.611582+01:00"
       },
       {
         "id": "sca-npm-morgan-GHSA-gwg9-rgvj-4h5j",
@@ -295,7 +345,7 @@
         ],
         "semantic_fingerprint": "455b384c23b59303",
         "location_fingerprint": "10ea3831e1d3c31e",
-        "detected_at": "2026-06-27T00:55:43.715626+01:00"
+        "detected_at": "2026-06-27T01:13:19.611588+01:00"
       },
       {
         "id": "sca-npm-multiparty-GHSA-65x3-rw7q-gx94",
@@ -320,7 +370,7 @@
         ],
         "semantic_fingerprint": "973e61c940d88439",
         "location_fingerprint": "011864b14ea1c115",
-        "detected_at": "2026-06-27T00:55:43.715633+01:00"
+        "detected_at": "2026-06-27T01:13:19.611595+01:00"
       },
       {
         "id": "sca-npm-multiparty-GHSA-qxch-whhj-8956",
@@ -345,7 +395,7 @@
         ],
         "semantic_fingerprint": "f9dbae3c17696489",
         "location_fingerprint": "8bfe390ac636b80e",
-        "detected_at": "2026-06-27T00:55:43.71564+01:00"
+        "detected_at": "2026-06-27T01:13:19.611602+01:00"
       },
       {
         "id": "sca-npm-multiparty-GHSA-xh3c-6gcq-g4rv",
@@ -370,7 +420,7 @@
         ],
         "semantic_fingerprint": "f23f8be40e203c4f",
         "location_fingerprint": "8104e2c7457d3bcc",
-        "detected_at": "2026-06-27T00:55:43.715646+01:00"
+        "detected_at": "2026-06-27T01:13:19.61161+01:00"
       },
       {
         "id": "sca-npm-path-to-regexp-GHSA-37ch-88jc-xwx2",
@@ -395,7 +445,7 @@
         ],
         "semantic_fingerprint": "0876e839d0551893",
         "location_fingerprint": "40d91d72c47a94aa",
-        "detected_at": "2026-06-27T00:55:43.715653+01:00"
+        "detected_at": "2026-06-27T01:13:19.611616+01:00"
       },
       {
         "id": "sca-npm-path-to-regexp-GHSA-9wv6-86v2-598j",
@@ -420,7 +470,7 @@
         ],
         "semantic_fingerprint": "d22f0e243b749dd6",
         "location_fingerprint": "491638dbe83796db",
-        "detected_at": "2026-06-27T00:55:43.715666+01:00"
+        "detected_at": "2026-06-27T01:13:19.611633+01:00"
       },
       {
         "id": "sca-npm-path-to-regexp-GHSA-rhx6-c78j-4q9w",
@@ -445,7 +495,7 @@
         ],
         "semantic_fingerprint": "99801a53774a143a",
         "location_fingerprint": "71e0b1f32b4e6400",
-        "detected_at": "2026-06-27T00:55:43.715681+01:00"
+        "detected_at": "2026-06-27T01:13:19.611645+01:00"
       },
       {
         "id": "sca-npm-qs-GHSA-6rw7-vpxm-498p",
@@ -471,7 +521,7 @@
         ],
         "semantic_fingerprint": "099cc5cd6a8c6542",
         "location_fingerprint": "cdcb7e45a9ed6f48",
-        "detected_at": "2026-06-27T00:55:43.715695+01:00"
+        "detected_at": "2026-06-27T01:13:19.611658+01:00"
       },
       {
         "id": "sca-npm-qs-GHSA-hrpp-h998-j3pp",
@@ -497,7 +547,7 @@
         ],
         "semantic_fingerprint": "7e6516780bd8f381",
         "location_fingerprint": "b8a1cf004a526df4",
-        "detected_at": "2026-06-27T00:55:43.715701+01:00"
+        "detected_at": "2026-06-27T01:13:19.611666+01:00"
       },
       {
         "id": "sca-npm-send-GHSA-m6fv-jmcg-4jfg",
@@ -523,7 +573,7 @@
         ],
         "semantic_fingerprint": "6b24152f5e51f827",
         "location_fingerprint": "570ae34217dae539",
-        "detected_at": "2026-06-27T00:55:43.715724+01:00"
+        "detected_at": "2026-06-27T01:13:19.611678+01:00"
       },
       {
         "id": "sca-npm-serve-static-GHSA-cm22-4g7w-348p",
@@ -548,7 +598,7 @@
         ],
         "semantic_fingerprint": "8219acd8593837dc",
         "location_fingerprint": "23d17aa4892983fe",
-        "detected_at": "2026-06-27T00:55:43.715739+01:00"
+        "detected_at": "2026-06-27T01:13:19.611691+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/cookies/index.js-34",
@@ -566,7 +616,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "b0d5d21640f10e5f",
         "location_fingerprint": "f1c8228901282562",
-        "detected_at": "2026-06-27T00:55:43.750043+01:00"
+        "detected_at": "2026-06-27T01:13:19.642795+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/cookies/index.js-40",
@@ -584,7 +634,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "b0d5d21640f10e5f",
         "location_fingerprint": "59ae6326e2d1b40a",
-        "detected_at": "2026-06-27T00:55:43.750103+01:00"
+        "detected_at": "2026-06-27T01:13:19.642855+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/auth/index.js-78",
@@ -602,7 +652,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "9ec8e87eb65d556f",
         "location_fingerprint": "bcc00e6a064f4418",
-        "detected_at": "2026-06-27T00:55:43.750274+01:00"
+        "detected_at": "2026-06-27T01:13:19.643532+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/auth/index.js-83",
@@ -620,7 +670,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "9ec8e87eb65d556f",
         "location_fingerprint": "357510666a081207",
-        "detected_at": "2026-06-27T00:55:43.750306+01:00"
+        "detected_at": "2026-06-27T01:13:19.643563+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/auth/index.js-94",
@@ -638,7 +688,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "adb8ccdb8b01c731",
         "location_fingerprint": "d04227513ae67ca0",
-        "detected_at": "2026-06-27T00:55:43.750392+01:00"
+        "detected_at": "2026-06-27T01:13:19.643637+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/auth/index.js-115",
@@ -656,7 +706,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "ea169494975447a2",
         "location_fingerprint": "47ae1681e8e87a44",
-        "detected_at": "2026-06-27T00:55:43.750527+01:00"
+        "detected_at": "2026-06-27T01:13:19.64377+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/auth/index.js-121",
@@ -674,7 +724,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "9ec8e87eb65d556f",
         "location_fingerprint": "b729d1b5013e50f2",
-        "detected_at": "2026-06-27T00:55:43.75056+01:00"
+        "detected_at": "2026-06-27T01:13:19.643805+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/mvc/controllers/main/index.js-2",
@@ -692,7 +742,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "208aba65888c6d60",
         "location_fingerprint": "ea805cbb051cf2de",
-        "detected_at": "2026-06-27T00:55:43.756161+01:00"
+        "detected_at": "2026-06-27T01:13:19.646117+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/mvc/controllers/pet/index.js-28",
@@ -710,25 +760,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "0b565023a5b24176",
         "location_fingerprint": "e041372c4c68fa97",
-        "detected_at": "2026-06-27T00:55:43.756318+01:00"
-      },
-      {
-        "id": "ts-TS-JS018-examples/mvc/controllers/user-pet/index.js-19",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "res.redirect with user input — open redirect (AST-confirmed)",
-        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js",
-        "line_start": 19,
-        "cwe_id": "CWE-601",
-        "rule_id": "TS-JS018",
-        "evidence": "res.redirect('/user/' + id);",
-        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "c86b3ea41f5dae0e",
-        "location_fingerprint": "3a6a017c3c4b98e9",
-        "detected_at": "2026-06-27T00:55:43.758114+01:00"
+        "detected_at": "2026-06-27T01:13:19.649234+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/mvc/controllers/user/index.js-38",
@@ -746,25 +778,25 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "09719d2979d9dbb3",
         "location_fingerprint": "3fe4ac820b01410a",
-        "detected_at": "2026-06-27T00:55:43.758817+01:00"
+        "detected_at": "2026-06-27T01:13:19.65285+01:00"
       },
       {
-        "id": "ts-TS-JS018-examples/route-separation/user.js-44",
+        "id": "ts-TS-JS018-examples/mvc/controllers/user-pet/index.js-19",
         "type": "sast",
         "analyzer": "treesitter-ast",
         "severity": "medium",
         "confidence": "medium",
         "title": "res.redirect with user input — open redirect (AST-confirmed)",
         "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js",
-        "line_start": 44,
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/mvc/controllers/user-pet/index.js",
+        "line_start": 19,
         "cwe_id": "CWE-601",
         "rule_id": "TS-JS018",
-        "evidence": "res.redirect('back');",
+        "evidence": "res.redirect('/user/' + id);",
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
-        "semantic_fingerprint": "2530a5461706f41e",
-        "location_fingerprint": "4dbbbc160d6503d5",
-        "detected_at": "2026-06-27T00:55:43.767141+01:00"
+        "semantic_fingerprint": "c86b3ea41f5dae0e",
+        "location_fingerprint": "3a6a017c3c4b98e9",
+        "detected_at": "2026-06-27T01:13:19.652593+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/route-middleware/index.js-69",
@@ -782,7 +814,25 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "935922911494a68a",
         "location_fingerprint": "99ed65cc60ebf855",
-        "detected_at": "2026-06-27T00:55:43.767096+01:00"
+        "detected_at": "2026-06-27T01:13:19.660449+01:00"
+      },
+      {
+        "id": "ts-TS-JS018-examples/route-separation/user.js-44",
+        "type": "sast",
+        "analyzer": "treesitter-ast",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "res.redirect with user input — open redirect (AST-confirmed)",
+        "description": "res.redirect with user-controlled input can lead to open redirect attacks.",
+        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/express-old/examples/route-separation/user.js",
+        "line_start": 44,
+        "cwe_id": "CWE-601",
+        "rule_id": "TS-JS018",
+        "evidence": "res.redirect('back');",
+        "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
+        "semantic_fingerprint": "2530a5461706f41e",
+        "location_fingerprint": "4dbbbc160d6503d5",
+        "detected_at": "2026-06-27T01:13:19.664865+01:00"
       },
       {
         "id": "ts-TS-JS018-examples/vhost/index.js-37",
@@ -800,7 +850,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "140c9ab4b8623149",
         "location_fingerprint": "c761369d11169459",
-        "detected_at": "2026-06-27T00:55:43.772907+01:00"
+        "detected_at": "2026-06-27T01:13:19.66896+01:00"
       },
       {
         "id": "taint-pattern-TP-JS007-index.js-19",
@@ -819,7 +869,7 @@
         "recommendation": "Ensure user input flowing into res.redirect is sanitized/validated.",
         "semantic_fingerprint": "39750062356b1487",
         "location_fingerprint": "c37ed902c2ae73ed",
-        "detected_at": "2026-06-27T00:55:43.759034+01:00"
+        "detected_at": "2026-06-27T01:13:19.654857+01:00"
       },
       {
         "id": "taint-pattern-TP-JS003-index.js-71",
@@ -838,7 +888,7 @@
         "recommendation": "Ensure user input flowing into res.send is sanitized/validated.",
         "semantic_fingerprint": "85d2883501be200b",
         "location_fingerprint": "43a8fb5072b06bb7",
-        "detected_at": "2026-06-27T00:55:43.763811+01:00"
+        "detected_at": "2026-06-27T01:13:19.658687+01:00"
       },
       {
         "id": "taint-pattern-TP-JS003-index.js-84",
@@ -857,7 +907,7 @@
         "recommendation": "Ensure user input flowing into res.send is sanitized/validated.",
         "semantic_fingerprint": "060f80db782b85d8",
         "location_fingerprint": "1e7d57f729f21111",
-        "detected_at": "2026-06-27T00:55:43.779147+01:00"
+        "detected_at": "2026-06-27T01:13:19.67521+01:00"
       },
       {
         "id": "taint-pattern-TP-JS003-response.js-335",
@@ -876,7 +926,7 @@
         "recommendation": "Ensure user input flowing into this.send is sanitized/validated.",
         "semantic_fingerprint": "00dffbf1863e9544",
         "location_fingerprint": "a7cda5e5f1ecf3d3",
-        "detected_at": "2026-06-27T00:55:43.806071+01:00"
+        "detected_at": "2026-06-27T01:13:19.707+01:00"
       },
       {
         "id": "pattern-JS022-index.js-11",
@@ -892,7 +942,7 @@
         "evidence": "app.use(cookieSession({ secret: 'manny is cool' }));",
         "semantic_fingerprint": "18b91db7dfa604ac",
         "location_fingerprint": "7612019d66b903fe",
-        "detected_at": "2026-06-27T00:55:43.739444+01:00"
+        "detected_at": "2026-06-27T01:13:19.633151+01:00"
       },
       {
         "id": "pattern-JS018-index.js-39",
@@ -908,7 +958,7 @@
         "evidence": "if (req.body.remember) res.cookie('remember', 1, { maxAge: minute });",
         "semantic_fingerprint": "1d5c3c5f6afb4337",
         "location_fingerprint": "8d5a4163f84ea251",
-        "detected_at": "2026-06-27T00:55:43.74064+01:00"
+        "detected_at": "2026-06-27T01:13:19.634973+01:00"
       },
       {
         "id": "pattern-JS023-index.js-39",
@@ -924,7 +974,7 @@
         "evidence": "if (req.body.remember) res.cookie('remember', 1, { maxAge: minute });",
         "semantic_fingerprint": "94925a0fa0f16164",
         "location_fingerprint": "97222a745b26fb53",
-        "detected_at": "2026-06-27T00:55:43.740712+01:00"
+        "detected_at": "2026-06-27T01:13:19.634994+01:00"
       },
       {
         "id": "pattern-XLANG001-index.js-12",
@@ -940,7 +990,7 @@
         "evidence": "127.0.0.1       foo.example.com",
         "semantic_fingerprint": "6bff4eec441586dc",
         "location_fingerprint": "2a6c45193e67f13c",
-        "detected_at": "2026-06-27T00:55:43.771879+01:00"
+        "detected_at": "2026-06-27T01:13:19.664127+01:00"
       },
       {
         "id": "pattern-XLANG001-index.js-13",
@@ -956,7 +1006,7 @@
         "evidence": "127.0.0.1       bar.example.com",
         "semantic_fingerprint": "0c08c31c0e4afdba",
         "location_fingerprint": "45d032f58fce3cd4",
-        "detected_at": "2026-06-27T00:55:43.771901+01:00"
+        "detected_at": "2026-06-27T01:13:19.664179+01:00"
       },
       {
         "id": "pattern-XLANG001-index.js-14",
@@ -972,7 +1022,7 @@
         "evidence": "127.0.0.1       example.com",
         "semantic_fingerprint": "e946f4c2d1eb401f",
         "location_fingerprint": "f49aa95dfb8a2237",
-        "detected_at": "2026-06-27T00:55:43.771923+01:00"
+        "detected_at": "2026-06-27T01:13:19.664208+01:00"
       },
       {
         "id": "pattern-JS020-express.js-15",
@@ -988,7 +1038,7 @@
         "evidence": "var bodyParser = require('body-parser')",
         "semantic_fingerprint": "24bcf3d257a07f63",
         "location_fingerprint": "0272953ec0482184",
-        "detected_at": "2026-06-27T00:55:43.773808+01:00"
+        "detected_at": "2026-06-27T01:13:19.669899+01:00"
       },
       {
         "id": "pattern-JS020-express.js-79",
@@ -1004,7 +1054,7 @@
         "evidence": "exports.query = require('./middleware/query');",
         "semantic_fingerprint": "bc14f78fd786d77f",
         "location_fingerprint": "c4f4fdb904426364",
-        "detected_at": "2026-06-27T00:55:43.774679+01:00"
+        "detected_at": "2026-06-27T01:13:19.671447+01:00"
       },
       {
         "id": "pattern-JS020-application.js-20",
@@ -1020,7 +1070,7 @@
         "evidence": "var query = require('./middleware/query');",
         "semantic_fingerprint": "ed9f40da78c305cb",
         "location_fingerprint": "03f4b1d0098e1ea4",
-        "detected_at": "2026-06-27T00:55:43.773784+01:00"
+        "detected_at": "2026-06-27T01:13:19.669457+01:00"
       }
     ],
     "dependencies": [
@@ -1155,6 +1205,14 @@
         "ecosystem": "npm",
         "manifest_path": "package.json",
         "is_direct": true
+      },
+      {
+        "name": "express",
+        "version": "4.16.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_root": true
       },
       {
         "name": "express-session",
@@ -1389,34 +1447,34 @@
     ],
     "analyzers": [
       "osv",
-      "taint-ssa",
       "gosast-embedded",
+      "taint-ssa",
+      "secrets-embedded",
       "treesitter-ast",
       "taint-patterns",
-      "patterns-embedded",
-      "secrets-embedded"
+      "patterns-embedded"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 3269370000,
-        "findings": 21
+        "duration": 5080791500,
+        "findings": 23
       },
       {
         "engine": "sast",
-        "duration": 182873000,
+        "duration": 179562916,
         "findings": 27
       },
       {
         "engine": "reachability",
-        "duration": 16683542,
-        "findings": 48
+        "duration": 16519083,
+        "findings": 50
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 3470144666,
+    "duration": 5278072750,
     "version": "0.1.0"
   },
   "risk": {
@@ -1431,25 +1489,9 @@
     "findings_by_severity": {
       "high": 4,
       "low": 7,
-      "medium": 37
+      "medium": 39
     },
     "top_findings": [
-      {
-        "id": "pattern-JS020-application.js-20",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "Dynamic require with user input",
-        "description": "require() with user-controlled input can lead to arbitrary module loading and code execution. Avoid dynamic requires with user input.",
-        "file_path": "lib/application.js",
-        "line_start": 20,
-        "rule_id": "JS020",
-        "evidence": "var query = require('./middleware/query');",
-        "semantic_fingerprint": "ed9f40da78c305cb",
-        "location_fingerprint": "03f4b1d0098e1ea4",
-        "detected_at": "2026-06-27T00:55:43.773784+01:00"
-      },
       {
         "id": "pattern-JS022-index.js-11",
         "type": "sast",
@@ -1464,7 +1506,7 @@
         "evidence": "app.use(cookieSession({ secret: 'manny is cool' }));",
         "semantic_fingerprint": "18b91db7dfa604ac",
         "location_fingerprint": "7612019d66b903fe",
-        "detected_at": "2026-06-27T00:55:43.739444+01:00"
+        "detected_at": "2026-06-27T01:13:19.633151+01:00"
       },
       {
         "id": "pattern-JS020-express.js-15",
@@ -1480,7 +1522,7 @@
         "evidence": "var bodyParser = require('body-parser')",
         "semantic_fingerprint": "24bcf3d257a07f63",
         "location_fingerprint": "0272953ec0482184",
-        "detected_at": "2026-06-27T00:55:43.773808+01:00"
+        "detected_at": "2026-06-27T01:13:19.669899+01:00"
       },
       {
         "id": "pattern-JS020-express.js-79",
@@ -1496,64 +1538,99 @@
         "evidence": "exports.query = require('./middleware/query');",
         "semantic_fingerprint": "bc14f78fd786d77f",
         "location_fingerprint": "c4f4fdb904426364",
-        "detected_at": "2026-06-27T00:55:43.774679+01:00"
+        "detected_at": "2026-06-27T01:13:19.671447+01:00"
       },
       {
-        "id": "sca-npm-morgan-GHSA-gwg9-rgvj-4h5j",
+        "id": "pattern-JS020-application.js-20",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Dynamic require with user input",
+        "description": "require() with user-controlled input can lead to arbitrary module loading and code execution. Avoid dynamic requires with user input.",
+        "file_path": "lib/application.js",
+        "line_start": 20,
+        "rule_id": "JS020",
+        "evidence": "var query = require('./middleware/query');",
+        "semantic_fingerprint": "ed9f40da78c305cb",
+        "location_fingerprint": "03f4b1d0098e1ea4",
+        "detected_at": "2026-06-27T01:13:19.669457+01:00"
+      },
+      {
+        "id": "sca-npm-multiparty-GHSA-qxch-whhj-8956",
         "type": "sca",
         "analyzer": "osv",
         "severity": "medium",
         "confidence": "high",
-        "title": "morgan@1.9.0: Code Injection in morgan",
-        "description": "Verisons of `morgan` before 1.9.1 are vulnerable to code injection when user input is allowed into the filter or combined with a prototype pollution attack.\n\n\n## Recommendation\n\nUpdate to version 1.9.1 or later.",
-        "file_path": "package.json",
-        "package_name": "morgan",
-        "package_version": "1.9.0",
-        "cve_id": "CVE-2019-5413",
-        "advisory_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5413",
-        "evidence": "Code Injection in morgan (Aliases: CVE-2019-5413)",
-        "recommendation": "Review advisory for morgan — no fixed version available yet (https://nvd.nist.gov/vuln/detail/CVE-2019-5413)",
-        "reachability": "high",
-        "reachability_confidence": "high",
-        "reachability_evidence": [
-          "Directly imported in 8 file(s):",
-          "  - examples/cookies/index.js",
-          "  - examples/error-pages/index.js",
-          "  - examples/error/index.js",
-          "  - examples/mvc/index.js",
-          "  - examples/route-separation/index.js",
-          "  - examples/session/redis.js",
-          "  - examples/static-files/index.js",
-          "  - examples/vhost/index.js"
-        ],
-        "semantic_fingerprint": "455b384c23b59303",
-        "location_fingerprint": "10ea3831e1d3c31e",
-        "detected_at": "2026-06-27T00:55:43.715626+01:00"
-      },
-      {
-        "id": "sca-npm-multiparty-GHSA-xh3c-6gcq-g4rv",
-        "type": "sca",
-        "analyzer": "osv",
-        "severity": "medium",
-        "confidence": "high",
-        "title": "multiparty@4.1.3: multiparty vulnerable to Denial of Service via Uncaught Exception in filename* …",
-        "description": "### Impact\n\nmultiparty@4.2.3 and lower versions are vulnerable to denial of service via uncaught exception. By sending a `multipart/form-data` request with a `Content-Disposition: filename*=utf-8''` header containing a malformed percent-encoding (e.g., `%FF`, `%GG`), the parser invokes `decodeURI` on the value without try/catch. The resulting `URIError` propagates as an uncaught exception and crashes the process. Any service accepting multipart uploads via multiparty is affected.\n\n### Patches\n\nUsers should upgrade to multiparty@4.3.0 or higher.\n\n### Workarounds\n\nNone.",
+        "title": "multiparty@4.1.3: multiparty: Denial of Service via Prototype Pollution leads to Uncaught Excepti…",
+        "description": "### Impact\n\nmultiparty@4.2.3 and lower versions are vulnerable to denial of service via uncaught exception. By sending a `multipart/form-data` request with a field name that collides with an inherited `Object.prototype` property (e.g., `__proto__`, `constructor`, `toString`), the parser invokes `.push()` on the inherited prototype value rather than an array, throwing a `TypeError` that propagates as an uncaught exception and crashes the process. Any service accepting multipart uploads via multiparty is affected.\n\n### Patches\n\nUsers should upgrade to multiparty@4.3.0 or higher.\n\n### Workarounds\n\nNone.",
         "file_path": "package.json",
         "package_name": "multiparty",
         "package_version": "4.1.3",
-        "cve_id": "CVE-2026-8162",
-        "advisory_url": "https://github.com/pillarjs/multiparty/security/advisories/GHSA-xh3c-6gcq-g4rv",
-        "evidence": "multiparty vulnerable to Denial of Service via Uncaught Exception in filename* parameter parsing (Aliases: CVE-2026-8162)",
-        "recommendation": "Review advisory for multiparty — no fixed version available yet (https://github.com/pillarjs/multiparty/security/advisories/GHSA-xh3c-6gcq-g4rv)",
+        "cve_id": "CVE-2026-8161",
+        "advisory_url": "https://github.com/pillarjs/multiparty/security/advisories/GHSA-qxch-whhj-8956",
+        "evidence": "multiparty: Denial of Service via Prototype Pollution leads to Uncaught Exception (Aliases: CVE-2026-8161)",
+        "recommendation": "Review advisory for multiparty — no fixed version available yet (https://github.com/pillarjs/multiparty/security/advisories/GHSA-qxch-whhj-8956)",
         "reachability": "high",
         "reachability_confidence": "high",
         "reachability_evidence": [
           "Directly imported in 1 file(s):",
           "  - examples/multipart/index.js"
         ],
-        "semantic_fingerprint": "f23f8be40e203c4f",
-        "location_fingerprint": "8104e2c7457d3bcc",
-        "detected_at": "2026-06-27T00:55:43.715646+01:00"
+        "semantic_fingerprint": "f9dbae3c17696489",
+        "location_fingerprint": "8bfe390ac636b80e",
+        "detected_at": "2026-06-27T01:13:19.611602+01:00"
+      },
+      {
+        "id": "sca-npm-path-to-regexp-GHSA-9wv6-86v2-598j",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "path-to-regexp@0.1.7: path-to-regexp outputs backtracking regular expressions",
+        "description": "### Impact\n\nA bad regular expression is generated any time you have two parameters within a single segment, separated by something that is not a period (`.`). For example, `/:a-:b`.\n\n### Patches\n\nFor users of 0.1, upgrade to `0.1.10`. All other users should upgrade to `8.0.0`.\n\nThese versions add backtrack protection when a custom regex pattern is not provided:\n\n- [0.1.10](https://github.com/pillarjs/path-to-regexp/releases/tag/v0.1.10)\n- [1.9.0](https://github.com/pillarjs/path-to-regexp/releases/tag/v1.9.0)\n- [3.3.0](https://github.com/pillarjs/path-to-regexp/releases/tag/v3.3.0)\n- [6.3.0](https://github.com/pillarjs/path-to-regexp/releases/tag/v6.3.0)\n\nThey do not protect against vulnerable user supplied capture groups. Protecting against explicit user patterns is out of scope for old versions and not considered a vulnerability.\n\nVersion [7.1.0](https://github.com/pillarjs/path-to-regexp/releases/tag/v7.1.0) can enable `strict: true` and get an error when the regular expression might be bad.\n\nVersion [8.0.0](https://github.com/pillarjs/path-to-regexp/releases/tag/v8.0.0) removes the features that can cause a ReDoS.\n\n### Workarounds\n\nAll versions can be patched by providing a custom regular expression for parameters after the first in a single segment. As long as the custom regular expression does not match the text before the parameter, you will be safe. For example, change `/:a-:b` to `/:a-:b([^-/]+)`.\n\nIf paths cannot be rewritten and versions cannot be upgraded, another alternative is to limit the URL length. For example, halving the attack string improves performance by 4x faster.\n\n### Details\n\nUsing `/:a-:b` will produce the regular expression `/^\\/([^\\/]+?)-([^\\/]+?)\\/?$/`. This can be exploited by a path such as `/a${'-a'.repeat(8_000)}/a`. [OWASP](https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS) has a good example of why this occurs, but the TL;DR is the `/a` at the end ensures this route would never match but due to naive backtracking it will still attempt every combination of the `:a-:b` on the repeated 8,000 `-a`.\n\nBecause JavaScript is single threaded and regex matching runs on the main thread, poor performance will block the event loop and can lead to a DoS. In local benchmarks, exploiting the unsafe regex will result in performance that is over 1000x worse than the safe regex. In a more realistic environment using Express v4 and 10 concurrent connections, this translated to average latency of ~600ms vs 1ms.\n\n### References\n\n* [OWASP](https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS)\n* [Detailed blog post](https://blakeembrey.com/posts/2024-09-web-redos/)",
+        "file_path": "package.json",
+        "package_name": "path-to-regexp",
+        "package_version": "0.1.7",
+        "cve_id": "CVE-2024-45296",
+        "advisory_url": "https://github.com/pillarjs/path-to-regexp/security/advisories/GHSA-9wv6-86v2-598j",
+        "evidence": "path-to-regexp outputs backtracking regular expressions (Aliases: CVE-2024-45296)",
+        "recommendation": "Review advisory for path-to-regexp — no fixed version available yet (https://github.com/pillarjs/path-to-regexp/security/advisories/GHSA-9wv6-86v2-598j)",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 1 file(s):",
+          "  - lib/router/layer.js"
+        ],
+        "semantic_fingerprint": "d22f0e243b749dd6",
+        "location_fingerprint": "491638dbe83796db",
+        "detected_at": "2026-06-27T01:13:19.611633+01:00"
+      },
+      {
+        "id": "sca-npm-marked-GHSA-5v2h-r2cx-5xgj",
+        "type": "sca",
+        "analyzer": "osv",
+        "severity": "medium",
+        "confidence": "high",
+        "title": "marked@0.3.6: Inefficient Regular Expression Complexity in marked",
+        "description": "### Impact\n\n_What kind of vulnerability is it?_\n\nDenial of service.\n\nThe regular expression `inline.reflinkSearch` may cause catastrophic backtracking against some strings.\nPoC is the following.\n\n```javascript\nimport * as marked from 'marked';\n\nconsole.log(marked.parse(`[x]: x\n\n\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](\\\\[\\\\](`));\n```\n\n_Who is impacted?_\n\nAnyone who runs untrusted markdown through marked and does not use a worker with a time limit.\n\n### Patches\n\n_Has the problem been patched?_\n\nYes\n\n_What versions should users upgrade to?_\n\n4.0.10\n\n### Workarounds\n\n_Is there a way for users to fix or remediate the vulnerability without upgrading?_\n\nDo not run untrusted markdown through marked or run marked on a [worker](https://marked.js.org/using_advanced#workers) thread and set a reasonable time limit to prevent draining resources.\n\n### References\n\n_Are there any links users can visit to find out more?_\n\n- https://marked.js.org/using_advanced#workers\n- https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS\n\n### For more information\n\nIf you have any questions or comments about this advisory:\n\n* Open an issue in [marked](https://github.com/markedjs/marked)\n",
+        "file_path": "package.json",
+        "package_name": "marked",
+        "package_version": "0.3.6",
+        "cve_id": "CVE-2022-21681",
+        "advisory_url": "https://github.com/markedjs/marked/security/advisories/GHSA-5v2h-r2cx-5xgj",
+        "evidence": "Inefficient Regular Expression Complexity in marked (Aliases: CVE-2022-21681)",
+        "recommendation": "Review advisory for marked — no fixed version available yet (https://github.com/markedjs/marked/security/advisories/GHSA-5v2h-r2cx-5xgj)",
+        "reachability": "high",
+        "reachability_confidence": "high",
+        "reachability_evidence": [
+          "Directly imported in 2 file(s):",
+          "  - examples/markdown/index.js",
+          "  - examples/view-constructor/index.js"
+        ],
+        "semantic_fingerprint": "b4a971c5fd4d78a7",
+        "location_fingerprint": "8d06b0bc8d00f99c",
+        "detected_at": "2026-06-27T01:13:19.611541+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
@@ -1579,33 +1656,7 @@
         ],
         "semantic_fingerprint": "293ccfabef1a23f7",
         "location_fingerprint": "4630972729778605",
-        "detected_at": "2026-06-27T00:55:43.715591+01:00"
-      },
-      {
-        "id": "sca-npm-cookie-GHSA-pxg6-pf52-xh8x",
-        "type": "sca",
-        "analyzer": "osv",
-        "severity": "medium",
-        "confidence": "high",
-        "title": "cookie@0.3.1: cookie accepts cookie name, path, and domain with out of bounds characters",
-        "description": "### Impact\n\nThe cookie name could be used to set other fields of the cookie, resulting in an unexpected cookie value. For example, `serialize(\"userName=\u003cscript\u003ealert('XSS3')\u003c/script\u003e; Max-Age=2592000; a\", value)` would result in `\"userName=\u003cscript\u003ealert('XSS3')\u003c/script\u003e; Max-Age=2592000; a=test\"`, setting `userName` cookie to `\u003cscript\u003e` and ignoring `value`.\n\nA similar escape can be used for `path` and `domain`, which could be abused to alter other fields of the cookie.\n\n### Patches\n\nUpgrade to 0.7.0, which updates the validation for `name`, `path`, and `domain`.\n\n### Workarounds\n\nAvoid passing untrusted or arbitrary values for these fields, ensure they are set by the application instead of user input.\n\n### References\n\n* https://github.com/jshttp/cookie/pull/167",
-        "file_path": "package.json",
-        "package_name": "cookie",
-        "package_version": "0.3.1",
-        "cve_id": "CVE-2024-47764",
-        "advisory_url": "https://github.com/jshttp/cookie/security/advisories/GHSA-pxg6-pf52-xh8x",
-        "evidence": "cookie accepts cookie name, path, and domain with out of bounds characters (Aliases: CVE-2024-47764)",
-        "recommendation": "Review advisory for cookie — no fixed version available yet (https://github.com/jshttp/cookie/security/advisories/GHSA-pxg6-pf52-xh8x)",
-        "reachability": "high",
-        "reachability_confidence": "high",
-        "reachability_evidence": [
-          "Directly imported in 2 file(s):",
-          "  - lib/response.js",
-          "  - test/res.cookie.js"
-        ],
-        "semantic_fingerprint": "4706f321a4ef1c20",
-        "location_fingerprint": "c0cfc22472d01bbe",
-        "detected_at": "2026-06-27T00:55:43.715513+01:00"
+        "detected_at": "2026-06-27T01:13:19.611547+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
@@ -1631,7 +1682,7 @@
         ],
         "semantic_fingerprint": "d521a12a99138661",
         "location_fingerprint": "5db4d662a0903ed7",
-        "detected_at": "2026-06-27T00:55:43.715605+01:00"
+        "detected_at": "2026-06-27T01:13:19.611575+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-x5pg-88wf-qq4p",
@@ -1657,7 +1708,7 @@
         ],
         "semantic_fingerprint": "53564bc0b72a2e2f",
         "location_fingerprint": "fc88e1146c1d3e87",
-        "detected_at": "2026-06-27T00:55:43.715619+01:00"
+        "detected_at": "2026-06-27T01:13:19.611582+01:00"
       }
     ]
   }

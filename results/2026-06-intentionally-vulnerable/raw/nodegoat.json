@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626235436-@oZ",
+    "scan_id": "20260627001744-hQ?",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/nodegoat",
     "branch": "master",
     "commit_sha": "c5cb68a7084e4ae7dcc60e6a98768720a81841e8",
     "base_branch": "master",
-    "started_at": "2026-06-27T00:54:34.450956+01:00",
-    "completed_at": "2026-06-27T00:54:36.427354+01:00",
+    "started_at": "2026-06-27T01:17:41.287533+01:00",
+    "completed_at": "2026-06-27T01:17:44.174018+01:00",
     "findings": [
       {
         "id": "sca-npm-body-parser-GHSA-qwcr-r2fm-qrc7",
@@ -31,7 +31,7 @@
         ],
         "semantic_fingerprint": "1213515bc02501d9",
         "location_fingerprint": "e4935a9747a92207",
-        "detected_at": "2026-06-27T00:54:36.12266+01:00"
+        "detected_at": "2026-06-27T01:17:43.870527+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-qw6h-vgh9-j6wx",
@@ -57,7 +57,7 @@
         ],
         "semantic_fingerprint": "db31edbba072a92d",
         "location_fingerprint": "e6146ba4f6b6cc12",
-        "detected_at": "2026-06-27T00:54:36.122681+01:00"
+        "detected_at": "2026-06-27T01:17:43.870543+01:00"
       },
       {
         "id": "sca-npm-express-GHSA-rv95-896h-c2vc",
@@ -83,7 +83,7 @@
         ],
         "semantic_fingerprint": "451d9c4656ff35ee",
         "location_fingerprint": "f056d74632225f4a",
-        "detected_at": "2026-06-27T00:54:36.122689+01:00"
+        "detected_at": "2026-06-27T01:17:43.87055+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-j383-35pm-c5h4",
@@ -107,7 +107,7 @@
         ],
         "semantic_fingerprint": "6d089dd64a0be227",
         "location_fingerprint": "76f4c764686c1271",
-        "detected_at": "2026-06-27T00:54:36.122702+01:00"
+        "detected_at": "2026-06-27T01:17:43.870569+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-m5pj-vjjf-4m3h",
@@ -131,7 +131,7 @@
         ],
         "semantic_fingerprint": "12526fcace90afdc",
         "location_fingerprint": "317c912f4e7fe8ac",
-        "detected_at": "2026-06-27T00:54:36.122707+01:00"
+        "detected_at": "2026-06-27T01:17:43.870575+01:00"
       },
       {
         "id": "sca-npm-grunt-GHSA-rm36-94g8-835r",
@@ -155,7 +155,7 @@
         ],
         "semantic_fingerprint": "18d167f570bd6cfe",
         "location_fingerprint": "b571b08473f52c04",
-        "detected_at": "2026-06-27T00:54:36.122718+01:00"
+        "detected_at": "2026-06-27T01:17:43.870581+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-5v2h-r2cx-5xgj",
@@ -180,7 +180,7 @@
         ],
         "semantic_fingerprint": "d6c3c3a398f4bfd8",
         "location_fingerprint": "8d06b0bc8d00f99c",
-        "detected_at": "2026-06-27T00:54:36.122724+01:00"
+        "detected_at": "2026-06-27T01:17:43.870586+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-7px7-7xjx-hxm8",
@@ -205,7 +205,7 @@
         ],
         "semantic_fingerprint": "9bd85bf1fcdc5fe2",
         "location_fingerprint": "4630972729778605",
-        "detected_at": "2026-06-27T00:54:36.12273+01:00"
+        "detected_at": "2026-06-27T01:17:43.870592+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-p9wx-2529-fp83",
@@ -230,7 +230,7 @@
         ],
         "semantic_fingerprint": "daf843b2b57bc3ec",
         "location_fingerprint": "af3e3e395383ea2f",
-        "detected_at": "2026-06-27T00:54:36.122737+01:00"
+        "detected_at": "2026-06-27T01:17:43.870599+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-rrrm-qjm4-v8hf",
@@ -255,7 +255,7 @@
         ],
         "semantic_fingerprint": "e31fff63d822328c",
         "location_fingerprint": "5db4d662a0903ed7",
-        "detected_at": "2026-06-27T00:54:36.12275+01:00"
+        "detected_at": "2026-06-27T01:17:43.870611+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-vfvf-mqq8-rwqc",
@@ -280,7 +280,7 @@
         ],
         "semantic_fingerprint": "ad6e2b22230f6557",
         "location_fingerprint": "5074c09c415d9eef",
-        "detected_at": "2026-06-27T00:54:36.122756+01:00"
+        "detected_at": "2026-06-27T01:17:43.870617+01:00"
       },
       {
         "id": "sca-npm-marked-GHSA-x5pg-88wf-qq4p",
@@ -305,7 +305,7 @@
         ],
         "semantic_fingerprint": "597ce71e70592838",
         "location_fingerprint": "fc88e1146c1d3e87",
-        "detected_at": "2026-06-27T00:54:36.122762+01:00"
+        "detected_at": "2026-06-27T01:17:43.870623+01:00"
       },
       {
         "id": "sca-npm-mongodb-GHSA-mh5c-679w-hh4r",
@@ -330,7 +330,7 @@
         ],
         "semantic_fingerprint": "df954fddc872cfe8",
         "location_fingerprint": "ef5e75bd7335fb7a",
-        "detected_at": "2026-06-27T00:54:36.122764+01:00"
+        "detected_at": "2026-06-27T01:17:43.870624+01:00"
       },
       {
         "id": "sca-npm-swig-GHSA-2rq5-699j-x7p6",
@@ -355,7 +355,7 @@
         ],
         "semantic_fingerprint": "488adf072f722e27",
         "location_fingerprint": "10bbecff32b578d3",
-        "detected_at": "2026-06-27T00:54:36.122771+01:00"
+        "detected_at": "2026-06-27T01:17:43.87063+01:00"
       },
       {
         "id": "sca-npm-underscore-GHSA-cf4h-3jhx-xvhq",
@@ -380,7 +380,7 @@
         ],
         "semantic_fingerprint": "8a0e34cc1ae7b732",
         "location_fingerprint": "daf88b2780a028b7",
-        "detected_at": "2026-06-27T00:54:36.122776+01:00"
+        "detected_at": "2026-06-27T01:17:43.870635+01:00"
       },
       {
         "id": "sca-npm-underscore-GHSA-qpx9-hpmf-5gmw",
@@ -405,7 +405,7 @@
         ],
         "semantic_fingerprint": "875c645b90467070",
         "location_fingerprint": "08a9e3c328f323f1",
-        "detected_at": "2026-06-27T00:54:36.12279+01:00"
+        "detected_at": "2026-06-27T01:17:43.870646+01:00"
       },
       {
         "id": "taint-pattern-TP-JS005-research.js-16",
@@ -424,7 +424,71 @@
         "recommendation": "Ensure user input flowing into needle.get is sanitized/validated.",
         "semantic_fingerprint": "8500190a31bf8100",
         "location_fingerprint": "42ab66c3af876c36",
-        "detected_at": "2026-06-27T00:54:36.157894+01:00"
+        "detected_at": "2026-06-27T01:17:43.904972+01:00"
+      },
+      {
+        "id": "secret-Database-Connection-URL-README.md-61",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded secret detected: Database Connection URL",
+        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "README.md",
+        "line_start": 61,
+        "rule_id": "SECRET-Database-Connection-URL",
+        "evidence": "        mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
+        "semantic_fingerprint": "16fa52aa9a57303e",
+        "location_fingerprint": "aeb0c20f71a6b1cd",
+        "detected_at": "2026-06-27T01:17:43.884024+01:00"
+      },
+      {
+        "id": "secret-Database-Connection-URL-README.md-135",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded secret detected: Database Connection URL",
+        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "README.md",
+        "line_start": 135,
+        "rule_id": "SECRET-Database-Connection-URL",
+        "evidence": "   mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
+        "semantic_fingerprint": "16fa52aa9a57303e",
+        "location_fingerprint": "1a937c2ee55756db",
+        "detected_at": "2026-06-27T01:17:43.886619+01:00"
+      },
+      {
+        "id": "secret-RSA-Private-Key-server.key-1",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded secret detected: RSA Private Key",
+        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "artifacts/cert/server.key",
+        "line_start": 1,
+        "rule_id": "SECRET-RSA-Private-Key",
+        "evidence": "-----BEGIN RSA PRIVATE KEY-----",
+        "semantic_fingerprint": "32f536664fdd3b68",
+        "location_fingerprint": "41023fd31a33dd4a",
+        "detected_at": "2026-06-27T01:17:43.912832+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-a1.html-220",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "app/views/tutorial/a1.html",
+        "line_start": 220,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "                        \u003cpre\u003eSELECT * FROM accounts WHERE username = '$username' AND password = '$password'\u003c/pre\u003e",
+        "semantic_fingerprint": "891624cdbfce32e3",
+        "location_fingerprint": "19efd3070865d8fc",
+        "detected_at": "2026-06-27T01:17:43.91076+01:00"
       },
       {
         "id": "pattern-JS021-allocations-dao.js-73",
@@ -441,7 +505,7 @@
         "evidence": "return {$where: `this.userId == ${parsedUserId} \u0026\u0026 this.stocks \u003e ${parsedThreshold}`};",
         "semantic_fingerprint": "a12d7e14bbe0d659",
         "location_fingerprint": "a7b95818e7e2aa44",
-        "detected_at": "2026-06-27T00:54:36.13938+01:00"
+        "detected_at": "2026-06-27T01:17:43.885721+01:00"
       },
       {
         "id": "pattern-JS021-allocations-dao.js-78",
@@ -458,7 +522,7 @@
         "evidence": "$where: `this.userId == ${parsedUserId} \u0026\u0026 this.stocks \u003e '${threshold}'`",
         "semantic_fingerprint": "12ac0e1d77350d63",
         "location_fingerprint": "86cb96d2f48ae0cf",
-        "detected_at": "2026-06-27T00:54:36.139682+01:00"
+        "detected_at": "2026-06-27T01:17:43.886329+01:00"
       },
       {
         "id": "pattern-JS019-Gruntfile.js-3",
@@ -474,7 +538,7 @@
         "evidence": "var exec = require(\"child_process\").exec;",
         "semantic_fingerprint": "2038f97c59badde7",
         "location_fingerprint": "35f9c73d997d85c2",
-        "detected_at": "2026-06-27T00:54:36.1352+01:00"
+        "detected_at": "2026-06-27T01:17:43.881645+01:00"
       },
       {
         "id": "pattern-JS008-user-dao.js-51",
@@ -490,7 +554,7 @@
         "evidence": "const day = (Math.floor(Math.random() * 10) + today.getDay()) % 29;",
         "semantic_fingerprint": "f2daef0563d59d2a",
         "location_fingerprint": "9c33633dbcd57755",
-        "detected_at": "2026-06-27T00:54:36.145465+01:00"
+        "detected_at": "2026-06-27T01:17:43.889697+01:00"
       },
       {
         "id": "pattern-JS028-user-dao.js-51",
@@ -507,7 +571,7 @@
         "evidence": "const day = (Math.floor(Math.random() * 10) + today.getDay()) % 29;",
         "semantic_fingerprint": "3ebeb17a6b2cdf34",
         "location_fingerprint": "c0f1233abd2a0100",
-        "detected_at": "2026-06-27T00:54:36.145549+01:00"
+        "detected_at": "2026-06-27T01:17:43.889744+01:00"
       },
       {
         "id": "pattern-JS008-user-dao.js-52",
@@ -523,7 +587,7 @@
         "evidence": "const month = (Math.floor(Math.random() * 10) + today.getMonth()) % 12;",
         "semantic_fingerprint": "6b7c2663cdaff24d",
         "location_fingerprint": "9d15227153f5735f",
-        "detected_at": "2026-06-27T00:54:36.145577+01:00"
+        "detected_at": "2026-06-27T01:17:43.889763+01:00"
       },
       {
         "id": "pattern-JS028-user-dao.js-52",
@@ -540,7 +604,7 @@
         "evidence": "const month = (Math.floor(Math.random() * 10) + today.getMonth()) % 12;",
         "semantic_fingerprint": "b5d6630e8bca3810",
         "location_fingerprint": "d430d855648c6ed1",
-        "detected_at": "2026-06-27T00:54:36.145667+01:00"
+        "detected_at": "2026-06-27T01:17:43.889843+01:00"
       },
       {
         "id": "pattern-JS008-user-dao.js-53",
@@ -556,7 +620,7 @@
         "evidence": "const year = Math.ceil(Math.random() * 30) + today.getFullYear();",
         "semantic_fingerprint": "0a24f2bb0601ab90",
         "location_fingerprint": "6fbdd26110ea176e",
-        "detected_at": "2026-06-27T00:54:36.145696+01:00"
+        "detected_at": "2026-06-27T01:17:43.889862+01:00"
       },
       {
         "id": "pattern-JS028-user-dao.js-53",
@@ -573,24 +637,7 @@
         "evidence": "const year = Math.ceil(Math.random() * 30) + today.getFullYear();",
         "semantic_fingerprint": "fa4448c1a5c8d192",
         "location_fingerprint": "bfd6b2bf82f16c46",
-        "detected_at": "2026-06-27T00:54:36.145777+01:00"
-      },
-      {
-        "id": "pattern-JS026-research.js-25",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "XSS via res.write with unescaped content",
-        "description": "res.write with unescaped external content can lead to XSS. Sanitize and encode output before writing to response.",
-        "file_path": "app/routes/research.js",
-        "line_start": 25,
-        "cwe_id": "CWE-79",
-        "rule_id": "JS026",
-        "evidence": "res.write(body);",
-        "semantic_fingerprint": "c0c4a030b535f565",
-        "location_fingerprint": "43208f0185a2d0f2",
-        "detected_at": "2026-06-27T00:54:36.154028+01:00"
+        "detected_at": "2026-06-27T01:17:43.889912+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-32",
@@ -607,7 +654,7 @@
         "evidence": "const preTax = eval(req.body.preTax);",
         "semantic_fingerprint": "f381e3d92b5a452d",
         "location_fingerprint": "fb45acc8e93ddccc",
-        "detected_at": "2026-06-27T00:54:36.152815+01:00"
+        "detected_at": "2026-06-27T01:17:43.897433+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-32",
@@ -624,7 +671,7 @@
         "evidence": "const preTax = eval(req.body.preTax);",
         "semantic_fingerprint": "b77ab64f168481b9",
         "location_fingerprint": "39c8073d7d662e9f",
-        "detected_at": "2026-06-27T00:54:36.152877+01:00"
+        "detected_at": "2026-06-27T01:17:43.897498+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-33",
@@ -641,7 +688,7 @@
         "evidence": "const afterTax = eval(req.body.afterTax);",
         "semantic_fingerprint": "d3dce3aece60fc7a",
         "location_fingerprint": "b41d2dd0de02c2cf",
-        "detected_at": "2026-06-27T00:54:36.152888+01:00"
+        "detected_at": "2026-06-27T01:17:43.897513+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-33",
@@ -658,7 +705,7 @@
         "evidence": "const afterTax = eval(req.body.afterTax);",
         "semantic_fingerprint": "2c8e7a63ecfee1e5",
         "location_fingerprint": "f21ccc4d650522d7",
-        "detected_at": "2026-06-27T00:54:36.152954+01:00"
+        "detected_at": "2026-06-27T01:17:43.897587+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-34",
@@ -675,7 +722,7 @@
         "evidence": "const roth = eval(req.body.roth);",
         "semantic_fingerprint": "3178d39c07f01570",
         "location_fingerprint": "a27784da4504e51f",
-        "detected_at": "2026-06-27T00:54:36.152981+01:00"
+        "detected_at": "2026-06-27T01:17:43.897597+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-34",
@@ -692,7 +739,24 @@
         "evidence": "const roth = eval(req.body.roth);",
         "semantic_fingerprint": "48a94f5320257d13",
         "location_fingerprint": "40e42e201af50f82",
-        "detected_at": "2026-06-27T00:54:36.153035+01:00"
+        "detected_at": "2026-06-27T01:17:43.897979+01:00"
+      },
+      {
+        "id": "pattern-JS026-research.js-25",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "XSS via res.write with unescaped content",
+        "description": "res.write with unescaped external content can lead to XSS. Sanitize and encode output before writing to response.",
+        "file_path": "app/routes/research.js",
+        "line_start": 25,
+        "cwe_id": "CWE-79",
+        "rule_id": "JS026",
+        "evidence": "res.write(body);",
+        "semantic_fingerprint": "c0c4a030b535f565",
+        "location_fingerprint": "43208f0185a2d0f2",
+        "detected_at": "2026-06-27T01:17:43.902011+01:00"
       },
       {
         "id": "pattern-JS023-index.js-72",
@@ -709,7 +773,7 @@
         "evidence": "return res.redirect(req.query.url);",
         "semantic_fingerprint": "eace4e07e4c72b83",
         "location_fingerprint": "485782b566ad5e2a",
-        "detected_at": "2026-06-27T00:54:36.156648+01:00"
+        "detected_at": "2026-06-27T01:17:43.902043+01:00"
       },
       {
         "id": "pattern-JS008-session.js-16",
@@ -725,7 +789,7 @@
         "evidence": "const stocks = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "5ac49d05cd07755a",
         "location_fingerprint": "3be04e3527d659e8",
-        "detected_at": "2026-06-27T00:54:36.153849+01:00"
+        "detected_at": "2026-06-27T01:17:43.901756+01:00"
       },
       {
         "id": "pattern-JS028-session.js-16",
@@ -742,7 +806,7 @@
         "evidence": "const stocks = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "a2243b9adbb17102",
         "location_fingerprint": "27c062858539306e",
-        "detected_at": "2026-06-27T00:54:36.153882+01:00"
+        "detected_at": "2026-06-27T01:17:43.90182+01:00"
       },
       {
         "id": "pattern-JS008-session.js-17",
@@ -758,7 +822,7 @@
         "evidence": "const funds = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "aa994cce094c68b7",
         "location_fingerprint": "cfe8873c0bee068d",
-        "detected_at": "2026-06-27T00:54:36.153894+01:00"
+        "detected_at": "2026-06-27T01:17:43.901842+01:00"
       },
       {
         "id": "pattern-JS028-session.js-17",
@@ -775,7 +839,7 @@
         "evidence": "const funds = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "46e3beaa4cb043ab",
         "location_fingerprint": "417174e51bfdf073",
-        "detected_at": "2026-06-27T00:54:36.153925+01:00"
+        "detected_at": "2026-06-27T01:17:43.901903+01:00"
       },
       {
         "id": "pattern-JS008-db-reset.js-113",
@@ -791,7 +855,7 @@
         "evidence": "const stocks = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "a35f73f1cfb2f97d",
         "location_fingerprint": "e0940819164d065c",
-        "detected_at": "2026-06-27T00:54:36.169521+01:00"
+        "detected_at": "2026-06-27T01:17:43.917107+01:00"
       },
       {
         "id": "pattern-JS028-db-reset.js-113",
@@ -808,7 +872,7 @@
         "evidence": "const stocks = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "87de9c4efeeceecd",
         "location_fingerprint": "c5776a301c63fd18",
-        "detected_at": "2026-06-27T00:54:36.169556+01:00"
+        "detected_at": "2026-06-27T01:17:43.917226+01:00"
       },
       {
         "id": "pattern-JS008-db-reset.js-114",
@@ -824,7 +888,7 @@
         "evidence": "const funds = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "3fb5281a653b691c",
         "location_fingerprint": "ce3bb07d0f53db5a",
-        "detected_at": "2026-06-27T00:54:36.169567+01:00"
+        "detected_at": "2026-06-27T01:17:43.917251+01:00"
       },
       {
         "id": "pattern-JS028-db-reset.js-114",
@@ -841,7 +905,7 @@
         "evidence": "const funds = Math.floor((Math.random() * 40) + 1);",
         "semantic_fingerprint": "fe215e1e42911cec",
         "location_fingerprint": "b8b1ca8c3edff01f",
-        "detected_at": "2026-06-27T00:54:36.169599+01:00"
+        "detected_at": "2026-06-27T01:17:43.917324+01:00"
       },
       {
         "id": "pattern-JS020-server.js-5",
@@ -857,7 +921,7 @@
         "evidence": "const bodyParser = require(\"body-parser\");",
         "semantic_fingerprint": "9b7497d592a78f4c",
         "location_fingerprint": "7ca66a9de1be0ff6",
-        "detected_at": "2026-06-27T00:54:36.170347+01:00"
+        "detected_at": "2026-06-27T01:17:43.91753+01:00"
       },
       {
         "id": "pattern-JS027-server.js-137",
@@ -874,71 +938,7 @@
         "evidence": "autoescape: false",
         "semantic_fingerprint": "79ab7e60e26725dd",
         "location_fingerprint": "4fdecd3244ec5369",
-        "detected_at": "2026-06-27T00:54:36.174188+01:00"
-      },
-      {
-        "id": "secret-Database-Connection-URL-README.md-61",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: Database Connection URL",
-        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "README.md",
-        "line_start": 61,
-        "rule_id": "SECRET-Database-Connection-URL",
-        "evidence": "        mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
-        "semantic_fingerprint": "16fa52aa9a57303e",
-        "location_fingerprint": "aeb0c20f71a6b1cd",
-        "detected_at": "2026-06-27T00:54:36.137941+01:00"
-      },
-      {
-        "id": "secret-Database-Connection-URL-README.md-135",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: Database Connection URL",
-        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "README.md",
-        "line_start": 135,
-        "rule_id": "SECRET-Database-Connection-URL",
-        "evidence": "   mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
-        "semantic_fingerprint": "16fa52aa9a57303e",
-        "location_fingerprint": "1a937c2ee55756db",
-        "detected_at": "2026-06-27T00:54:36.142595+01:00"
-      },
-      {
-        "id": "secret-RSA-Private-Key-server.key-1",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: RSA Private Key",
-        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "artifacts/cert/server.key",
-        "line_start": 1,
-        "rule_id": "SECRET-RSA-Private-Key",
-        "evidence": "-----BEGIN RSA PRIVATE KEY-----",
-        "semantic_fingerprint": "32f536664fdd3b68",
-        "location_fingerprint": "41023fd31a33dd4a",
-        "detected_at": "2026-06-27T00:54:36.165775+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-a1.html-220",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "app/views/tutorial/a1.html",
-        "line_start": 220,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "                        \u003cpre\u003eSELECT * FROM accounts WHERE username = '$username' AND password = '$password'\u003c/pre\u003e",
-        "semantic_fingerprint": "891624cdbfce32e3",
-        "location_fingerprint": "19efd3070865d8fc",
-        "detected_at": "2026-06-27T00:54:36.166895+01:00"
+        "detected_at": "2026-06-27T01:17:43.921056+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-32",
@@ -956,7 +956,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "7a5f7708e5d4fd4c",
         "location_fingerprint": "e25ca1bab151e620",
-        "detected_at": "2026-06-27T00:54:36.159822+01:00"
+        "detected_at": "2026-06-27T01:17:43.902789+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-33",
@@ -974,7 +974,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "4a6343923d91ef49",
         "location_fingerprint": "edaf897f2536e802",
-        "detected_at": "2026-06-27T00:54:36.15984+01:00"
+        "detected_at": "2026-06-27T01:17:43.902812+01:00"
       },
       {
         "id": "ts-TS-JS001-app/routes/contributions.js-34",
@@ -992,7 +992,7 @@
         "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
         "semantic_fingerprint": "346f006a7af70404",
         "location_fingerprint": "b910c0af4f45100a",
-        "detected_at": "2026-06-27T00:54:36.159856+01:00"
+        "detected_at": "2026-06-27T01:17:43.902827+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/index.js-72",
@@ -1010,7 +1010,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "c1d1c329b7caba1a",
         "location_fingerprint": "f54b2537ebd9adb4",
-        "detected_at": "2026-06-27T00:54:36.162057+01:00"
+        "detected_at": "2026-06-27T01:17:43.906291+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-28",
@@ -1028,7 +1028,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "83813ab07a52733c",
         "location_fingerprint": "9b4db2237bed6e1b",
-        "detected_at": "2026-06-27T00:54:36.176716+01:00"
+        "detected_at": "2026-06-27T01:17:43.921479+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-32",
@@ -1046,7 +1046,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "db2f82f7416a13b9",
         "location_fingerprint": "0fd9277054c966fa",
-        "detected_at": "2026-06-27T00:54:36.176733+01:00"
+        "detected_at": "2026-06-27T01:17:43.921497+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-41",
@@ -1064,7 +1064,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "db2f82f7416a13b9",
         "location_fingerprint": "7417d448d0a26c32",
-        "detected_at": "2026-06-27T00:54:36.176766+01:00"
+        "detected_at": "2026-06-27T01:17:43.921531+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-117",
@@ -1082,7 +1082,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "a5ff4f07ba5d5ad5",
         "location_fingerprint": "ed8b9c1df3435420",
-        "detected_at": "2026-06-27T00:54:36.176885+01:00"
+        "detected_at": "2026-06-27T01:17:43.921655+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-122",
@@ -1100,7 +1100,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "446ac65b29673882",
         "location_fingerprint": "01c11bcb618c24f7",
-        "detected_at": "2026-06-27T00:54:36.17691+01:00"
+        "detected_at": "2026-06-27T01:17:43.921682+01:00"
       },
       {
         "id": "ts-TS-JS018-app/routes/session.js-261",
@@ -1118,7 +1118,7 @@
         "recommendation": "Validate redirect URLs against an allowlist before redirecting.",
         "semantic_fingerprint": "db2f82f7416a13b9",
         "location_fingerprint": "1b1261b6f2ca263a",
-        "detected_at": "2026-06-27T00:54:36.177192+01:00"
+        "detected_at": "2026-06-27T01:17:43.921981+01:00"
       }
     ],
     "dependencies": [
@@ -1350,6 +1350,14 @@
         "is_dev": true
       },
       {
+        "name": "owasp-nodejs-goat",
+        "version": "1.3.0",
+        "ecosystem": "npm",
+        "manifest_path": "package.json",
+        "is_direct": true,
+        "is_root": true
+      },
+      {
         "name": "selenium-webdriver",
         "version": "2.53.2",
         "ecosystem": "npm",
@@ -1408,31 +1416,31 @@
       "gosast-embedded",
       "taint-ssa",
       "taint-patterns",
-      "patterns-embedded",
       "secrets-embedded",
+      "patterns-embedded",
       "treesitter-ast"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 1671866250,
+        "duration": 2583167958,
         "findings": 16
       },
       {
         "engine": "sast",
-        "duration": 298209167,
+        "duration": 296226291,
         "findings": 42
       },
       {
         "engine": "reachability",
-        "duration": 5312750,
+        "duration": 6057083,
         "findings": 58
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 1976435500,
+    "duration": 2886545917,
     "version": "0.1.0"
   },
   "risk": {
@@ -1465,7 +1473,23 @@
         "evidence": "autoescape: false",
         "semantic_fingerprint": "79ab7e60e26725dd",
         "location_fingerprint": "4fdecd3244ec5369",
-        "detected_at": "2026-06-27T00:54:36.174188+01:00"
+        "detected_at": "2026-06-27T01:17:43.921056+01:00"
+      },
+      {
+        "id": "pattern-JS020-server.js-5",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Dynamic require with user input",
+        "description": "require() with user-controlled input can lead to arbitrary module loading and code execution. Avoid dynamic requires with user input.",
+        "file_path": "server.js",
+        "line_start": 5,
+        "rule_id": "JS020",
+        "evidence": "const bodyParser = require(\"body-parser\");",
+        "semantic_fingerprint": "9b7497d592a78f4c",
+        "location_fingerprint": "7ca66a9de1be0ff6",
+        "detected_at": "2026-06-27T01:17:43.91753+01:00"
       },
       {
         "id": "pattern-JS025-contributions.js-33",
@@ -1482,125 +1506,7 @@
         "evidence": "const afterTax = eval(req.body.afterTax);",
         "semantic_fingerprint": "2c8e7a63ecfee1e5",
         "location_fingerprint": "f21ccc4d650522d7",
-        "detected_at": "2026-06-27T00:54:36.152954+01:00"
-      },
-      {
-        "id": "ts-TS-JS001-app/routes/contributions.js-34",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of eval() (AST-confirmed)",
-        "description": "eval() can execute arbitrary code. AST-confirmed — not in a string literal.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/nodegoat/app/routes/contributions.js",
-        "line_start": 34,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-JS001",
-        "evidence": "const roth = eval(req.body.roth);",
-        "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
-        "semantic_fingerprint": "346f006a7af70404",
-        "location_fingerprint": "b910c0af4f45100a",
-        "detected_at": "2026-06-27T00:54:36.159856+01:00"
-      },
-      {
-        "id": "ts-TS-JS001-app/routes/contributions.js-33",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of eval() (AST-confirmed)",
-        "description": "eval() can execute arbitrary code. AST-confirmed — not in a string literal.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/nodegoat/app/routes/contributions.js",
-        "line_start": 33,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-JS001",
-        "evidence": "const afterTax = eval(req.body.afterTax);",
-        "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
-        "semantic_fingerprint": "4a6343923d91ef49",
-        "location_fingerprint": "edaf897f2536e802",
-        "detected_at": "2026-06-27T00:54:36.15984+01:00"
-      },
-      {
-        "id": "ts-TS-JS001-app/routes/contributions.js-32",
-        "type": "sast",
-        "analyzer": "treesitter-ast",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Use of eval() (AST-confirmed)",
-        "description": "eval() can execute arbitrary code. AST-confirmed — not in a string literal.",
-        "file_path": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/nodegoat/app/routes/contributions.js",
-        "line_start": 32,
-        "cwe_id": "CWE-95",
-        "rule_id": "TS-JS001",
-        "evidence": "const preTax = eval(req.body.preTax);",
-        "recommendation": "Avoid eval() entirely. Use JSON.parse() for JSON data.",
-        "semantic_fingerprint": "7a5f7708e5d4fd4c",
-        "location_fingerprint": "e25ca1bab151e620",
-        "detected_at": "2026-06-27T00:54:36.159822+01:00"
-      },
-      {
-        "id": "secret-RSA-Private-Key-server.key-1",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: RSA Private Key",
-        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "artifacts/cert/server.key",
-        "line_start": 1,
-        "rule_id": "SECRET-RSA-Private-Key",
-        "evidence": "-----BEGIN RSA PRIVATE KEY-----",
-        "semantic_fingerprint": "32f536664fdd3b68",
-        "location_fingerprint": "41023fd31a33dd4a",
-        "detected_at": "2026-06-27T00:54:36.165775+01:00"
-      },
-      {
-        "id": "secret-Database-Connection-URL-README.md-135",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: Database Connection URL",
-        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "README.md",
-        "line_start": 135,
-        "rule_id": "SECRET-Database-Connection-URL",
-        "evidence": "   mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
-        "semantic_fingerprint": "16fa52aa9a57303e",
-        "location_fingerprint": "1a937c2ee55756db",
-        "detected_at": "2026-06-27T00:54:36.142595+01:00"
-      },
-      {
-        "id": "secret-Database-Connection-URL-README.md-61",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "high",
-        "confidence": "high",
-        "title": "Hardcoded secret detected: Database Connection URL",
-        "description": "Potential Database Connection URL found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "README.md",
-        "line_start": 61,
-        "rule_id": "SECRET-Database-Connection-URL",
-        "evidence": "        mongodb://\u003cusername\u003e:\u003cpassword\u003e@\u003ccluster\u003e/\u003cdbname\u003e?ssl=true\u0026replicaSet=\u003crsname\u003e\u0026authSource=admin\u0026retryWrites=true\u0026w=majority",
-        "semantic_fingerprint": "16fa52aa9a57303e",
-        "location_fingerprint": "aeb0c20f71a6b1cd",
-        "detected_at": "2026-06-27T00:54:36.137941+01:00"
-      },
-      {
-        "id": "pattern-JS020-server.js-5",
-        "type": "sast",
-        "analyzer": "patterns-embedded",
-        "severity": "high",
-        "confidence": "medium",
-        "title": "Dynamic require with user input",
-        "description": "require() with user-controlled input can lead to arbitrary module loading and code execution. Avoid dynamic requires with user input.",
-        "file_path": "server.js",
-        "line_start": 5,
-        "rule_id": "JS020",
-        "evidence": "const bodyParser = require(\"body-parser\");",
-        "semantic_fingerprint": "9b7497d592a78f4c",
-        "location_fingerprint": "7ca66a9de1be0ff6",
-        "detected_at": "2026-06-27T00:54:36.170347+01:00"
+        "detected_at": "2026-06-27T01:17:43.897587+01:00"
       },
       {
         "id": "pattern-JS001-contributions.js-33",
@@ -1617,7 +1523,108 @@
         "evidence": "const afterTax = eval(req.body.afterTax);",
         "semantic_fingerprint": "d3dce3aece60fc7a",
         "location_fingerprint": "b41d2dd0de02c2cf",
-        "detected_at": "2026-06-27T00:54:36.152888+01:00"
+        "detected_at": "2026-06-27T01:17:43.897513+01:00"
+      },
+      {
+        "id": "pattern-JS025-contributions.js-32",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Server-side JavaScript injection via eval with user input",
+        "description": "eval() with user-controlled input from req.body/req.query allows arbitrary code execution. Use parseInt/JSON.parse instead.",
+        "file_path": "app/routes/contributions.js",
+        "line_start": 32,
+        "cwe_id": "CWE-94",
+        "rule_id": "JS025",
+        "evidence": "const preTax = eval(req.body.preTax);",
+        "semantic_fingerprint": "b77ab64f168481b9",
+        "location_fingerprint": "39c8073d7d662e9f",
+        "detected_at": "2026-06-27T01:17:43.897498+01:00"
+      },
+      {
+        "id": "pattern-JS001-contributions.js-32",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Use of eval()",
+        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
+        "file_path": "app/routes/contributions.js",
+        "line_start": 32,
+        "cwe_id": "CWE-94",
+        "rule_id": "JS001",
+        "evidence": "const preTax = eval(req.body.preTax);",
+        "semantic_fingerprint": "f381e3d92b5a452d",
+        "location_fingerprint": "fb45acc8e93ddccc",
+        "detected_at": "2026-06-27T01:17:43.897433+01:00"
+      },
+      {
+        "id": "pattern-JS025-contributions.js-34",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Server-side JavaScript injection via eval with user input",
+        "description": "eval() with user-controlled input from req.body/req.query allows arbitrary code execution. Use parseInt/JSON.parse instead.",
+        "file_path": "app/routes/contributions.js",
+        "line_start": 34,
+        "cwe_id": "CWE-94",
+        "rule_id": "JS025",
+        "evidence": "const roth = eval(req.body.roth);",
+        "semantic_fingerprint": "48a94f5320257d13",
+        "location_fingerprint": "40e42e201af50f82",
+        "detected_at": "2026-06-27T01:17:43.897979+01:00"
+      },
+      {
+        "id": "pattern-JS023-index.js-72",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Open redirect via res.redirect with user input",
+        "description": "res.redirect with user-controlled input from req.query/req.params allows open redirect attacks. Validate URLs against a whitelist.",
+        "file_path": "app/routes/index.js",
+        "line_start": 72,
+        "cwe_id": "CWE-601",
+        "rule_id": "JS023",
+        "evidence": "return res.redirect(req.query.url);",
+        "semantic_fingerprint": "eace4e07e4c72b83",
+        "location_fingerprint": "485782b566ad5e2a",
+        "detected_at": "2026-06-27T01:17:43.902043+01:00"
+      },
+      {
+        "id": "secret-RSA-Private-Key-server.key-1",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "high",
+        "confidence": "high",
+        "title": "Hardcoded secret detected: RSA Private Key",
+        "description": "Potential RSA Private Key found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "artifacts/cert/server.key",
+        "line_start": 1,
+        "rule_id": "SECRET-RSA-Private-Key",
+        "evidence": "-----BEGIN RSA PRIVATE KEY-----",
+        "semantic_fingerprint": "32f536664fdd3b68",
+        "location_fingerprint": "41023fd31a33dd4a",
+        "detected_at": "2026-06-27T01:17:43.912832+01:00"
+      },
+      {
+        "id": "pattern-JS001-contributions.js-34",
+        "type": "sast",
+        "analyzer": "patterns-embedded",
+        "severity": "high",
+        "confidence": "medium",
+        "title": "Use of eval()",
+        "description": "eval() can execute arbitrary code. Avoid using it, especially with user input.",
+        "file_path": "app/routes/contributions.js",
+        "line_start": 34,
+        "cwe_id": "CWE-94",
+        "rule_id": "JS001",
+        "evidence": "const roth = eval(req.body.roth);",
+        "semantic_fingerprint": "3178d39c07f01570",
+        "location_fingerprint": "a27784da4504e51f",
+        "detected_at": "2026-06-27T01:17:43.897597+01:00"
       }
     ]
   }

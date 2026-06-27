@@ -1,12 +1,12 @@
 {
   "analysis": {
-    "scan_id": "20260626235508-X9F",
+    "scan_id": "20260627001830-HA\\",
     "project_root": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app",
     "branch": "master",
     "commit_sha": "b6a4f97afd466e83e1f60781494252dec1c37039",
     "base_branch": "master",
-    "started_at": "2026-06-27T00:55:05.011714+01:00",
-    "completed_at": "2026-06-27T00:55:08.718025+01:00",
+    "started_at": "2026-06-27T01:18:24.968733+01:00",
+    "completed_at": "2026-06-27T01:18:30.103495+01:00",
     "findings": [
       {
         "id": "sca-PyPI-certifi-GHSA-xqr8-7jwr-rhp7",
@@ -30,7 +30,7 @@
         ],
         "semantic_fingerprint": "fcd0597cfae77d7f",
         "location_fingerprint": "80e34afe1f7dcb0c",
-        "detected_at": "2026-06-27T00:55:08.435851+01:00"
+        "detected_at": "2026-06-27T01:18:29.820032+01:00"
       },
       {
         "id": "sca-PyPI-certifi-PYSEC-2023-135",
@@ -54,7 +54,7 @@
         ],
         "semantic_fingerprint": "fcd0597cfae77d7f",
         "location_fingerprint": "6f25fc07e25ee6d0",
-        "detected_at": "2026-06-27T00:55:08.435854+01:00"
+        "detected_at": "2026-06-27T01:18:29.820035+01:00"
       },
       {
         "id": "sca-PyPI-certifi-PYSEC-2024-230",
@@ -78,7 +78,7 @@
         ],
         "semantic_fingerprint": "abcef528bfad796f",
         "location_fingerprint": "c9a2ffc5fdf1dbb4",
-        "detected_at": "2026-06-27T00:55:08.435863+01:00"
+        "detected_at": "2026-06-27T01:18:29.820047+01:00"
       },
       {
         "id": "sca-PyPI-flask-GHSA-562c-5r94-xh97",
@@ -103,7 +103,7 @@
         ],
         "semantic_fingerprint": "f8e22617fdd4c35d",
         "location_fingerprint": "c2eec5d925743374",
-        "detected_at": "2026-06-27T00:55:08.43588+01:00"
+        "detected_at": "2026-06-27T01:18:29.820062+01:00"
       },
       {
         "id": "sca-PyPI-flask-GHSA-5wv5-4vpf-pj6m",
@@ -128,7 +128,7 @@
         ],
         "semantic_fingerprint": "71323e95c8ced944",
         "location_fingerprint": "8aba9ec5f55a3f69",
-        "detected_at": "2026-06-27T00:55:08.435896+01:00"
+        "detected_at": "2026-06-27T01:18:29.820075+01:00"
       },
       {
         "id": "sca-PyPI-flask-GHSA-68rp-wp8r-4726",
@@ -153,7 +153,7 @@
         ],
         "semantic_fingerprint": "c3497cf7e08059cb",
         "location_fingerprint": "c05d8d45f7271495",
-        "detected_at": "2026-06-27T00:55:08.435917+01:00"
+        "detected_at": "2026-06-27T01:18:29.820092+01:00"
       },
       {
         "id": "sca-PyPI-flask-GHSA-m2qf-hxjv-5gpq",
@@ -178,7 +178,7 @@
         ],
         "semantic_fingerprint": "dcaa836808213539",
         "location_fingerprint": "7412d2a00d95bd9d",
-        "detected_at": "2026-06-27T00:55:08.435938+01:00"
+        "detected_at": "2026-06-27T01:18:29.820119+01:00"
       },
       {
         "id": "sca-PyPI-flask-PYSEC-2018-66",
@@ -203,7 +203,7 @@
         ],
         "semantic_fingerprint": "f8e22617fdd4c35d",
         "location_fingerprint": "633cc59c1d8c8760",
-        "detected_at": "2026-06-27T00:55:08.435939+01:00"
+        "detected_at": "2026-06-27T01:18:29.820121+01:00"
       },
       {
         "id": "sca-PyPI-flask-PYSEC-2019-179",
@@ -228,7 +228,7 @@
         ],
         "semantic_fingerprint": "71323e95c8ced944",
         "location_fingerprint": "2abd15c4174aaef0",
-        "detected_at": "2026-06-27T00:55:08.43594+01:00"
+        "detected_at": "2026-06-27T01:18:29.820122+01:00"
       },
       {
         "id": "sca-PyPI-flask-PYSEC-2023-62",
@@ -253,7 +253,7 @@
         ],
         "semantic_fingerprint": "dcaa836808213539",
         "location_fingerprint": "3988dddd9c241ee6",
-        "detected_at": "2026-06-27T00:55:08.435951+01:00"
+        "detected_at": "2026-06-27T01:18:29.820178+01:00"
       },
       {
         "id": "sca-PyPI-gevent-GHSA-x7m3-jprg-wc5g",
@@ -277,7 +277,7 @@
         ],
         "semantic_fingerprint": "1733934e36041026",
         "location_fingerprint": "9b1999040ec2f461",
-        "detected_at": "2026-06-27T00:55:08.435959+01:00"
+        "detected_at": "2026-06-27T01:18:29.820187+01:00"
       },
       {
         "id": "sca-PyPI-gevent-PYSEC-2023-177",
@@ -301,7 +301,7 @@
         ],
         "semantic_fingerprint": "1733934e36041026",
         "location_fingerprint": "9afb20a3293e80db",
-        "detected_at": "2026-06-27T00:55:08.43596+01:00"
+        "detected_at": "2026-06-27T01:18:29.820188+01:00"
       },
       {
         "id": "sca-PyPI-idna-GHSA-65pc-fj4g-8rjx",
@@ -325,7 +325,7 @@
         ],
         "semantic_fingerprint": "1fcad71e9a761457",
         "location_fingerprint": "b7d43cb403fbea5d",
-        "detected_at": "2026-06-27T00:55:08.43597+01:00"
+        "detected_at": "2026-06-27T01:18:29.820235+01:00"
       },
       {
         "id": "sca-PyPI-idna-GHSA-jjg7-2v4v-x38h",
@@ -349,7 +349,7 @@
         ],
         "semantic_fingerprint": "a873169861310b5a",
         "location_fingerprint": "57bdfc3c6c06e9d3",
-        "detected_at": "2026-06-27T00:55:08.435984+01:00"
+        "detected_at": "2026-06-27T01:18:29.820249+01:00"
       },
       {
         "id": "sca-PyPI-idna-PYSEC-2024-60",
@@ -373,7 +373,7 @@
         ],
         "semantic_fingerprint": "a873169861310b5a",
         "location_fingerprint": "6209bf9eb25e08b5",
-        "detected_at": "2026-06-27T00:55:08.435991+01:00"
+        "detected_at": "2026-06-27T01:18:29.820255+01:00"
       },
       {
         "id": "sca-PyPI-idna-PYSEC-2026-215",
@@ -397,7 +397,7 @@
         ],
         "semantic_fingerprint": "1fcad71e9a761457",
         "location_fingerprint": "515b293f45172df6",
-        "detected_at": "2026-06-27T00:55:08.435997+01:00"
+        "detected_at": "2026-06-27T01:18:29.820296+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-462w-v97r-4m45",
@@ -421,7 +421,7 @@
         ],
         "semantic_fingerprint": "1d96f7e9f733e8aa",
         "location_fingerprint": "0c6f33b4ec03d8bc",
-        "detected_at": "2026-06-27T00:55:08.436009+01:00"
+        "detected_at": "2026-06-27T01:18:29.820316+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-cpwx-vrp4-4pq7",
@@ -445,7 +445,7 @@
         ],
         "semantic_fingerprint": "5ddfffe2c37e9714",
         "location_fingerprint": "e0aea767b6346ca5",
-        "detected_at": "2026-06-27T00:55:08.436138+01:00"
+        "detected_at": "2026-06-27T01:18:29.820329+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-g3rq-g295-4j3m",
@@ -469,7 +469,7 @@
         ],
         "semantic_fingerprint": "28c3a7846f8f5a19",
         "location_fingerprint": "1da40ee87ee87f98",
-        "detected_at": "2026-06-27T00:55:08.436162+01:00"
+        "detected_at": "2026-06-27T01:18:29.820341+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-h5c8-rqwp-cp95",
@@ -493,7 +493,7 @@
         ],
         "semantic_fingerprint": "22fa7b3e4d8edc85",
         "location_fingerprint": "4f1fae77adae4eff",
-        "detected_at": "2026-06-27T00:55:08.436177+01:00"
+        "detected_at": "2026-06-27T01:18:29.820347+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-h75v-3vvj-5mfj",
@@ -517,7 +517,7 @@
         ],
         "semantic_fingerprint": "93f549604f18ad59",
         "location_fingerprint": "60e485e0fe350f06",
-        "detected_at": "2026-06-27T00:55:08.436203+01:00"
+        "detected_at": "2026-06-27T01:18:29.820353+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-GHSA-q2x7-8rv6-6q7h",
@@ -541,7 +541,7 @@
         ],
         "semantic_fingerprint": "f754d2e7d7204d8a",
         "location_fingerprint": "695108f6e44cc48b",
-        "detected_at": "2026-06-27T00:55:08.43623+01:00"
+        "detected_at": "2026-06-27T01:18:29.820365+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-PYSEC-2019-217",
@@ -565,7 +565,7 @@
         ],
         "semantic_fingerprint": "1d96f7e9f733e8aa",
         "location_fingerprint": "ddc765145d12a3bf",
-        "detected_at": "2026-06-27T00:55:08.436235+01:00"
+        "detected_at": "2026-06-27T01:18:29.820366+01:00"
       },
       {
         "id": "sca-PyPI-jinja2-PYSEC-2021-66",
@@ -589,7 +589,7 @@
         ],
         "semantic_fingerprint": "28c3a7846f8f5a19",
         "location_fingerprint": "0e4f2f4c02738609",
-        "detected_at": "2026-06-27T00:55:08.436237+01:00"
+        "detected_at": "2026-06-27T01:18:29.820367+01:00"
       },
       {
         "id": "sca-PyPI-lxml-GHSA-55x5-fj6c-h6m8",
@@ -613,7 +613,7 @@
         ],
         "semantic_fingerprint": "a947a3f75af91c21",
         "location_fingerprint": "db8bbf305382f6ef",
-        "detected_at": "2026-06-27T00:55:08.436266+01:00"
+        "detected_at": "2026-06-27T01:18:29.820381+01:00"
       },
       {
         "id": "sca-PyPI-lxml-GHSA-jq4v-f5q6-mjqq",
@@ -637,7 +637,7 @@
         ],
         "semantic_fingerprint": "3ccbd8026e3727e0",
         "location_fingerprint": "75e2da7afff46d3c",
-        "detected_at": "2026-06-27T00:55:08.436287+01:00"
+        "detected_at": "2026-06-27T01:18:29.820395+01:00"
       },
       {
         "id": "sca-PyPI-lxml-GHSA-pgww-xf46-h92r",
@@ -661,7 +661,7 @@
         ],
         "semantic_fingerprint": "0afc10f84a326e96",
         "location_fingerprint": "64e62a52e571cb37",
-        "detected_at": "2026-06-27T00:55:08.436308+01:00"
+        "detected_at": "2026-06-27T01:18:29.820408+01:00"
       },
       {
         "id": "sca-PyPI-lxml-GHSA-vfmq-68hx-4jfw",
@@ -685,7 +685,7 @@
         ],
         "semantic_fingerprint": "0825ca6afdac7eb8",
         "location_fingerprint": "d8c50d52bb755af4",
-        "detected_at": "2026-06-27T00:55:08.43632+01:00"
+        "detected_at": "2026-06-27T01:18:29.820416+01:00"
       },
       {
         "id": "sca-PyPI-lxml-GHSA-wrxv-2j5q-m38w",
@@ -709,7 +709,7 @@
         ],
         "semantic_fingerprint": "34ebe11f416a469b",
         "location_fingerprint": "bc533bbbc4d68143",
-        "detected_at": "2026-06-27T00:55:08.43634+01:00"
+        "detected_at": "2026-06-27T01:18:29.820427+01:00"
       },
       {
         "id": "sca-PyPI-lxml-GHSA-xp26-p53h-6h2p",
@@ -733,7 +733,7 @@
         ],
         "semantic_fingerprint": "d8b76b798f105679",
         "location_fingerprint": "3b134c090b8f6bb9",
-        "detected_at": "2026-06-27T00:55:08.436361+01:00"
+        "detected_at": "2026-06-27T01:18:29.820439+01:00"
       },
       {
         "id": "sca-PyPI-lxml-PYSEC-2018-12",
@@ -757,7 +757,7 @@
         ],
         "semantic_fingerprint": "d8b76b798f105679",
         "location_fingerprint": "5630128c82a34c6b",
-        "detected_at": "2026-06-27T00:55:08.436362+01:00"
+        "detected_at": "2026-06-27T01:18:29.82044+01:00"
       },
       {
         "id": "sca-PyPI-lxml-PYSEC-2020-62",
@@ -781,7 +781,7 @@
         ],
         "semantic_fingerprint": "0afc10f84a326e96",
         "location_fingerprint": "b1000f7f3f00f089",
-        "detected_at": "2026-06-27T00:55:08.436363+01:00"
+        "detected_at": "2026-06-27T01:18:29.820441+01:00"
       },
       {
         "id": "sca-PyPI-lxml-PYSEC-2021-19",
@@ -805,7 +805,7 @@
         ],
         "semantic_fingerprint": "3ccbd8026e3727e0",
         "location_fingerprint": "321c1aedc18224cb",
-        "detected_at": "2026-06-27T00:55:08.436366+01:00"
+        "detected_at": "2026-06-27T01:18:29.820442+01:00"
       },
       {
         "id": "sca-PyPI-lxml-PYSEC-2021-852",
@@ -829,7 +829,7 @@
         ],
         "semantic_fingerprint": "a947a3f75af91c21",
         "location_fingerprint": "478a43289c1ef777",
-        "detected_at": "2026-06-27T00:55:08.436367+01:00"
+        "detected_at": "2026-06-27T01:18:29.820443+01:00"
       },
       {
         "id": "sca-PyPI-lxml-PYSEC-2022-230",
@@ -853,7 +853,7 @@
         ],
         "semantic_fingerprint": "34ebe11f416a469b",
         "location_fingerprint": "3d3ae7d06347ccdc",
-        "detected_at": "2026-06-27T00:55:08.436377+01:00"
+        "detected_at": "2026-06-27T01:18:29.820445+01:00"
       },
       {
         "id": "sca-PyPI-lxml-PYSEC-2026-87",
@@ -877,7 +877,7 @@
         ],
         "semantic_fingerprint": "0825ca6afdac7eb8",
         "location_fingerprint": "247c6354a1b36a33",
-        "detected_at": "2026-06-27T00:55:08.436387+01:00"
+        "detected_at": "2026-06-27T01:18:29.82045+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-GHSA-752w-5fwx-jx9f",
@@ -902,7 +902,7 @@
         ],
         "semantic_fingerprint": "bf5cbe9f08401402",
         "location_fingerprint": "bda872e8f7dc6396",
-        "detected_at": "2026-06-27T00:55:08.436398+01:00"
+        "detected_at": "2026-06-27T01:18:29.820459+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-GHSA-993g-76c3-p5m4",
@@ -927,7 +927,7 @@
         ],
         "semantic_fingerprint": "97e89fa586f5b623",
         "location_fingerprint": "3e53cc9da11d4a5a",
-        "detected_at": "2026-06-27T00:55:08.43641+01:00"
+        "detected_at": "2026-06-27T01:18:29.820465+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-GHSA-ffqj-6fqr-9h24",
@@ -952,7 +952,7 @@
         ],
         "semantic_fingerprint": "cb9847eeee87b501",
         "location_fingerprint": "2a39bfdfc4dd3cf1",
-        "detected_at": "2026-06-27T00:55:08.436422+01:00"
+        "detected_at": "2026-06-27T01:18:29.820473+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-GHSA-fhv5-28vv-h8m8",
@@ -977,7 +977,7 @@
         ],
         "semantic_fingerprint": "262bdacc43b8b121",
         "location_fingerprint": "1b921716a3088803",
-        "detected_at": "2026-06-27T00:55:08.436432+01:00"
+        "detected_at": "2026-06-27T01:18:29.820479+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-GHSA-xgmm-8j9v-c9wx",
@@ -1002,7 +1002,7 @@
         ],
         "semantic_fingerprint": "38f3b4589c0c4b9c",
         "location_fingerprint": "b7dca9c58d4b9990",
-        "detected_at": "2026-06-27T00:55:08.436442+01:00"
+        "detected_at": "2026-06-27T01:18:29.820486+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-PYSEC-2022-202",
@@ -1027,7 +1027,7 @@
         ],
         "semantic_fingerprint": "cb9847eeee87b501",
         "location_fingerprint": "acfc83ae108eb3ac",
-        "detected_at": "2026-06-27T00:55:08.436445+01:00"
+        "detected_at": "2026-06-27T01:18:29.820487+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-PYSEC-2025-183",
@@ -1052,7 +1052,7 @@
         ],
         "semantic_fingerprint": "24830fdf0a6be044",
         "location_fingerprint": "248a55ff08239cbf",
-        "detected_at": "2026-06-27T00:55:08.436663+01:00"
+        "detected_at": "2026-06-27T01:18:29.820493+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-PYSEC-2026-120",
@@ -1077,7 +1077,7 @@
         ],
         "semantic_fingerprint": "bf5cbe9f08401402",
         "location_fingerprint": "fa9ea7140eaea9a0",
-        "detected_at": "2026-06-27T00:55:08.436673+01:00"
+        "detected_at": "2026-06-27T01:18:29.820498+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-PYSEC-2026-175",
@@ -1102,7 +1102,7 @@
         ],
         "semantic_fingerprint": "97e89fa586f5b623",
         "location_fingerprint": "01d5852a320d8632",
-        "detected_at": "2026-06-27T00:55:08.436692+01:00"
+        "detected_at": "2026-06-27T01:18:29.820503+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-PYSEC-2026-177",
@@ -1127,7 +1127,7 @@
         ],
         "semantic_fingerprint": "262bdacc43b8b121",
         "location_fingerprint": "6c15112ac2babbf3",
-        "detected_at": "2026-06-27T00:55:08.436699+01:00"
+        "detected_at": "2026-06-27T01:18:29.820508+01:00"
       },
       {
         "id": "sca-PyPI-pyjwt-PYSEC-2026-179",
@@ -1152,7 +1152,7 @@
         ],
         "semantic_fingerprint": "38f3b4589c0c4b9c",
         "location_fingerprint": "784d518a74e87e50",
-        "detected_at": "2026-06-27T00:55:08.436705+01:00"
+        "detected_at": "2026-06-27T01:18:29.820513+01:00"
       },
       {
         "id": "sca-PyPI-python-docx-GHSA-34wj-p5jm-2p96",
@@ -1176,7 +1176,7 @@
         ],
         "semantic_fingerprint": "29ee93e5d2f2713b",
         "location_fingerprint": "0aac4fce137d6e48",
-        "detected_at": "2026-06-27T00:55:08.43672+01:00"
+        "detected_at": "2026-06-27T01:18:29.820525+01:00"
       },
       {
         "id": "sca-PyPI-python-docx-PYSEC-2016-21",
@@ -1200,7 +1200,7 @@
         ],
         "semantic_fingerprint": "29ee93e5d2f2713b",
         "location_fingerprint": "dbee2ea44fbb6ef5",
-        "detected_at": "2026-06-27T00:55:08.436721+01:00"
+        "detected_at": "2026-06-27T01:18:29.820526+01:00"
       },
       {
         "id": "sca-PyPI-pyyaml-GHSA-8q59-q68h-6hv4",
@@ -1225,7 +1225,7 @@
         ],
         "semantic_fingerprint": "bf95032d2f508048",
         "location_fingerprint": "7ac382aaef0d2cfe",
-        "detected_at": "2026-06-27T00:55:08.436738+01:00"
+        "detected_at": "2026-06-27T01:18:29.820539+01:00"
       },
       {
         "id": "sca-PyPI-pyyaml-GHSA-rprw-h62v-c2w7",
@@ -1250,7 +1250,7 @@
         ],
         "semantic_fingerprint": "a2c0d4b1659343c0",
         "location_fingerprint": "d23c752959b47730",
-        "detected_at": "2026-06-27T00:55:08.436745+01:00"
+        "detected_at": "2026-06-27T01:18:29.820545+01:00"
       },
       {
         "id": "sca-PyPI-pyyaml-PYSEC-2018-49",
@@ -1275,7 +1275,7 @@
         ],
         "semantic_fingerprint": "a2c0d4b1659343c0",
         "location_fingerprint": "742e375c7db89cb5",
-        "detected_at": "2026-06-27T00:55:08.436746+01:00"
+        "detected_at": "2026-06-27T01:18:29.820546+01:00"
       },
       {
         "id": "sca-PyPI-pyyaml-PYSEC-2021-142",
@@ -1300,7 +1300,7 @@
         ],
         "semantic_fingerprint": "bf95032d2f508048",
         "location_fingerprint": "68102b01544d90c7",
-        "detected_at": "2026-06-27T00:55:08.436747+01:00"
+        "detected_at": "2026-06-27T01:18:29.820547+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-9hjg-9r4m-mvj7",
@@ -1325,7 +1325,7 @@
         ],
         "semantic_fingerprint": "29bcae6ed231eed6",
         "location_fingerprint": "df8b2550f863e8e1",
-        "detected_at": "2026-06-27T00:55:08.436754+01:00"
+        "detected_at": "2026-06-27T01:18:29.820553+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-9wx4-h78v-vm56",
@@ -1350,7 +1350,7 @@
         ],
         "semantic_fingerprint": "42412bd532bb3eaa",
         "location_fingerprint": "246448dfee9c8e11",
-        "detected_at": "2026-06-27T00:55:08.436761+01:00"
+        "detected_at": "2026-06-27T01:18:29.820559+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-gc5v-m9x4-r6x2",
@@ -1375,7 +1375,7 @@
         ],
         "semantic_fingerprint": "52dc98ba61d1ebe9",
         "location_fingerprint": "2d4b4e8834e37817",
-        "detected_at": "2026-06-27T00:55:08.436768+01:00"
+        "detected_at": "2026-06-27T01:18:29.820565+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-j8r2-6x86-q33q",
@@ -1400,7 +1400,7 @@
         ],
         "semantic_fingerprint": "e73b1d7da15ca830",
         "location_fingerprint": "1b1c020e50898d06",
-        "detected_at": "2026-06-27T00:55:08.436774+01:00"
+        "detected_at": "2026-06-27T01:18:29.820571+01:00"
       },
       {
         "id": "sca-PyPI-requests-GHSA-x84v-xcm2-53pg",
@@ -1425,7 +1425,7 @@
         ],
         "semantic_fingerprint": "61c9dec402dbea75",
         "location_fingerprint": "3cd961bba3fed5f6",
-        "detected_at": "2026-06-27T00:55:08.436781+01:00"
+        "detected_at": "2026-06-27T01:18:29.820577+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2018-28",
@@ -1450,7 +1450,7 @@
         ],
         "semantic_fingerprint": "61c9dec402dbea75",
         "location_fingerprint": "e063d6fb6e8b82db",
-        "detected_at": "2026-06-27T00:55:08.436782+01:00"
+        "detected_at": "2026-06-27T01:18:29.820578+01:00"
       },
       {
         "id": "sca-PyPI-requests-PYSEC-2023-74",
@@ -1475,7 +1475,7 @@
         ],
         "semantic_fingerprint": "e73b1d7da15ca830",
         "location_fingerprint": "3435f16cf67562a4",
-        "detected_at": "2026-06-27T00:55:08.436783+01:00"
+        "detected_at": "2026-06-27T01:18:29.820579+01:00"
       },
       {
         "id": "sca-PyPI-sqlalchemy-GHSA-38fc-9xqv-7f7q",
@@ -1499,7 +1499,7 @@
         ],
         "semantic_fingerprint": "1f7d884e9fb03113",
         "location_fingerprint": "3d683d3897526f00",
-        "detected_at": "2026-06-27T00:55:08.436795+01:00"
+        "detected_at": "2026-06-27T01:18:29.820591+01:00"
       },
       {
         "id": "sca-PyPI-sqlalchemy-GHSA-887w-45rq-vxgf",
@@ -1523,7 +1523,7 @@
         ],
         "semantic_fingerprint": "c52b0e162d0188c6",
         "location_fingerprint": "ea7c0b2e857d3303",
-        "detected_at": "2026-06-27T00:55:08.436807+01:00"
+        "detected_at": "2026-06-27T01:18:29.820606+01:00"
       },
       {
         "id": "sca-PyPI-sqlalchemy-PYSEC-2019-123",
@@ -1547,7 +1547,7 @@
         ],
         "semantic_fingerprint": "c52b0e162d0188c6",
         "location_fingerprint": "d18cb2615edb5d94",
-        "detected_at": "2026-06-27T00:55:08.436808+01:00"
+        "detected_at": "2026-06-27T01:18:29.820607+01:00"
       },
       {
         "id": "sca-PyPI-sqlalchemy-PYSEC-2019-124",
@@ -1571,7 +1571,7 @@
         ],
         "semantic_fingerprint": "1f7d884e9fb03113",
         "location_fingerprint": "70e5303a6c851165",
-        "detected_at": "2026-06-27T00:55:08.436809+01:00"
+        "detected_at": "2026-06-27T01:18:29.820608+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-3x9g-8vmp-wqvf",
@@ -1596,7 +1596,7 @@
         ],
         "semantic_fingerprint": "2abaed7ae0eb5724",
         "location_fingerprint": "c9bdaa99a3d2d9c1",
-        "detected_at": "2026-06-27T00:55:08.436816+01:00"
+        "detected_at": "2026-06-27T01:18:29.820615+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-753j-mpmx-qq6g",
@@ -1620,7 +1620,7 @@
         ],
         "semantic_fingerprint": "a330e81bfb013d85",
         "location_fingerprint": "a2ed24e5be11df66",
-        "detected_at": "2026-06-27T00:55:08.436822+01:00"
+        "detected_at": "2026-06-27T01:18:29.82062+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-78cv-mqj4-43f7",
@@ -1644,7 +1644,7 @@
         ],
         "semantic_fingerprint": "e138f5149327cbaa",
         "location_fingerprint": "4c3d50479b994645",
-        "detected_at": "2026-06-27T00:55:08.436828+01:00"
+        "detected_at": "2026-06-27T01:18:29.820627+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-7cx3-6m66-7c5m",
@@ -1669,7 +1669,7 @@
         ],
         "semantic_fingerprint": "6ae92371eb96ef76",
         "location_fingerprint": "f47e9863d06f86e4",
-        "detected_at": "2026-06-27T00:55:08.436834+01:00"
+        "detected_at": "2026-06-27T01:18:29.820633+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-8w49-h785-mj3c",
@@ -1694,7 +1694,7 @@
         ],
         "semantic_fingerprint": "bc25426447de8832",
         "location_fingerprint": "9fbfbf4cc670a00f",
-        "detected_at": "2026-06-27T00:55:08.43684+01:00"
+        "detected_at": "2026-06-27T01:18:29.820639+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-cx3h-4qpv-8hc9",
@@ -1719,7 +1719,7 @@
         ],
         "semantic_fingerprint": "69b3defaed022141",
         "location_fingerprint": "b69dad0e95f4e315",
-        "detected_at": "2026-06-27T00:55:08.43685+01:00"
+        "detected_at": "2026-06-27T01:18:29.820647+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-fqwm-6jpj-5wxc",
@@ -1744,7 +1744,7 @@
         ],
         "semantic_fingerprint": "a55d4eae783120ab",
         "location_fingerprint": "f4e5e3e76ef9f39b",
-        "detected_at": "2026-06-27T00:55:08.436857+01:00"
+        "detected_at": "2026-06-27T01:18:29.820653+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-hj3f-6gcp-jg8j",
@@ -1769,7 +1769,7 @@
         ],
         "semantic_fingerprint": "711a303a085701c6",
         "location_fingerprint": "2a8516503682f6d9",
-        "detected_at": "2026-06-27T00:55:08.43687+01:00"
+        "detected_at": "2026-06-27T01:18:29.820665+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-mgf9-4vpg-hj56",
@@ -1794,7 +1794,7 @@
         ],
         "semantic_fingerprint": "299177ac7117302c",
         "location_fingerprint": "c6564d5a262306e2",
-        "detected_at": "2026-06-27T00:55:08.436876+01:00"
+        "detected_at": "2026-06-27T01:18:29.820671+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-pw6j-qg29-8w7f",
@@ -1818,7 +1818,7 @@
         ],
         "semantic_fingerprint": "d373f9bb812c325e",
         "location_fingerprint": "97c766214110f763",
-        "detected_at": "2026-06-27T00:55:08.436883+01:00"
+        "detected_at": "2026-06-27T01:18:29.820677+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-qjxf-f2mg-c6mc",
@@ -1843,7 +1843,7 @@
         ],
         "semantic_fingerprint": "0d11eb35aa8691bd",
         "location_fingerprint": "246e816f23b8f075",
-        "detected_at": "2026-06-27T00:55:08.436895+01:00"
+        "detected_at": "2026-06-27T01:18:29.820689+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-qppv-j76h-2rpx",
@@ -1867,7 +1867,7 @@
         ],
         "semantic_fingerprint": "1b4db5b13e30a204",
         "location_fingerprint": "ea81a092ac81200e",
-        "detected_at": "2026-06-27T00:55:08.436897+01:00"
+        "detected_at": "2026-06-27T01:18:29.82069+01:00"
       },
       {
         "id": "sca-PyPI-tornado-GHSA-w235-7p84-xx57",
@@ -1891,7 +1891,7 @@
         ],
         "semantic_fingerprint": "213f97fffb25fb31",
         "location_fingerprint": "aa0eb5842ed1b89c",
-        "detected_at": "2026-06-27T00:55:08.436903+01:00"
+        "detected_at": "2026-06-27T01:18:29.820696+01:00"
       },
       {
         "id": "sca-PyPI-tornado-PYSEC-2023-75",
@@ -1916,7 +1916,7 @@
         ],
         "semantic_fingerprint": "711a303a085701c6",
         "location_fingerprint": "668baeb760a4db1a",
-        "detected_at": "2026-06-27T00:55:08.436904+01:00"
+        "detected_at": "2026-06-27T01:18:29.820697+01:00"
       },
       {
         "id": "sca-PyPI-tornado-PYSEC-2026-140",
@@ -1941,7 +1941,7 @@
         ],
         "semantic_fingerprint": "0d11eb35aa8691bd",
         "location_fingerprint": "c170b9b3e674e95a",
-        "detected_at": "2026-06-27T00:55:08.436909+01:00"
+        "detected_at": "2026-06-27T01:18:29.820702+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-2xpw-w6gg-jr37",
@@ -1965,7 +1965,7 @@
         ],
         "semantic_fingerprint": "9cd11da15ba1c10f",
         "location_fingerprint": "14abe45a3fe0c7ef",
-        "detected_at": "2026-06-27T00:55:08.436917+01:00"
+        "detected_at": "2026-06-27T01:18:29.820709+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-34jh-p97f-mpxf",
@@ -1989,7 +1989,7 @@
         ],
         "semantic_fingerprint": "fb8aae7f135bfda1",
         "location_fingerprint": "cb8726ecbca22ba7",
-        "detected_at": "2026-06-27T00:55:08.436923+01:00"
+        "detected_at": "2026-06-27T01:18:29.820715+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-g4mx-q9vg-27p4",
@@ -2013,7 +2013,7 @@
         ],
         "semantic_fingerprint": "36c3e16d94fe4635",
         "location_fingerprint": "dd264fe7344a8e3b",
-        "detected_at": "2026-06-27T00:55:08.436942+01:00"
+        "detected_at": "2026-06-27T01:18:29.820727+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-gwvm-45gx-3cf8",
@@ -2037,7 +2037,7 @@
         ],
         "semantic_fingerprint": "1eb5456a2fa1cc3b",
         "location_fingerprint": "32299f7dd1e1bd5c",
-        "detected_at": "2026-06-27T00:55:08.436954+01:00"
+        "detected_at": "2026-06-27T01:18:29.820738+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-mh33-7rrq-662w",
@@ -2061,7 +2061,7 @@
         ],
         "semantic_fingerprint": "aa6e39df9ef35663",
         "location_fingerprint": "36eee5fbbe4560d5",
-        "detected_at": "2026-06-27T00:55:08.436966+01:00"
+        "detected_at": "2026-06-27T01:18:29.820749+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-pq67-6m6q-mj2v",
@@ -2085,7 +2085,7 @@
         ],
         "semantic_fingerprint": "97c2bf4231284a94",
         "location_fingerprint": "ed5e18341fef0b01",
-        "detected_at": "2026-06-27T00:55:08.436972+01:00"
+        "detected_at": "2026-06-27T01:18:29.820755+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-r64q-w8jr-g9qp",
@@ -2109,7 +2109,7 @@
         ],
         "semantic_fingerprint": "27ba602a40415e47",
         "location_fingerprint": "64dcedac5603a701",
-        "detected_at": "2026-06-27T00:55:08.436984+01:00"
+        "detected_at": "2026-06-27T01:18:29.820766+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-v845-jxx5-vc9f",
@@ -2133,7 +2133,7 @@
         ],
         "semantic_fingerprint": "2b1cd5eb22fb849f",
         "location_fingerprint": "3ed4f70457e40d44",
-        "detected_at": "2026-06-27T00:55:08.436997+01:00"
+        "detected_at": "2026-06-27T01:18:29.820777+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-wqvq-5m8c-6g24",
@@ -2157,7 +2157,7 @@
         ],
         "semantic_fingerprint": "834bb35f2af74962",
         "location_fingerprint": "0b1935326356cf1e",
-        "detected_at": "2026-06-27T00:55:08.437013+01:00"
+        "detected_at": "2026-06-27T01:18:29.820788+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-www2-v7xj-xrc6",
@@ -2181,7 +2181,7 @@
         ],
         "semantic_fingerprint": "401918e6aaac84db",
         "location_fingerprint": "d0b6b747e1a2a34b",
-        "detected_at": "2026-06-27T00:55:08.437025+01:00"
+        "detected_at": "2026-06-27T01:18:29.820799+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-PYSEC-2018-32",
@@ -2205,7 +2205,7 @@
         ],
         "semantic_fingerprint": "401918e6aaac84db",
         "location_fingerprint": "4b6eadf7ef942316",
-        "detected_at": "2026-06-27T00:55:08.437026+01:00"
+        "detected_at": "2026-06-27T01:18:29.8208+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-PYSEC-2019-132",
@@ -2229,7 +2229,7 @@
         ],
         "semantic_fingerprint": "27ba602a40415e47",
         "location_fingerprint": "90decfb304f416e9",
-        "detected_at": "2026-06-27T00:55:08.437027+01:00"
+        "detected_at": "2026-06-27T01:18:29.820801+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-PYSEC-2019-133",
@@ -2253,7 +2253,7 @@
         ],
         "semantic_fingerprint": "aa6e39df9ef35663",
         "location_fingerprint": "e306e2eb8321b06e",
-        "detected_at": "2026-06-27T00:55:08.437028+01:00"
+        "detected_at": "2026-06-27T01:18:29.820802+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-PYSEC-2020-148",
@@ -2277,7 +2277,7 @@
         ],
         "semantic_fingerprint": "834bb35f2af74962",
         "location_fingerprint": "2dc9a3d4a90a1f38",
-        "detected_at": "2026-06-27T00:55:08.437028+01:00"
+        "detected_at": "2026-06-27T01:18:29.820803+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-PYSEC-2023-192",
@@ -2301,7 +2301,7 @@
         ],
         "semantic_fingerprint": "2b1cd5eb22fb849f",
         "location_fingerprint": "248f2161e798c810",
-        "detected_at": "2026-06-27T00:55:08.437034+01:00"
+        "detected_at": "2026-06-27T01:18:29.820808+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-PYSEC-2023-207",
@@ -2325,7 +2325,7 @@
         ],
         "semantic_fingerprint": "1eb5456a2fa1cc3b",
         "location_fingerprint": "337a24f2a0165122",
-        "detected_at": "2026-06-27T00:55:08.43704+01:00"
+        "detected_at": "2026-06-27T01:18:29.820813+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-PYSEC-2023-212",
@@ -2349,7 +2349,7 @@
         ],
         "semantic_fingerprint": "36c3e16d94fe4635",
         "location_fingerprint": "70506919727b95d2",
-        "detected_at": "2026-06-27T00:55:08.437045+01:00"
+        "detected_at": "2026-06-27T01:18:29.820818+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-29vq-49wr-vm6x",
@@ -2374,7 +2374,7 @@
         ],
         "semantic_fingerprint": "17d74129fef0e64a",
         "location_fingerprint": "ab0fe699b2d52992",
-        "detected_at": "2026-06-27T00:55:08.437053+01:00"
+        "detected_at": "2026-06-27T01:18:29.820824+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-2g68-c3qc-8985",
@@ -2399,7 +2399,7 @@
         ],
         "semantic_fingerprint": "b89c644856b9e73d",
         "location_fingerprint": "1b5147d564b206fb",
-        "detected_at": "2026-06-27T00:55:08.437059+01:00"
+        "detected_at": "2026-06-27T01:18:29.82083+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-87hc-h4r5-73f7",
@@ -2424,7 +2424,7 @@
         ],
         "semantic_fingerprint": "af3f61fd71e38863",
         "location_fingerprint": "039c3d58fa4e4129",
-        "detected_at": "2026-06-27T00:55:08.437072+01:00"
+        "detected_at": "2026-06-27T01:18:29.820841+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-f9vj-2wh5-fj8j",
@@ -2449,7 +2449,7 @@
         ],
         "semantic_fingerprint": "939be4ffac7d74cb",
         "location_fingerprint": "50f0cc07a2b9dafb",
-        "detected_at": "2026-06-27T00:55:08.437079+01:00"
+        "detected_at": "2026-06-27T01:18:29.820848+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-gq9m-qvpx-68hc",
@@ -2474,7 +2474,7 @@
         ],
         "semantic_fingerprint": "edb055108cd35425",
         "location_fingerprint": "1caa481464d3454d",
-        "detected_at": "2026-06-27T00:55:08.437091+01:00"
+        "detected_at": "2026-06-27T01:18:29.820859+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-hgf8-39gv-g3f2",
@@ -2499,7 +2499,7 @@
         ],
         "semantic_fingerprint": "c4776cdeb4a5b583",
         "location_fingerprint": "20cd7a38c16ae035",
-        "detected_at": "2026-06-27T00:55:08.437098+01:00"
+        "detected_at": "2026-06-27T01:18:29.820866+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-j544-7q9p-6xp8",
@@ -2524,7 +2524,7 @@
         ],
         "semantic_fingerprint": "740387b75f24f13f",
         "location_fingerprint": "292435940157cd23",
-        "detected_at": "2026-06-27T00:55:08.437104+01:00"
+        "detected_at": "2026-06-27T01:18:29.820871+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-px8h-6qxv-m22q",
@@ -2549,7 +2549,7 @@
         ],
         "semantic_fingerprint": "c7b7eb11da59a307",
         "location_fingerprint": "249a0e562120121a",
-        "detected_at": "2026-06-27T00:55:08.43711+01:00"
+        "detected_at": "2026-06-27T01:18:29.820876+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-GHSA-xg9f-g7g7-2323",
@@ -2574,7 +2574,7 @@
         ],
         "semantic_fingerprint": "1569ddf808a2f017",
         "location_fingerprint": "8f1e6f10cbe489a2",
-        "detected_at": "2026-06-27T00:55:08.437116+01:00"
+        "detected_at": "2026-06-27T01:18:29.820882+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-PYSEC-2019-140",
@@ -2599,7 +2599,7 @@
         ],
         "semantic_fingerprint": "edb055108cd35425",
         "location_fingerprint": "648b8f463b29bcf5",
-        "detected_at": "2026-06-27T00:55:08.437117+01:00"
+        "detected_at": "2026-06-27T01:18:29.820883+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-PYSEC-2022-203",
@@ -2624,7 +2624,7 @@
         ],
         "semantic_fingerprint": "b9f4a2abc5e98ae6",
         "location_fingerprint": "66bd134475462034",
-        "detected_at": "2026-06-27T00:55:08.437118+01:00"
+        "detected_at": "2026-06-27T01:18:29.820884+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-PYSEC-2023-221",
@@ -2649,7 +2649,7 @@
         ],
         "semantic_fingerprint": "84d4f0f5da601202",
         "location_fingerprint": "3d6f6f98c1136d7d",
-        "detected_at": "2026-06-27T00:55:08.437123+01:00"
+        "detected_at": "2026-06-27T01:18:29.820888+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-PYSEC-2023-57",
@@ -2674,7 +2674,7 @@
         ],
         "semantic_fingerprint": "c7b7eb11da59a307",
         "location_fingerprint": "4403fddf129b115b",
-        "detected_at": "2026-06-27T00:55:08.437124+01:00"
+        "detected_at": "2026-06-27T01:18:29.820889+01:00"
       },
       {
         "id": "sca-PyPI-werkzeug-PYSEC-2023-58",
@@ -2699,23 +2699,7 @@
         ],
         "semantic_fingerprint": "1569ddf808a2f017",
         "location_fingerprint": "21aaa0dd79b254ab",
-        "detected_at": "2026-06-27T00:55:08.437125+01:00"
-      },
-      {
-        "id": "secret-Generic-Password-assignment-app.py-63",
-        "type": "sast",
-        "analyzer": "secrets-embedded",
-        "severity": "medium",
-        "confidence": "medium",
-        "title": "Hardcoded secret detected: Generic Password assignment",
-        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
-        "file_path": "app/app.py",
-        "line_start": 63,
-        "rule_id": "SECRET-Generic-Password-assignment",
-        "evidence": "        user.password = 'admin123'",
-        "semantic_fingerprint": "58773bc2617c08c9",
-        "location_fingerprint": "e33537904cc9ddba",
-        "detected_at": "2026-06-27T00:55:08.459817+01:00"
+        "detected_at": "2026-06-27T01:18:29.82089+01:00"
       },
       {
         "id": "ts-TS-PY007-app/app.py-141",
@@ -2733,7 +2717,7 @@
         "recommendation": "Use hashlib.sha256() or better for security-sensitive operations.",
         "semantic_fingerprint": "a66b929096b89217",
         "location_fingerprint": "534a9a59057255cd",
-        "detected_at": "2026-06-27T00:55:08.468537+01:00"
+        "detected_at": "2026-06-27T01:18:29.853854+01:00"
       },
       {
         "id": "ts-TS-PY017-app/app.py-295",
@@ -2751,7 +2735,7 @@
         "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
         "semantic_fingerprint": "29b7bd3648df05d1",
         "location_fingerprint": "436d84893d39232c",
-        "detected_at": "2026-06-27T00:55:08.469195+01:00"
+        "detected_at": "2026-06-27T01:18:29.854564+01:00"
       },
       {
         "id": "ts-TS-PY017-app/app.py-319",
@@ -2769,7 +2753,7 @@
         "recommendation": "Use secrets.randbelow() for cryptographic randomness.",
         "semantic_fingerprint": "29b7bd3648df05d1",
         "location_fingerprint": "da47d8dac9d72f41",
-        "detected_at": "2026-06-27T00:55:08.469287+01:00"
+        "detected_at": "2026-06-27T01:18:29.854686+01:00"
       },
       {
         "id": "ts-TS-PY006-app/app.py-329",
@@ -2787,7 +2771,7 @@
         "recommendation": "Use yaml.safe_load() instead.",
         "semantic_fingerprint": "4a220d1522d1d70b",
         "location_fingerprint": "bcf7a3d1fae1032c",
-        "detected_at": "2026-06-27T00:55:08.469335+01:00"
+        "detected_at": "2026-06-27T01:18:29.854734+01:00"
       },
       {
         "id": "taint-pattern-TP-PY001-app.py-265",
@@ -2806,7 +2790,7 @@
         "recommendation": "Ensure user input flowing into db.engine.execute is sanitized/validated.",
         "semantic_fingerprint": "e9b34f62b17b77ba",
         "location_fingerprint": "f12a960c4486f6fa",
-        "detected_at": "2026-06-27T00:55:08.4739+01:00"
+        "detected_at": "2026-06-27T01:18:29.860113+01:00"
       },
       {
         "id": "pattern-PY028-app.py-28",
@@ -2822,7 +2806,7 @@
         "evidence": "app.secret_key = 'F12Zr47j\\3yX R~X@H!jmM]Lwf/,?KT'",
         "semantic_fingerprint": "33f21e9408b0316f",
         "location_fingerprint": "86eb6ca74926819d",
-        "detected_at": "2026-06-27T00:55:08.447804+01:00"
+        "detected_at": "2026-06-27T01:18:29.834925+01:00"
       },
       {
         "id": "pattern-PY012-app.py-63",
@@ -2838,7 +2822,7 @@
         "evidence": "user.password = 'admin123'",
         "semantic_fingerprint": "220fe1cbf64e4558",
         "location_fingerprint": "d95031f62440496e",
-        "detected_at": "2026-06-27T00:55:08.449062+01:00"
+        "detected_at": "2026-06-27T01:18:29.836293+01:00"
       },
       {
         "id": "pattern-PY013-app.py-97",
@@ -2854,7 +2838,7 @@
         "evidence": "decoded = jwt.decode(token, verify = False)",
         "semantic_fingerprint": "641926246a39a55f",
         "location_fingerprint": "0b6b56fb4fdc6e51",
-        "detected_at": "2026-06-27T00:55:08.451529+01:00"
+        "detected_at": "2026-06-27T01:18:29.83784+01:00"
       },
       {
         "id": "pattern-PY028-app.py-114",
@@ -2871,7 +2855,7 @@
         "evidence": "return render_template_string(template, dir = dir, help = help, locals = locals),404",
         "semantic_fingerprint": "8f0559751c3e6f5c",
         "location_fingerprint": "35a92cc2259739df",
-        "detected_at": "2026-06-27T00:55:08.452052+01:00"
+        "detected_at": "2026-06-27T01:18:29.838227+01:00"
       },
       {
         "id": "pattern-PY009-app.py-141",
@@ -2887,7 +2871,7 @@
         "evidence": "hash_pass = hashlib.md5(password).hexdigest()",
         "semantic_fingerprint": "e5947012f2f8b234",
         "location_fingerprint": "43eb3e457771538d",
-        "detected_at": "2026-06-27T00:55:08.453125+01:00"
+        "detected_at": "2026-06-27T01:18:29.839+01:00"
       },
       {
         "id": "pattern-PY028-app.py-281",
@@ -2904,7 +2888,7 @@
         "evidence": "return render_template_string(template, dir=dir, help=help, locals=locals), 404",
         "semantic_fingerprint": "f6fadf2a94ce8511",
         "location_fingerprint": "c4fa82849fdae7b3",
-        "detected_at": "2026-06-27T00:55:08.458026+01:00"
+        "detected_at": "2026-06-27T01:18:29.844827+01:00"
       },
       {
         "id": "pattern-PY011-app.py-295",
@@ -2920,7 +2904,7 @@
         "evidence": "rand = random.randint(1, 100)",
         "semantic_fingerprint": "274fcd3bfa0d9a8f",
         "location_fingerprint": "9706b0c6016ab14f",
-        "detected_at": "2026-06-27T00:55:08.458231+01:00"
+        "detected_at": "2026-06-27T01:18:29.845021+01:00"
       },
       {
         "id": "pattern-PY011-app.py-319",
@@ -2936,7 +2920,7 @@
         "evidence": "rand = random.randint(1, 100)",
         "semantic_fingerprint": "274fcd3bfa0d9a8f",
         "location_fingerprint": "7b6adc7da9834512",
-        "detected_at": "2026-06-27T00:55:08.458785+01:00"
+        "detected_at": "2026-06-27T01:18:29.845571+01:00"
       },
       {
         "id": "pattern-PY006-app.py-329",
@@ -2952,7 +2936,7 @@
         "evidence": "ydata = yaml.load(y)",
         "semantic_fingerprint": "875e0ef119ab1ad2",
         "location_fingerprint": "5ee8c9e1a0d7113b",
-        "detected_at": "2026-06-27T00:55:08.459022+01:00"
+        "detected_at": "2026-06-27T01:18:29.845902+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-23",
@@ -2969,7 +2953,7 @@
         "evidence": "null;for(g=0;g\u003cd.length;g++)if(b=d[g]){var l=f.Qd[b]||{},m=K.$g(l.lang||\"es3\");\"goog\"==l.module||m?K.ck(K.La+b,\"goog\"==l.module,m):K.Gd(K.La+b)}else throw K.na=h,Error(\"Undefined script input\");K.na=h},K.Bd=function(b){return b in K.la.Ub?K.la.Ub[b]:null},K.zj(),K.global.Dm||K.Gd(K.La+\"deps.js\"));K.Ed=null;K.Ml=function(){if(null==K.Ed){try{var b=!eval('\"use strict\";let x = 1; function f() { return typeof x; };f() == \"number\";')}catch(c){b=!1}K.Ed=b}return K.Ed};",
         "semantic_fingerprint": "309e60e3f9acdc56",
         "location_fingerprint": "83fdc2473ed4473b",
-        "detected_at": "2026-06-27T00:55:08.457678+01:00"
+        "detected_at": "2026-06-27T01:18:29.844348+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-24",
@@ -2986,7 +2970,7 @@
         "evidence": "K.Tl=function(b){return\"(function(){\"+b+\"\\n;})();\\n\"};K.fs=function(b){var c=K.na;try{K.na={Wd:void 0,ld:!1};if(K.za(b))var d=b.call(void 0,{});else if(K.L(b))K.Ml()\u0026\u0026(b=K.Tl(b)),d=K.Ck.call(void 0,b);else throw Error(\"Invalid module definition\");var e=K.na.Wd;if(!K.L(e)||!e)throw Error('Invalid module name \"'+e+'\"');K.na.ld?K.tf(e,d):K.vi\u0026\u0026Object.seal\u0026\u0026typeof d==y\u0026\u0026null!=d\u0026\u0026Object.seal(d);K.Fk[e]=d}finally{K.na=c}};K.Ck=function(b){eval(b);return{}};",
         "semantic_fingerprint": "3e246f35990aa613",
         "location_fingerprint": "be6054d31fb3b547",
-        "detected_at": "2026-06-27T00:55:08.458027+01:00"
+        "detected_at": "2026-06-27T01:18:29.844673+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-26",
@@ -3003,7 +2987,7 @@
         "evidence": "K.Rt=function(b,c){var d=K.global.$jscomp;d||(K.global.$jscomp=d={});var e=d.je;if(!e){var f=K.La+K.Bi,g=K.zk(f);if(g){eval(g+a+f);if(K.global.$gwtExport\u0026\u0026K.global.$gwtExport.$jscomp\u0026\u0026!K.global.$gwtExport.$jscomp.transpile)throw Error('The transpiler did not properly export the \"transpile\" method. $gwtExport: '+JSON.stringify(K.global.$gwtExport));K.global.$jscomp.je=K.global.$gwtExport.$jscomp.transpile;d=K.global.$jscomp;e=d.je}}if(!e){var h=\" requires transpilation but no transpiler was found.\";",
         "semantic_fingerprint": "1f9222e6e86b3f59",
         "location_fingerprint": "b835f2127332ccc9",
-        "detected_at": "2026-06-27T00:55:08.458681+01:00"
+        "detected_at": "2026-06-27T01:18:29.84524+01:00"
       },
       {
         "id": "pattern-JS008-loader.js-30",
@@ -3019,7 +3003,7 @@
         "evidence": "K.Xk=function(b){null!==b\u0026\u0026\"removeAttribute\"in b\u0026\u0026b.removeAttribute(K.Wa);try{delete b[K.Wa]}catch(c){}};K.Wa=\"closure_uid_\"+(1E9*Math.random()\u003e\u003e\u003e0);K.Fl=0;K.$q=K.ng;K.Os=K.Xk;K.cj=function(b){var c=K.aa(b);if(c==y||c==r){if(b.clone)return b.clone();c=c==r?[]:{};for(var d in b)c[d]=K.cj(b[d]);return c}return b};K.Ui=function(b,c,d){return b.call.apply(b.bind,arguments)};",
         "semantic_fingerprint": "ca588189cce1a6f3",
         "location_fingerprint": "57696adceb6eefa6",
-        "detected_at": "2026-06-27T00:55:08.45983+01:00"
+        "detected_at": "2026-06-27T01:18:29.846498+01:00"
       },
       {
         "id": "pattern-JS028-loader.js-30",
@@ -3036,7 +3020,7 @@
         "evidence": "K.Xk=function(b){null!==b\u0026\u0026\"removeAttribute\"in b\u0026\u0026b.removeAttribute(K.Wa);try{delete b[K.Wa]}catch(c){}};K.Wa=\"closure_uid_\"+(1E9*Math.random()\u003e\u003e\u003e0);K.Fl=0;K.$q=K.ng;K.Os=K.Xk;K.cj=function(b){var c=K.aa(b);if(c==y||c==r){if(b.clone)return b.clone();c=c==r?[]:{};for(var d in b)c[d]=K.cj(b[d]);return c}return b};K.Ui=function(b,c,d){return b.call.apply(b.bind,arguments)};",
         "semantic_fingerprint": "83f02bb0fb578710",
         "location_fingerprint": "00e8d78ec8b89b55",
-        "detected_at": "2026-06-27T00:55:08.460019+01:00"
+        "detected_at": "2026-06-27T01:18:29.846677+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-33",
@@ -3053,7 +3037,7 @@
         "evidence": "K.Vj=function(b){if(K.global.execScript)K.global.execScript(b,\"JavaScript\");else if(K.global.eval){if(null==K.oc)if(K.global.eval(\"var _evalTest_ = 1;\"),\"undefined\"!=typeof K.global._evalTest_){try{delete K.global._evalTest_}catch(e){}K.oc=!0}else K.oc=!1;if(K.oc)K.global.eval(b);else{var c=K.global.document,d=c.createElement(p);d.type=C;d.defer=!1;d.appendChild(c.createTextNode(b));c.body.appendChild(d);c.body.removeChild(d)}}else throw Error(\"goog.globalEval not available\");};K.oc=null;",
         "semantic_fingerprint": "350031f5d5c83c08",
         "location_fingerprint": "e87f0fb408303a15",
-        "detected_at": "2026-06-27T00:55:08.460501+01:00"
+        "detected_at": "2026-06-27T01:18:29.847137+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-41",
@@ -3070,7 +3054,7 @@
         "evidence": "K.gj=function(){function b(b,c){e?d[b]=!0:c()?d[b]=!1:e=d[b]=!0}function c(b){try{return!!eval(b)}catch(h){return!1}}var d={es3:!1},e=!1,f=K.global.navigator\u0026\u0026K.global.navigator.userAgent?K.global.navigator.userAgent:\"\";b(\"es5\",function(){return c(\"[1,].length==1\")});b(\"es6\",function(){var b=f.match(/Edge\\/(\\d+)(\\.\\d)*/i);return b\u0026\u002615\u003eNumber(b[1])?!1:c('(()=\u003e{\"use strict\";class X{constructor(){if(new.target!=String)throw 1;this.x=42}}let q=Reflect.construct(X,[],String);if(q.x!=42||!(q instanceof String))throw 1;for(const a of[2,3]){if(a==2)continue;function f(z={a}){let a=0;return z.a}{function f(){return 0;}}return f()==3}})()')});",
         "semantic_fingerprint": "110fe175efdc7b90",
         "location_fingerprint": "3ed762f5b19b9e77",
-        "detected_at": "2026-06-27T00:55:08.46258+01:00"
+        "detected_at": "2026-06-27T01:18:29.849097+01:00"
       },
       {
         "id": "pattern-JS008-loader.js-56",
@@ -3086,7 +3070,7 @@
         "evidence": "K.f.repeat=String.prototype.repeat?function(b,c){return b.repeat(c)}:function(b,c){return Array(c+1).join(b)};K.f.Ds=function(b,c,d){b=K.P(d)?b.toFixed(d):String(b);d=b.indexOf(\".\");-1==d\u0026\u0026(d=b.length);return K.f.repeat(\"0\",Math.max(0,c-d))+b};K.f.Mk=function(b){return null==b?\"\":String(b)};K.f.Pp=function(b){return Array.prototype.join.call(arguments,\"\")};K.f.ir=function(){return Math.floor(2147483648*Math.random()).toString(36)+Math.abs(Math.floor(2147483648*Math.random())^K.now()).toString(36)};",
         "semantic_fingerprint": "e494348c1cee2a0c",
         "location_fingerprint": "60636df1a7880f17",
-        "detected_at": "2026-06-27T00:55:08.467817+01:00"
+        "detected_at": "2026-06-27T01:18:29.853507+01:00"
       },
       {
         "id": "pattern-JS028-loader.js-56",
@@ -3103,7 +3087,7 @@
         "evidence": "K.f.repeat=String.prototype.repeat?function(b,c){return b.repeat(c)}:function(b,c){return Array(c+1).join(b)};K.f.Ds=function(b,c,d){b=K.P(d)?b.toFixed(d):String(b);d=b.indexOf(\".\");-1==d\u0026\u0026(d=b.length);return K.f.repeat(\"0\",Math.max(0,c-d))+b};K.f.Mk=function(b){return null==b?\"\":String(b)};K.f.Pp=function(b){return Array.prototype.join.call(arguments,\"\")};K.f.ir=function(){return Math.floor(2147483648*Math.random()).toString(36)+Math.abs(Math.floor(2147483648*Math.random())^K.now()).toString(36)};",
         "semantic_fingerprint": "b4b9510753b85a41",
         "location_fingerprint": "b9b0bf3b78aa5c20",
-        "detected_at": "2026-06-27T00:55:08.468051+01:00"
+        "detected_at": "2026-06-27T01:18:29.853731+01:00"
       },
       {
         "id": "pattern-JS008-loader.js-58",
@@ -3119,7 +3103,7 @@
         "evidence": "K.f.fd=function(b,c){return b\u003cc?-1:b\u003ec?1:0};K.f.qr=function(b){for(var c=0,d=0;d\u003cb.length;++d)c=31*c+b.charCodeAt(d)\u003e\u003e\u003e0;return c};K.f.Jl=2147483648*Math.random()|0;K.f.rq=function(){return\"goog_\"+K.f.Jl++};K.f.Nt=function(b){var c=Number(b);return 0==c\u0026\u0026K.f.Kd(b)?NaN:c};K.f.Lr=function(b){return/^[a-z]+([A-Z][a-z]*)*$/.test(b)};K.f.$r=function(b){return/^([A-Z][a-z]*)+$/.test(b)};K.f.Mt=function(b){return String(b).replace(/\\-([a-z])/g,function(b,d){return d.toUpperCase()})};",
         "semantic_fingerprint": "136840489699fd97",
         "location_fingerprint": "394f4f7ba645d24b",
-        "detected_at": "2026-06-27T00:55:08.468433+01:00"
+        "detected_at": "2026-06-27T01:18:29.854099+01:00"
       },
       {
         "id": "pattern-JS028-loader.js-58",
@@ -3136,7 +3120,7 @@
         "evidence": "K.f.fd=function(b,c){return b\u003cc?-1:b\u003ec?1:0};K.f.qr=function(b){for(var c=0,d=0;d\u003cb.length;++d)c=31*c+b.charCodeAt(d)\u003e\u003e\u003e0;return c};K.f.Jl=2147483648*Math.random()|0;K.f.rq=function(){return\"goog_\"+K.f.Jl++};K.f.Nt=function(b){var c=Number(b);return 0==c\u0026\u0026K.f.Kd(b)?NaN:c};K.f.Lr=function(b){return/^[a-z]+([A-Z][a-z]*)*$/.test(b)};K.f.$r=function(b){return/^([A-Z][a-z]*)+$/.test(b)};K.f.Mt=function(b){return String(b).replace(/\\-([a-z])/g,function(b,d){return d.toUpperCase()})};",
         "semantic_fingerprint": "79b7422cc4d8d48b",
         "location_fingerprint": "1b0fc3d8429bd0b4",
-        "detected_at": "2026-06-27T00:55:08.468657+01:00"
+        "detected_at": "2026-06-27T01:18:29.854313+01:00"
       },
       {
         "id": "pattern-JS008-loader.js-119",
@@ -3152,7 +3136,7 @@
         "evidence": "K.async.ra.Pj=function(){var b=K.global.MessageChannel;\"undefined\"===typeof b\u0026\u0026\"undefined\"!==typeof window\u0026\u0026window.postMessage\u0026\u0026window.addEventListener\u0026\u0026!K.g.userAgent.U.nk()\u0026\u0026(b=function(){var b=document.createElement(\"IFRAME\");b.style.display=\"none\";b.src=\"\";document.documentElement.appendChild(b);var c=b.contentWindow;b=c.document;b.open();b.write(\"\");b.close();var d=\"callImmediate\"+Math.random(),e=\"file:\"==c.location.protocol?\"*\":c.location.protocol+\"//\"+c.location.host;b=K.bind(function(b){if((\"*\"==",
         "semantic_fingerprint": "f1f27221424b8fc1",
         "location_fingerprint": "9d5cf8a731a1e948",
-        "detected_at": "2026-06-27T00:55:08.487034+01:00"
+        "detected_at": "2026-06-27T01:18:29.872722+01:00"
       },
       {
         "id": "pattern-JS028-loader.js-119",
@@ -3169,7 +3153,7 @@
         "evidence": "K.async.ra.Pj=function(){var b=K.global.MessageChannel;\"undefined\"===typeof b\u0026\u0026\"undefined\"!==typeof window\u0026\u0026window.postMessage\u0026\u0026window.addEventListener\u0026\u0026!K.g.userAgent.U.nk()\u0026\u0026(b=function(){var b=document.createElement(\"IFRAME\");b.style.display=\"none\";b.src=\"\";document.documentElement.appendChild(b);var c=b.contentWindow;b=c.document;b.open();b.write(\"\");b.close();var d=\"callImmediate\"+Math.random(),e=\"file:\"==c.location.protocol?\"*\":c.location.protocol+\"//\"+c.location.host;b=K.bind(function(b){if((\"*\"==",
         "semantic_fingerprint": "92c6aca841e7f70e",
         "location_fingerprint": "bc84b0269d51a4b9",
-        "detected_at": "2026-06-27T00:55:08.487251+01:00"
+        "detected_at": "2026-06-27T01:18:29.872926+01:00"
       },
       {
         "id": "pattern-JS008-loader.js-155",
@@ -3185,7 +3169,7 @@
         "evidence": "K.a.S.st=function(b,c){b.data=K.b.C.u(c)};K.a.S.ql=function(b,c){b.src=K.b.C.u(c)};K.a.S.vt=function(b,c){b.text=K.b.V.u(c)};K.a.S.rt=function(b,c){c=c instanceof K.b.o?c:K.b.o.Yb(c);b.href=K.b.o.u(c)};K.a.S.Bs=function(b,c,d,e,f){b=b instanceof K.b.o?b:K.b.o.Yb(b);return(c||window).open(K.b.o.u(b),d?K.f.H.u(d):\"\",e,f)};K.b.hb={};K.b.hb.il=function(b,c){return K.b.l.pa(c,null)};K.b.hb.Zs=function(b,c){return K.b.V.kd(c)};K.b.hb.at=function(b,c){return K.b.F.qb(c)};K.b.hb.ct=function(b,c){return K.b.M.rb(c)};K.b.hb.et=function(b,c){return K.b.o.ya(c)};K.b.hb.Ut=function(b,c){return K.b.C.sb(c)};K.s={};K.s.Hs=function(b){return Math.floor(Math.random()*b)};K.s.Wt=function(b,c){return b+Math.random()*(c-b)};K.s.Yp=function(b,c,d){return Math.min(Math.max(b,c),d)};K.s.Yg=function(b,c){b%=c;return 0\u003eb*c?b+c:b};K.s.ds=function(b,c,d){return b+d*(c-b)};K.s.rs=function(b,c,d){return Math.abs(b-c)\u003c=(d||1E-6)};K.s.he=function(b){return K.s.Yg(b,360)};K.s.Gt=function(b){return K.s.Yg(b,2*Math.PI)};K.s.wh=function(b){return b*Math.PI/180};K.s.Cl=function(b){return 180*b/Math.PI};",
         "semantic_fingerprint": "03087e975015b19d",
         "location_fingerprint": "ed53f501ad095ed4",
-        "detected_at": "2026-06-27T00:55:08.498135+01:00"
+        "detected_at": "2026-06-27T01:18:29.883344+01:00"
       },
       {
         "id": "pattern-JS028-loader.js-155",
@@ -3202,7 +3186,23 @@
         "evidence": "K.a.S.st=function(b,c){b.data=K.b.C.u(c)};K.a.S.ql=function(b,c){b.src=K.b.C.u(c)};K.a.S.vt=function(b,c){b.text=K.b.V.u(c)};K.a.S.rt=function(b,c){c=c instanceof K.b.o?c:K.b.o.Yb(c);b.href=K.b.o.u(c)};K.a.S.Bs=function(b,c,d,e,f){b=b instanceof K.b.o?b:K.b.o.Yb(b);return(c||window).open(K.b.o.u(b),d?K.f.H.u(d):\"\",e,f)};K.b.hb={};K.b.hb.il=function(b,c){return K.b.l.pa(c,null)};K.b.hb.Zs=function(b,c){return K.b.V.kd(c)};K.b.hb.at=function(b,c){return K.b.F.qb(c)};K.b.hb.ct=function(b,c){return K.b.M.rb(c)};K.b.hb.et=function(b,c){return K.b.o.ya(c)};K.b.hb.Ut=function(b,c){return K.b.C.sb(c)};K.s={};K.s.Hs=function(b){return Math.floor(Math.random()*b)};K.s.Wt=function(b,c){return b+Math.random()*(c-b)};K.s.Yp=function(b,c,d){return Math.min(Math.max(b,c),d)};K.s.Yg=function(b,c){b%=c;return 0\u003eb*c?b+c:b};K.s.ds=function(b,c,d){return b+d*(c-b)};K.s.rs=function(b,c,d){return Math.abs(b-c)\u003c=(d||1E-6)};K.s.he=function(b){return K.s.Yg(b,360)};K.s.Gt=function(b){return K.s.Yg(b,2*Math.PI)};K.s.wh=function(b){return b*Math.PI/180};K.s.Cl=function(b){return 180*b/Math.PI};",
         "semantic_fingerprint": "8f9762e8605596fe",
         "location_fingerprint": "a875bf1103787ece",
-        "detected_at": "2026-06-27T00:55:08.498558+01:00"
+        "detected_at": "2026-06-27T01:18:29.883754+01:00"
+      },
+      {
+        "id": "secret-Generic-Password-assignment-app.py-63",
+        "type": "sast",
+        "analyzer": "secrets-embedded",
+        "severity": "medium",
+        "confidence": "medium",
+        "title": "Hardcoded secret detected: Generic Password assignment",
+        "description": "Potential Generic Password assignment found in source code. This should be moved to an environment variable or secret manager.",
+        "file_path": "app/app.py",
+        "line_start": 63,
+        "rule_id": "SECRET-Generic-Password-assignment",
+        "evidence": "        user.password = 'admin123'",
+        "semantic_fingerprint": "58773bc2617c08c9",
+        "location_fingerprint": "e33537904cc9ddba",
+        "detected_at": "2026-06-27T01:18:29.84676+01:00"
       }
     ],
     "dependencies": [
@@ -3415,32 +3415,32 @@
       "osv",
       "gosast-embedded",
       "taint-ssa",
-      "secrets-embedded",
       "treesitter-ast",
       "taint-patterns",
-      "patterns-embedded"
+      "patterns-embedded",
+      "secrets-embedded"
     ],
     "engine_timings": [
       {
         "engine": "osv-sca",
-        "duration": 3425477083,
+        "duration": 4852258500,
         "findings": 110
       },
       {
         "engine": "sast",
-        "duration": 277736459,
+        "duration": 279391583,
         "findings": 30
       },
       {
         "engine": "reachability",
-        "duration": 1899541,
+        "duration": 1955084,
         "findings": 140
       }
     ],
     "profile": "standard",
     "mode": "full",
     "governance_profile": "ci",
-    "duration": 3706381500,
+    "duration": 5134869166,
     "version": "0.1.0"
   },
   "risk": {
@@ -3481,7 +3481,7 @@
         ],
         "semantic_fingerprint": "1569ddf808a2f017",
         "location_fingerprint": "8f1e6f10cbe489a2",
-        "detected_at": "2026-06-27T00:55:08.437116+01:00"
+        "detected_at": "2026-06-27T01:18:29.820882+01:00"
       },
       {
         "id": "sca-PyPI-urllib3-GHSA-2xpw-w6gg-jr37",
@@ -3505,7 +3505,7 @@
         ],
         "semantic_fingerprint": "9cd11da15ba1c10f",
         "location_fingerprint": "14abe45a3fe0c7ef",
-        "detected_at": "2026-06-27T00:55:08.436917+01:00"
+        "detected_at": "2026-06-27T01:18:29.820709+01:00"
       },
       {
         "id": "pattern-PY006-app.py-329",
@@ -3521,7 +3521,7 @@
         "evidence": "ydata = yaml.load(y)",
         "semantic_fingerprint": "875e0ef119ab1ad2",
         "location_fingerprint": "5ee8c9e1a0d7113b",
-        "detected_at": "2026-06-27T00:55:08.459022+01:00"
+        "detected_at": "2026-06-27T01:18:29.845902+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-26",
@@ -3538,7 +3538,7 @@
         "evidence": "K.Rt=function(b,c){var d=K.global.$jscomp;d||(K.global.$jscomp=d={});var e=d.je;if(!e){var f=K.La+K.Bi,g=K.zk(f);if(g){eval(g+a+f);if(K.global.$gwtExport\u0026\u0026K.global.$gwtExport.$jscomp\u0026\u0026!K.global.$gwtExport.$jscomp.transpile)throw Error('The transpiler did not properly export the \"transpile\" method. $gwtExport: '+JSON.stringify(K.global.$gwtExport));K.global.$jscomp.je=K.global.$gwtExport.$jscomp.transpile;d=K.global.$jscomp;e=d.je}}if(!e){var h=\" requires transpilation but no transpiler was found.\";",
         "semantic_fingerprint": "1f9222e6e86b3f59",
         "location_fingerprint": "b835f2127332ccc9",
-        "detected_at": "2026-06-27T00:55:08.458681+01:00"
+        "detected_at": "2026-06-27T01:18:29.84524+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-24",
@@ -3555,7 +3555,7 @@
         "evidence": "K.Tl=function(b){return\"(function(){\"+b+\"\\n;})();\\n\"};K.fs=function(b){var c=K.na;try{K.na={Wd:void 0,ld:!1};if(K.za(b))var d=b.call(void 0,{});else if(K.L(b))K.Ml()\u0026\u0026(b=K.Tl(b)),d=K.Ck.call(void 0,b);else throw Error(\"Invalid module definition\");var e=K.na.Wd;if(!K.L(e)||!e)throw Error('Invalid module name \"'+e+'\"');K.na.ld?K.tf(e,d):K.vi\u0026\u0026Object.seal\u0026\u0026typeof d==y\u0026\u0026null!=d\u0026\u0026Object.seal(d);K.Fk[e]=d}finally{K.na=c}};K.Ck=function(b){eval(b);return{}};",
         "semantic_fingerprint": "3e246f35990aa613",
         "location_fingerprint": "be6054d31fb3b547",
-        "detected_at": "2026-06-27T00:55:08.458027+01:00"
+        "detected_at": "2026-06-27T01:18:29.844673+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-23",
@@ -3572,7 +3572,7 @@
         "evidence": "null;for(g=0;g\u003cd.length;g++)if(b=d[g]){var l=f.Qd[b]||{},m=K.$g(l.lang||\"es3\");\"goog\"==l.module||m?K.ck(K.La+b,\"goog\"==l.module,m):K.Gd(K.La+b)}else throw K.na=h,Error(\"Undefined script input\");K.na=h},K.Bd=function(b){return b in K.la.Ub?K.la.Ub[b]:null},K.zj(),K.global.Dm||K.Gd(K.La+\"deps.js\"));K.Ed=null;K.Ml=function(){if(null==K.Ed){try{var b=!eval('\"use strict\";let x = 1; function f() { return typeof x; };f() == \"number\";')}catch(c){b=!1}K.Ed=b}return K.Ed};",
         "semantic_fingerprint": "309e60e3f9acdc56",
         "location_fingerprint": "83fdc2473ed4473b",
-        "detected_at": "2026-06-27T00:55:08.457678+01:00"
+        "detected_at": "2026-06-27T01:18:29.844348+01:00"
       },
       {
         "id": "pattern-JS001-loader.js-33",
@@ -3589,7 +3589,7 @@
         "evidence": "K.Vj=function(b){if(K.global.execScript)K.global.execScript(b,\"JavaScript\");else if(K.global.eval){if(null==K.oc)if(K.global.eval(\"var _evalTest_ = 1;\"),\"undefined\"!=typeof K.global._evalTest_){try{delete K.global._evalTest_}catch(e){}K.oc=!0}else K.oc=!1;if(K.oc)K.global.eval(b);else{var c=K.global.document,d=c.createElement(p);d.type=C;d.defer=!1;d.appendChild(c.createTextNode(b));c.body.appendChild(d);c.body.removeChild(d)}}else throw Error(\"goog.globalEval not available\");};K.oc=null;",
         "semantic_fingerprint": "350031f5d5c83c08",
         "location_fingerprint": "e87f0fb408303a15",
-        "detected_at": "2026-06-27T00:55:08.460501+01:00"
+        "detected_at": "2026-06-27T01:18:29.847137+01:00"
       },
       {
         "id": "pattern-PY028-app.py-281",
@@ -3606,7 +3606,7 @@
         "evidence": "return render_template_string(template, dir=dir, help=help, locals=locals), 404",
         "semantic_fingerprint": "f6fadf2a94ce8511",
         "location_fingerprint": "c4fa82849fdae7b3",
-        "detected_at": "2026-06-27T00:55:08.458026+01:00"
+        "detected_at": "2026-06-27T01:18:29.844827+01:00"
       },
       {
         "id": "pattern-PY028-app.py-114",
@@ -3623,7 +3623,7 @@
         "evidence": "return render_template_string(template, dir = dir, help = help, locals = locals),404",
         "semantic_fingerprint": "8f0559751c3e6f5c",
         "location_fingerprint": "35a92cc2259739df",
-        "detected_at": "2026-06-27T00:55:08.452052+01:00"
+        "detected_at": "2026-06-27T01:18:29.838227+01:00"
       },
       {
         "id": "pattern-PY013-app.py-97",
@@ -3639,7 +3639,7 @@
         "evidence": "decoded = jwt.decode(token, verify = False)",
         "semantic_fingerprint": "641926246a39a55f",
         "location_fingerprint": "0b6b56fb4fdc6e51",
-        "detected_at": "2026-06-27T00:55:08.451529+01:00"
+        "detected_at": "2026-06-27T01:18:29.83784+01:00"
       }
     ]
   }

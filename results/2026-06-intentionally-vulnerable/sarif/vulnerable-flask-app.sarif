@@ -2871,32 +2871,6 @@
           }
         },
         {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/app.py"
-                },
-                "region": {
-                  "startLine": 63
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "58773bc2617c08c9",
-            "location_fingerprint": "e33537904cc9ddba",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "TS-PY007",
           "level": "warning",
           "message": {
@@ -3667,14 +3641,40 @@
             "confidence": "medium",
             "cwe_id": "CWE-611"
           }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58773bc2617c08c9",
+            "location_fingerprint": "e33537904cc9ddba",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
         }
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:55:05Z",
-          "endTimeUtc": "2026-06-26T23:55:08Z",
+          "startTimeUtc": "2026-06-27T00:18:24Z",
+          "endTimeUtc": "2026-06-27T00:18:30Z",
           "properties": {
-            "scan_id": "20260626235508-X9F",
+            "scan_id": "20260627001830-HA\\",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

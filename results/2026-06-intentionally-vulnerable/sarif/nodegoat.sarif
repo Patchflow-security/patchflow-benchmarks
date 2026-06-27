@@ -455,6 +455,110 @@
           }
         },
         {
+          "ruleId": "SECRET-Database-Connection-URL",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: Database Connection URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "README.md"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "16fa52aa9a57303e",
+            "location_fingerprint": "aeb0c20f71a6b1cd",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Database-Connection-URL",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: Database Connection URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "README.md"
+                },
+                "region": {
+                  "startLine": 135
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "16fa52aa9a57303e",
+            "location_fingerprint": "1a937c2ee55756db",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-RSA-Private-Key",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret detected: RSA Private Key"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "artifacts/cert/server.key"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "32f536664fdd3b68",
+            "location_fingerprint": "41023fd31a33dd4a",
+            "analyzer": "secrets-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/views/tutorial/a1.html"
+                },
+                "region": {
+                  "startLine": 220
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "891624cdbfce32e3",
+            "location_fingerprint": "19efd3070865d8fc",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
           "ruleId": "JS021",
           "level": "error",
           "message": {
@@ -694,33 +798,6 @@
           }
         },
         {
-          "ruleId": "JS026",
-          "level": "warning",
-          "message": {
-            "text": "XSS via res.write with unescaped content"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/routes/research.js"
-                },
-                "region": {
-                  "startLine": 25
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "c0c4a030b535f565",
-            "location_fingerprint": "43208f0185a2d0f2",
-            "analyzer": "patterns-embedded",
-            "severity": "medium",
-            "confidence": "medium",
-            "cwe_id": "CWE-79"
-          }
-        },
-        {
           "ruleId": "JS001",
           "level": "error",
           "message": {
@@ -880,6 +957,33 @@
             "severity": "high",
             "confidence": "high",
             "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS026",
+          "level": "warning",
+          "message": {
+            "text": "XSS via res.write with unescaped content"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/routes/research.js"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c0c4a030b535f565",
+            "location_fingerprint": "43208f0185a2d0f2",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
           }
         },
         {
@@ -1175,110 +1279,6 @@
           }
         },
         {
-          "ruleId": "SECRET-Database-Connection-URL",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: Database Connection URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "README.md"
-                },
-                "region": {
-                  "startLine": 61
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "16fa52aa9a57303e",
-            "location_fingerprint": "aeb0c20f71a6b1cd",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-Database-Connection-URL",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: Database Connection URL"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "README.md"
-                },
-                "region": {
-                  "startLine": 135
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "16fa52aa9a57303e",
-            "location_fingerprint": "1a937c2ee55756db",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-RSA-Private-Key",
-          "level": "error",
-          "message": {
-            "text": "Hardcoded secret detected: RSA Private Key"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "artifacts/cert/server.key"
-                },
-                "region": {
-                  "startLine": 1
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "32f536664fdd3b68",
-            "location_fingerprint": "41023fd31a33dd4a",
-            "analyzer": "secrets-embedded",
-            "severity": "high",
-            "confidence": "high"
-          }
-        },
-        {
-          "ruleId": "SECRET-Generic-Password-assignment",
-          "level": "warning",
-          "message": {
-            "text": "Hardcoded secret detected: Generic Password assignment"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "app/views/tutorial/a1.html"
-                },
-                "region": {
-                  "startLine": 220
-                }
-              }
-            }
-          ],
-          "properties": {
-            "semantic_fingerprint": "891624cdbfce32e3",
-            "location_fingerprint": "19efd3070865d8fc",
-            "analyzer": "secrets-embedded",
-            "severity": "medium",
-            "confidence": "medium"
-          }
-        },
-        {
           "ruleId": "TS-JS001",
           "level": "error",
           "message": {
@@ -1551,10 +1551,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:54:34Z",
-          "endTimeUtc": "2026-06-26T23:54:36Z",
+          "startTimeUtc": "2026-06-27T00:17:41Z",
+          "endTimeUtc": "2026-06-27T00:17:44Z",
           "properties": {
-            "scan_id": "20260626235436-@oZ",
+            "scan_id": "20260627001744-hQ?",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"

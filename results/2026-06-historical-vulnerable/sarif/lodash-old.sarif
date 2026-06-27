@@ -248,6 +248,240 @@
           "ruleId": "sca-osv",
           "level": "warning",
           "message": {
+            "text": "lodash@4.17.10: Regular Expression Denial of Service (ReDoS) in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ab68583219323189",
+            "location_fingerprint": "dde8eeddca6a3ec8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: Command Injection in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dec058c42170e5cd",
+            "location_fingerprint": "45d77b8351606d7b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: Prototype Pollution in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8db92e65b2d3ec02",
+            "location_fingerprint": "8de7b64d63e5a24c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dd8124d59f1174d2",
+            "location_fingerprint": "86c8efc568effc1d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: Prototype Pollution in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d566546d29438498",
+            "location_fingerprint": "886ddcd7bebe72f8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: Prototype Pollution in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dd71cea8b93fb58e",
+            "location_fingerprint": "53b134a601e10da0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: lodash vulnerable to Code Injection via `_.template` imports key names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0a31e8b5746a9dff",
+            "location_fingerprint": "8d38a92af4a639c3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: Regular Expression Denial of Service (ReDoS) in lodash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c5d5980ca4b6b0ad",
+            "location_fingerprint": "fecb7f5831cad6a3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lodash@4.17.10: Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d3ddb13c2981292e",
+            "location_fingerprint": "820f57e29f54b451",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lodash",
+            "package_version": "4.17.10",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
             "text": "lodash@4.17.3: Regular Expression Denial of Service (ReDoS) in lodash"
           },
           "locations": [
@@ -613,10 +847,10 @@
       ],
       "invocations": [
         {
-          "startTimeUtc": "2026-06-26T23:55:47Z",
-          "endTimeUtc": "2026-06-26T23:55:55Z",
+          "startTimeUtc": "2026-06-27T00:13:23Z",
+          "endTimeUtc": "2026-06-27T00:13:33Z",
           "properties": {
-            "scan_id": "20260626235555-PSJ",
+            "scan_id": "20260627001333-0lW",
             "version": "0.1.0",
             "profile": "standard",
             "mode": "full"
