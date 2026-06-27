@@ -1,0 +1,102 @@
+{
+  "suite": "patchflow-benchmark-v1-test-two",
+  "date": "2026-06-26",
+  "patchflow_version": "0.1.0",
+  "repos_scanned": 2,
+  "total_loc": 47537,
+  "total_findings": 178,
+  "confirmed_true_positives": 0,
+  "false_positives": 0,
+  "unknown_unreviewed": 178,
+  "avg_scan_time": 2374193354,
+  "cache_warm_speedup_pct": 0,
+  "sarif_valid_count": 2,
+  "sarif_total_count": 2,
+  "avg_recall": 1,
+  "per_repo": [
+    {
+      "repo_name": "dvga",
+      "repo_type": "intentionally-vulnerable",
+      "language": "python",
+      "loc": 45371,
+      "files_scanned": 139,
+      "scan_duration": 4651438542,
+      "cold_duration": 4651438542,
+      "warm_duration": 4651438542,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast",
+        "reachability"
+      ],
+      "total_findings": 158,
+      "by_severity": {
+        "high": 53,
+        "low": 13,
+        "medium": 92
+      },
+      "by_confidence": {
+        "high": 103,
+        "medium": 55
+      },
+      "by_type": {
+        "sast": 95,
+        "sca": 63
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 1419,
+      "recall": 1,
+      "expected_detected": [
+        "CWE-89",
+        "CWE-78",
+        "CWE-79",
+        "CWE-918",
+        "CWE-287"
+      ]
+    },
+    {
+      "repo_name": "terragoat",
+      "repo_type": "intentionally-vulnerable",
+      "language": "hcl",
+      "loc": 2166,
+      "files_scanned": 39,
+      "scan_duration": 96948167,
+      "cold_duration": 96948167,
+      "warm_duration": 96948167,
+      "cache_speedup_pct": 0,
+      "engines_used": [
+        "osv-sca",
+        "sast"
+      ],
+      "total_findings": 20,
+      "by_severity": {
+        "high": 10,
+        "low": 4,
+        "medium": 6
+      },
+      "by_confidence": {
+        "high": 4,
+        "low": 2,
+        "medium": 14
+      },
+      "by_type": {
+        "sast": 20
+      },
+      "sarif_generated": true,
+      "sarif_valid": true,
+      "exit_code": 0,
+      "memory_mb": 35,
+      "recall": 1,
+      "expected_detected": [
+        "CWE-798",
+        "CWE-284"
+      ]
+    }
+  ],
+  "hardware": "darwin/arm64",
+  "limitations": [
+    "Precision/noise not computed: no triaged findings. Run `benchmark triage` or supply a review file."
+  ]
+}

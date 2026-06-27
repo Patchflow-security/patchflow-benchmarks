@@ -1,0 +1,1578 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/xvwa/vulnerabilities/cmdi/home.php"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f2d4632440b8449e",
+            "location_fingerprint": "1c5c366a3b81dfec",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP005",
+          "level": "error",
+          "message": {
+            "text": "Use of shell_exec() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/xvwa/vulnerabilities/cmdi/home.php"
+                },
+                "region": {
+                  "startLine": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "03d489e52bc2d91e",
+            "location_fingerprint": "86c6f29421a46d38",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/xvwa/vulnerabilities/php_object_injection/home.php"
+                },
+                "region": {
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "64791a822ae4a141",
+            "location_fingerprint": "468428de8e484cb6",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-PHP002",
+          "level": "error",
+          "message": {
+            "text": "Use of unserialize() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/xvwa/vulnerabilities/php_object_injection/home.php"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "30f1bf8c0db56a9a",
+            "location_fingerprint": "a87e5d6148a61bc0",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/xvwa/js/jquery.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "199836666248922a",
+            "location_fingerprint": "fd9e3d52e189aa95",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "login.php"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ecfba4df791c4305",
+            "location_fingerprint": "134038257a5bfd12",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP012",
+          "level": "error",
+          "message": {
+            "text": "PHP md5 for password hashing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "login.php"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b083925ac6a6badb",
+            "location_fingerprint": "f6c36d69977c45f0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/cmdi/home.php"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "77ba9c113c488f4c",
+            "location_fingerprint": "4865705f04886dc3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/cmdi/home.php"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5714094a7ef32d90",
+            "location_fingerprint": "d761a4a8ecc418ba",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/cmdi/home.php"
+                },
+                "region": {
+                  "startLine": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d2729eb1f314cd5",
+            "location_fingerprint": "f81343f3a4c0c652",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "97312b472bde62dd",
+            "location_fingerprint": "37878dc23075379d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP014",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF via GET request with state change"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "17a4cb314b201c3a",
+            "location_fingerprint": "711f6f6da96c9285",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP011",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 74
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b992a78ba604a335",
+            "location_fingerprint": "63406e4d35525394",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 74
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0f30d813905f1547",
+            "location_fingerprint": "64f3d23435b25681",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 75
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f03003d391c0635a",
+            "location_fingerprint": "6e0cb8bbf95126a7",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP011",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 91
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ce3d65bca04b3dc4",
+            "location_fingerprint": "c01f89830546eb2a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 91
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3c8caf5335811294",
+            "location_fingerprint": "8eed9baf6b568e81",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "setup/home.php"
+                },
+                "region": {
+                  "startLine": 92
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e27d8ae69b75df97",
+            "location_fingerprint": "0e803aa72f63465e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/crypto/home.php"
+                },
+                "region": {
+                  "startLine": 77
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4efbb35a9cb77e95",
+            "location_fingerprint": "fded29d9938829ba",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP014",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF via GET request with state change"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/home.php"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "161c2e82699ca9e4",
+            "location_fingerprint": "be4b2a343757843b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP004",
+          "level": "warning",
+          "message": {
+            "text": "PHP md5/sha1 for passwords"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/home.php"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3ae2b6b1cf4e9aef",
+            "location_fingerprint": "5b65d39c9d322d64",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP012",
+          "level": "error",
+          "message": {
+            "text": "PHP md5 for password hashing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/csrf/home.php"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "53848a42bf3e57cf",
+            "location_fingerprint": "b2c866bc3e11a04e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP005",
+          "level": "error",
+          "message": {
+            "text": "PHP file inclusion with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/fi/home.php"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bcc7fef5ad0d0610",
+            "location_fingerprint": "72c46b26fcb20ff5",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "PHP023",
+          "level": "error",
+          "message": {
+            "text": "PHP file inclusion via include/require with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/fi/home.php"
+                },
+                "region": {
+                  "startLine": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9752f8e4bdc74b41",
+            "location_fingerprint": "e967dd76c2b81a75",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-98"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/formula_injection/export.php"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d61fb1e879a5f89",
+            "location_fingerprint": "2dd5f72a9419e9ed",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP007",
+          "level": "error",
+          "message": {
+            "text": "Deserialization via unserialize()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/php_object_injection/home.php"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a1430063e8f68e10",
+            "location_fingerprint": "a047b9af585fb45a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP001",
+          "level": "error",
+          "message": {
+            "text": "PHP eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/php_object_injection/home.php"
+                },
+                "region": {
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "811563487f471dcf",
+            "location_fingerprint": "0f399b3beb0ee60a",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP eval with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/php_object_injection/home.php"
+                },
+                "region": {
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9add3ed005cd6122",
+            "location_fingerprint": "4f9293335ad07417",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP007",
+          "level": "error",
+          "message": {
+            "text": "Deserialization via unserialize()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/php_object_injection/home.php"
+                },
+                "region": {
+                  "startLine": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cfccd7a545d01720",
+            "location_fingerprint": "e6dc586b2c75e055",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PHP014",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF via GET request with state change"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/missfunc/home.php"
+                },
+                "region": {
+                  "startLine": 50
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "da07c30d10cb5099",
+            "location_fingerprint": "4d9b98509314e7c1",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/bootstrap.min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aa7822a8dfb2cd64",
+            "location_fingerprint": "7c78079ca97bba69",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/bootstrap.min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bedce3f56ce2297c",
+            "location_fingerprint": "d82c99eff99c3c45",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli/home.php"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d8821120af001e99",
+            "location_fingerprint": "d35327b637d1269c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP011",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli/home.php"
+                },
+                "region": {
+                  "startLine": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7195957d04d9d17a",
+            "location_fingerprint": "f7cdbea89fba05f5",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli/home.php"
+                },
+                "region": {
+                  "startLine": 57
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d8821120af001e99",
+            "location_fingerprint": "c1f7e0ad0f685199",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP011",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli/home.php"
+                },
+                "region": {
+                  "startLine": 60
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "581d41341fc3dc74",
+            "location_fingerprint": "03b8e87163fd4d8d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli/home.php"
+                },
+                "region": {
+                  "startLine": 60
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bde3cec9fe2da9fa",
+            "location_fingerprint": "665660eb8bfbbbf8",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli/home.php"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d8821120af001e99",
+            "location_fingerprint": "20778289d67b0215",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP013",
+          "level": "error",
+          "message": {
+            "text": "PHP path traversal via file operations with superglobal"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/ssrf_xspa/home.php"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bb080402402ebb52",
+            "location_fingerprint": "30722d9a516de1ac",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "PHP019",
+          "level": "error",
+          "message": {
+            "text": "PHP SSRF via file_get_contents with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/ssrf_xspa/home.php"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "91d8b9af8dcff46f",
+            "location_fingerprint": "595048600d799e0b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/ssti/home.php"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c3a52bc976ba1266",
+            "location_fingerprint": "b6bf9009cb972541",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP014",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF via GET request with state change"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/ssti/home.php"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b50b5566b4833aa3",
+            "location_fingerprint": "145195fe92f7a26b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP014",
+          "level": "error",
+          "message": {
+            "text": "PHP CSRF via GET request with state change"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/ssti/ssti.php"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "47d9ffb95e79eeaa",
+            "location_fingerprint": "80d9fc417aacef44",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-352"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/xpath/home.php"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9766eab7cdc3d15a",
+            "location_fingerprint": "494d14eee0480b34",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/xpath/home.php"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "65425682f391faf7",
+            "location_fingerprint": "005561db5462d422",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli_blind/home.php"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9d94037d2164f2be",
+            "location_fingerprint": "812839e9d12f0053",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP011",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli_blind/home.php"
+                },
+                "region": {
+                  "startLine": 54
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "da9ff1c2403eb14c",
+            "location_fingerprint": "81fcab0ec2e5620b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli_blind/home.php"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9d94037d2164f2be",
+            "location_fingerprint": "3918a5a733f36afb",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "PHP011",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli_blind/home.php"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bd2e63304fba5407",
+            "location_fingerprint": "33f6b77fa45cf66e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP016",
+          "level": "error",
+          "message": {
+            "text": "PHP SQL injection via variable interpolation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli_blind/home.php"
+                },
+                "region": {
+                  "startLine": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e53938c5a92489ce",
+            "location_fingerprint": "5c461de240f39530",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PHP022b",
+          "level": "error",
+          "message": {
+            "text": "PHP XPath injection via DOMXPath with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "vulnerabilities/sqli_blind/home.php"
+                },
+                "region": {
+                  "startLine": 62
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9d94037d2164f2be",
+            "location_fingerprint": "c7bc1b8e49a6a77c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-643"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/bootstrap.js"
+                },
+                "region": {
+                  "startLine": 1642
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3d05995d3b73a508",
+            "location_fingerprint": "19ad9124a8bf41ac",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/bootstrap.js"
+                },
+                "region": {
+                  "startLine": 1642
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7d2b724c0592abe6",
+            "location_fingerprint": "8651d08bc3bb4299",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/jquery.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3d48ce0507cd7c3a",
+            "location_fingerprint": "285cea486f4cfa7f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/jquery.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5aa7eba58d481bb5",
+            "location_fingerprint": "d534079c68c7215f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/jquery.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "627b5746b7d36bf1",
+            "location_fingerprint": "9164d52e391e7234",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/jquery.js"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0f03ea544a430d0f",
+            "location_fingerprint": "bd0c09dc69547cbd",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "js/jquery.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4924584bc9270790",
+            "location_fingerprint": "2a143cbb8647211e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:01:31Z",
+          "endTimeUtc": "2026-06-27T01:01:31Z",
+          "properties": {
+            "scan_id": "20260627010131-PEb",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5c0fef4655e327ab",
+            "location_fingerprint": "5acdd3cc7e6e75f8",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP019",
+          "level": "error",
+          "message": {
+            "text": "PHP SSRF via file_get_contents with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/dns-spoofing.php"
+                },
+                "region": {
+                  "startLine": 66
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83b7be60dd419614",
+            "location_fingerprint": "0f8ec6c189bc914d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "PHP019",
+          "level": "error",
+          "message": {
+            "text": "PHP SSRF via file_get_contents with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/dns-spoofing.php"
+                },
+                "region": {
+                  "startLine": 71
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83b7be60dd419614",
+            "location_fingerprint": "e555090c3ad4c5b6",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "PHP019",
+          "level": "error",
+          "message": {
+            "text": "PHP SSRF via file_get_contents with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/dns-spoofing.php"
+                },
+                "region": {
+                  "startLine": 89
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83b7be60dd419614",
+            "location_fingerprint": "1f77ff114879c1b9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "PHP019",
+          "level": "error",
+          "message": {
+            "text": "PHP SSRF via file_get_contents with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/file_get_content.php"
+                },
+                "region": {
+                  "startLine": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0918d62e2ead38d3",
+            "location_fingerprint": "1227290bdace8f26",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "PHP019",
+          "level": "error",
+          "message": {
+            "text": "PHP SSRF via file_get_contents with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/dns_rebinding.php"
+                },
+                "region": {
+                  "startLine": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0990ceec23d76c3f",
+            "location_fingerprint": "0186d035c914cf0f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-918"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/dns_rebinding.php"
+                },
+                "region": {
+                  "startLine": 92
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7c02cf27ac1b50e4",
+            "location_fingerprint": "34b3da988c1077e6",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/pdf_ssrf_weasyprint.php"
+                },
+                "region": {
+                  "startLine": 272
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ee3126f6228cbfd",
+            "location_fingerprint": "740ea3d7f4c60cd1",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PHP002",
+          "level": "error",
+          "message": {
+            "text": "PHP exec/system call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "www/pdf_ssrf_wkhtmltopdf.php"
+                },
+                "region": {
+                  "startLine": 273
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "59d2f54bb16d8b8c",
+            "location_fingerprint": "c341e5c4983f1733",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-PHP006",
+          "level": "error",
+          "message": {
+            "text": "Use of passthru() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/ssrf-lab/www/pdf_ssrf_weasyprint.php"
+                },
+                "region": {
+                  "startLine": 272
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "66dd2d1cfcdc706c",
+            "location_fingerprint": "c24f9faaa25149cf",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-PHP006",
+          "level": "error",
+          "message": {
+            "text": "Use of passthru() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/ssrf-lab/www/pdf_ssrf_wkhtmltopdf.php"
+                },
+                "region": {
+                  "startLine": 273
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "606cb87bc33778e4",
+            "location_fingerprint": "ce696387f6d9cebd",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:01:41Z",
+          "endTimeUtc": "2026-06-27T01:01:41Z",
+          "properties": {
+            "scan_id": "20260627010141-P1k",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

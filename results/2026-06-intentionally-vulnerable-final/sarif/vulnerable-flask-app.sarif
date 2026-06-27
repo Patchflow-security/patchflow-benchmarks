@@ -1,0 +1,3902 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "certifi@2017.4.17: Removal of e-Tugra root certificate"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fcd0597cfae77d7f",
+            "location_fingerprint": "80e34afe1f7dcb0c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "certifi",
+            "package_version": "2017.4.17",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "certifi@2017.4.17: PYSEC-2023-135"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fcd0597cfae77d7f",
+            "location_fingerprint": "6f25fc07e25ee6d0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "certifi",
+            "package_version": "2017.4.17",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "certifi@2017.4.17: PYSEC-2024-230"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "abcef528bfad796f",
+            "location_fingerprint": "c9a2ffc5fdf1dbb4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "certifi",
+            "package_version": "2017.4.17",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: Flask is vulnerable to Denial of Service via incorrect encoding of JSON data"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f8e22617fdd4c35d",
+            "location_fingerprint": "c2eec5d925743374",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: Pallets Project Flask is vulnerable to Denial of Service via Unexpected memory …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "71323e95c8ced944",
+            "location_fingerprint": "8aba9ec5f55a3f69",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: Flask session does not add `Vary: Cookie` header when accessed in some ways"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c3497cf7e08059cb",
+            "location_fingerprint": "c05d8d45f7271495",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: Flask vulnerable to possible disclosure of permanent session cookie due to miss…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dcaa836808213539",
+            "location_fingerprint": "7412d2a00d95bd9d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: PYSEC-2018-66"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f8e22617fdd4c35d",
+            "location_fingerprint": "633cc59c1d8c8760",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: PYSEC-2019-179"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "71323e95c8ced944",
+            "location_fingerprint": "2abd15c4174aaef0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "flask@0.12.2: PYSEC-2023-62"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dcaa836808213539",
+            "location_fingerprint": "3988dddd9c241ee6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "flask",
+            "package_version": "0.12.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "gevent@1.2.2: Gevent allows remote attacker to escalate privileges"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1733934e36041026",
+            "location_fingerprint": "9b1999040ec2f461",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "gevent",
+            "package_version": "1.2.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "gevent@1.2.2: PYSEC-2023-177"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1733934e36041026",
+            "location_fingerprint": "9afb20a3293e80db",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "gevent",
+            "package_version": "1.2.2",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: Internationalized Domain Names in Applications (IDNA): Specially crafted inputs…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1fcad71e9a761457",
+            "location_fingerprint": "b7d43cb403fbea5d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: Internationalized Domain Names in Applications (IDNA) vulnerable to denial of s…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a873169861310b5a",
+            "location_fingerprint": "57bdfc3c6c06e9d3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: PYSEC-2024-60"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a873169861310b5a",
+            "location_fingerprint": "6209bf9eb25e08b5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "idna@2.5: PYSEC-2026-215"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1fcad71e9a761457",
+            "location_fingerprint": "515b293f45172df6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "idna",
+            "package_version": "2.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: Jinja2 sandbox escape via string formatting"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d96f7e9f733e8aa",
+            "location_fingerprint": "0c6f33b4ec03d8bc",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: Jinja2 vulnerable to sandbox breakout through attr filter selecting format meth…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5ddfffe2c37e9714",
+            "location_fingerprint": "e0aea767b6346ca5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: Regular Expression Denial of Service (ReDoS) in Jinja2"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "28c3a7846f8f5a19",
+            "location_fingerprint": "1da40ee87ee87f98",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: Jinja vulnerable to HTML attribute injection when passing user input as keys to…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "22fa7b3e4d8edc85",
+            "location_fingerprint": "4f1fae77adae4eff",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: Jinja vulnerable to HTML attribute injection when passing user input as keys to…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "93f549604f18ad59",
+            "location_fingerprint": "60e485e0fe350f06",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: Jinja has a sandbox breakout through indirect reference to format method"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f754d2e7d7204d8a",
+            "location_fingerprint": "695108f6e44cc48b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: PYSEC-2019-217"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d96f7e9f733e8aa",
+            "location_fingerprint": "ddc765145d12a3bf",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "jinja2@2.9.6: PYSEC-2021-66"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "28c3a7846f8f5a19",
+            "location_fingerprint": "0e4f2f4c02738609",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "jinja2",
+            "package_version": "2.9.6",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "lxml@4.2.1: lxml's HTML Cleaner allows crafted and SVG embedded scripts to pass through"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a947a3f75af91c21",
+            "location_fingerprint": "db8bbf305382f6ef",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: lxml vulnerable to Cross-Site Scripting "
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3ccbd8026e3727e0",
+            "location_fingerprint": "75e2da7afff46d3c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: lxml vulnerable to Cross-site Scripting"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0afc10f84a326e96",
+            "location_fingerprint": "64e62a52e571cb37",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "lxml@4.2.1: lxml: Default configuration of iterparse() and ETCompatXMLParser() allows XXE t…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0825ca6afdac7eb8",
+            "location_fingerprint": "d8c50d52bb755af4",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "lxml@4.2.1: lxml NULL Pointer Dereference allows attackers to cause a denial of service"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "34ebe11f416a469b",
+            "location_fingerprint": "bc533bbbc4d68143",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: Improper Neutralization of Input During Web Page Generation in LXML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d8b76b798f105679",
+            "location_fingerprint": "3b134c090b8f6bb9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2018-12"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d8b76b798f105679",
+            "location_fingerprint": "5630128c82a34c6b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2020-62"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0afc10f84a326e96",
+            "location_fingerprint": "b1000f7f3f00f089",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2021-19"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3ccbd8026e3727e0",
+            "location_fingerprint": "321c1aedc18224cb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2021-852"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a947a3f75af91c21",
+            "location_fingerprint": "478a43289c1ef777",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2022-230"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "34ebe11f416a469b",
+            "location_fingerprint": "3d3ae7d06347ccdc",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "lxml@4.2.1: PYSEC-2026-87"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0825ca6afdac7eb8",
+            "location_fingerprint": "247c6354a1b36a33",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "lxml",
+            "package_version": "4.2.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PyJWT accepts unknown `crit` header extensions"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bf5cbe9f08401402",
+            "location_fingerprint": "bda872e8f7dc6396",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "pyjwt@1.5.2: PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "97e89fa586f5b623",
+            "location_fingerprint": "3e53cc9da11d4a5a",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: Key confusion through non-blocklisted public key formats"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cb9847eeee87b501",
+            "location_fingerprint": "2a39bfdfc4dd3cf1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "262bdacc43b8b121",
+            "location_fingerprint": "1b921716a3088803",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "pyjwt@1.5.2: PyJWT: Public-key JWK accepted as HMAC secret enables forged HS256 tokens when …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "38f3b4589c0c4b9c",
+            "location_fingerprint": "b7dca9c58d4b9990",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2022-202"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cb9847eeee87b501",
+            "location_fingerprint": "acfc83ae108eb3ac",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2025-183"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "24830fdf0a6be044",
+            "location_fingerprint": "248a55ff08239cbf",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-120"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bf5cbe9f08401402",
+            "location_fingerprint": "fa9ea7140eaea9a0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-175"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "97e89fa586f5b623",
+            "location_fingerprint": "01d5852a320d8632",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-177"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "262bdacc43b8b121",
+            "location_fingerprint": "6c15112ac2babbf3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyjwt@1.5.2: PYSEC-2026-179"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "38f3b4589c0c4b9c",
+            "location_fingerprint": "784d518a74e87e50",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyjwt",
+            "package_version": "1.5.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "python-docx@0.8.5: Improper Restriction of XML External Entity Reference in python-docx"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29ee93e5d2f2713b",
+            "location_fingerprint": "0aac4fce137d6e48",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "python-docx",
+            "package_version": "0.8.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "python-docx@0.8.5: PYSEC-2016-21"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29ee93e5d2f2713b",
+            "location_fingerprint": "dbee2ea44fbb6ef5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "python-docx",
+            "package_version": "0.8.5",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: Improper Input Validation in PyYAML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bf95032d2f508048",
+            "location_fingerprint": "7ac382aaef0d2cfe",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: PyYAML insecurely deserializes YAML strings leading to arbitrary code execution"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a2c0d4b1659343c0",
+            "location_fingerprint": "d23c752959b47730",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: PYSEC-2018-49"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a2c0d4b1659343c0",
+            "location_fingerprint": "742e375c7db89cb5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "pyyaml@3.12: PYSEC-2021-142"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bf95032d2f508048",
+            "location_fingerprint": "68102b01544d90c7",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "pyyaml",
+            "package_version": "3.12",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: Requests vulnerable to .netrc credentials leak via malicious URLs"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29bcae6ed231eed6",
+            "location_fingerprint": "df8b2550f863e8e1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: Requests `Session` object does not verify requests after making first request w…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "42412bd532bb3eaa",
+            "location_fingerprint": "246448dfee9c8e11",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility fun…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "52dc98ba61d1ebe9",
+            "location_fingerprint": "2d4b4e8834e37817",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: Unintended leak of Proxy-Authorization header in requests"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e73b1d7da15ca830",
+            "location_fingerprint": "1b1c020e50898d06",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: Insufficiently Protected Credentials in Requests"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61c9dec402dbea75",
+            "location_fingerprint": "3cd961bba3fed5f6",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: PYSEC-2018-28"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "61c9dec402dbea75",
+            "location_fingerprint": "e063d6fb6e8b82db",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "requests@2.18.1: PYSEC-2023-74"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e73b1d7da15ca830",
+            "location_fingerprint": "3435f16cf67562a4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "requests",
+            "package_version": "2.18.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: SQLAlchemy is vulnerable to SQL Injection via group_by parameter "
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f7d884e9fb03113",
+            "location_fingerprint": "3d683d3897526f00",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: SQLAlchemy vulnerable to SQL Injection via order_by parameter"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c52b0e162d0188c6",
+            "location_fingerprint": "ea7c0b2e857d3303",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: PYSEC-2019-123"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c52b0e162d0188c6",
+            "location_fingerprint": "d18cb2615edb5d94",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "sqlalchemy@1.1.11: PYSEC-2019-124"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f7d884e9fb03113",
+            "location_fingerprint": "70e5303a6c851165",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "sqlalchemy",
+            "package_version": "1.1.11",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado: Authorization header forwarded across cross-origin redirects in Simple…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2abaed7ae0eb5724",
+            "location_fingerprint": "c9bdaa99a3d2d9c1",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling'…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a330e81bfb013d85",
+            "location_fingerprint": "a2ed24e5be11df66",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado has incomplete validation of cookie attributes"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e138f5149327cbaa",
+            "location_fingerprint": "4c3d50479b994645",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado vulnerable to excessive logging caused by malformed multipart form data"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6ae92371eb96ef76",
+            "location_fingerprint": "f47e9863d06f86e4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado has an HTTP cookie parsing DoS vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bc25426447de8832",
+            "location_fingerprint": "9fbfbf4cc670a00f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado has out-of-bounds memory access via C extension"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "69b3defaed022141",
+            "location_fingerprint": "b69dad0e95f4e315",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado has cookie attribute injection via .RequestHandler.set_cookie"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a55d4eae783120ab",
+            "location_fingerprint": "f4e5e3e76ef9f39b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Open redirect in Tornado"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "711a303a085701c6",
+            "location_fingerprint": "2a8516503682f6d9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: tornado AsyncHTTPClient accumulates decompressed chunks without size limit (gzi…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "299177ac7117302c",
+            "location_fingerprint": "c6564d5a262306e2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado: CurlAsyncHTTPClient leaks per-request credentials on handle reuse"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d373f9bb812c325e",
+            "location_fingerprint": "97c766214110f763",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado is vulnerable to DoS due to too many multipart parts"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0d11eb35aa8691bd",
+            "location_fingerprint": "246e816f23b8f075",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado vulnerable to HTTP request smuggling via improper parsing of `Content-L…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b4db5b13e30a204",
+            "location_fingerprint": "ea81a092ac81200e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: Tornado has a CRLF injection in CurlAsyncHTTPClient headers"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "213f97fffb25fb31",
+            "location_fingerprint": "aa0eb5842ed1b89c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: PYSEC-2023-75"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "711a303a085701c6",
+            "location_fingerprint": "668baeb760a4db1a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "tornado@4.5.1: PYSEC-2026-140"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0d11eb35aa8691bd",
+            "location_fingerprint": "c170b9b3e674e95a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "tornado",
+            "package_version": "4.5.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "urllib3@1.21.1: urllib3 streaming API improperly handles highly compressed data"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9cd11da15ba1c10f",
+            "location_fingerprint": "14abe45a3fe0c7ef",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: urllib3's Proxy-Authorization request header isn't stripped during cross-origin…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fb8aae7f135bfda1",
+            "location_fingerprint": "cb8726ecbca22ba7",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: urllib3's request body not stripped after redirect from 303 status changes requ…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "36c3e16d94fe4635",
+            "location_fingerprint": "dd264fe7344a8e3b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: Authorization Header forwarded on redirect"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1eb5456a2fa1cc3b",
+            "location_fingerprint": "32299f7dd1e1bd5c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: Improper Certificate Validation in urllib3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aa6e39df9ef35663",
+            "location_fingerprint": "36eee5fbbe4560d5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: urllib3 redirects are not disabled when retries are disabled on PoolManager ins…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "97c2bf4231284a94",
+            "location_fingerprint": "ed5e18341fef0b01",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: Improper Neutralization of CRLF Sequences in urllib3 library for Python"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27ba602a40415e47",
+            "location_fingerprint": "64dcedac5603a701",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: `Cookie` HTTP header isn't stripped on cross-origin redirects"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2b1cd5eb22fb849f",
+            "location_fingerprint": "3ed4f70457e40d44",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: CRLF injection in urllib3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "834bb35f2af74962",
+            "location_fingerprint": "0b1935326356cf1e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: Exposure of Sensitive Information to an Unauthorized Actor in urllib3"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "401918e6aaac84db",
+            "location_fingerprint": "d0b6b747e1a2a34b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2018-32"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "401918e6aaac84db",
+            "location_fingerprint": "4b6eadf7ef942316",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2019-132"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27ba602a40415e47",
+            "location_fingerprint": "90decfb304f416e9",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2019-133"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aa6e39df9ef35663",
+            "location_fingerprint": "e306e2eb8321b06e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2020-148"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "834bb35f2af74962",
+            "location_fingerprint": "2dc9a3d4a90a1f38",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2023-192"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2b1cd5eb22fb849f",
+            "location_fingerprint": "248f2161e798c810",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2023-207"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1eb5456a2fa1cc3b",
+            "location_fingerprint": "337a24f2a0165122",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "urllib3@1.21.1: PYSEC-2023-212"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "36c3e16d94fe4635",
+            "location_fingerprint": "70506919727b95d2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "urllib3",
+            "package_version": "1.21.1",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@0.14.1:  Werkzeug safe_join() allows Windows special device names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "17d74129fef0e64a",
+            "location_fingerprint": "ab0fe699b2d52992",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Werkzeug debugger vulnerable to remote execution when interacting with attacker…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b89c644856b9e73d",
+            "location_fingerprint": "1b5147d564b206fb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@0.14.1:  Werkzeug safe_join() allows Windows special device names with compound extensi…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "af3f61fd71e38863",
+            "location_fingerprint": "039c3d58fa4e4129",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Werkzeug safe_join not safe on Windows"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "939be4ffac7d74cb",
+            "location_fingerprint": "50f0cc07a2b9dafb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Pallets Werkzeug Insufficient Entropy"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "edb055108cd35425",
+            "location_fingerprint": "1caa481464d3454d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "werkzeug@0.14.1: Werkzeug safe_join() allows Windows special device names"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c4776cdeb4a5b583",
+            "location_fingerprint": "20cd7a38c16ae035",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Pallets Werkzeug vulnerable to Path Traversal"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "740387b75f24f13f",
+            "location_fingerprint": "292435940157cd23",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: Incorrect parsing of nameless cookies leads to __Host- cookies bypass"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c7b7eb11da59a307",
+            "location_fingerprint": "249a0e562120121a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "werkzeug@0.14.1: High resource usage when parsing multipart form data with many fields"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1569ddf808a2f017",
+            "location_fingerprint": "8f1e6f10cbe489a2",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2019-140"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "edb055108cd35425",
+            "location_fingerprint": "648b8f463b29bcf5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2022-203"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9f4a2abc5e98ae6",
+            "location_fingerprint": "66bd134475462034",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2023-221"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "84d4f0f5da601202",
+            "location_fingerprint": "3d6f6f98c1136d7d",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2023-57"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c7b7eb11da59a307",
+            "location_fingerprint": "4403fddf129b115b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "werkzeug@0.14.1: PYSEC-2023-58"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/requirements.txt"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1569ddf808a2f017",
+            "location_fingerprint": "21aaa0dd79b254ab",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "werkzeug",
+            "package_version": "0.14.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "TS-PY007",
+          "level": "warning",
+          "message": {
+            "text": "hashlib.md5() — weak cryptographic hash (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 141
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a66b929096b89217",
+            "location_fingerprint": "534a9a59057255cd",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-327"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 295
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29b7bd3648df05d1",
+            "location_fingerprint": "436d84893d39232c",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY017",
+          "level": "note",
+          "message": {
+            "text": "random.randint() — insecure PRNG (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 319
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "29b7bd3648df05d1",
+            "location_fingerprint": "da47d8dac9d72f41",
+            "analyzer": "treesitter-ast",
+            "severity": "low",
+            "confidence": "medium",
+            "cwe_id": "CWE-338"
+          }
+        },
+        {
+          "ruleId": "TS-PY006",
+          "level": "error",
+          "message": {
+            "text": "yaml.load() without SafeLoader (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/vulnerable-flask-app/app/app.py"
+                },
+                "region": {
+                  "startLine": 329
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4a220d1522d1d70b",
+            "location_fingerprint": "bcf7a3d1fae1032c",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TP-PY001",
+          "level": "error",
+          "message": {
+            "text": "SQL injection (tainted data in cursor.execute)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 265,
+                  "endLine": 265
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e9b34f62b17b77ba",
+            "location_fingerprint": "f12a960c4486f6fa",
+            "analyzer": "taint-patterns",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "PY028",
+          "level": "error",
+          "message": {
+            "text": "Django SECRET_KEY hardcoded"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "33f21e9408b0316f",
+            "location_fingerprint": "86eb6ca74926819d",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY012",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded password"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "220fe1cbf64e4558",
+            "location_fingerprint": "d95031f62440496e",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY045",
+          "level": "error",
+          "message": {
+            "text": "Python hardcoded password/secret"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0f005710c03fec05",
+            "location_fingerprint": "b9a3fb9788e37351",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "PY013",
+          "level": "error",
+          "message": {
+            "text": "SSL verification disabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 97
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "641926246a39a55f",
+            "location_fingerprint": "0b6b56fb4fdc6e51",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY028",
+          "level": "error",
+          "message": {
+            "text": "Flask render_template_string with dynamic template"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 114
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8f0559751c3e6f5c",
+            "location_fingerprint": "35a92cc2259739df",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "PY009",
+          "level": "warning",
+          "message": {
+            "text": "Use of MD5 hash"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 141
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e5947012f2f8b234",
+            "location_fingerprint": "43eb3e457771538d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY043",
+          "level": "warning",
+          "message": {
+            "text": "Python weak hash algorithm MD5/SHA1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 141
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "01daf834a07ec4e7",
+            "location_fingerprint": "5721f12e6a1b27f7",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-328"
+          }
+        },
+        {
+          "ruleId": "PY047",
+          "level": "error",
+          "message": {
+            "text": "Authentication with plaintext password comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 182
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "04530f7edd70b66e",
+            "location_fingerprint": "2fcf78e0f4612520",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-287"
+          }
+        },
+        {
+          "ruleId": "PY028",
+          "level": "error",
+          "message": {
+            "text": "Flask render_template_string with dynamic template"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 281
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f6fadf2a94ce8511",
+            "location_fingerprint": "c4fa82849fdae7b3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 295
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "274fcd3bfa0d9a8f",
+            "location_fingerprint": "9706b0c6016ab14f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY044",
+          "level": "warning",
+          "message": {
+            "text": "Python weak random for security context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 295
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e594adfe22549e13",
+            "location_fingerprint": "43533ff9c2992fd1",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "PY011",
+          "level": "warning",
+          "message": {
+            "text": "Use of random module for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 319
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "274fcd3bfa0d9a8f",
+            "location_fingerprint": "7b6adc7da9834512",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY044",
+          "level": "warning",
+          "message": {
+            "text": "Python weak random for security context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 319
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e594adfe22549e13",
+            "location_fingerprint": "06cd8d0a08cfcc2d",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-330"
+          }
+        },
+        {
+          "ruleId": "PY006",
+          "level": "error",
+          "message": {
+            "text": "Use of yaml.load() without SafeLoader"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 329
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "875e0ef119ab1ad2",
+            "location_fingerprint": "5ee8c9e1a0d7113b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "309e60e3f9acdc56",
+            "location_fingerprint": "83fdc2473ed4473b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 24
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3e246f35990aa613",
+            "location_fingerprint": "be6054d31fb3b547",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f9222e6e86b3f59",
+            "location_fingerprint": "b835f2127332ccc9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ca588189cce1a6f3",
+            "location_fingerprint": "57696adceb6eefa6",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83f02bb0fb578710",
+            "location_fingerprint": "00e8d78ec8b89b55",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "350031f5d5c83c08",
+            "location_fingerprint": "e87f0fb408303a15",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "110fe175efdc7b90",
+            "location_fingerprint": "3ed762f5b19b9e77",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e494348c1cee2a0c",
+            "location_fingerprint": "60636df1a7880f17",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b4b9510753b85a41",
+            "location_fingerprint": "b9b0bf3b78aa5c20",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "136840489699fd97",
+            "location_fingerprint": "394f4f7ba645d24b",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 58
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "79b7422cc4d8d48b",
+            "location_fingerprint": "1b0fc3d8429bd0b4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 65
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "66f272fef75615be",
+            "location_fingerprint": "637dc2039a6361af",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 119
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f1f27221424b8fc1",
+            "location_fingerprint": "9d5cf8a731a1e948",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 119
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "92c6aca841e7f70e",
+            "location_fingerprint": "bc84b0269d51a4b9",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 153
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dde640ec93b0743c",
+            "location_fingerprint": "e7035ede7418c35e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 155
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "03087e975015b19d",
+            "location_fingerprint": "ed53f501ad095ed4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 155
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8f9762e8605596fe",
+            "location_fingerprint": "a875bf1103787ece",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/static/loader.js"
+                },
+                "region": {
+                  "startLine": 220
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dc5b2d08f4a123dc",
+            "location_fingerprint": "89f163d6e43592a3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/app.py"
+                },
+                "region": {
+                  "startLine": 63
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "58773bc2617c08c9",
+            "location_fingerprint": "e33537904cc9ddba",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:03:50Z",
+          "endTimeUtc": "2026-06-27T01:03:53Z",
+          "properties": {
+            "scan_id": "20260627010353-PBQ",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

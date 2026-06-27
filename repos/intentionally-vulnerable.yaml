@@ -27,3 +27,52 @@ intentionally_vulnerable:
   - name: vulnerable-flask-app
     language: python
     url: https://github.com/Charlie-belmer/vulnerable-flask-app
+  # --- Phase 2: Expanded coverage ---
+  - name: owasp-benchmark-java
+    language: java
+    url: https://github.com/OWASP-Benchmark/BenchmarkJava
+    ref: master
+  - name: dvna
+    language: javascript
+    url: https://github.com/appsecco/dvna
+    ref: master
+  - name: crapi
+    language: java
+    url: https://github.com/OWASP/crAPI
+    ref: main
+  - name: bwapp
+    language: php
+    url: https://github.com/raesene/bWAPP
+    ref: master
+  - name: xvwa
+    language: php
+    url: https://github.com/s4n7h0/xvwa
+    ref: master
+  - name: kubernetes-goat
+    language: yaml
+    url: https://github.com/madhuakula/kubernetes-goat
+    ref: master
+  - name: dvga
+    language: python
+    url: https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application
+    ref: master
+  - name: ysoserial
+    language: java
+    url: https://github.com/frohoff/ysoserial
+    ref: master
+  - name: ssrf-lab
+    language: php
+    url: https://github.com/incredibleindishell/SSRF_Vulnerable_Lab
+    ref: master
+  - name: terragoat
+    language: hcl
+    url: https://github.com/bridgecrewio/terragoat
+    ref: main
+  - name: dvfa
+    language: python
+    url: https://github.com/maximilianmarx/DVFA
+    ref: main
+  - name: vulnerable-node
+    language: javascript
+    url: https://github.com/cr0hn/vulnerable-node
+    ref: master

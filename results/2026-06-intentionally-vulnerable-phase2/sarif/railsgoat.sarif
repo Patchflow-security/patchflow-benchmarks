@@ -1,0 +1,4800 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "actionview@8.0.4: Rails has a possible XSS vulnerability in its Action View tag helpers"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "621474cc50e31070",
+            "location_fingerprint": "e4f3ddabb1984d26",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "actionview",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: Rails Active Storage has possible glob injection in its DiskService"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "67556cff640101d9",
+            "location_fingerprint": "0160c77b352e1c25",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: Rails Active Storage has possible Path Traversal in DiskService"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2b13f8c6c357f1ce",
+            "location_fingerprint": "41dd07b98d70268f",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: Rails Active Storage has a possible DoS vulnerability in proxy mode via multi-r…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3c2ae98ac4fe747e",
+            "location_fingerprint": "a85611868b068755",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: Rails Active Storage has possible content type bypass via metadata in direct up…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c59cdd72fbc0cb1c",
+            "location_fingerprint": "b8de050c98004781",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activestorage@8.0.4: Rails Active Storage has a possible DoS vulnerability when in proxy mode via Ra…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c223ebd2656b2f1e",
+            "location_fingerprint": "b7b244b1d885528b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activestorage",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activesupport@8.0.4: Rails Active Support has a possible DoS vulnerability in its number helpers"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c90f1ee3832b51bd",
+            "location_fingerprint": "1ba4ba40f85ddf14",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activesupport",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activesupport@8.0.4: Rails Active Support has a possible XSS vulnerability in SafeBuffer#%"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9fdcc59050a3d8f1",
+            "location_fingerprint": "7d23fc2fea7a8767",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activesupport",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "activesupport@8.0.4: Rails Active Support has a possible ReDoS vulnerability in number_to_delimited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c4d7123fe1d381b4",
+            "location_fingerprint": "f54bd9d42f722904",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "activesupport",
+            "package_version": "8.0.4",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "addressable@2.8.8: Addressable has a Regular Expression Denial of Service in Addressable templates"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3511744ae8d5f8d6",
+            "location_fingerprint": "bffb5ea744763204",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "addressable",
+            "package_version": "2.8.8",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "bcrypt@3.1.21: bcrypt-ruby has an Integer Overflow that Causes Zero Key-Strengthening Iteratio…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "105635c491dd80fe",
+            "location_fingerprint": "db24004aa1f749df",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "bcrypt",
+            "package_version": "3.1.21",
+            "reachability": "medium"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "concurrent-ruby@1.3.6: Concurrent Ruby: ReadWriteLock allows wrong-thread write release and stray read…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dcf38c450648584d",
+            "location_fingerprint": "df782ada43c0efb5",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "concurrent-ruby",
+            "package_version": "1.3.6",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "concurrent-ruby@1.3.6: Concurrent Ruby : `AtomicReference#update` livelocks when the stored value is `…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7b7824b39448a534",
+            "location_fingerprint": "11156cd377d40fb8",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "concurrent-ruby",
+            "package_version": "1.3.6",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "concurrent-ruby@1.3.6: Concurrent Ruby: `ReentrantReadWriteLock` read-count overflow grants a write lo…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "88744e3f58c5ff87",
+            "location_fingerprint": "6b839ed2a8761f04",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "concurrent-ruby",
+            "package_version": "1.3.6",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "erb@6.0.1: ERB has an @_init deserialization guard bypass via def_module / def_method / de…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "44441f763072e9ee",
+            "location_fingerprint": "1a7d3a492043cc92",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "erb",
+            "package_version": "6.0.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "json@2.18.0: Ruby JSON has a format string injection vulnerability"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a041e8a4f7580496",
+            "location_fingerprint": "e104387b129db3c0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "json",
+            "package_version": "2.18.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "loofah@2.25.0: Loofah has improper detection of disallowed URIs via `allowed_uri?`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bade4d8e5bfb2abe",
+            "location_fingerprint": "138f12041fe4324a",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "loofah",
+            "package_version": "2.25.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "loofah@2.25.0: Improper detection of disallowed URIs by Loofah `allowed_uri?`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bade4d8e5bfb2abe",
+            "location_fingerprint": "69fd4b720e7790fb",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "loofah",
+            "package_version": "2.25.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: Net::IMAP: Command Injection via ID command argument"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f5e341a6e2cf1310",
+            "location_fingerprint": "c7103a7c209b3258",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: net-imap vulnerable to command Injection via unvalidated Symbol inputs"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1a35e3392367c1c7",
+            "location_fingerprint": "d0cba24c6bacd0ca",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "error",
+          "message": {
+            "text": "net-imap@0.6.2: net-imap vulnerable to denial of service via high iteration count for `SCRAM-*`…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7878428a5f23ae08",
+            "location_fingerprint": "9a07f50d65de6ed8",
+            "analyzer": "osv",
+            "severity": "high",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: Net::IMAP: Command Injection via non-synchronizing literal in \"raw\" argument"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "95da7cf3dad1d59d",
+            "location_fingerprint": "4587f5cf522c254e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: Net::IMAP: Denial of Service via incomplete raw argument validation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "75fab369c87d30f6",
+            "location_fingerprint": "a7b4b30ccca91944",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: net-imap vulnerable to command Injection via \"raw\" arguments to multiple comman…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "98f9c17ca9bcede2",
+            "location_fingerprint": "caab93e6202e8243",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: net-imap has quadratic complexity when reading response literals"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "098238cf2315b0fa",
+            "location_fingerprint": "39da9f3b12fd25b4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "net-imap@0.6.2: net-imap vulnerable to STARTTLS stripping via invalid response timing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1f3e8d78130c173c",
+            "location_fingerprint": "cb844064e4a8b758",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "net-imap",
+            "package_version": "0.6.2",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: Possible Out-of-Bounds Read in `Nokogiri::XML::NodeSet#[]`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "344303d40e1b60ff",
+            "location_fingerprint": "20d3073670912854",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: Possible Use-After-Free when `Nokogiri::XML::Document#encoding=` rais…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1c070bd5d113291a",
+            "location_fingerprint": "752cdd7556f3d627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: XML::Schema on JRuby allows network requests when NONET is set, bypas…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9bfc01a7014d8b38",
+            "location_fingerprint": "4198edd90240478b",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: Null Pointer Dereference calling methods on uninitialized wrapper cla…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a9ec210d1ca0a439",
+            "location_fingerprint": "81e06e5d40454dcd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri CSS selector tokenizer has regular expression backtracking"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3f39078d70778937",
+            "location_fingerprint": "219eebc2e933bd1e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: Possible Use-After-Free when directly using `NokogirI::XML::XPathCont…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d7992ae4c9bcde62",
+            "location_fingerprint": "4be050c1516e2c7c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fdbb600af0cdca38",
+            "location_fingerprint": "d459ae8de1a02497",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri XSLT transform has a memory leak"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7fa57f368b85d71c",
+            "location_fingerprint": "c2f7d23a2face26a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: Possible Use-After-Free in XInclude Processing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "20e6cacd82c6f497",
+            "location_fingerprint": "444eaf31b54555e2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri: Possible Use-After-Free when setting `Document#root=` to an invalid n…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2bd3aa4791ff60e4",
+            "location_fingerprint": "a8da2ba16d76fc93",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0: Nokogiri does not check the return value from xmlC14NExecute"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "219cbad0e954da42",
+            "location_fingerprint": "979dba7788239fb5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: Possible Out-of-Bounds Read in `Nokogiri::XML::NodeSet#[]`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "391ccbe1e9551cbe",
+            "location_fingerprint": "20d3073670912854",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: Possible Use-After-Free when `Nokogiri::XML::Document#encoding=` rais…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "243419ea0b2e6c69",
+            "location_fingerprint": "752cdd7556f3d627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: XML::Schema on JRuby allows network requests when NONET is set, bypas…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dc0695e46357ecf1",
+            "location_fingerprint": "4198edd90240478b",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: Null Pointer Dereference calling methods on uninitialized wrapper cla…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0fec95b34a2c0d73",
+            "location_fingerprint": "81e06e5d40454dcd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri CSS selector tokenizer has regular expression backtracking"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f1aeb4f1a5d5671c",
+            "location_fingerprint": "219eebc2e933bd1e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: Possible Use-After-Free when directly using `NokogirI::XML::XPathCont…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "829ff858415d2ee0",
+            "location_fingerprint": "4be050c1516e2c7c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "296e75f91afbff97",
+            "location_fingerprint": "d459ae8de1a02497",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri XSLT transform has a memory leak"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9993b5baa169e769",
+            "location_fingerprint": "c2f7d23a2face26a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: Possible Use-After-Free in XInclude Processing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a9fdac5743ea20a7",
+            "location_fingerprint": "444eaf31b54555e2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri: Possible Use-After-Free when setting `Document#root=` to an invalid n…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f562f5daed2588a5",
+            "location_fingerprint": "a8da2ba16d76fc93",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-gnu: Nokogiri does not check the return value from xmlC14NExecute"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7907d2ebb8885935",
+            "location_fingerprint": "979dba7788239fb5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: Possible Out-of-Bounds Read in `Nokogiri::XML::NodeSet#[]`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dba2f4bd436a4739",
+            "location_fingerprint": "20d3073670912854",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: Possible Use-After-Free when `Nokogiri::XML::Document#encoding=` rais…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0195931d5c14aac4",
+            "location_fingerprint": "752cdd7556f3d627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: XML::Schema on JRuby allows network requests when NONET is set, bypas…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f4c92361ac983db2",
+            "location_fingerprint": "4198edd90240478b",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: Null Pointer Dereference calling methods on uninitialized wrapper cla…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9e7b985664fcd899",
+            "location_fingerprint": "81e06e5d40454dcd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri CSS selector tokenizer has regular expression backtracking"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bffbc8171e033849",
+            "location_fingerprint": "219eebc2e933bd1e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: Possible Use-After-Free when directly using `NokogirI::XML::XPathCont…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1635da8fcfb0365b",
+            "location_fingerprint": "4be050c1516e2c7c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c8ded52d333f1776",
+            "location_fingerprint": "d459ae8de1a02497",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri XSLT transform has a memory leak"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7be27d7834b90ddc",
+            "location_fingerprint": "c2f7d23a2face26a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: Possible Use-After-Free in XInclude Processing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "16838a03733cd779",
+            "location_fingerprint": "444eaf31b54555e2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri: Possible Use-After-Free when setting `Document#root=` to an invalid n…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f6518298d97b4b62",
+            "location_fingerprint": "a8da2ba16d76fc93",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-aarch64-linux-musl: Nokogiri does not check the return value from xmlC14NExecute"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f09c6d19478f9d96",
+            "location_fingerprint": "979dba7788239fb5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-aarch64-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: Possible Out-of-Bounds Read in `Nokogiri::XML::NodeSet#[]`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b7e8d8930b3677a",
+            "location_fingerprint": "20d3073670912854",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: Possible Use-After-Free when `Nokogiri::XML::Document#encoding=` rais…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6c614c086998719b",
+            "location_fingerprint": "752cdd7556f3d627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: XML::Schema on JRuby allows network requests when NONET is set, bypas…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a59e1246be27c2b4",
+            "location_fingerprint": "4198edd90240478b",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: Null Pointer Dereference calling methods on uninitialized wrapper cla…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "01a28b4ed2bbdd8a",
+            "location_fingerprint": "81e06e5d40454dcd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri CSS selector tokenizer has regular expression backtracking"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fa78f3030545ca8d",
+            "location_fingerprint": "219eebc2e933bd1e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: Possible Use-After-Free when directly using `NokogirI::XML::XPathCont…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a7615ae54db4a9e6",
+            "location_fingerprint": "4be050c1516e2c7c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a3c34d45c77a69a3",
+            "location_fingerprint": "d459ae8de1a02497",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri XSLT transform has a memory leak"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "dfe679a250ae4afb",
+            "location_fingerprint": "c2f7d23a2face26a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: Possible Use-After-Free in XInclude Processing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e477f98a31c95664",
+            "location_fingerprint": "444eaf31b54555e2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri: Possible Use-After-Free when setting `Document#root=` to an invalid n…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9f8e897d17d36eda",
+            "location_fingerprint": "a8da2ba16d76fc93",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-gnu: Nokogiri does not check the return value from xmlC14NExecute"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b13fe887da015ed1",
+            "location_fingerprint": "979dba7788239fb5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-gnu",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: Possible Out-of-Bounds Read in `Nokogiri::XML::NodeSet#[]`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e4082e6dbc1df916",
+            "location_fingerprint": "20d3073670912854",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: Possible Use-After-Free when `Nokogiri::XML::Document#encoding=` rais…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bf17e0b17b37ba43",
+            "location_fingerprint": "752cdd7556f3d627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: XML::Schema on JRuby allows network requests when NONET is set, bypas…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9134c1f55b275a9a",
+            "location_fingerprint": "4198edd90240478b",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: Null Pointer Dereference calling methods on uninitialized wrapper cla…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3f01490cbf4296ba",
+            "location_fingerprint": "81e06e5d40454dcd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri CSS selector tokenizer has regular expression backtracking"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7887d1e97a8a809d",
+            "location_fingerprint": "219eebc2e933bd1e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: Possible Use-After-Free when directly using `NokogirI::XML::XPathCont…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "106fabe6c88b8711",
+            "location_fingerprint": "4be050c1516e2c7c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "999562aee333ec2c",
+            "location_fingerprint": "d459ae8de1a02497",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri XSLT transform has a memory leak"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e2d496f95b7c0dd9",
+            "location_fingerprint": "c2f7d23a2face26a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: Possible Use-After-Free in XInclude Processing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "85da0ca64c189ed0",
+            "location_fingerprint": "444eaf31b54555e2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri: Possible Use-After-Free when setting `Document#root=` to an invalid n…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d8b38b115d7323c2",
+            "location_fingerprint": "a8da2ba16d76fc93",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm-linux-musl: Nokogiri does not check the return value from xmlC14NExecute"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "27509f4b667f6e42",
+            "location_fingerprint": "979dba7788239fb5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm-linux-musl",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: Possible Out-of-Bounds Read in `Nokogiri::XML::NodeSet#[]`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "13c7e1764575afcc",
+            "location_fingerprint": "20d3073670912854",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: Possible Use-After-Free when `Nokogiri::XML::Document#encoding=` rais…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1bc5550be0e5c3d3",
+            "location_fingerprint": "752cdd7556f3d627",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: XML::Schema on JRuby allows network requests when NONET is set, bypas…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "060c31249032d601",
+            "location_fingerprint": "4198edd90240478b",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: Null Pointer Dereference calling methods on uninitialized wrapper cla…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8705e96fc9aa73f2",
+            "location_fingerprint": "81e06e5d40454dcd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri CSS selector tokenizer has regular expression backtracking"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "452a441b581f1914",
+            "location_fingerprint": "219eebc2e933bd1e",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: Possible Use-After-Free when directly using `NokogirI::XML::XPathCont…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4ce82c7db531cdd7",
+            "location_fingerprint": "4be050c1516e2c7c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: Possible Use-After-Free when setting an attribute value via `Nokogiri…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7a5830ec1703bb26",
+            "location_fingerprint": "d459ae8de1a02497",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri XSLT transform has a memory leak"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7e36b42a0e780308",
+            "location_fingerprint": "c2f7d23a2face26a",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: Possible Use-After-Free in XInclude Processing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "724e404b318d9402",
+            "location_fingerprint": "444eaf31b54555e2",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri: Possible Use-After-Free when setting `Document#root=` to an invalid n…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d1bec9bec3ea1675",
+            "location_fingerprint": "a8da2ba16d76fc93",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "nokogiri@1.19.0-arm64-darwin: Nokogiri does not check the return value from xmlC14NExecute"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2d2f08c7e265f53e",
+            "location_fingerprint": "979dba7788239fb5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "nokogiri",
+            "package_version": "1.19.0-arm64-darwin",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "puma@6.6.1: Puma PROXY Protocol v1 Accepts Repeated Protocol Headers on Persistent Connecti…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8349247598e4d8b9",
+            "location_fingerprint": "08f1b57e5ceb2d42",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "puma",
+            "package_version": "6.6.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "puma@6.6.1: Puma PROXY Protocol v1 Parser Allows Remote Memory Exhaustion "
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a09bc4f7ef3671fb",
+            "location_fingerprint": "593111944096453f",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "puma",
+            "package_version": "6.6.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack has a root directory disclosure via unescaped regex interpolation in Rack:…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "004654ac28e8e29d",
+            "location_fingerprint": "337808820bbe8538",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "rack@3.1.19: Rack's multipart parsing without Content-Length header allows unbounded chunked…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "064c0051a6ea8d9c",
+            "location_fingerprint": "5f8561c050997812",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "rack@3.1.19: Rack::Request accepts invalid Host characters, enabling host allowlist bypass"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fd551c92ac4fd24f",
+            "location_fingerprint": "299e7a82524cd0e0",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack::Static prefix matching can expose unintended files under the static root"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8a5e4c928ecedd63",
+            "location_fingerprint": "c41c2dd791d95dbb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack has a Directory Traversal via Rack:Directory"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ae42165dab07463b",
+            "location_fingerprint": "c670b350d41ff765",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack has Content-Length mismatch in Rack::Files error responses"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fa1dd96e4dc0300b",
+            "location_fingerprint": "cdd803edcbd895bb",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack:: Static header_rules bypass via URL-encoded paths"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5e482b4b2419a7ef",
+            "location_fingerprint": "9ce78807ea3ab463",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack: Forwarded Header semicolon injection enables Host and Scheme spoofing"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "41686fdd1d3784de",
+            "location_fingerprint": "39009e6ae137f188",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack::Sendfile header-based X-Accel-Mapping regex injection enables unauthorize…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f7cdc3947cfdb0a9",
+            "location_fingerprint": "d690d408f67613a7",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack has quadratic complexity in Rack::Utils.select_best_encoding via wildcard …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bdec1575744d8f54",
+            "location_fingerprint": "6f67427c22268ca4",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "rack@3.1.19: Rack's multipart header parsing allows Denial of Service via escape-heavy quote…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0899d9ff6182d2a6",
+            "location_fingerprint": "bc9fd97825e36ff7",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Rack's greedy multipart boundary parsing can cause parser differentials and WAF…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "39bd3fc7e959e16e",
+            "location_fingerprint": "1cc3cdafb7fe8bbd",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack@3.1.19: Stored XSS in Rack::Directory via javascript: filenames rendered into anchor hr…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "7bcb5a6ae9024f3d",
+            "location_fingerprint": "038ebbe8b4be6402",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "rack@3.1.19: Rack's multipart byte range processing allows denial of service via excessive o…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "889bd5b54df9afb1",
+            "location_fingerprint": "0e900fc87dbc6d9d",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "rack",
+            "package_version": "3.1.19",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "rack-session@2.1.1: Rack::Session::Cookie secrets: decrypt failure fallback enables secretless sess…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Gemfile.lock"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "beeca04a7c35b000",
+            "location_fingerprint": "ea77373158c2bd8c",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "rack-session",
+            "package_version": "2.1.1",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "DOCKER005",
+          "level": "note",
+          "message": {
+            "text": "APT-GET without cleanup"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d13e51efc5530941",
+            "location_fingerprint": "d0751427b383c5fe",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "89e3df5e5cb3217c",
+            "location_fingerprint": "08a39f2089550954",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6aa07b140dadea3e",
+            "location_fingerprint": "f0e18987001807d1",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "Dockerfile"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "05f25b3c5cd23d14",
+            "location_fingerprint": "0cbe8b1e0ff28207",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/alertify.min.js"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b9e8a6711eefdf1c",
+            "location_fingerprint": "d93aabe7736d24b1",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6074e5821b3cbc4e",
+            "location_fingerprint": "b9e92a2033fb30f4",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4d0b98b156b3389a",
+            "location_fingerprint": "3333139ba813ebc0",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "88e5cb0b6e26e111",
+            "location_fingerprint": "4282a9de42a9de8b",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "94d57332b45f7a2a",
+            "location_fingerprint": "856d46c3a1d3f885",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.easy-pie-chart.js"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "83660bda178152fe",
+            "location_fingerprint": "df42c209ba35d428",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.scrollUp.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "0b15eec1f354cef3",
+            "location_fingerprint": "3c4f9a3eda62c48e",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "API007",
+          "level": "warning",
+          "message": {
+            "text": "Insecure HTTP for API calls"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.scrollUp.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8143e6200f56f12e",
+            "location_fingerprint": "501085d9cdc1dd35",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/bootstrap-editable.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1d1d26b17ea39bef",
+            "location_fingerprint": "169003ac1c2f3fda",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/bootstrap-editable.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "aa3d0e02f0dc18ad",
+            "location_fingerprint": "b2726b2bd0e68175",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery-ui-1.8.23.custom.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c2a2ac599fdd81e7",
+            "location_fingerprint": "4db87b242b88be10",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery-ui-1.8.23.custom.min.js"
+                },
+                "region": {
+                  "startLine": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bab95242f6f0caab",
+            "location_fingerprint": "1b33756548a8292f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS038",
+          "level": "error",
+          "message": {
+            "text": "Hardcoded password/secret in source"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2e8c92dcd60cc6be",
+            "location_fingerprint": "6722089923ea3f80",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f74697a981fde51c",
+            "location_fingerprint": "441a0e15fafb0db2",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "231947f9a69c9710",
+            "location_fingerprint": "f67c13ed2f5e4615",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3a4b5eded3e6ae89",
+            "location_fingerprint": "fe7a5e87d445339e",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jsapi.js"
+                },
+                "region": {
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ec6fb7d97eafca26",
+            "location_fingerprint": "dcc2f04cfeecab5c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.validate.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "6b7630f46a51b7c8",
+            "location_fingerprint": "cc2e35cfe61dd8c3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.validate.min.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "24b7ca2a45fef823",
+            "location_fingerprint": "66323cebf47ffdc9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/moment.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "93bb44243cb69155",
+            "location_fingerprint": "dfc361f8ab7cd791",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 51
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "46da27ea9072d5c6",
+            "location_fingerprint": "bd4e149dc8733953",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 51
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d36c5b97686e4fae",
+            "location_fingerprint": "0371d289f9fddc03",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 737
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a64ffe36f3e73c3c",
+            "location_fingerprint": "e5e83e78311fba53",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/tiny-scrollbar.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f62573cd3a9d03cb",
+            "location_fingerprint": "c69da699b657cbc9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/moment.min.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "748d8c120b1eba5f",
+            "location_fingerprint": "c5597e114ecbd4c0",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/moment.min.js"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f5b8c7a3d96644b6",
+            "location_fingerprint": "313ece075b53cc77",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4dc2ecbf7807910e",
+            "location_fingerprint": "bd510311b4d5c58b",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS008",
+          "level": "warning",
+          "message": {
+            "text": "Use of Math.random() for security"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "90eef53209b32d4e",
+            "location_fingerprint": "b8636920a954ecf2",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS028",
+          "level": "warning",
+          "message": {
+            "text": "Insecure random number generation via Math.random"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4155d4c58eea49fb",
+            "location_fingerprint": "1b10f708eb8a895f",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-611"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d6485443d72b2fcd",
+            "location_fingerprint": "a3213b01b3f2b1cb",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "RB010",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/api/v1/mobile_controller.rb"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "555bf3442d29e2b5",
+            "location_fingerprint": "befa8854f4431992",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB010",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/api/v1/mobile_controller.rb"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "555bf3442d29e2b5",
+            "location_fingerprint": "fe95f50e29fd24bc",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB010",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/benefit_forms_controller.rb"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "98a1570578580193",
+            "location_fingerprint": "09e646496b372d94",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB015",
+          "level": "error",
+          "message": {
+            "text": "Ruby code injection via params.constantize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/benefit_forms_controller.rb"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "38d218cc4f40ce78",
+            "location_fingerprint": "e169d4c8d91a9bde",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-94"
+          }
+        },
+        {
+          "ruleId": "RB016",
+          "level": "error",
+          "message": {
+            "text": "Ruby path traversal via send_file with variable"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/benefit_forms_controller.rb"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "202718659a4f8137",
+            "location_fingerprint": "b84e4d19e2f251c9",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-22"
+          }
+        },
+        {
+          "ruleId": "RB011",
+          "level": "error",
+          "message": {
+            "text": "Ruby SQL injection via where with params interpolation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/controllers/users_controller.rb"
+                },
+                "region": {
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e72be3e934e294c1",
+            "location_fingerprint": "2920d39b60525b24",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "RB012",
+          "level": "error",
+          "message": {
+            "text": "Ruby SQL injection via select with interpolation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/models/analytics.rb"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c60730530f41dc18",
+            "location_fingerprint": "552e722380f5ea05",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "RB002",
+          "level": "error",
+          "message": {
+            "text": "Ruby system() call"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/models/benefits.rb"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "15c096622d17fd44",
+            "location_fingerprint": "f862bd962cd7b813",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "RB009",
+          "level": "error",
+          "message": {
+            "text": "Rails secret_key_base hardcoded"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "config/initializers/secret_token.rb"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "47bb1fb7439c5e12",
+            "location_fingerprint": "660a1cc18c25e46e",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "DOCKER005",
+          "level": "note",
+          "message": {
+            "text": "APT-GET without cleanup"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "87b7c33e1f5ae53e",
+            "location_fingerprint": "42fcf06eb6899143",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1b751e90e4754e2d",
+            "location_fingerprint": "943f8a8973d69995",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fb92f0cac5081ac7",
+            "location_fingerprint": "d941b0d8fc78671e",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "openshift-configs/Dockerfile"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ff141079bbb3b969",
+            "location_fingerprint": "e096406708eca0c3",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "faf2af0ff36d2e34",
+            "location_fingerprint": "df584f9ba63c04fa",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e20017665ba6b563",
+            "location_fingerprint": "bfae88977f77dc51",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a1090183a57073ab",
+            "location_fingerprint": "a5b999c22a57ec9c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS042",
+          "level": "error",
+          "message": {
+            "text": "SQL injection via string concatenation in query"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a48b80152922f177",
+            "location_fingerprint": "b274ad9e5d882bbe",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-89"
+          }
+        },
+        {
+          "ruleId": "JS014",
+          "level": "error",
+          "message": {
+            "text": "SSRF via axios/fetch with user-controlled URL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app/assets/javascripts/fullcalendar.min.js"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1abf3963f54a15ed",
+            "location_fingerprint": "c935cd3e04fec1bb",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "afde11f1bd69e982",
+            "location_fingerprint": "81ef12f628381da2",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5c5e72127fe72860",
+            "location_fingerprint": "45543288911deaf1",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d336f8e304cf3c34",
+            "location_fingerprint": "4a306d7056ef8e3f",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f732f78b6fab4aba",
+            "location_fingerprint": "596fc966c8369c97",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 46
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "cf2de6bd1b166648",
+            "location_fingerprint": "7912e0bd802f2259",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ade911ddfe67d2c",
+            "location_fingerprint": "ea87cb08c3966ea3",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "SECRET-Generic-Password-assignment",
+          "level": "warning",
+          "message": {
+            "text": "Hardcoded secret detected: Generic Password assignment"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "db/seeds.rb"
+                },
+                "region": {
+                  "startLine": 64
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "939ff8548e4cdec4",
+            "location_fingerprint": "24ce6296d843fd79",
+            "analyzer": "secrets-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "TS-RB002",
+          "level": "error",
+          "message": {
+            "text": "Use of system() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/Guardfile"
+                },
+                "region": {
+                  "startLine": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f60b4ee505c61470",
+            "location_fingerprint": "16a79511dd9ca102",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/alertify.min.js"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "89d26e4cfb1523c0",
+            "location_fingerprint": "9aa6fc1d4ce7cced",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/images/fonts/lte-ie7.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8933b38f8bbfbe3f",
+            "location_fingerprint": "91436076087b9821",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "77d6cdfe2bfa7d6d",
+            "location_fingerprint": "26202769e86fdce8",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/html5.js"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "e872acc6dce344eb",
+            "location_fingerprint": "1f6678336c4e8ce7",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-RB009",
+          "level": "error",
+          "message": {
+            "text": "Use of Marshal.load (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/controllers/password_resets_controller.rb"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5442abf57b717d3f",
+            "location_fingerprint": "f37c6d7f2e4e3bf2",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-502"
+          }
+        },
+        {
+          "ruleId": "TS-RB002",
+          "level": "error",
+          "message": {
+            "text": "Use of system() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/models/benefits.rb"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "72f615f0ffc7d2a7",
+            "location_fingerprint": "cfae9e180e6c7f63",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-78"
+          }
+        },
+        {
+          "ruleId": "TS-RB008",
+          "level": "warning",
+          "message": {
+            "text": "Use of send() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/config/initializers/strong_parameters.rb"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f63951cc39f5e6d0",
+            "location_fingerprint": "28b4b3c254bdf269",
+            "analyzer": "treesitter-ast",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-913"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 556
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "871b141aea98aa4c",
+            "location_fingerprint": "92b995ac4b22fc93",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 594
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8a16712ba7768a1c",
+            "location_fingerprint": "75c6e7d4188da79e",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS001",
+          "level": "error",
+          "message": {
+            "text": "Use of eval() (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.snippet.js"
+                },
+                "region": {
+                  "startLine": 737
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "a4a710606d6ffae9",
+            "location_fingerprint": "652706035a491387",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        },
+        {
+          "ruleId": "TS-JS010",
+          "level": "error",
+          "message": {
+            "text": "outerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "79101d9f2c59649b",
+            "location_fingerprint": "f4d60811e7ff478b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS009",
+          "level": "error",
+          "message": {
+            "text": "innerHTML assignment — XSS risk (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/jquery.min.js"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5181862101cb9a46",
+            "location_fingerprint": "eb67ce3ce6bb1187",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TS-JS002",
+          "level": "error",
+          "message": {
+            "text": "Use of Function constructor (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/railsgoat/app/assets/javascripts/bootstrap-editable.min.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "b6609d13a9efd3ef",
+            "location_fingerprint": "4cdcbfeb76f2862b",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-95"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T00:54:03Z",
+          "endTimeUtc": "2026-06-27T00:54:23Z",
+          "properties": {
+            "scan_id": "20260627005423-0QD",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

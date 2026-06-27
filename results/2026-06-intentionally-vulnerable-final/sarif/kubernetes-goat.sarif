@@ -1,0 +1,1433 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "PatchFlow CLI",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/fiber/v2@v2.52.5: Fiber has an insecure fallback in utils.UUIDv4() / utils.UUID() — predictable…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8c6454b7a6aa468f",
+            "location_fingerprint": "2044d5a43e50da30",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/fiber/v2",
+            "package_version": "v2.52.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "note",
+          "message": {
+            "text": "github.com/gofiber/fiber/v2@v2.52.5: Fiber has a Denial of Service Vulnerability via Route Parameter Overflow"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fd81aad6b9be8a86",
+            "location_fingerprint": "69470f5713fe3f01",
+            "analyzer": "osv",
+            "severity": "low",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/fiber/v2",
+            "package_version": "v2.52.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/fiber/v2@v2.52.5: Fiber vulnerable to XSS in AutoFormat Content Negotiation"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c0faeeffd4f590e7",
+            "location_fingerprint": "b3155f2de9405d46",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/fiber/v2",
+            "package_version": "v2.52.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/fiber/v2@v2.52.5: Fiber Crashes in BodyParser Due to Unvalidated Large Slice Index in Decoder"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "434f87f7ffafc029",
+            "location_fingerprint": "a104636d04c0bf2b",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/fiber/v2",
+            "package_version": "v2.52.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/fiber/v2@v2.52.5: Fiber Crashes in BodyParser Due to Unvalidated Large Slice Index in Decoder in …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "434f87f7ffafc029",
+            "location_fingerprint": "80f02909c743b955",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/fiber/v2",
+            "package_version": "v2.52.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/fiber/v2@v2.52.5: Fiber has an insecure fallback in utils.UUIDv4() / utils.UUID() on crypto/rand …"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8c6454b7a6aa468f",
+            "location_fingerprint": "da69b78fc2157697",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/fiber/v2",
+            "package_version": "v2.52.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/fiber/v2@v2.52.5: Fiber has a Denial of Service Vulnerability via Route Parameter Overflow in git…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fd81aad6b9be8a86",
+            "location_fingerprint": "1e57d2885a3716b5",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/fiber/v2",
+            "package_version": "v2.52.5",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/utils@v1.1.0: Fiber Utils UUIDv4 and UUID Silent Fallback to Predictable Values"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "17f8ce9501c29b82",
+            "location_fingerprint": "b6517bd58e50a868",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/utils",
+            "package_version": "v1.1.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "github.com/gofiber/utils@v1.1.0: Fiber Utils UUIDv4 and UUID Silent Fallback to Predictable Values in github.com…"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "17f8ce9501c29b82",
+            "location_fingerprint": "956ee958e4b2d4a3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "github.com/gofiber/utils",
+            "package_version": "v1.1.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "golang.org/x/sys@v0.15.0: Invoking integer overflow in NewNTUnicodeString in golang.org/x/sys/windows"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/go.mod"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3f83311ad983f25d",
+            "location_fingerprint": "bd9365b406b04ea0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "golang.org/x/sys",
+            "package_version": "v0.15.0",
+            "reachability": "none"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "body-parser@1.20.1: body-parser vulnerable to denial of service when url encoding is enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/internal-api/code/package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "4808a23187799604",
+            "location_fingerprint": "772c51ee30ee1da0",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "body-parser",
+            "package_version": "1.20.1",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "sca-osv",
+          "level": "warning",
+          "message": {
+            "text": "express@4.19.2: express vulnerable to XSS via response.redirect()"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/internal-api/code/package.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "be103fb8227b5b47",
+            "location_fingerprint": "44a5e846ed99d3a3",
+            "analyzer": "osv",
+            "severity": "medium",
+            "confidence": "high",
+            "package_name": "express",
+            "package_version": "4.19.2",
+            "reachability": "high"
+          }
+        },
+        {
+          "ruleId": "DOCKER007",
+          "level": "note",
+          "message": {
+            "text": "Latest tag used"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/batch-check/Dockerfile"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5bfc32a9ace299a3",
+            "location_fingerprint": "ec32481770069632",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "DOCKER007",
+          "level": "note",
+          "message": {
+            "text": "Latest tag used"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/build-code/Dockerfile"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9569db378989e959",
+            "location_fingerprint": "6cd07600dca66cf3",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "DOCKER007",
+          "level": "note",
+          "message": {
+            "text": "Latest tag used"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/health-check/Dockerfile"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "bb7a55c5a45944af",
+            "location_fingerprint": "3832d2e902957739",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "K8S012",
+          "level": "error",
+          "message": {
+            "text": "Overly permissive RBAC wildcard resources"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/helm-tiller/pwnchart/templates/clusterrole.yaml"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "8afeb712f6310aec",
+            "location_fingerprint": "bafc515c3aaa3147",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "DOCKER007",
+          "level": "note",
+          "message": {
+            "text": "Latest tag used"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/hidden-in-layers/Dockerfile"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "af0308d618b51bc4",
+            "location_fingerprint": "673cfc9597ab932e",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "DOCKER004",
+          "level": "note",
+          "message": {
+            "text": "ADD instead of COPY"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/hidden-in-layers/Dockerfile"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c408fcac2246db7c",
+            "location_fingerprint": "85b22aa0738c4bb1",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY015",
+          "level": "warning",
+          "message": {
+            "text": "Debug mode enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/info-app/app.py"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "174aebf78bb43e6d",
+            "location_fingerprint": "e6bb82447c4d9764",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "PY016",
+          "level": "error",
+          "message": {
+            "text": "Flask app with debug=True"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/info-app/app.py"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "92eaa48c623eb5dc",
+            "location_fingerprint": "aadc76b622dda9f6",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY026",
+          "level": "error",
+          "message": {
+            "text": "Django DEBUG=True in settings"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/info-app/app.py"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "06bfece2cec374d1",
+            "location_fingerprint": "5d9253f6c6af9aca",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "PY030",
+          "level": "error",
+          "message": {
+            "text": "Flask app.run with debug=True"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/info-app/app.py"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ff416c95516130af",
+            "location_fingerprint": "bf8b18b197d03487",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high"
+          }
+        },
+        {
+          "ruleId": "JS020",
+          "level": "error",
+          "message": {
+            "text": "Dynamic require with user input"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/internal-api/code/server.js"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d2cd7f59c2547c58",
+            "location_fingerprint": "199dfc7ede41dea3",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "JS019",
+          "level": "error",
+          "message": {
+            "text": "eval in require context"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/internal-api/code/server.js"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "129749c1e4eee084",
+            "location_fingerprint": "8420141290af242f",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER005",
+          "level": "note",
+          "message": {
+            "text": "APT-GET without cleanup"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/system-monitor/Dockerfile"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3b3e8d17c45fa970",
+            "location_fingerprint": "7279f136ca64c5a5",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "DOCKER006",
+          "level": "error",
+          "message": {
+            "text": "Secrets in ENV"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/users-repo/Dockerfile"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "fafc468db374246e",
+            "location_fingerprint": "8083936c9df220a7",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "K8S001",
+          "level": "error",
+          "message": {
+            "text": "Privileged container in K8s"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/health-check/deployment-simple-alternative.yaml"
+                },
+                "region": {
+                  "startLine": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9ee51d3a77fb5855",
+            "location_fingerprint": "4bc55f12f57aa4e1",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S010",
+          "level": "note",
+          "message": {
+            "text": "Image uses latest tag"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/health-check/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 17
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f10336cf62cb6d4e",
+            "location_fingerprint": "5948a6f048f59be1",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "K8S001",
+          "level": "error",
+          "message": {
+            "text": "Privileged container in K8s"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/health-check/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f7322e27cbb58c09",
+            "location_fingerprint": "774ce1aa52a61dd4",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S001",
+          "level": "error",
+          "message": {
+            "text": "Privileged container in K8s"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/health-check/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 64
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f7322e27cbb58c09",
+            "location_fingerprint": "c884de95011bdab1",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S012",
+          "level": "error",
+          "message": {
+            "text": "Overly permissive RBAC wildcard resources"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/hunger-check/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "82572ca3749b1344",
+            "location_fingerprint": "3411de055306f184",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S011",
+          "level": "error",
+          "message": {
+            "text": "Base64-encoded secret in Kubernetes YAML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/hunger-check/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c98da4214bf382cc",
+            "location_fingerprint": "c03b93b4c8847d2c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "K8S011",
+          "level": "error",
+          "message": {
+            "text": "Base64-encoded secret in Kubernetes YAML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/hunger-check/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 53
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "32a688efe5408f66",
+            "location_fingerprint": "fede3ed6bd1de7be",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "K8S007",
+          "level": "warning",
+          "message": {
+            "text": "Host PID enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/docker-bench-security/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 27
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "293cf0a283f7eea6",
+            "location_fingerprint": "ab65b2371b844eac",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S008",
+          "level": "warning",
+          "message": {
+            "text": "Host IPC enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/docker-bench-security/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d0f60aa6ed41fcca",
+            "location_fingerprint": "6769342fadee032c",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S006",
+          "level": "warning",
+          "message": {
+            "text": "Host network enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/docker-bench-security/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "039f5993a7f77bce",
+            "location_fingerprint": "462c1cb25d1fe2a6",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S002",
+          "level": "warning",
+          "message": {
+            "text": "Container runs as root"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/docker-bench-security/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 31
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "69f09fc6dfe42d83",
+            "location_fingerprint": "ad02a735f923d5ad",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S010",
+          "level": "note",
+          "message": {
+            "text": "Image uses latest tag"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/docker-bench-security/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 35
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "18b901a269c61697",
+            "location_fingerprint": "60c2c3f4ba9d6a84",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "K8S001",
+          "level": "error",
+          "message": {
+            "text": "Privileged container in K8s"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/docker-bench-security/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "37800622183f6531",
+            "location_fingerprint": "ecaa1c8d71ed94e5",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S001",
+          "level": "error",
+          "message": {
+            "text": "Privileged container in K8s"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/docker-bench-security/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 70
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "37800622183f6531",
+            "location_fingerprint": "cce2bb1e7c2532b7",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S007",
+          "level": "warning",
+          "message": {
+            "text": "Host PID enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/kube-bench-security/master-job.yaml"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "1a5ed9f142baf6e7",
+            "location_fingerprint": "e0ae81e56924a4bb",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S010",
+          "level": "note",
+          "message": {
+            "text": "Image uses latest tag"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/kube-bench-security/master-job.yaml"
+                },
+                "region": {
+                  "startLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "9c9353780ef2c679",
+            "location_fingerprint": "924e6c3b5f162867",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "K8S007",
+          "level": "warning",
+          "message": {
+            "text": "Host PID enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/kube-bench-security/node-job.yaml"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "672a4689160ac599",
+            "location_fingerprint": "c76041a2ce12de72",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S010",
+          "level": "note",
+          "message": {
+            "text": "Image uses latest tag"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/kube-bench-security/node-job.yaml"
+                },
+                "region": {
+                  "startLine": 12
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "5f08eae41c6ec55d",
+            "location_fingerprint": "fcbdc337573f09f7",
+            "analyzer": "patterns-embedded",
+            "severity": "low",
+            "confidence": "medium"
+          }
+        },
+        {
+          "ruleId": "K8S011",
+          "level": "error",
+          "message": {
+            "text": "Base64-encoded secret in Kubernetes YAML"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/system-monitor/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "40d66fffa1c9dd9a",
+            "location_fingerprint": "6e33a9bb985cc8d2",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "medium",
+            "cwe_id": "CWE-798"
+          }
+        },
+        {
+          "ruleId": "K8S007",
+          "level": "warning",
+          "message": {
+            "text": "Host PID enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/system-monitor/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "ce4636ee8fb7558e",
+            "location_fingerprint": "deee7d2f8c2f48e6",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S008",
+          "level": "warning",
+          "message": {
+            "text": "Host IPC enabled"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/system-monitor/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "63759f98847d6b3c",
+            "location_fingerprint": "152d534790d70984",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S004",
+          "level": "warning",
+          "message": {
+            "text": "allowPrivilegeEscalation not false"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/system-monitor/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "2c59101ea479b7d5",
+            "location_fingerprint": "f065a1b5f1c91a64",
+            "analyzer": "patterns-embedded",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "K8S001",
+          "level": "error",
+          "message": {
+            "text": "Privileged container in K8s"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "scenarios/system-monitor/deployment.yaml"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "3808c0c7d9651ef1",
+            "location_fingerprint": "71475ff36bdc3f5c",
+            "analyzer": "patterns-embedded",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-269"
+          }
+        },
+        {
+          "ruleId": "TS-PY009",
+          "level": "error",
+          "message": {
+            "text": "Flask debug mode enabled (AST-confirmed)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/Users/digitalcenter/patchflow-benchmarks/.bench-work/kubernetes-goat/infrastructure/info-app/app.py"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "d2a169f91d3a6900",
+            "location_fingerprint": "b4365551a1741529",
+            "analyzer": "treesitter-ast",
+            "severity": "high",
+            "confidence": "high",
+            "cwe_id": "CWE-489"
+          }
+        },
+        {
+          "ruleId": "TP-JS003",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in response send)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/internal-api/code/server.js"
+                },
+                "region": {
+                  "startLine": 25,
+                  "endLine": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "f114f4312d6ca3bb",
+            "location_fingerprint": "ba994ae13af505f9",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TP-JS003",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in response send)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/internal-api/code/server.js"
+                },
+                "region": {
+                  "startLine": 27,
+                  "endLine": 27
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "32f4daf8270565b2",
+            "location_fingerprint": "ce0984cf710d1071",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        },
+        {
+          "ruleId": "TP-JS003",
+          "level": "warning",
+          "message": {
+            "text": "XSS (tainted data in response send)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "infrastructure/internal-api/code/server.js"
+                },
+                "region": {
+                  "startLine": 29,
+                  "endLine": 29
+                }
+              }
+            }
+          ],
+          "properties": {
+            "semantic_fingerprint": "c0d340ce699a1100",
+            "location_fingerprint": "dec574704881df00",
+            "analyzer": "taint-patterns",
+            "severity": "medium",
+            "confidence": "medium",
+            "cwe_id": "CWE-79"
+          }
+        }
+      ],
+      "invocations": [
+        {
+          "startTimeUtc": "2026-06-27T01:04:08Z",
+          "endTimeUtc": "2026-06-27T01:04:09Z",
+          "properties": {
+            "scan_id": "20260627010409-`Xd",
+            "version": "0.1.0",
+            "profile": "standard",
+            "mode": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

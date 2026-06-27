@@ -78,3 +78,144 @@ repos:
     expected_findings:
       - CWE-89
       - CWE-79
+
+  # ─── Phase 2: Expanded vulnerability coverage ───
+
+  - name: owasp-benchmark-java
+    type: intentionally-vulnerable
+    language: java
+    expected: high-vulnerability-density
+    url: https://github.com/OWASP-Benchmark/BenchmarkJava
+    ref: master
+    expected_findings:
+      - CWE-78
+      - CWE-89
+      - CWE-79
+      - CWE-22
+      - CWE-327
+      - CWE-328
+      - CWE-330
+      - CWE-643
+      - CWE-90
+
+  - name: dvna
+    type: intentionally-vulnerable
+    language: javascript
+    expected: high-vulnerability-density
+    url: https://github.com/appsecco/dvna
+    ref: master
+    expected_findings:
+      - CWE-89
+      - CWE-79
+      - CWE-78
+
+  - name: crapi
+    type: intentionally-vulnerable
+    language: java
+    expected: high-vulnerability-density
+    url: https://github.com/OWASP/crAPI
+    ref: main
+    expected_findings:
+      - CWE-918
+      - CWE-287
+      - CWE-89
+
+  - name: bwapp
+    type: intentionally-vulnerable
+    language: php
+    expected: high-vulnerability-density
+    url: https://github.com/raesene/bWAPP
+    ref: master
+    expected_findings:
+      - CWE-89
+      - CWE-79
+      - CWE-78
+      - CWE-352
+      - CWE-90
+      - CWE-643
+      - CWE-98
+
+  - name: xvwa
+    type: intentionally-vulnerable
+    language: php
+    expected: high-vulnerability-density
+    url: https://github.com/s4n7h0/xvwa
+    ref: master
+    expected_findings:
+      - CWE-89
+      - CWE-79
+      - CWE-78
+      - CWE-22
+      - CWE-643
+
+  - name: kubernetes-goat
+    type: intentionally-vulnerable
+    language: yaml
+    expected: high-vulnerability-density
+    url: https://github.com/madhuakula/kubernetes-goat
+    ref: master
+    expected_findings:
+      - CWE-798
+      - CWE-269
+
+  - name: dvga
+    type: intentionally-vulnerable
+    language: python
+    expected: high-vulnerability-density
+    url: https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application
+    ref: master
+    expected_findings:
+      - CWE-89
+      - CWE-78
+      - CWE-79
+      - CWE-918
+      - CWE-287
+
+  - name: ysoserial
+    type: intentionally-vulnerable
+    language: java
+    expected: high-vulnerability-density
+    url: https://github.com/frohoff/ysoserial
+    ref: master
+    expected_findings:
+      - CWE-502
+
+  - name: ssrf-lab
+    type: intentionally-vulnerable
+    language: php
+    expected: high-vulnerability-density
+    url: https://github.com/incredibleindishell/SSRF_Vulnerable_Lab
+    ref: master
+    expected_findings:
+      - CWE-918
+
+  - name: terragoat
+    type: intentionally-vulnerable
+    language: hcl
+    expected: high-vulnerability-density
+    url: https://github.com/bridgecrewio/terragoat
+    ref: main
+    expected_findings:
+      - CWE-798
+      - CWE-284
+
+  - name: dvfa
+    type: intentionally-vulnerable
+    language: python
+    expected: high-vulnerability-density
+    url: https://github.com/maximilianmarx/DVFA
+    ref: main
+    expected_findings:
+      - CWE-79
+      - CWE-918
+      - CWE-284
+
+  - name: vulnerable-node
+    type: intentionally-vulnerable
+    language: javascript
+    expected: high-vulnerability-density
+    url: https://github.com/cr0hn/vulnerable-node
+    ref: master
+    expected_findings:
+      - CWE-89
+      - CWE-79
