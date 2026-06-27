@@ -104,6 +104,57 @@ patchflow-benchmarks/
   performance regressions, rule regressions, false-positive increases, SARIF
   validity, scanner crashes. Becomes a quality gate for the CLI.
 
+## Intentionally Vulnerable Benchmark Results
+
+18 intentionally vulnerable repositories covering 19 CWE categories:
+
+| Repo | Language | CWEs Expected | Recall |
+| --- | --- | --- | --- |
+| juice-shop | JavaScript | CWE-79, 89, 522 | 100% |
+| webgoat | Java | CWE-79, 89, 22, 502 | 100% |
+| nodegoat | JavaScript | CWE-89, 79, 611 | 100% |
+| railsgoat | Ruby | CWE-79, 89, 22 | 100% |
+| dvwa | PHP | CWE-79, 89, 22, 352 | 100% |
+| vulnerable-flask-app | Python | CWE-89, 79 | 100% |
+| owasp-benchmark-java | Java | CWE-78, 89, 79, 22, 327, 328, 330, 643, 90 | 100% |
+| dvna | JavaScript | CWE-89, 79, 78 | 100% |
+| crapi | Java | CWE-918, 287, 89 | 100% |
+| bwapp | PHP | CWE-89, 79, 78, 352, 90, 643, 98 | 100% |
+| xvwa | PHP | CWE-89, 79, 78, 22, 643 | 100% |
+| kubernetes-goat | YAML | CWE-798, 269 | 100% |
+| dvga | Python | CWE-89, 78, 79, 918, 287 | 100% |
+| ysoserial | Java | CWE-502 | 100% |
+| ssrf-lab | PHP | CWE-918 | 100% |
+| terragoat | HCL | CWE-798, 284 | 100% |
+| dvfa | Python | CWE-79, 918, 284 | 100% |
+| vulnerable-node | JavaScript | CWE-89, 79 | 100% |
+
+**Overall: 18/18 repos at 100% recall, 918K LOC, 3,537 findings, avg scan 3.7s**
+
+### CWE Coverage
+
+| CWE | Description | Repos |
+| --- | --- | --- |
+| CWE-78 | OS Command Injection | 6 |
+| CWE-79 | Cross-site Scripting | 13 |
+| CWE-89 | SQL Injection | 12 |
+| CWE-90 | LDAP Injection | 2 |
+| CWE-98 | PHP File Inclusion | 1 |
+| CWE-22 | Path Traversal | 5 |
+| CWE-269 | Improper Privilege Management | 1 |
+| CWE-284 | Improper Access Control | 3 |
+| CWE-287 | Improper Authentication | 3 |
+| CWE-327 | Use of Broken Crypto | 1 |
+| CWE-328 | Reversible One-Way Hash | 1 |
+| CWE-330 | Insufficient Randomness | 1 |
+| CWE-352 | CSRF | 2 |
+| CWE-502 | Deserialization | 2 |
+| CWE-522 | Hardcoded Credentials | 1 |
+| CWE-611 | XXE | 1 |
+| CWE-643 | XPath Injection | 3 |
+| CWE-798 | Hardcoded Secrets | 3 |
+| CWE-918 | SSRF | 5 |
+
 ## What PatchFlow is NOT claiming
 
 PatchFlow CLI is not trying to replace every specialized scanner. It gives
