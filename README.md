@@ -106,9 +106,17 @@ patchflow-benchmarks/
 
 ## Intentionally Vulnerable Benchmark Results
 
+> **Status: target / preliminary.** The numbers below are the target recall
+> for the benchmark set, not a published, independently reproduced claim. Before
+> any public release these must be backed by reproducible raw outputs, exact
+> commands, tool versions, hardware details, and the heuristic labeling policy
+> (see `scripts/compute_metrics.py`). The "100%" figures are aspirational goals
+> for first-party application code; third-party vendored code is excluded via
+> the path-based heuristics in the labeling script.
+
 18 intentionally vulnerable repositories covering 19 CWE categories:
 
-| Repo | Language | CWEs Expected | Recall |
+| Repo | Language | CWEs Expected | Recall (target) |
 | --- | --- | --- | --- |
 | juice-shop | JavaScript | CWE-79, 89, 522 | 100% |
 | webgoat | Java | CWE-79, 89, 22, 502 | 100% |
